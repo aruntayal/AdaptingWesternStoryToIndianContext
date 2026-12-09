@@ -1,14 +1,22 @@
 # StoryAdaptation:
 
-Cultural adaptation of Western public-domain stories to a Hindi-belt Indian setting (standard Indian English), its
-evaluation, and distillation into a small model. 
-We take a Western public-domain story (Grimm, Andersen, O. Henry, Saki, Lawson, Twain, ...)
-and rewrite it so that it is set in North India (Uttar Pradesh), in standard Indian English. The plot,
-characters and message stay the same; names, places, food, clothes, customs and festivals change.
-Then we check how good the adaptation is.
+<img width="1311" height="724" alt="image" src="https://github.com/user-attachments/assets/a5a8b209-0014-4fe9-afc9-83d79dd7b666" />
+<img width="1298" height="697" alt="image" src="https://github.com/user-attachments/assets/babbc34a-202d-48b8-b699-106df669d41a" />
+<img width="1301" height="721" alt="image" src="https://github.com/user-attachments/assets/16db70f1-2fa8-4975-883c-3c0cfc17e046" />
+<img width="1294" height="720" alt="image" src="https://github.com/user-attachments/assets/227795da-c5b9-47b6-98b7-f0b14d5ee1bc" />
+<img width="1287" height="706" alt="image" src="https://github.com/user-attachments/assets/b70eb2ff-6279-4cf1-bf77-e1e47eccee0c" />
+<img width="1298" height="734" alt="image" src="https://github.com/user-attachments/assets/1f056335-9ac1-4503-8be2-c397382e8364" />
+<img width="1303" height="724" alt="image" src="https://github.com/user-attachments/assets/e6310e48-d387-483f-8ff0-7a08e7bc01af" />
+<img width="1318" height="718" alt="image" src="https://github.com/user-attachments/assets/53265cd8-47fa-4ffa-8117-7b6ae658d884" />
+<img width="1301" height="694" alt="image" src="https://github.com/user-attachments/assets/a25fb24e-803c-4511-a557-1e21610b3925" />
+<img width="1313" height="734" alt="image" src="https://github.com/user-attachments/assets/c3dfac23-d270-4f90-b645-db864bff6062" />
+<img width="1322" height="744" alt="image" src="https://github.com/user-attachments/assets/aeedac9e-f3ca-49b6-95ce-9056ac2d900f" />
+<img width="1326" height="745" alt="image" src="https://github.com/user-attachments/assets/fd960c69-7c0f-4566-9807-95a78402b659" />
+<img width="1324" height="740" alt="image" src="https://github.com/user-attachments/assets/b7fc8156-43c9-402a-835f-03f118c93e94" />
+<img width="1318" height="720" alt="image" src="https://github.com/user-attachments/assets/2d50672f-15fd-4901-89f4-12f087e413c0" />
+<img width="1296" height="740" alt="image" src="https://github.com/user-attachments/assets/bd069eeb-33da-4283-9122-5bf39f395723" />
+<img width="1306" height="714" alt="image" src="https://github.com/user-attachments/assets/81050ae8-015f-4064-b087-1a956985b748" />
 
-Writing model: Qwen3-235B (OpenRouter). Judge: Gemini 3.1 Pro (a different model family).
-Small model for distillation: Qwen3-8B with LoRA, trained on Google Colab.
 
 ## Folder description
 
