@@ -1,0 +1,90 @@
+STORY: lawson_billy_boils_hungerford
+
+== SKELETON ==
+CHARACTERS:
+- Clancy (C1): an old man minding a mixed flock of goats and sheep. Arc: expresses deep disillusionment with the political divisions and economic hardship in the region
+- the narrator (C2): a traveler passing through the town; traveling companion of the mate. Arc: gains insight into the harshness of life and the absurdity of borders in remote regions
+- the mate (C3): the narrator's traveling companion; traveling companion of the narrator. Arc: shares in the experience of observing the town and its people, contributing to mutual reflection
+- a black tracker (C4): a black tracker
+- a trooper in Queensland uniform (C5): a trooper in Queensland uniform
+- a storekeeper (C6): a storekeeper
+EVENTS:
+- E1 [S1] Travelers arrive at a remote town located near a border and camp there for a day.
+- E2 [S1] The town is divided by a border, with buildings and services split between two regions. (because of E1)
+- E3 [S1] A border fence exists with little practical effect, as animals cross it freely. (because of E2)
+- E4 [S2] Travelers observe that local institutions are separated by jurisdiction, leading to confusion and inaction. (because of E1)
+- E5 [S2] The environment is harsh and barren, with scarce water and poor resources. (because of E1)
+- E6 [S2] Goods are priced differently on each side of the border due to regional control. (because of E2)
+- E7 [S2] A storekeeper gives food to a destitute traveler, recording it as a loss. (because of E5)
+- E8 [S3] The travelers speak with an old herder about the differences between the two regions. (because of E1)
+- E9 [S3] The herder expresses contempt for both regions by spitting across the border in both directions. (because of E8)
+- E10 [S3] The herder extends his gesture of disdain to all regional divisions. (because of E9)
+- E11 [S3] It is revealed that the herder has been offered a poorly paid job with high personal costs. (because of E9)
+- E12 [S4] The travelers sit and discuss what they have seen and heard. (because of E10)
+- E13 [S4] A tracker observes the travelers and reports to the pub. (because of E12)
+- E14 [S4] A law enforcement officer approaches to check if there is a conflict. (because of E13)
+- E15 [S4] The travelers explain they are having a private conversation. (because of E14)
+- E16 [S4] The officer leaves after determining there is no issue. (because of E15)
+- E17 [S4] The officer joins others at a public gathering place. (because of E16)
+- E18 [S5] The travelers pack up and leave the town. (because of E12)
+CONFLICT: The harsh environment and arbitrary political divisions create hardship and absurdity, leading to disillusionment among residents and confusion for visitors.
+RESOLUTION: The travelers observe the situation, reflect on it, and continue their journey, carrying the understanding of the region's struggles.
+THEME: Human suffering and irony arise from bureaucratic boundaries imposed on unforgiving landscapes.
+TONE: Sardonic and observational, with a dry undercurrent of empathy for those enduring hardship.
+
+== CSIs (51) ==
+scene | span | category | foreignness
+01 | New South Wales | names | 2
+01 | Hungerford | names | 3
+01 | Bourke | names | 3
+01 | galvanized-iron roofs | material_culture | 3
+01 | mulga | ecology | 3
+01 | Ministry | institutions | 2
+01 | rum and rations | material_culture | 3
+01 | member | institutions | 2
+01 | House | institutions | 2
+01 | Queensland | names | 2
+01 | interprovincial rabbit-proof fence | material_culture | 3
+01 | rabbits | ecology | 3
+01 | Pasteur | names | 2
+01 | Noah's Ark | festival_rituals | 2
+01 | leap-frog | social_culture | 2
+01 | 'possum | ecology | 3
+02 | humpy | material_culture | 3
+02 | pubs | material_culture | 2
+02 | glass of sour yeast | material_culture | 3
+02 | English ale | material_culture | 2
+02 | sixpence | currency_units | 3
+02 | post office | institutions | 1
+02 | police-barracks | institutions | 2
+02 | Bananaland | names | 3
+02 | extradition warrant | institutions | 2
+02 | Brisbane | names | 2
+02 | Sydney | names | 1
+02 | Bourke and Wills | names | 3
+03 | Paroo | names | 3
+03 | Custom-house | institutions | 3
+03 | six shillings | currency_units | 3
+03 | fourpence | currency_units | 3
+03 | shilling | currency_units | 3
+03 | dead-beat swagman | slang_idiom | 3
+03 | rations | material_culture | 3
+03 | mate | social_norms | 2
+04 | Clancy | names | 3
+04 | droving | social_culture | 3
+04 | twenty-five shillings a week | currency_units | 3
+04 | find your own horse | social_culture | 3
+04 | flour and mutton | material_culture | 2
+04 | black tracker | names | 3
+04 | trooper | institutions | 3
+04 | Queensland uniform | material_culture | 3
+04 | swags | material_culture | 3
+04 | hotel veranda | material_culture | 2
+04 | Victorian | names | 3
+04 | South Australian | names | 3
+04 | West Australia | names | 3
+04 | Tasmania | names | 3
+04 | Maoriland | names | 3
+
+== PLAN ==
+

@@ -1,0 +1,70 @@
+STORY: dunbar_strength_gideon_the_finding_of_zach
+
+== SKELETON ==
+CHARACTERS:
+- Zach (C1): the son; son of Zach's father. Arc: moves from reckless and disheveled to subdued and presentable, facing the emotional weight of his father's visit
+- Zach's father (C2): the old man; father of Zach. Arc: moves from hopeful anticipation to emotional fulfillment upon seeing his son, despite his son's changed state
+- Turner (C3): the club proprietor. Arc: acts as a protective authority figure, maintaining dignity and order in the face of emotional disruption
+EVENTS:
+- E1 [dunbar_strength_gideon_the_finding_of_zach_01] The club proprietor inspects the holiday decorations in the club's parlor.
+- E2 [dunbar_strength_gideon_the_finding_of_zach_02] An old man enters the club and explains he is searching for his son who lives in the city. (because of E1)
+- E3 [dunbar_strength_gideon_the_finding_of_zach_02] The club proprietor asks the old man for his son's full name. (because of E2)
+- E4 [dunbar_strength_gideon_the_finding_of_zach_02] The old man gives his son's full name, causing a moment of surprise and recognition among the men in the room. (because of E3)
+- E5 [dunbar_strength_gideon_the_finding_of_zach_02] The club proprietor confirms he knows the son and reveals the son had been singing with a colored company until recently. (because of E4)
+- E6 [dunbar_strength_gideon_the_finding_of_zach_04] The old man expresses his longing to see his son and says he plans to stay for the entire holiday week. (because of E5)
+- E7 [dunbar_strength_gideon_the_finding_of_zach_04] The club proprietor offers the old man a drink, and the old man accepts a warm drink, indicating his usual abstinence but willingness to make an exception for the holiday. (because of E6)
+- E8 [dunbar_strength_gideon_the_finding_of_zach_05] The club proprietor hears loud singing outside and sees that the son is approaching drunk. (because of E7)
+- E9 [dunbar_strength_gideon_the_finding_of_zach_05] The club proprietor sends men to intercept the son before he enters the room. (because of E8)
+- E10 [dunbar_strength_gideon_the_finding_of_zach_05] The men take the son to a separate room and clean him up using items bought from a drug store. (because of E9)
+- E11 [dunbar_strength_gideon_the_finding_of_zach_05] The club proprietor tells the son he will be staying at the club for the duration of his father's visit. (because of E10)
+- E12 [dunbar_strength_gideon_the_finding_of_zach_05] The club proprietor threatens the son with violence if he misbehaves in front of his father. (because of E11)
+- E13 [dunbar_strength_gideon_the_finding_of_zach_06] The son, now sobered and cleaned, enters the room and sees his father. (because of E12)
+- E14 [dunbar_strength_gideon_the_finding_of_zach_06] The father expresses joy at seeing his son but comments on his medicinal smell. (because of E13)
+- E15 [dunbar_strength_gideon_the_finding_of_zach_06] The son makes a weak excuse about being unwell. (because of E14)
+- E16 [dunbar_strength_gideon_the_finding_of_zach_06] The club proprietor calls for eggnog to cover the son's confusion. (because of E15)
+- E17 [dunbar_strength_gideon_the_finding_of_zach_06] The father agrees to drink the eggnog despite his religious abstinence, citing the holiday as a reason. (because of E16)
+CONFLICT: A father's idealized memory of his son clashes with the son's current disreputable life, creating emotional tension that the club proprietor must manage.
+RESOLUTION: The son is physically and socially restored enough to meet his father, and the father accepts him despite the differences, aided by the holiday spirit and the proprietor's intervention.
+THEME: The enduring power of familial love and the possibility of dignity amid personal failure.
+TONE: Bittersweet and compassionate, with moments of humor and quiet dignity.
+
+== CSIs (17) ==
+scene | span | category | foreignness
+01 | Banner | names | 2
+01 | Christmas Eve | festivals_rituals | 2
+01 | coon songs | slang_idiom | 3
+01 | Sunday smokers | social_culture | 3
+01 | Tenderloin | names | 3
+01 | brogans | material_culture | 3
+02 | Mr. Turner | names | 1
+02 | Miss'ippi | names | 2
+02 | Noo Yo'k | names | 1
+02 | Zachariah Priestley Shackelford | names | 2
+03 | colored companies | slang_idiom | 3
+03 | chu'ch | institutions | 2
+04 | Crismus | festivals_rituals | 2
+04 | toddyc | material_culture | 2
+04 | Baptis' | institutions | 3
+05 | Nunited States | names | 1
+06 | eggnog | material_culture | 3
+
+== PLAN ==
+- Banner (Banner) -> Sankat Mochan Club [localization] (job: name of the club, implies social-political function)
+- Christmas (Christmas Eve; Crismus) -> Makar Sankranti [localization] (job: holiday setting allowing exception to abstinence)
+- coon songs (coon songs) -> filmi item numbers [transformation] (job: disreputable music associated with low entertainment)
+- Sunday smokers (Sunday smokers) -> hookah circle [localization] (job: weekly social smoking event in club)
+- Tenderloin (Tenderloin) -> Godowlia [localization] (job: symbol of urban decay and vice)
+- brogans (brogans) -> rubber chappals [localization] (job: marks old man as rural, old-fashioned)
+- Mr. Turner (Mr. Turner) -> Shankar Prasad [localization] (job: club proprietor's name and title)
+- Mississippi (Miss'ippi) -> Kutch [localization] (job: distant southern US origin, exotic to setting)
+- New York (Noo Yo'k) -> Delhi [localization] (job: major city where son lives)
+- Zachariah Priestley Shackelford (Zachariah Priestley Shackelford) -> Kailashnath Dwivedi [localization] (job: full name that triggers recognition and surprise)
+- colored companies (colored companies) -> Dandiya dance troupe [transformation] (job: disreputable performance group, racial slur context)
+- church (chu'ch) -> temple [localization] (job: symbol of rural moral and social life)
+- toddyc (toddyc) -> thandai [localization] (job: alcoholic drink, normally avoided, holiday exception)
+- Baptist (Baptis') -> strict vegetarian household [transformation] (job: denomination indicating strict abstinence)
+- United States (Nunited States) -> India [localization] (job: national currency belief, moment of confusion)
+- eggnog (eggnog) -> thandai [localization] (job: drink used to cover emotional discomfort and smell)
+- Maryland (Maryland) -> Allahabad [localization] (job: origin of club proprietor, adds depth)
+- Pap (Pap) -> Pitaji [localization] (job: son's familiar address to father, emotional)
+- Tsch (Tsch) -> Arre! [localization] (job: interjection to cut off son's expletive)

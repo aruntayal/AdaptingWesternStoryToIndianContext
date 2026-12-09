@@ -1,0 +1,73 @@
+STORY: saki_beasts_the_blind_spot
+
+== SKELETON ==
+CHARACTERS:
+- Egbert (C1): the nephew and heir; nephew of Sir Lulworth. Arc: moves from uncertainty to shock and moral conflict upon discovering the destruction of key evidence
+- Sir Lulworth (C2): the uncle; uncle of Egbert. Arc: reveals a hidden priority—valuing personal comfort over justice—without changing, but his true values are exposed
+- Adelaide (C3): the deceased great-aunt; great-aunt of Egbert
+- Peter (C4): the deceased brother of Adelaide, a religious official; brother of Adelaide
+- Sebastien (C5): the cook; former employer of Peter; current employer of Sir Lulworth
+EVENTS:
+- E1 [saki_beasts_the_blind_spot_01] Egbert returns from a funeral and indicates he has something important to discuss with his uncle.
+- E2 [saki_beasts_the_blind_spot_01] Sir Lulworth refuses to discuss serious matters before or during lunch, prioritizing the meal. (because of E1)
+- E3 [saki_beasts_the_blind_spot_02] Egbert waits in silence during the meal, focused on the serious topic he needs to raise. (because of E2)
+- E4 [saki_beasts_the_blind_spot_02] After the meal, Egbert reveals he is the executor of his great-aunt's estate and has discovered something during his review of her papers. (because of E3)
+- E5 [saki_beasts_the_blind_spot_03] They discuss the death of Adelaide's brother, Peter, which was officially ruled an accident but suspected to be murder. (because of E4)
+- E6 [saki_beasts_the_blind_spot_03] Sir Lulworth dismisses suspicion toward the cook, Sebastien, citing lack of motive and his own employment of the man. (because of E5)
+- E7 [saki_beasts_the_blind_spot_04] Egbert argues that people act rashly and that Sebastien has a violent temper. (because of E6)
+- E8 [saki_beasts_the_blind_spot_04] Sir Lulworth acknowledges Sebastien's temper but downplays it as culturally explainable and not proof of murder. (because of E7)
+- E9 [saki_beasts_the_blind_spot_05] Egbert reveals he has found a letter from Peter to Adelaide indicating fear of Sebastien due to a violent outburst. (because of E8)
+- E10 [saki_beasts_the_blind_spot_05] The letter describes an incident where Peter insulted and threw coffee at Sebastien, who then threatened to kill him. (because of E9)
+- E11 [saki_beasts_the_blind_spot_06] Egbert notes that Peter was later found dead on the steps mentioned in the letter. (because of E10)
+- E12 [saki_beasts_the_blind_spot_06] Egbert suggests the letter provides a motive and could have changed the outcome of the investigation. (because of E11)
+- E13 [saki_beasts_the_blind_spot_06] Sir Lulworth takes the letter and throws it into the fire, destroying it. (because of E12)
+- E14 [saki_beasts_the_blind_spot_06] Egbert reacts with shock and outrage at the destruction of the evidence. (because of E13)
+- E15 [saki_beasts_the_blind_spot_06] Sir Lulworth states he destroyed the letter because it connected Sebastien to the crime. (because of E14)
+- E16 [saki_beasts_the_blind_spot_06] Egbert accuses Sebastien of being a murderer and demands to know why Sir Lulworth is protecting him. (because of E15)
+- E17 [saki_beasts_the_blind_spot_06] Sir Lulworth justifies his actions by stating that Sebastien is a murderer but an exceptional cook. (because of E16)
+CONFLICT: Egbert discovers evidence suggesting a man he suspects of murder may be guilty, but his uncle destroys the evidence to protect the man for his culinary skills.
+RESOLUTION: The evidence is destroyed and the truth remains hidden, with no legal consequences for the suspected murderer.
+THEME: Personal comfort and pleasure can outweigh moral duty and justice in the eyes of some individuals.
+TONE: Darkly humorous and ironic, with a calm surface masking moral indifference.
+
+== CSIs (19) ==
+scene | span | category | foreignness
+01 | Adelaide | names | 2
+01 | Sir Lulworth | names | 2
+01 | Egbert | names | 3
+01 | Spanish olives | material_culture | 2
+01 | borshch | material_culture | 3
+01 | Rhenish wine | material_culture | 3
+01 | Madras curry | material_culture | 2
+02 | Borrow | names | 3
+02 | Grand Duchy of Luxemburg | names | 3
+03 | Canon | institutions | 3
+03 | Established Church | institutions | 3
+03 | Sebastien | names | 2
+04 | French slopes of the Pyrenees | names | 3
+04 | sorrel | material_culture | 3
+05 | Ash Wednesday | festivals_rituals | 3
+05 | Italian Garden | material_culture | 3
+05 | jackanapes | slang_idiom | 3
+06 | Italian Garden | material_culture | 3
+06 | grate | material_culture | 2
+
+== PLAN ==
+- Adelaide (Adelaide) -> Lakshmi [localization]
+- Sir Lulworth (Sir Lulworth) -> Raja Narendra [localization]
+- Egbert (Egbert) -> Arjun [localization]
+- Spanish olives (Spanish olives) -> khajoor (dates) [localization]
+- borshch (borshch) -> shorba [localization]
+- Rhenish wine (Rhenish wine) -> bhang ki lassi [localization]
+- Madras curry (Madras curry) -> laal maas [localization]
+- Borrow: leave out
+- Grand Duchy of Luxemburg: leave out
+- Canon (Canon) -> Pandit [localization]
+- Established Church (Established Church) -> temple trust [localization]
+- Sebastien (Sebastien) -> Bhola [localization]
+- Pyrenees: leave out
+- sorrel (sorrel) -> sohar [localization]
+- Ash Wednesday (Ash Wednesday) -> Shraddha [localization]
+- Italian Garden (Italian Garden) -> baoli garden [localization]
+- jackanapes (jackanapes) -> natakbaaz [localization]
+- grate (grate) -> chini [localization]

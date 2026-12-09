@@ -1,0 +1,119 @@
+STORY: lawson_billy_boils_bogg_of_geebung
+
+== SKELETON ==
+CHARACTERS:
+- Bogg (C1): a disheveled, often drunk man in the town. Arc: He is revealed to have once been educated and capable, but lives in isolation and despair; his inner depth is discovered too late, and he dies by suicide.
+- the doctor (C2): a young physician new to the town. Arc: He recognizes Bogg's hidden intellect and becomes aware of the tragedy of his decline, shifting from casual observer to someone who sees deeper human value.
+- the bank manager (C3): a local figure of authority and respect
+- the editor (C4): a newspaper editor who dislikes Bogg
+- the larrikin leader (C5): a young troublemaker who plans a prank; leader of a group of C6. Arc: He abandons a cruel prank upon seeing Bogg's sorrow, showing a moment of empathy and restraint.
+- C6 (C6): a group of young troublemakers; followers of the larrikin leader
+EVENTS:
+- E1 [S1] Bogg is arrested and fined for drunkenness, but avoids paying and serves minimal labor.
+- E2 [S1] Bogg once entered the newspaper office while staff were away and corrected editorial content with skill and criticism.
+- E3 [S2] A doctor and others enter a bar where Bogg is muttering to himself while drinking. (because of E1)
+- E4 [S2] The doctor recognizes that Bogg is quoting ancient Greek literature. (because of E3)
+- E5 [S2] The doctor identifies a song fragment as one from his university days. (because of E4)
+- E6 [S2] The doctor concludes that Bogg was once a trained classical scholar. (because of E4, E5)
+- E7 [S3] Bogg lives in a hut and occasionally helps struggling travelers with food and shelter.
+- E8 [S3] A group of young men plan to scare Bogg with a ghost prank at his hut.
+- E9 [S3] The leader of the group peers into Bogg's hut and sees him sitting with personal mementos. (because of E8)
+- E10 [S3] Bogg bows his head over the mementos in silent grief. (because of E9)
+- E11 [S3] The prank leader decides to cancel the prank and leads his group away. (because of E10)
+- E12 [S4] Bogg's hat and coat are found on the riverbank. (because of E11)
+- E13 [S4] A newspaper staff member sees a man walking alone by the river late at night. (because of E12)
+- E14 [S4] Bogg's body is found in the river, presumed to have drowned by suicide. (because of E12)
+- E15 [S4] The newspaper publishes a brief, detached notice of Bogg's death. (because of E14)
+CONFLICT: A man with hidden depth and past intellect is misunderstood and isolated by his community, leading to his unnoticed emotional suffering and eventual suicide.
+RESOLUTION: Bogg dies alone, and though brief moments of empathy occur, they come too late to prevent his death or change how he is perceived by society.
+THEME: Human worth is often invisible beneath outward appearances, and society frequently fails to recognize or help those who suffer in silence.
+TONE: Somber and reflective, with a sense of quiet tragedy and missed connection.
+
+== CSIs (43) ==
+scene | span | category | foreignness
+01 | police court | institutions | 2
+01 | forty shillings | currency_units | 3
+01 | a month hard | social_culture | 3
+01 | Geebung Times | names | 3
+01 | Bogg | names | 3
+01 | larrikins | slang_idiom | 3
+01 | Grog | names | 3
+01 | revise proof | material_culture | 3
+01 | query | material_culture | 3
+01 | see proof | material_culture | 3
+01 | space better | material_culture | 3
+01 | Latin | slang_idiom | 2
+01 | French | slang_idiom | 2
+02 | English doctor | names | 2
+02 | Diggers' Arms | names | 3
+02 | beer | material_culture | 2
+02 | Homer | slang_idiom | 3
+02 | Greek | slang_idiom | 3
+02 | Dublin University | names | 3
+03 | sober days | social_culture | 2
+03 | mullock heaps | ecology | 3
+03 | palings | material_culture | 3
+03 | sundowner | social_culture | 3
+03 | shake-down | material_culture | 3
+03 | bark hut | material_culture | 3
+03 | larrikins | names | 3
+03 | ghost joke | social_culture | 2
+03 | lady novelists and poets | social_culture | 3
+03 | faded letter | material_culture | 2
+03 | portrait of a girl | material_culture | 2
+03 | pressed flower | material_culture | 2
+03 | lock of hair | material_culture | 2
+03 | slush-lamp | material_culture | 3
+04 | wot is it | slang_idiom | 3
+04 | we're a-goin' ter | slang_idiom | 3
+04 | boss bully | social_culture | 3
+04 | spat on his hands | gestures_habits | 3
+04 | Geebung Times | names | 3
+04 | drowned in the river | taboo | 2
+04 | hat and coat | material_culture | 2
+04 | Sunday last | festivals_rituals | 1
+04 | Saturday night | festivals_rituals | 1
+04 | suicide | taboo | 2
+
+== PLAN ==
+- police court (police court) -> munsif court [localization]
+- shilling (forty shillings) -> fifty rupees [localization]
+- hard labour (a month hard) -> community service at temple [transformation]
+- Geebung Times (Geebung Times) -> Kashi Samachar [localization]
+- Bogg (Bogg) -> Bhushan [localization]
+- larrikin (larrikins) -> gundae [localization]
+- Grog (Grog) -> desi daru [localization]
+- revise proof (revise proof) -> edit galleys [localization]
+- query (query) -> suggest edits [localization]
+- see proof (see proof) -> review galley [localization]
+- space better (space better) -> improve layout [localization]
+- Latin (Latin) -> Sanskrit [localization]
+- French (French) -> Urdu [localization]
+- English doctor (English doctor) -> young MBBS doctor [localization]
+- Diggers' Arms (Diggers' Arms) -> Ganga View Lodge [localization]
+- beer (beer) -> thandai [localization]
+- Homer (Homer) -> Valmiki [localization]
+- Greek (Greek) -> Sanskrit literature [localization]
+- Dublin University (Dublin University) -> Banaras Hindu University [localization]
+- sober days (sober days) -> fasting days [localization]
+- mullock heaps: leave out
+- palings (palings) -> bamboo fencing [localization]
+- sundowner (sundowner) -> sadhu [localization]
+- shake-down (shake-down) -> charpai [localization]
+- bark hut (bark hut) -> kutcha hut [localization]
+- ghost joke (ghost joke) -> spirit prank [transformation]
+- lady novelists and poets (lady novelists and poets) -> women poets of Kashi [localization]
+- faded letter (faded letter) -> old letter [localization]
+- portrait of a girl (portrait of a girl) -> photo in locket [localization]
+- pressed flower (pressed flower) -> tulsi leaf [localization]
+- lock of hair (lock of hair) -> hair in locket [localization]
+- slush-lamp (slush-lamp) -> diya [localization]
+- wot (wot is it) -> kya [localization]
+- a-goin' ter (we're a-goin' ter) -> ja rahe hain [localization]
+- boss bully (boss bully) -> mukhiya [localization]
+- spat on hands: leave out
+- drowned in the river: keep
+- hat and coat (hat and coat) -> dhoti and shawl [localization]
+- Sunday: keep
+- Saturday: keep
+- suicide: keep

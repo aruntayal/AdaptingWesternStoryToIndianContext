@@ -1,0 +1,23 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+grimm_the_wolf_and_the_seven_little_kids_01,wolf,ecology,2,Word,Fauna (Canis lupus),folktale villain of European forests; orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_01,forest,ecology,2,Word,Landscape / Temperate forest,orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_02,wolf,ecology,2,Word,Fauna (Canis lupus),orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_02,shopkeeper,social_culture,2,Word,Occupation / Shopkeeper,orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_02,"bought himself a great lump of chalk, ate this and made his voice soft with it",social_culture,3,Situation,Folk belief / Eating chalk to soften the voice,trick to imitate the mother goat; orig_foreignness=4
+grimm_the_wolf_and_the_seven_little_kids_02,baker,social_culture,2,Word,Occupation / Baker,orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_02,dough,material_culture,2,Word,Food / Bread dough,orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_02,miller,social_culture,2,Word,Occupation / Grain miller,orig_foreignness=3
+grimm_the_wolf_and_the_seven_little_kids_02,white meal,material_culture,2,Word,Food / Ground grain,used to whiten the wolf's paws; orig_foreignness=3
+grimm_the_wolf_and_the_seven_little_kids_03,wolf,ecology,2,Word,Fauna (Canis lupus),orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_03,stove,material_culture,2,Word,Furniture / Kitchen or tiled stove,a kid hides in it; orig_foreignness=3
+grimm_the_wolf_and_the_seven_little_kids_03,washing-bowl,material_culture,2,Word,Household item / Wash basin,orig_foreignness=3
+grimm_the_wolf_and_the_seven_little_kids_03,clock-case,material_culture,3,Word,Furniture / Long-case clock,youngest kid hides here and survives; orig_foreignness=4
+grimm_the_wolf_and_the_seven_little_kids_03,quilts,material_culture,2,Word,Bedding / Quilt,orig_foreignness=3
+grimm_the_wolf_and_the_seven_little_kids_03,green meadow,ecology,2,Word,Landscape / Meadow,orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_03,forest,ecology,2,Word,Landscape / Temperate forest,orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_04,wolf,ecology,2,Word,Fauna (Canis lupus),orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_04,"Ah, heavens",slang_idiom,2,Word,Exclamation,orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_04,jumped like a tailor at his wedding,slang_idiom,3,Word,Idiom / Leaping for joy,German proverb-like simile; orig_foreignness=4
+grimm_the_wolf_and_the_seven_little_kids_04,What rumbles and tumbles Against my poor bones?,humour,2,Situation,Comic rhyme / Wolf's rumbling stomach,orig_foreignness=3
+grimm_the_wolf_and_the_seven_little_kids_04,well,material_culture,2,Word,Water source / Village well,wolf drowns in it; orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_04,danced for joy round about the well with their mother,gestures_habits,2,Situation,Celebration / Dancing in a ring,orig_foreignness=3

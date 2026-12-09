@@ -1,0 +1,9 @@
+{
+  "entity_id": "ent_log",
+  "strategy": "substitute",
+  "target": "a charpai frame",
+  "rationale": "local carpentry",
+  "evidence_ids": [
+    "kb1"
+  ]
+}

@@ -1,0 +1,119 @@
+STORY: jacobs_english_fairy_tales_the_red_ettin
+
+== SKELETON ==
+CHARACTERS:
+- younger brother (C1): the younger son; brother of elder brother; son of mother. Arc: grows from obedient youth to hero who breaks enchantments and saves others
+- elder brother (C2): the eldest son; brother of younger brother; son of mother. Arc: transforms from hopeful traveler to enchanted stone, then restored to life
+- mother (C3): a widow; mother of younger brother; mother of elder brother
+- fairy (C4): an old woman who gives a wand and prophecy. Arc: reveals destiny and vanishes
+- Red Ettin (C5): a three-headed monster. Arc: defeated and killed after his riddles are answered
+- king's daughter (C6): a captive princess. Arc: rescued from imprisonment and restored to freedom
+- shepherd (C7): a man who tends sheep and delivers prophecy
+EVENTS:
+- E1 [jacobs_english_fairy_tales_the_red_ettin_01] the mother asks the elder brother to fetch water in a leaking can to determine the size of his farewell cake
+- E2 [jacobs_english_fairy_tales_the_red_ettin_01] the elder brother brings back little water due to the leak, so his cake is small (because of E1)
+- E3 [jacobs_english_fairy_tales_the_red_ettin_01] the elder brother chooses to take the whole cake with his mother's curse rather than half with her blessing (because of E2)
+- E4 [jacobs_english_fairy_tales_the_red_ettin_01] the elder brother gives his brother a knife that will show his fate by its condition (because of E3)
+- E5 [jacobs_english_fairy_tales_the_red_ettin_02] the elder brother meets a shepherd who tells a prophecy about a destined foe of a monster (because of E3)
+- E6 [jacobs_english_fairy_tales_the_red_ettin_03] the elder brother flees from two-headed beasts and takes shelter in a castle (because of E5)
+- E7 [jacobs_english_fairy_tales_the_red_ettin_03] the monster finds the elder brother and turns him into stone after he fails to answer three riddles (because of E6)
+- E8 [jacobs_english_fairy_tales_the_red_ettin_04] the younger brother sees the knife has rusted and knows his brother is dead (because of E7)
+- E9 [jacobs_english_fairy_tales_the_red_ettin_04] the raven warns the younger brother about the leaking can, so he patches it with clay (because of E8)
+- E10 [jacobs_english_fairy_tales_the_red_ettin_04] the younger brother takes half the cake with his mother's blessing, which is larger than the elder brother's whole cake (because of E9)
+- E11 [jacobs_english_fairy_tales_the_red_ettin_05] the younger brother gives food to an old woman, who gives him a magical wand (because of E10)
+- E12 [jacobs_english_fairy_tales_the_red_ettin_05] the old woman, who is a fairy, reveals the younger brother's destiny and vanishes (because of E11)
+- E13 [jacobs_english_fairy_tales_the_red_ettin_05] the younger brother meets the shepherd, who tells him he is the destined foe of the monster (because of E12)
+- E14 [jacobs_english_fairy_tales_the_red_ettin_05] the younger brother uses the magical wand to kill one of the two-headed beasts that attacks him (because of E13)
+- E15 [jacobs_english_fairy_tales_the_red_ettin_05] the younger brother knocks on the castle door and is admitted (because of E14)
+- E16 [jacobs_english_fairy_tales_the_red_ettin_05] the old woman warns the younger brother about the monster and his brother's fate (because of E15)
+- E17 [jacobs_english_fairy_tales_the_red_ettin_06] the monster finds the younger brother and asks him three riddles (because of E16)
+- E18 [jacobs_english_fairy_tales_the_red_ettin_06] the younger brother answers all three riddles correctly (because of E17)
+- E19 [jacobs_english_fairy_tales_the_red_ettin_06] the younger brother kills the monster by cutting off its three heads (because of E18)
+- E20 [jacobs_english_fairy_tales_the_red_ettin_06] the younger brother touches the stone pillar with the wand and restores his brother to life (because of E19)
+- E21 [jacobs_english_fairy_tales_the_red_ettin_06] the younger brother frees the captives, including the princess (because of E19)
+- E22 [jacobs_english_fairy_tales_the_red_ettin_06] the younger brother marries the princess and his brother is given a noble bride (because of E21)
+CONFLICT: A young man must overcome a powerful monster and break a curse to rescue captives and fulfill a prophecy.
+RESOLUTION: The younger brother defeats the monster, answers the riddles, frees the prisoners, and restores his brother to life.
+THEME: Wisdom, humility, and kindness lead to triumph over brute strength and fear.
+TONE: Mysterious and heroic, with elements of wonder and moral clarity.
+
+== CSIs (43) ==
+scene | span | category | foreignness
+01 | can | material_culture | 2
+01 | well | material_culture | 1
+01 | cake | material_culture | 2
+01 | malison | slang_idiom | 3
+02 | shepherd | social_culture | 2
+02 | flock of sheep | ecology | 1
+02 | Red Ettin | names | 3
+02 | Ireland | names | 2
+02 | Ballygan | names | 3
+02 | King Malcolm | names | 3
+02 | king of fair Scotland | names | 2
+02 | Julian the Roman | names | 3
+03 | castle | material_culture | 2
+03 | hillock | ecology | 1
+03 | kitchen fire | material_culture | 2
+03 | Red Ettin | names | 3
+03 | Snouk but and snouk ben | slang_idiom | 3
+03 | earthly man | slang_idiom | 2
+03 | mallet | material_culture | 2
+04 | johnny-cake | material_culture | 3
+04 | raven | ecology | 2
+04 | clay | material_culture | 1
+05 | johnny-cake | material_culture | 3
+05 | magical wand | material_culture | 2
+05 | fairy | institutions | 3
+05 | Red Ettin | names | 3
+05 | Ireland | names | 2
+05 | Ballygan | names | 3
+05 | King Malcolm | names | 3
+05 | king of Fair Scotland | names | 2
+05 | Julian the Roman | names | 3
+05 | destiny | institutions | 2
+05 | heir of all his land | social_norms | 2
+06 | Snouk but and snouk ben | slang_idiom | 3
+06 | earthly man | slang_idiom | 2
+06 | kitchen to my bread | slang_idiom | 2
+06 | axe | material_culture | 1
+06 | stone pillar | material_culture | 1
+06 | king's daughter | social_norms | 2
+06 | noble's daughter | social_norms | 2
+06 | gallant company | social_culture | 3
+06 | king's court | institutions | 2
+06 | married his daughter to the young man | social_norms | 1
+
+== PLAN ==
+- can (can) -> matka [localization] (job: holds water; leaks to test character)
+- well: keep
+- cake (cake) -> pua [localization] (job: symbol of portion and blessing)
+- curse (malison) -> shraap [transformation] (job: mother's disapproval with emotional weight)
+- shepherd (shepherd) -> goatherd [localization] (job: delivers prophecy through song)
+- sheep (flock of sheep) -> goats [localization] (job: herd tended by shepherd)
+- Red Ettin (Red Ettin) -> Rakshas Trikandh [localization] (job: three-headed monster antagonist)
+- Ireland (Ireland) -> Lanka [localization] (job: distant land for exoticism)
+- Ballygan (Ballygan) -> Trikandhpuri [localization] (job: monster's home, sounds mythical)
+- King Malcolm (King Malcolm) -> Raja Veerendra [localization] (job: foreign king, father of princess)
+- Scotland (king of fair Scotland; king of Fair Scotland) -> Himalayan foothills [localization] (job: distant kingdom)
+- Julian the Roman (Julian the Roman) -> Ravana [localization] (job: fearsome legendary figure)
+- castle (castle) -> haveli [localization] (job: haunted shelter with doors open)
+- hillock: keep
+- kitchen fire (kitchen fire) -> chulha fire [localization] (job: source of warmth and light)
+- Snouk but and snouk ben (Snouk but and snouk ben) -> Dhoor dhoor andhar, dhundh raha koi [transformation] (job: rhythmic monster chant)
+- earthly man (earthly man) -> mortal man [localization] (job: monster detects human presence)
+- mallet: leave out
+- johnny-cake (johnny-cake) -> pua [localization] (job: food given to old woman)
+- raven (raven) -> kaga [localization] (job: warns of leak, shows wisdom)
+- clay (clay) -> mitti [localization] (job: patches the leaky vessel)
+- wand (magical wand) -> danda [localization] (job: magical tool to kill beast and restore life)
+- fairy (fairy) -> yakshini [localization] (job: magical being in disguise)
+- destiny: keep
+- heir (heir of all his land) -> karmic successor [transformation] (job: inherits brother's fate and role)
+- kitchen (kitchen to my bread) -> bake in my roti [transformation] (job: used in rhyme for 'bake')
+- axe (axe) -> parashu [localization] (job: weapon to cut off heads)
+- pillar (stone pillar) -> stambh [localization] (job: stone form of brother, restored by wand)
+- royal marriage: keep
+- noble marriage: keep
+- gallant company (gallant company) -> barat [localization] (job: group returning in triumph)
+- court (king's court) -> darbar [localization] (job: royal seat of justice and reward)
+- arranged royal marriage: keep

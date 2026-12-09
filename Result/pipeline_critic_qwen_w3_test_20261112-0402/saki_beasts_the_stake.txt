@@ -1,0 +1,130 @@
+STORY: saki_beasts_the_stake
+
+== SKELETON ==
+CHARACTERS:
+- Ronnie (C1): the son; mother of Mrs. Attray. Arc: goes from being a reckless gambler who avoids consequences to facing social consequences for his actions
+- Mrs. Attray (C2): the mother; son of Ronnie. Arc: goes from feeling in control of her son's gambling by restricting money to realizing she cannot fully prevent his risky behavior
+- Eleanor Saxelby (C3): a guest and friend. Arc: goes from being a detached observer to an affected participant who reacts strongly to the consequences of the son's actions
+- Colonel Norridrum (C4): a neighbor and landlord
+- Bertie Norridrum (C5): a member of the Norridrum household
+EVENTS:
+- E1 [saki_beasts_the_stake_01] Mrs. Attray complains to Eleanor Saxelby about her son Ronnie's gambling habit.
+- E2 [saki_beasts_the_stake_01] Mrs. Attray explains that she avoids confronting the Norridrums because they are her landlords and provide her with favors. (because of E1)
+- E3 [saki_beasts_the_stake_02] Eleanor suggests that Mrs. Attray should be stricter with Ronnie. (because of E1)
+- E4 [saki_beasts_the_stake_02] Mrs. Attray claims she has already taken strict measures by cutting off Ronnie's access to money. (because of E3)
+- E5 [saki_beasts_the_stake_03] Mrs. Attray reveals that Ronnie has sold personal items to get money, but she has blocked further options. (because of E4)
+- E6 [saki_beasts_the_stake_03] Eleanor suspects Ronnie gambled during his visit to the Norridrums the previous day. (because of E5)
+- E7 [saki_beasts_the_stake_04] Mrs. Attray believes Ronnie could not have gambled because he had no money or valuables left to use as stakes. (because of E6)
+- E8 [saki_beasts_the_stake_04] Lunch is delayed and turns out to be poorly prepared.
+- E9 [saki_beasts_the_stake_05] The maid explains that a new cook is working because the regular cook has been temporarily sent away. (because of E8)
+- E10 [saki_beasts_the_stake_05] Ronnie admits he gambled their cook in a card game against a money stake and lost. (because of E9)
+- E11 [saki_beasts_the_stake_05] Ronnie explains he arranged the cook swap without his mother's knowledge and claimed she approved. (because of E10)
+- E12 [saki_beasts_the_stake_05] Mrs. Attray and Eleanor react with shock and anger to Ronnie's actions. (because of E10)
+- E13 [saki_beasts_the_stake_05] Ronnie later tells Bertie Norridrum that Eleanor reacted more strongly than his mother. (because of E12)
+- E14 [saki_beasts_the_stake_05] Ronnie makes a new bet with Bertie about whether Eleanor will refuse to partner with him at a croquet tournament. (because of E13)
+- E15 [saki_beasts_the_stake_05] Ronnie wins the new bet, indicating that Eleanor did refuse to partner with him. (because of E14)
+CONFLICT: The mother tries to control her son's gambling by cutting off his access to money, but he finds a non-monetary valuable—the family cook—to use as a stake in a bet.
+RESOLUTION: The son loses the bet and faces social consequences when the guest refuses to associate with him, showing that his actions have real repercussions.
+THEME: Attempts to control harmful behavior can fail when the person finds alternative resources to fuel their compulsion.
+TONE: Satirical and ironic, with a detached observation of social behavior and consequences.
+
+== CSIs (50) ==
+scene | span | category | foreignness
+01 | Ronnie | names | 1
+01 | Mrs. Attray | names | 1
+01 | February | names | 1
+01 | bridge | social_culture | 2
+01 | Wednesday afternoons | names | 1
+01 | three-pence | currency_units | 3
+01 | Edith | names | 1
+01 | Jenkinham | names | 3
+01 | baccarat | social_culture | 2
+01 | poker-patience | social_culture | 3
+01 | Norridrums | names | 3
+01 | Atlantic Ocean | names | 1
+02 | Eleanor Saxelby | names | 1
+02 | neuralgia | slang_idiom | 2
+02 | county | institutions | 2
+02 | orchid house | material_culture | 2
+02 | cars | material_culture | 1
+02 | chauffeur | social_culture | 2
+03 | church offertory | institutions | 2
+03 | small silver | currency_units | 3
+03 | hunt servants | social_culture | 3
+03 | postal order | material_culture | 3
+03 | ten shillings | currency_units | 3
+03 | Young Men’s Endeavour League | institutions | 3
+03 | Self-Denial Week | festivals_rituals | 3
+03 | wrist-watch | material_culture | 1
+03 | hunting flask | material_culture | 3
+03 | cigarette cases | material_culture | 2
+03 | Aunt Rhoda | names | 1
+03 | seventeenth birthday | names | 1
+03 | winter overcoat | material_culture | 2
+03 | camphor cupboard | material_culture | 2
+03 | moth | ecology | 1
+04 | Amherst pheasant | ecology | 3
+04 | ten or twelve shillings | currency_units | 3
+04 | clock | material_culture | 1
+04 | mantel-piece | material_culture | 2
+04 | lunch | social_culture | 1
+04 | cook | social_culture | 1
+05 | rognons Saltikoff | material_culture | 3
+05 | Colonel Norridrum | names | 2
+05 | gourmet | social_culture | 2
+05 | baccarat | social_culture | 2
+05 | money stake | material_culture | 2
+05 | maternal absence | social_norms | 1
+05 | outcry | gestures_habits | 1
+05 | Bertie Norridrum | names | 1
+05 | croquet tournament | social_culture | 3
+05 | five shillings | currency_units | 3
+05 | Amherst pheasants | ecology | 3
+
+== PLAN ==
+- Ronnie (Ronnie) -> Rohan [localization]
+- Mrs. Attray (Mrs. Attray) -> Sunita Devi [localization]
+- February: keep
+- bridge (bridge) -> rummy [localization]
+- Wednesday: keep
+- three-pence (three-pence) -> fifty rupees [localization]
+- Edith (Edith) -> Esha [localization]
+- Jenkinham: leave out
+- baccarat (baccarat) -> teen patti [localization]
+- poker-patience (poker-patience) -> rummy [localization]
+- Norridrums (Norridrums) -> Jaiswals [localization]
+- Atlantic Ocean: leave out
+- Eleanor Saxelby (Eleanor Saxelby) -> Esha Malhotra [localization]
+- neuralgia (neuralgia) -> migraine [transformation]
+- county (county) -> district [localization]
+- orchid house (orchid house) -> rose garden [localization]
+- cars: keep
+- chauffeur (chauffeur) -> driver [localization]
+- church offertory (church offertory) -> temple donation [transformation]
+- small silver (small silver) -> coins [localization]
+- hunt servants (hunt servants) -> household staff [transformation]
+- postal order (postal order) -> bank transfer [localization]
+- shilling (ten shillings; ten or twelve shillings) -> hundred rupees [localization]
+- Young Men’s Endeavour League (Young Men’s Endeavour League) -> youth development club [transformation]
+- Self-Denial Week: leave out
+- wrist-watch: keep
+- hunting flask (hunting flask) -> steel tiffin [transformation]
+- cigarette case (cigarette cases) -> pouch [localization]
+- Rhoda (Aunt Rhoda) -> Radha [localization]
+- seventeenth birthday: keep
+- overcoat (winter overcoat) -> shawl [transformation]
+- camphor cupboard (camphor cupboard) -> camphor drawer [localization]
+- moth: keep
+- Amherst pheasant (Amherst pheasant; Amherst pheasants) -> peacock [transformation]
+- clock: keep
+- mantel-piece (mantel-piece) -> TV unit shelf [transformation]
+- lunch: keep
+- cook: keep
+- rognons Saltikoff (rognons Saltikoff) -> aloo tikki [localization]
+- Colonel Norridrum (Colonel Norridrum) -> Mr. Jaiswal [localization]
+- gourmet (gourmet) -> food connoisseur [localization]
+- money stake: keep
+- maternal absence: keep
+- outcry: keep
+- Bertie Norridrum (Bertie Norridrum) -> Bobby Jaiswal [localization]
+- croquet (croquet tournament) -> carrom tournament [localization]

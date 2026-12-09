@@ -1,0 +1,27 @@
+Find the culture-specific items (CSIs) in the story below.
+
+A CSI is a word, phrase or described situation whose meaning depends on the culture of the story's original setting, so that the target reader would find it foreign or read it differently.
+
+Target reader: {reader}
+
+Categories (use the key on the left):
+{categories}
+If two fit, prefer in this order: names, festivals_rituals, currency_units, social_norms, then the others.
+
+Foreignness for the target reader:
+{levels}
+
+Rules:
+- The story is split into scenes marked [scene_id]. List each item once per scene, at its first mention there. If it comes back in a later scene, list it again for that scene.
+- "span": copied exactly from the text, as short as possible ("plum pudding", not "a large plum pudding").
+- "kind": "word" when a word or name points to the item; "situation" when it is a behaviour or situation with no single word for it (e.g. a girl going out alone with a young man): then copy the shortest clause that shows it.
+- "entity": a short name, the same in every scene ("Christmas" for "Christmas Eve" and "Christmas Day").
+- Include level-1 items. Universal things (bread, a river, a king in a fairy tale) are not CSIs.
+- "note": at most eight words on why.
+
+Reply with JSON only:
+{{"items": [{{"scene_id": "...", "span": "...", "category": "...", "foreignness": 2, "kind": "word", "entity": "...", "note": "..."}}]}}
+
+STORY TITLE: {title}
+
+{scenes}

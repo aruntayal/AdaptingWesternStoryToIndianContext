@@ -1,0 +1,154 @@
+STORY: grimm_the_blue_light
+
+== SKELETON ==
+CHARACTERS:
+- soldier (C1): a wounded soldier. Arc: from despair and betrayal to power and justice
+- witch (C2): an old witch. Arc: from deception to punishment
+- king (C3): the king; father of princess. Arc: from arrogance to fear and submission
+- princess (C4): the king's daughter; daughter of king. Arc: from royal pride to forced servitude and back to status, now changed by experience
+- dwarf (C5): a small black manikin. Arc: from servitude to loyal magical helper
+EVENTS:
+- E1 [grimm_the_blue_light_01] the soldier is dismissed by the king without pay due to his wounds
+- E2 [grimm_the_blue_light_01] the soldier seeks shelter with a witch who makes him work for his lodging (because of E1)
+- E3 [grimm_the_blue_light_01] the witch sends the soldier down a well for a blue light and betrays him by refusing to pull him up (because of E2)
+- E4 [grimm_the_blue_light_02] the soldier lights his pipe at the blue light and summons a dwarf who offers to obey him (because of E3)
+- E5 [grimm_the_blue_light_02] the dwarf helps the soldier escape the well and gives him gold from the witch's hoard (because of E4)
+- E6 [grimm_the_blue_light_02] the dwarf captures the witch and brings her to justice, and she is executed (because of E5)
+- E7 [grimm_the_blue_light_03] the soldier uses the dwarf to bring the princess to his room at night to serve him (because of E6)
+- E8 [grimm_the_blue_light_03] the princess is forced to do menial work and clean the soldier's boots (because of E7)
+- E9 [grimm_the_blue_light_04] the king suspects the truth and tries to track the princess with peas, but the dwarf foils the plan (because of E8)
+- E10 [grimm_the_blue_light_04] the king orders the princess to leave a shoe behind to reveal the location, and she hides it under the bed (because of E9)
+- E11 [grimm_the_blue_light_05] the soldier is discovered when the shoe is found in his room and is arrested (because of E10)
+- E12 [grimm_the_blue_light_05] the soldier sends a comrade to retrieve his bundle containing the blue light (because of E11)
+- E13 [grimm_the_blue_light_05] the soldier summons the dwarf again using the blue light while in prison (because of E12)
+- E14 [grimm_the_blue_light_05] the soldier is sentenced to death despite having done no wrong (because of E11)
+- E15 [grimm_the_blue_light_05] the soldier asks to smoke one last pipe and uses it to summon the dwarf (because of E14)
+- E16 [grimm_the_blue_light_05] the dwarf strikes down the judge, constable, and threatens the king (because of E15)
+- E17 [grimm_the_blue_light_05] the king surrenders his kingdom and offers his daughter in marriage to save his life (because of E16)
+CONFLICT: a dismissed soldier seeks justice after being betrayed and framed, using magical aid to confront corrupt authority.
+RESOLUTION: the soldier is granted the kingdom and the princess's hand after exposing the king's injustice and demonstrating power.
+THEME: justice and retribution triumph over betrayal and abuse of power, especially when aided by loyalty and magic.
+TONE: darkly fantastical, with elements of irony, retribution, and moral reversal
+
+== CSIs (62) ==
+scene | span | category | foreignness
+01 | the king | institutions | 2
+01 | the king | names | 1
+01 | witch | social_culture | 2
+01 | Oho! | slang_idiom | 3
+01 | run-away soldier | slang_idiom | 3
+01 | garden | material_culture | 2
+01 | chop me a load of wood | material_culture | 2
+01 | chop it small | material_culture | 2
+01 | dry well | material_culture | 2
+01 | blue light | material_culture | 3
+02 | tobacco pipe | material_culture | 2
+02 | half full | material_culture | 2
+02 | lit it at the blue light | material_culture | 3
+02 | little black dwarf | social_culture | 3
+02 | Lord | gestures_habits | 2
+02 | judge | institutions | 2
+02 | gallows | institutions | 2
+02 | wild tom-cat | ecology | 2
+03 | the town from which he came | names | 1
+03 | the best inn | material_culture | 2
+03 | handsome clothes | material_culture | 2
+03 | landlord | social_culture | 2
+03 | king’s daughter | institutions | 2
+03 | king’s daughter | names | 1
+03 | her sleep | social_norms | 2
+03 | servant’s work | social_culture | 2
+03 | Aha! are you there? | slang_idiom | 3
+03 | Fetch the broom | material_culture | 2
+03 | Pull off my boots | gestures_habits | 3
+03 | throw them in her face | gestures_habits | 2
+03 | clean and brighten them | material_culture | 2
+03 | first cock crowed | ecology | 2
+04 | dream | social_culture | 1
+04 | rapid as lightning | slang_idiom | 2
+04 | piece of advice | social_norms | 2
+04 | fill your pocket full of peas | material_culture | 2
+04 | small hole in the pocket | material_culture | 2
+04 | they will fall out and leave a track | social_culture | 2
+04 | poor children were sitting, picking up peas | social_culture | 2
+04 | keep your shoes on | social_norms | 2
+04 | hide one of them there | social_culture | 2
+05 | entire town | material_culture | 2
+05 | ducats | currency_units | 3
+05 | one ducat | currency_units | 3
+05 | tapped at the pane of glass | material_culture | 2
+05 | pane of glass | material_culture | 2
+05 | small bundle | material_culture | 2
+05 | lighted his pipe | material_culture | 2
+05 | tried | institutions | 2
+05 | judge | institutions | 2
+05 | condemned him to death | institutions | 2
+05 | last favour | social_norms | 2
+05 | smoke one more pipe | material_culture | 2
+05 | smoke three | slang_idiom | 3
+05 | lighted it at the blue light | material_culture | 3
+05 | small cudgel | material_culture | 3
+05 | false judge | institutions | 2
+05 | constable | institutions | 3
+05 | king who has treated me so ill | institutions | 2
+05 | threw himself on the soldier’s mercy | gestures_habits | 3
+05 | gave him his kingdom for his own | institutions | 2
+05 | his daughter to wife | social_norms | 2
+
+== PLAN ==
+- king: keep
+- witch (witch) -> daini [localization] (job: betrays soldier after offering shelter)
+- run-away soldier (run-away soldier) -> fauji jo chhod kar bhag gaya [transformation] (job: insulting term showing soldier's low status)
+- garden: keep
+- chop wood (chop me a load of wood) -> laak ka jhadoo banane ke liye lakdi kaatna [localization] (job: menial task demanded by witch)
+- chop wood small (chop it small) -> bambu ko chhote tukdon mein kaatna [localization] (job: specific form of labor showing exploitation)
+- well: keep
+- blue light (blue light) -> neela diya [localization] (job: magical object that summons the dwarf)
+- tobacco pipe (tobacco pipe) -> hukka [localization] (job: used to light from blue light to summon help)
+- tobacco pipe half full (half full) -> hukka ke karra mein thoda paan-buwaar bacha hua [transformation] (job: allows soldier to smoke one last time)
+- light pipe from flame (lit it at the blue light; lighted it at the blue light) -> neele diye se hukka jalaana [localization] (job: ritual act that triggers magic)
+- dwarf (little black dwarf) -> chhota kala farishta [localization] (job: magical servant bound to blue light)
+- Lord (Lord) -> Svami [localization] (job: title of address showing submission)
+- judge (judge) -> nyayadhish [localization] (job: corrupt official who sentences soldier)
+- gallows (gallows) -> phansi ke khamb [localization] (job: site of witch's execution)
+- tom-cat (wild tom-cat) -> jungli billi jo aag udata hai [transformation] (job: witch's supernatural mount)
+- town: keep
+- inn (the best inn) -> sarai [localization] (job: place where soldier stays after return)
+- handsome clothes (handsome clothes) -> suthri kapde [localization] (job: sign of sudden wealth and status)
+- landlord (landlord) -> sarai ke malik [localization] (job: provider of lodging and room)
+- princess: keep
+- taken in sleep: keep
+- servant’s work (servant’s work) -> chakari [localization] (job: humiliating labor for the princess)
+- Aha! are you there? (Aha! are you there?) -> Arre! Yahan ho tum? [transformation] (job: soldier's taunt to princess)
+- broom (Fetch the broom) -> jhadoo [localization] (job: tool for cleaning ordered by soldier)
+- pull off boots (Pull off my boots) -> jooti utaarna [localization] (job: humiliating act showing power reversal)
+- throw boots in face: keep
+- polish boots (clean and brighten them) -> jooti chamkana [localization] (job: menial task for princess)
+- cock crow: keep
+- dream: keep
+- rapid as lightning (rapid as lightning) -> bijli ke jaise tez [transformation] (job: emphasizes speed of dwarf's action)
+- piece of advice: keep
+- peas in pocket (fill your pocket full of peas) -> matar jeb mein bhar lena [localization] (job: intended to leave a trail)
+- hole in pocket: keep
+- peas as trail: keep
+- children pick peas (poor children were sitting, picking up peas) -> gareeb bacche matar utha rahe the [transformation] (job: explains why trail fails)
+- sleep with shoes on (keep your shoes on) -> jooti pehen kar sone ka hukum [localization] (job: king's new plan to find clue)
+- hide shoe as clue (hide one of them there) -> jooti chhupana [localization] (job: leads to soldier's discovery)
+- ducats (ducats; one ducat) -> sona ke sikke [localization] (job: currency for reward)
+- tap window pane (tapped at the pane of glass) -> kanch ke shishe par thapakna [localization] (job: signal to comrade outside)
+- glass pane (pane of glass) -> kanch ka sheesha [localization] (job: medium for tapping signal)
+- bundle (small bundle) -> basta [localization] (job: container for blue light)
+- light pipe (lighted his pipe) -> hukka jalaana [localization] (job: act of summoning dwarf in prison)
+- trial (tried) -> nyay karya [localization] (job: legal proceeding leading to death sentence)
+- death sentence: keep
+- last favour (last favour) -> aakhri arz [localization] (job: request for final act before execution)
+- smoke pipe (smoke one more pipe) -> ek aur hukka gholna [localization] (job: means of summoning dwarf at end)
+- smoke three (smoke three) -> teen hukke ghol lo [transformation] (job: king's sarcastic permission)
+- cudgel (small cudgel) -> lathi [localization] (job: weapon used by dwarf to strike officials)
+- false judge (false judge) -> beimaan nyayadhish [localization] (job: corrupt official who condemns soldier)
+- constable (constable) -> chowkidar [localization] (job: enforcer of unjust sentence)
+- king unjust: keep
+- beg for mercy (threw himself on the soldier’s mercy) -> maafi mangna [localization] (job: king's surrender to save his life)
+- kingdom given: keep
+- princess as wife (his daughter to wife) -> rani ki beti se shaadi [localization] (job: final reward and status elevation)
+- Oho!: keep

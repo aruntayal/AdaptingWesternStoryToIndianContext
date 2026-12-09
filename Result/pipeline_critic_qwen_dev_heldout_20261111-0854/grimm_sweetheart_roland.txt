@@ -1,0 +1,73 @@
+STORY: grimm_sweetheart_roland
+
+== SKELETON ==
+CHARACTERS:
+- the stepdaughter (C1): the beautiful and good daughter; stepmother of the witch; stepsister of the stepsister; lover of Roland. Arc: She transforms from a passive victim into a resourceful survivor who uses magic to escape danger, remains faithful despite betrayal, and ultimately regains her love through truth and memory.
+- the witch (C2): the mother of the wicked daughter and stepmother of the good daughter; stepmother of the stepdaughter; mother of the stepsister. Arc: She begins as a powerful but malicious figure driven by favoritism and violence, and ends defeated by her own cruelty and the magic she sought to control.
+- the stepsister (C3): the ugly and wicked daughter; daughter of the witch; stepsister of the stepdaughter
+- Roland (C4): the sweetheart; lover of the stepdaughter. Arc: He begins as a loyal partner, forgets his promise under enchantment, but ultimately remembers and returns to his true love, redeeming his faithlessness.
+- the shepherd (C5): a man who finds the flower. Arc: He moves from confusion to understanding, shows kindness, and accepts the truth even when it does not benefit him personally.
+- the wise woman (C6): an advisor
+EVENTS:
+- E1 [grimm_sweetheart_roland_01] The witch decides to kill her stepdaughter because her own daughter wants the stepdaughter's apron.
+- E2 [grimm_sweetheart_roland_01] The stepdaughter overhears the plan and switches places with her stepsister in bed. (because of E1)
+- E3 [grimm_sweetheart_roland_01] The witch kills her own daughter by mistake. (because of E2)
+- E4 [grimm_sweetheart_roland_02] The stepdaughter goes to her lover Roland and tells him they must flee. (because of E3)
+- E5 [grimm_sweetheart_roland_02] Roland advises taking the witch's magic wand to prevent pursuit. (because of E4)
+- E6 [grimm_sweetheart_roland_02] The stepdaughter takes the magic wand and drops three drops of blood to delay the witch. (because of E5)
+- E7 [grimm_sweetheart_roland_03] The witch discovers her daughter is dead and sees the couple fleeing. (because of E3, E6)
+- E8 [grimm_sweetheart_roland_03] The witch chases them using magical boots that cover great distances quickly. (because of E7)
+- E9 [grimm_sweetheart_roland_03] The stepdaughter turns Roland into a lake and herself into a duck to hide. (because of E8)
+- E10 [grimm_sweetheart_roland_03] The witch fails to catch the duck and returns home. (because of E9)
+- E11 [grimm_sweetheart_roland_03] The couple escapes again and transforms into a flower and a musician to hide once more. (because of E10)
+- E12 [grimm_sweetheart_roland_03] The witch is forced to dance by magical music until she dies. (because of E11)
+- E13 [grimm_sweetheart_roland_04] Roland leaves to arrange their wedding while the girl waits as a red stone landmark. (because of E12)
+- E14 [grimm_sweetheart_roland_04] Roland forgets the girl and becomes engaged to another. (because of E13)
+- E15 [grimm_sweetheart_roland_05] The girl turns into a flower and is picked by a shepherd. (because of E14)
+- E16 [grimm_sweetheart_roland_05] The shepherd discovers the flower transforms into a girl who has been doing his chores. (because of E15)
+- E17 [grimm_sweetheart_roland_06] The girl is taken to Roland's wedding and is the last to sing. (because of E14, E16)
+- E18 [grimm_sweetheart_roland_06] Her song causes Roland to remember her and reject his new bride. (because of E17)
+- E19 [grimm_sweetheart_roland_06] Roland and the girl marry, ending her suffering. (because of E18)
+CONFLICT: The stepdaughter must survive her stepmother's murder attempt and later endure abandonment by her lover, relying on magic and faithfulness to reclaim her life and love.
+RESOLUTION: The stepdaughter is recognized through her song, her lover remembers their bond, and they are reunited in marriage after overcoming deception and enchantment.
+THEME: Faithfulness, identity, and truth can overcome betrayal and magic when perseverance is maintained.
+TONE: Magical and suspenseful, with moments of danger and sorrow leading to a redemptive and joyful conclusion.
+
+== CSIs (17) ==
+scene | span | category | foreignness
+01 | apron | material_culture | 2
+01 | cut her head off | taboo | 3
+02 | Roland | names | 3
+02 | magic wand | material_culture | 2
+03 | many-league boots | material_culture | 3
+03 | lake | ecology | 2
+03 | duck | ecology | 2
+03 | fiddler | social_culture | 3
+03 | briar hedge | ecology | 3
+04 | magical dance | social_culture | 3
+04 | red stone landmark | material_culture | 3
+05 | chest | material_culture | 2
+05 | wise woman | institutions | 3
+05 | white cloth | material_culture | 2
+06 | wedding | festivals_rituals | 1
+06 | all the girls were to be present at it, and sing in honour of the bridal pair | social_culture | 3
+06 | bridal pair | social_norms | 2
+
+== PLAN ==
+- apron (apron) -> ghaghra [localization]
+- beheading: keep
+- Roland (Roland) -> Arjun [localization]
+- magic wand (magic wand) -> ringal bamboo staff [localization]
+- many-league boots (many-league boots) -> leather juti with enchanted soles [localization]
+- lake (lake) -> jheel [localization]
+- duck (duck) -> saras crane [localization]
+- fiddler (fiddler) -> beenkar [localization]
+- briar hedge (briar hedge) -> kansi thicket [localization]
+- magical dance (magical dance) -> jarewa dance [localization]
+- red stone landmark (red stone landmark) -> red sandstone pillar [localization]
+- chest (chest) -> dibbi [localization]
+- wise woman (wise woman) -> dai-maa [localization]
+- white cloth (white cloth) -> sufi kapda [localization]
+- wedding (wedding) -> shaadi [localization]
+- girls singing at wedding (all the girls were to be present at it, and sing in honour of the bridal pair) -> suhaag geet [localization]
+- bridal pair: keep

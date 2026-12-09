@@ -1,0 +1,51 @@
+STORY: jacobs_more_english_fairy_scrapefoot
+
+== SKELETON ==
+CHARACTERS:
+- Scrapefoot (C1): a fox. Arc: learns to fear the consequences of trespassing and curiosity
+- C2 (C2): the great big Bear; companion of C3; companion of C4
+- C3 (C3): the middling Bear; companion of C2; companion of C4
+- C4 (C4): the little Bear; companion of C2; companion of C3
+EVENTS:
+- E1 [jacobs_more_english_fairy_scrapefoot_01] the fox finds the bears' castle unguarded and enters quietly
+- E2 [jacobs_more_english_fairy_scrapefoot_01] the fox tries the big chair but finds it uncomfortable (because of E1)
+- E3 [jacobs_more_english_fairy_scrapefoot_01] the fox tries the middling chair but remains uncomfortable (because of E2)
+- E4 [jacobs_more_english_fairy_scrapefoot_01] the fox sits in the little chair and breaks it (because of E3)
+- E5 [jacobs_more_english_fairy_scrapefoot_01] the fox drinks from the big saucer but finds the liquid unpleasant (because of E4)
+- E6 [jacobs_more_english_fairy_scrapefoot_01] the fox drinks from the middling saucer but leaves it unfinished (because of E5)
+- E7 [jacobs_more_english_fairy_scrapefoot_01] the fox drinks all the liquid from the little saucer (because of E6)
+- E8 [jacobs_more_english_fairy_scrapefoot_02] the fox goes upstairs and tries the big bed but finds it uncomfortable (because of E7)
+- E9 [jacobs_more_english_fairy_scrapefoot_02] the fox tries the middling bed but remains uncomfortable (because of E8)
+- E10 [jacobs_more_english_fairy_scrapefoot_02] the fox lies in the little bed and falls asleep (because of E9)
+- E11 [jacobs_more_english_fairy_scrapefoot_03] the great big Bear discovers someone has sat in his chair (because of E10)
+- E12 [jacobs_more_english_fairy_scrapefoot_03] the middling Bear discovers someone has sat in his chair (because of E11)
+- E13 [jacobs_more_english_fairy_scrapefoot_03] the little Bear discovers his chair is broken (because of E12)
+- E14 [jacobs_more_english_fairy_scrapefoot_03] the bears discover the milk in the big and middling saucers has been tasted (because of E13)
+- E15 [jacobs_more_english_fairy_scrapefoot_03] the little Bear discovers his milk has been drunk completely (because of E14)
+- E16 [jacobs_more_english_fairy_scrapefoot_03] the bears discover the fox sleeping in the little bed (because of E15)
+- E17 [jacobs_more_english_fairy_scrapefoot_03] the big Bear suggests hanging the fox (because of E16)
+- E18 [jacobs_more_english_fairy_scrapefoot_03] the middling Bear suggests drowning the fox (because of E17)
+- E19 [jacobs_more_english_fairy_scrapefoot_03] the little Bear suggests throwing the fox out of the window (because of E18)
+- E20 [jacobs_more_english_fairy_scrapefoot_03] the bears throw the fox out of the window and he escapes unharmed (because of E19)
+CONFLICT: an intruder violates the home of three bears, using and damaging their belongings while they are away.
+RESOLUTION: the bears discover the intruder and eject him without permanent harm, and he flees, never to return.
+THEME: curiosity and trespass lead to consequences, but mercy can prevent lasting punishment.
+TONE: playful and suspenseful, with rhythmic repetition and a light moral edge.
+
+== CSIs (6) ==
+scene | span | category | foreignness
+01 | castle | material_culture | 2
+01 | great wood | ecology | 2
+01 | Scrapefoot | names | 3
+01 | Bears' Castle | names | 3
+01 | saucers | material_culture | 2
+01 | milk | material_culture | 1
+
+== PLAN ==
+- castle (castle) -> haveli [localization] (job: a home of the bears, grand and distinct from ordinary dwellings)
+- great wood (great wood) -> sal forest [localization] (job: wild, secluded setting where the bears live apart)
+- Scrapefoot (Scrapefoot) -> Lomri [localization] (job: the fox's name, implies cunning and low status)
+- Bears' Castle (Bears' Castle) -> Bears' Haveli [localization] (job: named place, shows ownership and specificity)
+- saucers (saucers) -> katoris [localization] (job: vessels for drinking, differ in size to match bears)
+- milk (milk) -> thandai [localization] (job: drink in katoris, consumed differently by fox)
+- Fox (Fox) -> Lomri [localization] (job: the intruder, named Scrapefoot, causes mischief)

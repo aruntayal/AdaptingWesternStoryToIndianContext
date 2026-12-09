@@ -1,0 +1,45 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+lawson_billy_boils_rats_01,cotton-bush plain,ecology,2,word,cotton-bush plain,paper
+lawson_billy_boils_rats_01,Sunlight,names,2,word,Sunlight,paper
+lawson_billy_boils_rats_01,Macquarie,names,3,word,Macquarie,paper
+lawson_billy_boils_rats_01,Milky,names,3,word,Milky,paper
+lawson_billy_boils_rats_01,They're goin' at it proper,slang_idiom,3,word,They're goin' at it proper,paper
+lawson_billy_boils_rats_01,It's a funny-lookin' feller,slang_idiom,3,word,It's a funny-lookin' feller,paper
+lawson_billy_boils_rats_01,Lord,names,2,word,Lord,paper
+lawson_billy_boils_rats_01,He's kickin',slang_idiom,3,word,He's kickin',paper
+lawson_billy_boils_rats_01,swags,slang_idiom,3,word,swags,paper
+lawson_billy_boils_rats_01,water-bags,material_culture,1,word,water-bags,"paper; written ""water bags"""
+lawson_billy_boils_rats_01,mates,social_norms,2,word,mates,paper
+lawson_billy_boils_rats_01,calico patches,ecology,3,word,calico patches,paper
+lawson_billy_boils_rats_01,corks,ecology,2,word,corks,paper
+lawson_billy_boils_rats_01,dumpy swag,social_norms,3,word,dumpy swag,"paper; written ""dumpy swags""; same item as ""swags"" in this scene"
+lawson_billy_boils_rats_02,winking at his mates,humour,3,word,winking at his mates,paper
+lawson_billy_boils_rats_02,ain't fair,slang_idiom,2,word,ain't fair,paper
+lawson_billy_boils_rats_02,for the sake of the lark,slang_idiom,3,situation,for the sake of the lark,"paper; written ""for the sake of lark"""
+lawson_billy_boils_rats_02,referee,social_culture,1,word,referee,paper
+lawson_billy_boils_rats_02,the spirit of the thing,slang_idiom,3,word,the spirit of the thing,paper
+lawson_billy_boils_rats_02,cannon-ball,material_culture,3,word,cannon-ball,paper
+lawson_billy_boils_rats_02,Sunlight,names,2,word,Sunlight,auto-repeat from scene 01
+lawson_billy_boils_rats_02,Macquarie,names,3,word,Macquarie,auto-repeat from scene 01
+lawson_billy_boils_rats_02,Milky,names,3,word,Milky,auto-repeat from scene 01
+lawson_billy_boils_rats_02,swags,slang_idiom,3,word,swags,auto-repeat from scene 01
+lawson_billy_boils_rats_03,half a pound,currency_units,2,word,half a pound,paper
+lawson_billy_boils_rats_03,an ounce,currency_units,2,word,an ounce,paper
+lawson_billy_boils_rats_03,thirty pound,currency_units,2,word,thirty pound,"paper; written ""thirty pounds"""
+lawson_billy_boils_rats_03,Wot yer think o' that,slang_idiom,3,word,Wot yer think o' that,paper
+lawson_billy_boils_rats_03,bream,ecology,3,word,bream,paper
+lawson_billy_boils_rats_03,cod,ecology,2,word,cod,paper
+lawson_billy_boils_rats_03,half a crown,currency_units,3,word,half a crown,paper
+lawson_billy_boils_rats_03,tucker,material_culture,3,word,tucker,paper
+lawson_billy_boils_rats_03,timber,material_culture,2,word,timber,paper
+lawson_billy_boils_rats_03,shed,material_culture,1,word,shed,paper
+lawson_billy_boils_rats_03,pound of meat for bait,material_culture,3,word,pound of meat for bait,paper
+lawson_billy_boils_rats_03,invited them to camp and have tea,social_culture,1,situation,invited them to camp and have tea,paper
+lawson_billy_boils_rats_03,old chap,gestures_habits,3,word,old chap,paper
+lawson_billy_boils_rats_03,The hook's half-way down his blessed gullet,slang_idiom,3,situation,The hook's half-way down his blessed gullet,paper
+lawson_billy_boils_rats_03,You'd best push on to the water,slang_idiom,3,situation,You'd best push on to the water,"paper; written ""push on to water"""
+lawson_billy_boils_rats_03,row,slang_idiom,3,word,row,paper
+lawson_billy_boils_rats_03,reckoned,slang_idiom,2,word,reckoned,paper
+lawson_billy_boils_rats_03,It weighs thirty pound if it weighs an ounce,humour,3,situation,It weighs thirty pound if it weighs an ounce,paper
+lawson_billy_boils_rats_03,Sunlight,names,2,word,Sunlight,auto-repeat from scene 01
+lawson_billy_boils_rats_03,swag,slang_idiom,3,word,swags,auto-repeat from scene 01

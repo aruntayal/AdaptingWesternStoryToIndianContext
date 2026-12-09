@@ -1,0 +1,111 @@
+STORY: twain_after_dinner_speech
+
+== SKELETON ==
+CHARACTERS:
+- the speaker (C1): an American guest at a gathering. Arc: intends to deliver a satirical speech but is denied the chance
+- the chairman (C2): presiding official at the event
+- General Schenck (C3): the American minister and event host. Arc: loses respect due to a thoughtless remark
+EVENTS:
+- E1 [twain_after_dinner_speech_01] the speaker thanks the chairman and begins a satirical address to a gathering of Americans abroad
+- E2 [twain_after_dinner_speech_01] the speaker comments on improving relations between two nations through shared culture and habits (because of E1)
+- E3 [twain_after_dinner_speech_02] the speaker mocks national pride by listing notable figures and institutions with ironic praise (because of E2)
+- E4 [twain_after_dinner_speech_02] the speaker ridicules the railway system for its deadly record and callous treatment of victims (because of E3)
+- E5 [twain_after_dinner_speech_03] the speaker claims to limit his bragging but continues to deliver ironic praise of American equality and progress (because of E4)
+- E6 [twain_after_dinner_speech_03] the chairman makes a long, dull speech that bores the guests (because of E5)
+- E7 [twain_after_dinner_speech_03] the chairman announces that no more speeches will be heard, cutting short all prepared remarks (because of E6)
+- E8 [twain_after_dinner_speech_03] forty-four prepared speeches are abandoned due to the chairman's announcement (because of E7)
+- E9 [twain_after_dinner_speech_03] the guests fall into gloom and disappointment after the cancellation of speeches (because of E8)
+- E10 [twain_after_dinner_speech_03] the speaker reveals that his own satirical speech was among those never delivered (because of E9)
+- E11 [twain_after_dinner_speech_03] the guests express disillusionment with the American minister for his poor judgment (because of E7)
+CONFLICT: The speaker intends to deliver a satirical critique of American society and national pride, but is prevented from doing so when the host cancels all speeches.
+RESOLUTION: The speech remains unspoken, and the opportunity for satire and reflection is lost, leaving only disappointment and quiet criticism of leadership.
+THEME: The gap between national self-image and reality, and the suppression of critical voice in favor of empty ceremony.
+TONE: Ironic, satirical, and subtly bitter, with a surface of humor masking disappointment and critique.
+
+== CSIs (40) ==
+scene | span | category | foreignness
+01 | FOURTH OF JULY | festivals_rituals | 3
+01 | MR. CHAIRMAN | social_culture | 2
+01 | LADIES AND GENTLEMEN | gestures_habits | 2
+01 | England | names | 1
+01 | Americans | names | 1
+01 | arbitration | institutions | 2
+01 | sewing-machines | material_culture | 2
+01 | sleeping-cars | material_culture | 3
+01 | American sherry cobbler | material_culture | 3
+01 | strawberries | ecology | 2
+02 | Washington | names | 1
+02 | Franklin | names | 1
+02 | William M. Tweed | names | 3
+02 | Longfellow | names | 3
+02 | Motley | names | 3
+02 | Jay Gould | names | 3
+02 | Samuel C. Pomeroy | names | 3
+02 | Congress | institutions | 2
+02 | United States Army | institutions | 2
+02 | Indians | names | 2
+02 | criminal jury system | institutions | 3
+02 | insanity plea | institutions | 3
+02 | Cain | names | 1
+02 | legislatures | institutions | 2
+02 | railway system | material_culture | 2
+02 | collisions | social_culture | 2
+02 | crossings | material_culture | 2
+02 | basket | material_culture | 2
+03 | brag | slang_idiom | 2
+03 | fly the eagle | slang_idiom | 3
+03 | dukes | social_norms | 3
+03 | Charles I | names | 3
+03 | courtesans | taboo | 3
+03 | General Schenck | names | 3
+03 | minister | institutions | 2
+03 | blessing | gestures_habits | 2
+03 | harangue | social_culture | 2
+03 | oratory | social_culture | 2
+03 | banquet | social_culture | 2
+03 | sister empire | institutions | 3
+
+== PLAN ==
+- Fourth of July (FOURTH OF JULY) -> Diwali [localization] (job: marks a national celebration abroad for expatriates)
+- Mr. Chairman: keep
+- Ladies and Gentlemen: keep
+- England (England) -> Britain [transformation] (job: foreign nation with complex historical ties)
+- Americans (Americans) -> NRIs [transformation] (job: expatriate community celebrating national identity)
+- arbitration: keep
+- sewing-machines (sewing-machines) -> electric charkha [localization] (job: example of American material innovation adopted abroad)
+- sleeping-cars (sleeping-cars) -> Vande Bharat sleeper coach [localization] (job: luxury transport innovation admired abroad)
+- strawberries (strawberries) -> rose petals [localization] (job: specific ingredient showing attention to foreign custom)
+- Washington (Washington) -> Gandhi [localization] (job: iconic national founding figure)
+- Franklin (Franklin) -> Tagore [localization] (job: emblematic polymath and founding figure)
+- William M. Tweed (William M. Tweed) -> a corrupt municipal contractor [transformation] (job: notorious political corruptor, ironic inclusion)
+- Longfellow (Longfellow) -> Premchand [localization] (job: respected poet, contrasted with corrupt names)
+- Motley (Motley) -> Romila Thapar [localization] (job: historian, symbol of intellectual prestige)
+- Jay Gould (Jay Gould) -> a billionaire real estate tycoon [localization] (job: ruthless financier, symbol of Gilded Age greed)
+- Samuel C. Pomeroy (Samuel C. Pomeroy) -> a dismissed IAS officer under corruption charges [transformation] (job: obscure corrupt senator, ironic praise)
+- Congress (Congress) -> Parliament [transformation] (job: national legislature, target of ironic praise)
+- United States Army (United States Army) -> Indian Army [localization] (job: military force mocked for ineffectiveness)
+- Indians (Indians) -> tribal villagers [transformation] (job: indigenous people, object of colonial conquest)
+- criminal jury system (criminal jury system) -> fast-track courts [transformation] (job: legal institution mocked for flaws)
+- insanity plea (insanity plea) -> bail on medical grounds [transformation] (job: legal loophole, absurdly broad)
+- Cain (Cain) -> Duryodhana [localization] (job: biblical murderer, example of extreme legal leniency)
+- legislatures (legislatures) -> state assemblies [transformation] (job: political bodies mocked for corruption)
+- railway system: keep
+- collisions: keep
+- crossings: keep
+- basket (basket) -> jute sack [localization] (job: callous return of human remains, dark joke)
+- brag: keep
+- fly the eagle (fly the eagle) -> hoist the tricolour [transformation] (job: idiom for national pride display)
+- dukes (dukes) -> zamindars [transformation] (job: aristocratic class, contrast with commoners)
+- Charles I (Charles I) -> Mughal emperor [transformation] (job: monarch from corrupt past, moral contrast)
+- courtesans (courtesans) -> tawaifs [localization] (job: symbol of moral decay in past governance)
+- General Schenck (General Schenck) -> Ambassador Arvind Malhotra [transformation] (job: American minister, host and event presider)
+- minister (minister) -> ambassador [transformation] (job: diplomatic representative, official host)
+- blessing (blessing) -> lamp lighting [localization] (job: ceremonial opening act, often religious)
+- harangue: keep
+- oratory: keep
+- banquet: keep
+- sister empire (sister empire) -> mother country [transformation] (job: term of ironic respect for foreign nation)
+- English: keep
+- Englishman (Englishman) -> British tourist [transformation] (job: individual from former colonial power, adopting local ways)
+- Heaven (Heaven) -> God [transformation] (job: exclamation of relief, religious tone)
+- sherry cobbler: keep

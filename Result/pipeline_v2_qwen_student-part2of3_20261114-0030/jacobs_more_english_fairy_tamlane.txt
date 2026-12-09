@@ -1,0 +1,178 @@
+STORY: jacobs_more_english_fairy_tamlane
+
+== SKELETON ==
+CHARACTERS:
+- Tamlane (C1): the young man, a captured knight; lover of Burd Janet. Arc: rescued from supernatural captivity and returned to the human world
+- Burd Janet (C2): the young woman, a noble's daughter; lover of Tamlane. Arc: transforms from a passive lover to an active rescuer through courage and devotion
+- the Queen of Elfland (C3): the fairy ruler; captor and former guardian of Tamlane. Arc: reveals regret and vulnerability after loss, shifting from powerful sovereign to grieving figure
+EVENTS:
+- E1 [jacobs_more_english_fairy_tamlane_01] the young man disappears without explanation, leaving the young woman in sorrow
+- E2 [jacobs_more_english_fairy_tamlane_01] the young woman enters a forbidden wood despite a warning, increasing danger and tension (because of E1)
+- E3 [jacobs_more_english_fairy_tamlane_01] the young woman plucks flowers from a bush in the forbidden wood (because of E2)
+- E4 [jacobs_more_english_fairy_tamlane_01] the young man appears suddenly beside the young woman in the wood (because of E3)
+- E5 [jacobs_more_english_fairy_tamlane_01] the young man reveals he was captured after riding in a forbidden direction and falling into a magical drowsiness (because of E4)
+- E6 [jacobs_more_english_fairy_tamlane_01] the young man reveals he will be offered as a tithe to the Nether world unless rescued (because of E5)
+- E7 [jacobs_more_english_fairy_tamlane_01] the young man instructs the young woman how to rescue him by standing at a crossroads and drawing a protective circle with holy water (because of E6)
+- E8 [jacobs_more_english_fairy_tamlane_02] the young man describes the fairy court's procession in three stages to help identify him (because of E7)
+- E9 [jacobs_more_english_fairy_tamlane_02] the young man explains the sequence of transformations he will undergo during the rescue and how to respond (because of E7)
+- E10 [jacobs_more_english_fairy_tamlane_02] the young woman goes to the crossroads at midnight and draws a protective circle with holy water (because of E7)
+- E11 [jacobs_more_english_fairy_tamlane_02] the first group of the fairy court rides by on black steeds and is allowed to pass (because of E10)
+- E12 [jacobs_more_english_fairy_tamlane_02] the second group of the fairy court rides by on brown steeds and is also allowed to pass (because of E11)
+- E13 [jacobs_more_english_fairy_tamlane_02] the third group of the fairy court rides by on milk-white steeds, led by the Queen of Elfland with the young man beside her (because of E12)
+- E14 [jacobs_more_english_fairy_tamlane_02] the young woman identifies the young man by his bare left hand and a star in his crown (because of E13, E8)
+- E15 [jacobs_more_english_fairy_tamlane_02] the young woman seizes the young man from his horse, causing him to fall to the ground (because of E14, E9)
+- E16 [jacobs_more_english_fairy_tamlane_03] the fairy court attempts to reclaim the young man by transforming him through various forms (because of E15)
+- E17 [jacobs_more_english_fairy_tamlane_03] the young woman holds the young man through transformations into ice, fire, adder, snake, dove, and swan (because of E16)
+- E18 [jacobs_more_english_fairy_tamlane_03] the young man is transformed into a red-hot glaive and the young woman casts it into a pool of water (because of E17)
+- E19 [jacobs_more_english_fairy_tamlane_03] the young man reappears as a naked man and the young woman covers him with her green mantle (because of E18)
+- E20 [jacobs_more_english_fairy_tamlane_03] the Queen of Elfland laments her failure to prevent the rescue, revealing regret and a desire to have altered the young man's nature (because of E19)
+CONFLICT: the young woman must rescue her lover from the fairy court before he is lost forever to the supernatural world
+RESOLUTION: the young woman successfully rescues the young man by enduring his magical transformations and returning him to human form
+THEME: love and determination can overcome supernatural forces and break enchantments
+TONE: mysterious and lyrical, with moments of tension and sorrow
+
+== CSIs (79) ==
+scene | span | category | foreignness
+01 | Tamlane | names | 2
+01 | Earl Murray | names | 3
+01 | Burd Janet | names | 2
+01 | Dunbar | names | 3
+01 | Earl of March | names | 3
+01 | Carterhaugh Wood | names | 3
+01 | broom | ecology | 3
+01 | Elfland | names | 2
+01 | Queen of Elfland | names | 2
+01 | knight | institutions | 2
+01 | hunting | social_culture | 2
+01 | widershins | slang_idiom | 3
+01 | yon hill | names | 2
+01 | Nether world | names | 3
+01 | tithe | institutions | 3
+01 | Hallowe'en | festivals_rituals | 3
+01 | fairy court | names | 2
+01 | England and Scotland | names | 1
+01 | Miles Cross | names | 3
+01 | holy water | material_culture | 2
+01 | cast a compass | gestures_habits | 3
+02 | Tamlane | names | 2
+02 | Burd Janet | names | 2
+02 | Elves | names | 2
+02 | Queen of all Elfland | names | 2
+02 | milk-white steed | material_culture | 2
+02 | star in my crown | material_culture | 3
+02 | christened knight | institutions | 3
+02 | gloved | material_culture | 2
+02 | bare | gestures_habits | 2
+02 | spring upon me | gestures_habits | 3
+02 | red-hot iron | material_culture | 2
+02 | pool | material_culture | 2
+02 | green mantle | material_culture | 3
+02 | Miles Cross | names | 3
+02 | holy water | material_culture | 2
+02 | cast a compass | gestures_habits | 3
+02 | Elfin court | names | 2
+02 | black steeds | material_culture | 2
+02 | brown | ecology | 1
+02 | milk-white steeds | material_culture | 2
+02 | Queen of Elfland | names | 2
+02 | star in his crown | material_culture | 3
+02 | right hand gloved | material_culture | 2
+02 | left bare | gestures_habits | 2
+02 | seized the bridle | gestures_habits | 2
+02 | pulled its rider down | gestures_habits | 3
+02 | seized him in her arms | gestures_habits | 3
+03 | Tamlane | names | 2
+03 | Burd Janet | names | 2
+03 | eldritch crew | names | 3
+03 | spells | institutions | 2
+03 | frozen ice | ecology | 2
+03 | huge flame of roaring fire | ecology | 1
+03 | adder | ecology | 2
+03 | snake | ecology | 1
+03 | bite her | gestures_habits | 1
+03 | dove | ecology | 1
+03 | flew away | gestures_habits | 1
+03 | swan | ecology | 2
+03 | red-hot glaive | material_culture | 3
+03 | well of water | material_culture | 1
+03 | mother-naked man | taboo | 3
+03 | green mantle | material_culture | 3
+03 | Queen of Elfland | names | 2
+03 | stately groom | social_norms | 2
+03 | bonniest knight | institutions | 3
+03 | Tamlane | names | 2
+03 | grey eyne | slang_idiom | 3
+03 | eyne of tree | slang_idiom | 3
+03 | heart o' flesh | slang_idiom | 3
+03 | heart of stone | slang_idiom | 2
+03 | wit yestreen | slang_idiom | 3
+03 | Fiend | names | 2
+03 | teind | currency_units | 3
+03 | Elfin court | names | 2
+03 | sained | institutions | 3
+03 | holy water | material_culture | 2
+03 | Christian | institutions | 2
+
+== PLAN ==
+- Tamlane (Tamlane) -> Arjun Singh [localization] (job: name of the captured young nobleman, lover of Burd Janet)
+- Burd Janet (Burd Janet) -> Deepti Kumari [localization] (job: name of the noble young woman, lover of Tamlane)
+- Earl Murray (Earl Murray) -> Raja of Bundelkhand [localization] (job: father's title and name, establishes Tamlane's noble birth)
+- Dunbar (Dunbar) -> Thakur of Gorakhpur [localization] (job: father's name, establishes Burd Janet's noble birth)
+- Earl of March (Earl of March) -> Thakur of Gorakhpur [localization] (job: father's title, establishes Burd Janet's noble birth)
+- Carterhaugh Wood (Carterhaugh Wood) -> the grove of peepal trees near the old temple [localization] (job: forbidden forest where the woman enters despite warning)
+- broom (broom) -> akash bel [localization] (job: flowering bush plucked in the forbidden wood)
+- Elfland (Elfland) -> the realm of the Yakshas [transformation] (job: supernatural realm where the man is held)
+- Queen of Elfland (Queen of Elfland; Queen of all Elfland) -> Yakshini Rani [localization] (job: supernatural ruler who holds the man)
+- knight (knight) -> warrior-protector [localization] (job: the man's role in the fairy court)
+- hunting (hunting) -> hunting [localization] (job: activity that leads to the man's capture)
+- widershins (widershins) -> riding counterclockwise around the temple [transformation] (job: direction of movement that causes magical drowsiness)
+- yon hill (yon hill) -> the mound near the ruined temple [localization] (job: specific hill where the man rode and fell asleep)
+- Nether world (Nether world) -> Patala [transformation] (job: supernatural realm to which tithe is paid)
+- tithe (tithe) -> sacrifice [localization] (job: offering of a life every seven years)
+- Hallowe'en (Hallowe'en) -> the eighth night of Navratri [transformation] (job: night when the fairy court rides, time of supernatural power)
+- fairy court (fairy court; Elfin court) -> Yaksha retinue [localization] (job: procession of supernatural beings)
+- England and Scotland (England and Scotland) -> the seven villages of the district [localization] (job: regions the court rides through)
+- Miles Cross (Miles Cross) -> the crossroads at the banyan tree [localization] (job: crossroads where the woman must stand)
+- holy water (holy water) -> Gangajal [localization] (job: protective substance to draw a circle)
+- cast a compass (cast a compass) -> draw a circle with Gangajal [transformation] (job: drawing a protective circle)
+- Elves (Elves) -> Yakshas [localization] (job: supernatural beings in the procession)
+- milk-white steed (milk-white steed; milk-white steeds) -> white horse [localization] (job: steed of the highest rank in the procession)
+- star in crown (star in my crown; star in his crown) -> a single star-shaped jewel in his turban [localization] (job: token of recognition on the man's head)
+- christened knight (christened knight) -> a man born under a sacred vow [transformation] (job: explains why he is honored in the court)
+- gloved (gloved) -> right hand wrapped in a red cloth [localization] (job: right hand covered, part of recognition token)
+- bare: keep
+- spring upon (spring upon me) -> rush forward and grab him [transformation] (job: act of sudden seizing to pull him down)
+- red-hot iron (red-hot iron) -> red-hot iron sword [transformation] (job: form he takes before final transformation)
+- pool (pool) -> stepwell [localization] (job: body of water to cast the object into)
+- green mantle (green mantle) -> green odhni [localization] (job: garment to cover the naked man)
+- black steeds (black steeds) -> black horses [localization] (job: steeds of the first group in the procession)
+- brown: keep
+- gloved hand (right hand gloved) -> right hand wrapped in red cloth [localization] (job: right hand covered, recognition token)
+- bare hand: keep
+- seize bridle (seized the bridle) -> grab the horse's reins [transformation] (job: act of grabbing the horse to pull rider down)
+- pull down rider: keep
+- seize in arms: keep
+- eldritch crew (eldritch crew) -> Yaksha host [localization] (job: supernatural beings trying to reclaim him)
+- spells (spells) -> mantras [localization] (job: magic used to reclaim the man)
+- frozen ice: keep
+- roaring fire: keep
+- adder (adder) -> krait [localization] (job: snake form that moves through her arms)
+- snake (snake) -> cobra [localization] (job: form that rears to bite, tests her courage)
+- bite: keep
+- dove (dove) -> pigeon [localization] (job: form that tries to fly away)
+- flew away: keep
+- swan (swan) -> bar-headed goose [localization] (job: bird form before final transformation)
+- red-hot glaive (red-hot glaive) -> red-hot sword [transformation] (job: final transformation before return to human)
+- well (well of water) -> stepwell [localization] (job: body of water to cast the object into)
+- naked man: keep
+- stately groom (stately groom) -> noble bridegroom [localization] (job: term of lament for the rescued man)
+- bonniest knight (bonniest knight) -> finest warrior [localization] (job: term of value for the man in the court)
+- grey eyne (grey eyne) -> your two dark eyes [transformation] (job: eyes that could have been replaced to prevent love)
+- eyes of tree (eyne of tree) -> eyes of neem wood [transformation] (job: inert eyes that would prevent seeing love)
+- heart of flesh: keep
+- heart of stone: keep
+- wit yesterday (wit yestreen) -> wisdom last night [transformation] (job: regret for lack of foresight)
+- Fiend (Fiend) -> Yama [localization] (job: ruler of the netherworld, recipient of tithe)
+- teind (teind) -> offering [localization] (job: offering or tribute paid to the netherworld)
+- sained (sained) -> purified with Gangajal and mantras [transformation] (job: ritual purification after return)
+- Christian (Christian) -> born under a sacred vow to the goddess [transformation] (job: implies he was baptized, explaining his special status)

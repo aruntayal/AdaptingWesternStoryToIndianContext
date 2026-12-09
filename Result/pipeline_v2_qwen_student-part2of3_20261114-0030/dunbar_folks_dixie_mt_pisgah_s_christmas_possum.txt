@@ -1,0 +1,72 @@
+STORY: dunbar_folks_dixie_mt_pisgah_s_christmas_possum
+
+== SKELETON ==
+CHARACTERS:
+- Isaiah Johnson (C1): the minister. Arc: realizes the limits of trust and the consequences of poor oversight
+- Jabez Holly (C2): the steward. Arc: loses status and respect after failing his responsibility
+- C3 (C3): a member of the congregation
+- C4 (C4): a woman volunteer
+EVENTS:
+- E1 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_01] the minister announces a plan for a family harvest feast funded by small coin contributions instead of individual meals
+- E2 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_01] the minister acquires four possums for the feast (because of E1)
+- E3 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_01] the minister assigns the steward to care for the four possums (because of E2)
+- E4 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_03] women volunteers offer to help prepare the feast (because of E1)
+- E5 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_04] the steward hangs the four possums outside overnight to freeze them (because of E3)
+- E6 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_04] the steward fails to secure the possums and three are lost to animals (because of E5)
+- E7 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_04] the congregation forms a committee to find the steward on the day of the feast
+- E8 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_04] the committee fetches the steward to the gathering (because of E7)
+- E9 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_04] the steward presents only one possum to the congregation (because of E8)
+- E10 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_05] the steward claims the other possums were taken by animals (because of E9)
+- E11 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_05] the minister accuses the steward of lying after seeing grease on his mouth (because of E10)
+- E12 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_05] the steward denies eating the possums and insists he is honest (because of E11)
+- E13 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_06] the congregation turns against the steward (because of E11)
+- E14 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_06] the minister calls a church meeting to judge the steward (because of E13)
+- E15 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_06] the church meeting finds the steward guilty of betrayal of trust (because of E14)
+- E16 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_06] the steward is expelled from the congregation (because of E15)
+- E17 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_06] the women prepare the remaining possum for the feast (because of E9)
+- E18 [dunbar_folks_dixie_mt_pisgah_s_christmas_possum_06] the congregation eats the meal made from one possum (because of E17)
+CONFLICT: The congregation's anticipation of a feast is threatened by the steward's failure to safeguard the food, leading to suspicion and accusation.
+RESOLUTION: The steward is judged and expelled, the remaining food is shared, and the community endures a diminished celebration.
+THEME: Trust, accountability, and the consequences of failure in communal responsibility.
+TONE: Humorous yet critical, with irony and social observation.
+
+== CSIs (13) ==
+scene | span | category | foreignness
+01 | Mt. Pisgah | names | 3
+01 | Reverend Isaiah Johnson | names | 3
+01 | Christmas | festivals_rituals | 2
+01 | ’possum | ecology | 3
+02 | Jabez Holly | names | 3
+02 | ’Lishy Davis | names | 3
+02 | He prepareth a table before me in the presence of mine enemies | slang_idiom | 3
+03 | crap o’ sweet pertaters | slang_idiom | 3
+03 | cellah | material_culture | 3
+04 | hung out of doors over night to freeze “de wil’ tas’e outen him” | social_culture | 3
+05 | sanctua’y | institutions | 3
+06 | chu’ch meetin’ | institutions | 3
+06 | salt pork | material_culture | 3
+
+== PLAN ==
+- Mt. Pisgah (Mt. Pisgah) -> Shivdham Temple [localization] (job: name of the congregation or church location)
+- Isaiah Johnson (Reverend Isaiah Johnson) -> Pandit Arvind Mishra [localization] (job: minister who initiates the feast plan)
+- Jabez Holly (Jabez Holly) -> Ramesh Patel [localization] (job: steward assigned to care for the animals)
+- Christmas (Christmas) -> Makar Sankranti [localization] (job: festival setting for the communal feast)
+- Psalmist quote (He prepareth a table before me in the presence of mine enemies) -> Bhagavad Gita verse on duty and sharing [transformation] (job: scriptural justification for the feast)
+- crap o’ sweet pertaters (crap o’ sweet pertaters) -> sweet potato curry [localization] (job: side dish discussed with pride before feast)
+- cellar (cellah) -> grain storage room in courtyard [transformation] (job: storage place for food items)
+- freezing possum overnight (hung out of doors over night to freeze “de wil’ tas’e outen him”) -> left outside to cool in winter night air [transformation] (job: method to preserve meat, leads to loss)
+- sanctuary (sanctua’y) -> temple courtyard [localization] (job: sacred space where lying is forbidden)
+- church meeting (chu’ch meetin’) -> panchayat meeting [localization] (job: formal assembly to judge the steward)
+- salt pork (salt pork) -> ghee-laden puris [localization] (job: food used to compensate for meagre feast)
+- Amen (Amen) -> Haan ji [localization] (job: affirmation of agreement in group setting)
+- Bill (Bill) -> Raju [localization] (job: congregation member anticipating feast)
+- Brothah (Brothah) -> Bhaiya [localization] (job: term of address among male congregation members)
+- Brothahs (Brothahs) -> Bhaiyon [localization] (job: collective address to male members)
+- Hyah (Hyah) -> Sunna bhai [localization] (job: attention-getting exclamation in dialogue)
+- Jackson (Jackson) -> Murari [localization] (job: member asked about food contribution)
+- Jones (Jones) -> Bachcha [localization] (job: member with visible anticipation of food)
+- Lawd (Lawd) -> Bhagwan [localization] (job: divine reference in thanksgiving)
+- Mistah (Mistah) -> Chacha [localization] (job: title of respect for a man)
+- Sis (Sis) -> Behen [localization] (job: term of address for a woman)
+- ’possum: keep
+- ’Lishy Davis: keep

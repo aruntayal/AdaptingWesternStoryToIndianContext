@@ -1,0 +1,125 @@
+STORY: grimm_the_white_snake
+
+== SKELETON ==
+CHARACTERS:
+- the servant (C1): a trusty servant who becomes a traveler. Arc: transforms from a curious servant into a compassionate and courageous man who earns love and happiness through kindness
+- the king (C2): a wise ruler
+- the queen (C3): the queen
+- the princess (C4): the king's proud daughter; daughter of the king. Arc: changes from proud and dismissive to loving and accepting
+- C5 (C5): a cook
+- C6 (C6): an ant-king
+- C7 (C7): a raven parent; parent of C8
+- C8 (C8): young ravens; offspring of C7
+- C9 (C9): a fish
+EVENTS:
+- E1 [grimm_the_white_snake_01] The king has a secret dish brought to him every day after dinner.
+- E2 [grimm_the_white_snake_01] The servant lifts the cover of the dish and sees a white snake. (because of E1)
+- E3 [grimm_the_white_snake_01] The servant tastes the white snake and gains the ability to understand animals. (because of E2)
+- E4 [grimm_the_white_snake_02] The queen loses a valuable ring and suspicion falls on the servant. (because of E3)
+- E5 [grimm_the_white_snake_02] The king threatens to execute the servant unless the thief is found by the next day. (because of E4)
+- E6 [grimm_the_white_snake_02] The servant overhears ducks talking and learns one swallowed the queen's ring. (because of E5)
+- E7 [grimm_the_white_snake_02] The servant retrieves the ring from the duck and proves his innocence. (because of E6)
+- E8 [grimm_the_white_snake_03] The king offers the servant a reward, but he asks only for a horse and money to travel. (because of E7)
+- E9 [grimm_the_white_snake_03] The servant frees three fishes trapped in reeds and returns them to water. (because of E8)
+- E10 [grimm_the_white_snake_03] The servant hears ants complaining and steers his horse off their path. (because of E9)
+- E11 [grimm_the_white_snake_03] The servant kills his horse to feed young ravens who cannot find food. (because of E10)
+- E12 [grimm_the_white_snake_04] The servant arrives in a city and learns of a challenge to win the princess. (because of E11)
+- E13 [grimm_the_white_snake_04] The king throws a gold ring into the sea and demands it be retrieved. (because of E12)
+- E14 [grimm_the_white_snake_04] Three fishes the servant once saved bring him the gold ring in a mussel. (because of E13, E9)
+- E15 [grimm_the_white_snake_05] The princess gives the servant a new task to collect ten sacks of millet-seed before sunrise. (because of E14)
+- E16 [grimm_the_white_snake_05] The ant-king and his colony gather all the millet-seed into sacks during the night. (because of E15, E10)
+- E17 [grimm_the_white_snake_06] The princess demands an apple from the Tree of Life as a final task. (because of E16)
+- E18 [grimm_the_white_snake_06] The servant journeys far and receives the golden apple from three ravens he once saved. (because of E17, E11)
+- E19 [grimm_the_white_snake_06] The servant returns with the apple, and the princess accepts him. (because of E18)
+- E20 [grimm_the_white_snake_06] The couple shares the apple and lives happily together. (because of E19)
+CONFLICT: The servant must overcome false accusations and complete impossible tasks to win the princess's hand.
+RESOLUTION: The servant succeeds through the help of animals he previously aided, proving kindness is repaid.
+THEME: Kindness and compassion lead to unexpected rewards and lasting happiness.
+TONE: Wonderful and hopeful, with moments of tension and moral clarity.
+
+== CSIs (41) ==
+scene | span | category | foreignness
+01 | king | institutions | 1
+01 | dinner | social_culture | 2
+01 | table was cleared | material_culture | 2
+01 | dish | material_culture | 2
+01 | cover | material_culture | 2
+01 | white snake | ecology | 3
+01 | sparrows | ecology | 1
+02 | queen | institutions | 1
+02 | ring | material_culture | 2
+02 | cook | social_culture | 1
+02 | kitchen | material_culture | 2
+02 | roasted | material_culture | 2
+03 | pond | ecology | 1
+03 | reeds | ecology | 2
+03 | horse | material_culture | 1
+03 | sand | ecology | 1
+03 | ant-king | ecology | 3
+03 | hoofs | ecology | 1
+03 | wood | ecology | 1
+03 | ravens | ecology | 3
+03 | nest | ecology | 1
+03 | young ones | ecology | 1
+03 | sword | material_culture | 2
+04 | large city | material_culture | 2
+04 | king’s daughter | institutions | 1
+04 | husband | social_norms | 1
+04 | suitor | social_norms | 2
+04 | sea | ecology | 1
+04 | gold ring | material_culture | 2
+04 | bottom of the sea | ecology | 1
+04 | waves | ecology | 1
+05 | garden | material_culture | 2
+05 | millet-seed | material_culture | 2
+05 | sacks | material_culture | 2
+05 | sunrise | ecology | 1
+05 | ants | ecology | 1
+06 | Tree of Life | festivals_rituals | 3
+06 | three kingdoms | institutions | 2
+06 | golden apple | ecology | 3
+06 | end of the world | ecology | 3
+06 | Apple of Life | festivals_rituals | 3
+
+== PLAN ==
+- king: keep
+- dinner (dinner) -> bhoj [localization]
+- clearing table (table was cleared) -> clearing thali [transformation]
+- dish (dish) -> pattal [localization]
+- cover (cover) -> dopta [localization]
+- white snake: keep
+- sparrows (sparrows) -> gauraiya [localization]
+- queen: keep
+- ring (ring) -> anguthi [localization]
+- cook (cook) -> bhojnalaya sevak [localization]
+- kitchen (kitchen) -> bhojnalaya [localization]
+- roasted (roasted) -> bhoona [localization]
+- pond (pond) -> kund [localization]
+- reeds (reeds) -> nala [localization]
+- horse: keep
+- sand (sand) -> ret [localization]
+- ant-king: keep
+- hoofs (hoofs) -> khur [localization]
+- wood (wood) -> lakdi [localization]
+- ravens (ravens) -> kage [localization]
+- nest (nest) -> ghonsla [localization]
+- young ones (young ones) -> bachche [localization]
+- sword (sword) -> talwar [localization]
+- large city (large city) -> nagar [localization]
+- king’s daughter (king’s daughter) -> rajkumari [localization]
+- husband: keep
+- suitor (suitor) -> varam [localization]
+- sea (sea) -> samudra [transformation]
+- gold ring (gold ring) -> sona anguthi [localization]
+- bottom of the sea (bottom of the sea) -> samudra ke tali [transformation]
+- waves (waves) -> tarang [transformation]
+- garden (garden) -> bagh [localization]
+- millet-seed (millet-seed) -> bajra dana [localization]
+- sacks (sacks) -> bora [localization]
+- sunrise: keep
+- ants (ants) -> chinti [localization]
+- Tree of Life (Tree of Life) -> kalpavriksha [transformation]
+- three kingdoms (three kingdoms) -> trilok [transformation]
+- golden apple (golden apple) -> sona seb [transformation]
+- end of the world (end of the world) -> lokant [transformation]
+- Apple of Life (Apple of Life) -> amrit phal [transformation]

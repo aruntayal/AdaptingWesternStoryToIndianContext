@@ -1,0 +1,111 @@
+STORY: saki_beasts_the_schartz_metterklume_method
+
+== SKELETON ==
+CHARACTERS:
+- Lady Carlotta (C1): a woman who impersonates a governess. Arc: asserts her independence and thrives on unpredictability
+- Mrs. Quabarl (C2): a mother hiring a governess; mother of Irene; mother of Viola; mother of Claude; mother of Wilfrid; wife of Mr. Quabarl. Arc: loses confidence when challenged and reverts to convention
+- Irene (C3): one of the children; daughter of Mrs. Quabarl
+- Viola (C4): one of the children; daughter of Mrs. Quabarl
+- Claude (C5): one of the children; son of Mrs. Quabarl
+- Wilfrid (C6): one of the children; son of Mrs. Quabarl
+- Mr. Quabarl (C7): the father; husband of Mrs. Quabarl
+- Miss Hope (C8): the real governess
+EVENTS:
+- E1 [saki_beasts_the_schartz_metterklume_method_01] A woman helps a struggling animal and misses her train.
+- E2 [saki_beasts_the_schartz_metterklume_method_01] The woman sends a vague message about her delay. (because of E1)
+- E3 [saki_beasts_the_schartz_metterklume_method_02] Another woman mistakes the first woman for a hired governess. (because of E1)
+- E4 [saki_beasts_the_schartz_metterklume_method_02] The woman pretends to be the governess and claims her luggage is lost. (because of E3)
+- E5 [saki_beasts_the_schartz_metterklume_method_02] The woman is driven to the family's home. (because of E4)
+- E6 [saki_beasts_the_schartz_metterklume_method_03] The woman impresses the family with her knowledge and confidence at dinner. (because of E5)
+- E7 [saki_beasts_the_schartz_metterklume_method_04] The woman gives a false account of a reference to unsettle the family. (because of E6)
+- E8 [saki_beasts_the_schartz_metterklume_method_04] The woman claims to use a special teaching method. (because of E7)
+- E9 [saki_beasts_the_schartz_metterklume_method_05] The woman starts a history lesson by having children act out a historical event. (because of E8)
+- E10 [saki_beasts_the_schartz_metterklume_method_05] Two boys are forced to bring two other children to the house. (because of E9)
+- E11 [saki_beasts_the_schartz_metterklume_method_06] The mother discovers the scene and objects to the lesson. (because of E10)
+- E12 [saki_beasts_the_schartz_metterklume_method_06] The woman explains the educational purpose of the activity. (because of E11)
+- E13 [saki_beasts_the_schartz_metterklume_method_06] The mother fires the woman and tells her to leave. (because of E11)
+- E14 [saki_beasts_the_schartz_metterklume_method_06] The woman gives instructions about her luggage, including a large animal. (because of E13)
+- E15 [saki_beasts_the_schartz_metterklume_method_06] The woman leaves on foot. (because of E14)
+- E16 [saki_beasts_the_schartz_metterklume_method_07] The real governess arrives and causes confusion. (because of E15)
+- E17 [saki_beasts_the_schartz_metterklume_method_07] The family realizes they were deceived. (because of E16)
+- E18 [saki_beasts_the_schartz_metterklume_method_07] The hostess comments on the inconvenience the woman experienced. (because of E17)
+- E19 [saki_beasts_the_schartz_metterklume_method_07] The woman says the events were not inconvenient for her. (because of E18)
+CONFLICT: A woman impersonates a governess and uses unorthodox teaching methods that clash with the family's expectations.
+RESOLUTION: The family dismisses the woman, but she leaves unbothered and satisfied with how events unfolded.
+THEME: Individuality and nonconformity can disrupt rigid social structures, often to the discomfort of others.
+TONE: Wry and ironic, with a detached amusement toward social conventions and authority.
+
+== CSIs (35) ==
+scene | span | category | foreignness
+01 | Lady Carlotta | names | 2
+01 | wayside station | material_culture | 2
+01 | carter | social_culture | 3
+01 | may-tree | ecology | 3
+01 | boar-pig | ecology | 3
+01 | water-colour sketch | material_culture | 2
+01 | luggage arriving without her | social_norms | 2
+01 | wired | material_culture | 2
+02 | Mrs. Quabarl | names | 2
+02 | governess | institutions | 3
+02 | maid | social_culture | 2
+02 | car | material_culture | 1
+02 | Quabarl mansion | names | 2
+02 | meal-times | social_culture | 1
+03 | wine | material_culture | 2
+03 | vintage matters | material_culture | 3
+03 | wine firm | material_culture | 3
+04 | Canon Teep | names | 3
+04 | Canon | institutions | 3
+04 | bridge-player | social_culture | 2
+04 | soda-water syphon | material_culture | 3
+04 | Sunday afternoon | festivals_rituals | 2
+05 | fives-bat | material_culture | 3
+05 | number nine spanking | slang_idiom | 3
+05 | lodge-keeper | social_culture | 3
+05 | lodge-mother | names | 3
+05 | washtub | material_culture | 2
+05 | Sabine Women | festival_rituals | 3
+05 | Schartz-Metterklume method | slang_idiom | 3
+06 | Goddess of Battles | gestures_habits | 3
+06 | I’ll tell muvver | slang_idiom | 2
+06 | leopard cub | material_culture | 3
+06 | golf-clubs | material_culture | 2
+06 | Raw beef | taboo | 3
+07 | Miss Hope | names | 2
+
+== PLAN ==
+- Lady Carlotta (Lady Carlotta) -> Savitri Mehra [localization]
+- wayside station (wayside station) -> small railway halt near Kanpur [localization]
+- carter (carter) -> rickshaw driver [localization]
+- may-tree (may-tree) -> mango tree [localization]
+- boar-pig (boar-pig) -> stray dog [transformation]
+- water-colour sketch (water-colour sketch) -> Gond painting [localization]
+- luggage arriving without her: keep
+- wired (wired) -> texted [localization]
+- Mrs. Quabarl (Mrs. Quabarl) -> Mrs. Meera Seth [localization]
+- governess (governess) -> tutor [localization]
+- maid (maid) -> housemaid [localization]
+- car: keep
+- Quabarl mansion (Quabarl mansion) -> Seth family bungalow [localization]
+- meal-times (meal-times) -> dinner time [localization]
+- wine: leave out
+- vintage matters: leave out
+- wine firm: leave out
+- Canon Teep (Canon Teep) -> Mr. Sharma [localization]
+- Canon (Canon) -> school principal [localization]
+- bridge-player (bridge-player) -> carrom player [localization]
+- soda-water syphon (soda-water syphon) -> glass soda bottle [localization]
+- Sunday (Sunday afternoon) -> Sunday afternoon [transformation]
+- fives-bat (fives-bat) -> gully cricket bat [localization]
+- number nine spanking (number nine spanking) -> strict punishment [transformation]
+- lodge-keeper (lodge-keeper) -> gatekeeper [localization]
+- lodge-mother (lodge-mother) -> Mrs. Gupta [localization]
+- washtub (washtub) -> plastic tub [localization]
+- Sabine Women (Sabine Women) -> abduction of daughters of Mithila [transformation]
+- Schartz-Metterklume method (Schartz-Metterklume method) -> Vikramshila teaching method [transformation]
+- Goddess of Battles (Goddess of Battles) -> Durga [localization]
+- I’ll tell muvver (I’ll tell muvver) -> I’ll tell Mummy [localization]
+- leopard cub (leopard cub) -> peacock chick [transformation]
+- golf-clubs (golf-clubs) -> cricket bats [localization]
+- Raw beef: leave out
+- Miss Hope (Miss Hope) -> Ms. Anjali [localization]

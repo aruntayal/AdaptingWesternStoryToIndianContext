@@ -1,0 +1,79 @@
+STORY: twain_the_petrified_man
+
+== SKELETON ==
+CHARACTERS:
+- the writer (C1): a local editor; adversary of the coroner. Arc: begins with intent to satirize, ends with quiet satisfaction at unintended success
+- the coroner (C2): a public official; adversary of the writer. Arc: is publicly mocked through satire, becomes a target of ridicule
+EVENTS:
+- E1 [twain_the_petrified_man_01] the local editor decides to create a satire to mock public fascination with petrifactions
+- E2 [twain_the_petrified_man_02] the local editor includes a false account of the coroner traveling a great distance to hold an inquest on a petrified man (because of E1)
+- E3 [twain_the_petrified_man_02] the local editor fabricates a verdict that the petrified man died of exposure (because of E2)
+- E4 [twain_the_petrified_man_03] the local editor invents a scene where the jury attempts to bury the petrified man but is stopped by the coroner out of false reverence (because of E3)
+- E5 [twain_the_petrified_man_03] the local editor embeds a confusing description of the petrified man's pose to signal the hoax (because of E4)
+- E6 [twain_the_petrified_man_04] the public accepts the story as true, believing the petrified man is a genuine marvel (because of E5)
+- E7 [twain_the_petrified_man_04] the local editor sends newspapers containing the story to the coroner every day (because of E6)
+- E8 [twain_the_petrified_man_04] the coroner receives a daily pile of newspapers and reacts with anger (because of E7)
+- E9 [twain_the_petrified_man_04] miners repeatedly mock the coroner by asking for copies of the story (because of E6)
+- E10 [twain_the_petrified_man_04] the local editor feels satisfaction from the coroner's humiliation (because of E8, E9)
+CONFLICT: the writer tries to expose public gullibility and mock a rival through satire, but the audience fails to recognize the irony and instead believes the hoax.
+RESOLUTION: the satire backfires and becomes accepted as truth, but the writer finds personal satisfaction in the embarrassment it causes his rival.
+THEME: intended irony can be lost on an audience, and satire may achieve unintended consequences that still satisfy the satirist.
+TONE: wry, self-amused, and subtly vengeful
+
+== CSIs (26) ==
+scene | span | category | foreignness
+01 | fall of 1862 | ecology | 2
+01 | Nevada | names | 3
+01 | California | names | 3
+01 | Virginia City | names | 3
+02 | Mr.---- | names | 3
+02 | coroner | institutions | 3
+02 | justice of the peace | institutions | 3
+02 | Humboldt | names | 3
+02 | Gravelly Ford | names | 3
+02 | Indians | names | 2
+02 | buzzards | ecology | 2
+02 | alkali | ecology | 3
+02 | sage brush | ecology | 3
+02 | mule | material_culture | 2
+02 | five days' journey | currency_units | 2
+02 | inquest | institutions | 3
+03 | Christian burial | festivals_rituals | 2
+03 | limestone sediment | ecology | 3
+03 | bed-rock | ecology | 3
+03 | silver-miners | social_culture | 3
+03 | powder and fuse | material_culture | 3
+04 | exchanges | institutions | 3
+04 | London Lancet | names | 3
+04 | mail-bag | material_culture | 2
+04 | half a bushel | currency_units | 3
+04 | constituents | institutions | 3
+
+== PLAN ==
+- fall (fall of 1862) -> late autumn [localization] (job: marks the season when public fascination begins)
+- Nevada (Nevada) -> Rajasthan [localization] (job: foreign place evoking frontier marvels)
+- California (California) -> Gujarat [localization] (job: foreign place evoking frontier marvels)
+- Virginia City (Virginia City) -> Varanasi [localization] (job: setting for the editor's origin and satire)
+- Mr.---- (Mr.----) -> Shivnath Tripathi [localization] (job: name of the coroner, rival of editor)
+- coroner (coroner) -> district medical officer [localization] (job: public official conducting inquests)
+- justice of the peace: leave out
+- Humboldt (Humboldt) -> Varanasi [localization] (job: location of coroner's jurisdiction)
+- Gravelly Ford (Gravelly Ford) -> Ramnagar [localization] (job: remote site of petrified man discovery)
+- Indians (Indians) -> local historians [transformation] (job: local experts examining the find)
+- buzzards (buzzards) -> kites [localization] (job: ecological detail suggesting arid terrain)
+- alkali (alkali) -> saline patches [localization] (job: desert soil detail for authenticity)
+- sage brush (sage brush) -> babul trees [localization] (job: desert vegetation for authenticity)
+- mule (mule) -> motorcycle [localization] (job: mount for difficult journey)
+- five days (five days' journey) -> two-day journey [transformation] (job: emphasizes long, arduous journey)
+- inquest (inquest) -> post-mortem inquiry [localization] (job: official procedure to mock solemnity)
+- Christian burial (Christian burial) -> funeral rites [transformation] (job: ritual act showing reverence, stopped by coroner)
+- limestone sediment (limestone sediment) -> lime-rich silt [localization] (job: natural process preserving the body)
+- bed-rock (bed-rock) -> clay stratum [localization] (job: geological layer beneath the body)
+- silver-miners (silver-miners) -> stone quarry workers [localization] (job: constituents who mock the coroner)
+- powder and fuse (powder and fuse) -> dynamite sticks [localization] (job: explosive method to free the body)
+- exchanges (exchanges) -> regional dailies [localization] (job: newspapers reprinting the hoax)
+- London Lancet (London Lancet) -> Indian Medical Gazette [localization] (job: prestigious journal glorifying the hoax)
+- mail-bag (mail-bag) -> courier packet [localization] (job: daily delivery swollen with newspapers)
+- bushel (half a bushel) -> stack as tall as a chair [transformation] (job: exaggerated volume of newspapers)
+- constituents (constituents) -> quarry workers [localization] (job: people who mock the coroner daily)
+- Petrified: keep

@@ -1,0 +1,451 @@
+# Settings for the student model's training stories, guessed by makeStudentSet.py (not checked by hand).
+andersen_the_dream_of_little_tuk:
+  note: auto (fairy_tale)
+  setting: S1
+andersen_the_naughty_boy:
+  note: auto (fairy_tale)
+  setting: S1
+andersen_the_story_of_a_mother:
+  note: auto (fairy_tale)
+  setting: S2
+anderson_winesburg_departure:
+  note: auto (short_story)
+  setting: S5
+anderson_winesburg_nobody_knows:
+  note: auto (short_story)
+  setting: S5
+anderson_winesburg_paper_pills:
+  note: auto (short_story)
+  setting: S5
+chekhov_darling_anyuta:
+  note: auto (translation)
+  setting: S6
+chekhov_horse_stealers_a_dead_body:
+  note: auto (short_story)
+  setting: S7
+chekhov_horse_stealers_a_defenceless_creature:
+  note: auto (short_story)
+  setting: S5
+chekhov_horse_stealers_a_happy_ending:
+  note: auto (short_story)
+  setting: S6
+chekhov_horse_stealers_a_story_without_a_title:
+  note: auto (short_story)
+  setting: S6
+chekhov_horse_stealers_darkness:
+  note: auto (short_story)
+  setting: S6
+chekhov_horse_stealers_gone_astray:
+  note: auto (short_story)
+  setting: S7
+chekhov_horse_stealers_minds_in_ferment:
+  note: auto (short_story)
+  setting: S6
+chekhov_horse_stealers_the_looking_glass:
+  note: auto (short_story)
+  setting: S5
+chopin_acadie_caline:
+  note: auto (short_story)
+  setting: S5
+chopin_acadie_odalie_misses_mass:
+  note: auto (short_story)
+  setting: S7
+chopin_acadie_regret:
+  note: auto (short_story)
+  setting: S7
+chopin_bayou_a_lady_of_bayou_st_john:
+  note: auto (short_story)
+  setting: S8
+chopin_bayou_a_visit_to_avoyelles:
+  note: auto (short_story)
+  setting: S7
+dunbar_folks_dixie_aunt_mandy_s_investment:
+  note: auto (short_story)
+  setting: S5
+dunbar_folks_dixie_jimsella:
+  note: auto (short_story)
+  setting: S5
+dunbar_folks_dixie_mt_pisgah_s_christmas_possum:
+  note: auto (short_story)
+  setting: S6
+dunbar_strength_gideon_the_finding_of_zach:
+  note: auto (short_story)
+  setting: S6
+dunbar_strength_gideon_the_trustfulness_of_polly:
+  note: auto (short_story)
+  setting: S5
+gale_friendship_village_an_epilogue:
+  note: auto (short_story)
+  setting: S5
+gale_friendship_village_the_side_door:
+  note: auto (short_story)
+  setting: S5
+grimm_cat_and_mouse_in_partnership:
+  note: auto (fairy_tale)
+  setting: S4
+grimm_frederick_and_catherine:
+  note: auto (fairy_tale)
+  setting: S3
+grimm_jorinda_and_jorindel:
+  note: auto (fairy_tale)
+  setting: S1
+grimm_mother_holle:
+  note: auto (fairy_tale)
+  setting: S3
+grimm_the_adventures_of_chanticleer_and_partlet:
+  note: auto (fairy_tale)
+  setting: S3
+grimm_the_dog_and_the_sparrow:
+  note: auto (fairy_tale)
+  setting: S4
+grimm_the_four_clever_brothers:
+  note: auto (fairy_tale)
+  setting: S1
+grimm_the_frog_prince:
+  note: auto (fairy_tale)
+  setting: S1
+grimm_the_seven_ravens:
+  note: auto (fairy_tale)
+  setting: S1
+grimm_the_travelling_musicians:
+  note: auto (fairy_tale)
+  setting: S3
+grimm_the_twelve_dancing_princesses:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_english_fairy_tales_cap_o_rushes:
+  note: auto (fairy_tale)
+  setting: S3
+jacobs_english_fairy_tales_childe_rowland:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_english_fairy_tales_fairy_ointment:
+  note: auto (fairy_tale)
+  setting: S3
+jacobs_english_fairy_tales_johnny_cake:
+  note: auto (fairy_tale)
+  setting: S3
+jacobs_english_fairy_tales_kate_crackernuts:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_english_fairy_tales_mr_vinegar:
+  note: auto (fairy_tale)
+  setting: S4
+jacobs_english_fairy_tales_the_ass_the_table_and_the_stick:
+  note: auto (fairy_tale)
+  setting: S4
+jacobs_english_fairy_tales_the_history_of_tom_thumb:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_english_fairy_tales_the_red_ettin:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_english_fairy_tales_the_rose_tree:
+  note: auto (fairy_tale)
+  setting: S3
+jacobs_english_fairy_tales_the_story_of_the_three_bears:
+  note: auto (fairy_tale)
+  setting: S3
+jacobs_english_fairy_tales_the_story_of_the_three_little_pigs:
+  note: auto (fairy_tale)
+  setting: S3
+jacobs_english_fairy_tales_the_three_heads_of_the_well:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_english_fairy_tales_the_three_sillies:
+  note: auto (fairy_tale)
+  setting: S3
+jacobs_english_fairy_tales_the_well_of_the_world_s_end:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_english_fairy_tales_tom_tit_tot:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_more_english_fairy_catskin:
+  note: auto (fairy_tale)
+  setting: S2
+jacobs_more_english_fairy_habetrot_and_scantlie_mab:
+  note: auto (fairy_tale)
+  setting: S3
+jacobs_more_english_fairy_hereafterthis:
+  note: auto (fairy_tale)
+  setting: S4
+jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_more_english_fairy_my_own_self:
+  note: auto (fairy_tale)
+  setting: S4
+jacobs_more_english_fairy_rushen_coatie:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_more_english_fairy_scrapefoot:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_more_english_fairy_tamlane:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_more_english_fairy_tattercoats:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_more_english_fairy_the_buried_moon:
+  note: auto (fairy_tale)
+  setting: S4
+jacobs_more_english_fairy_the_children_in_the_wood:
+  note: auto (fairy_tale)
+  setting: S4
+jacobs_more_english_fairy_the_golden_ball:
+  note: auto (fairy_tale)
+  setting: S3
+jacobs_more_english_fairy_the_little_bull_calf:
+  note: auto (fairy_tale)
+  setting: S1
+jacobs_more_english_fairy_the_stars_in_the_sky:
+  note: auto (fairy_tale)
+  setting: S3
+jacobs_more_english_fairy_the_wee_bannock:
+  note: auto (fairy_tale)
+  setting: S3
+jacobs_more_english_fairy_the_wise_men_of_gotham:
+  note: auto (fairy_tale)
+  setting: S4
+jacobs_more_english_fairy_three_feathers:
+  note: auto (fairy_tale)
+  setting: S1
+lang_blue_fairy_blue_beard:
+  note: auto (fairy_tale)
+  setting: S4
+lang_blue_fairy_the_black_bull_of_norroway:
+  note: auto (fairy_tale)
+  setting: S1
+lang_blue_fairy_the_history_of_jack_the_giant_killer:
+  note: auto (fairy_tale)
+  setting: S1
+lang_blue_fairy_the_red_etin:
+  note: auto (fairy_tale)
+  setting: S1
+lang_blue_fairy_why_the_sea_is_salt:
+  note: auto (fairy_tale)
+  setting: S3
+lawson_billy_boils_a_visit_of_condolence:
+  note: auto (short_story)
+  setting: S5
+lawson_billy_boils_arvie_aspinall_s_alarm_clock:
+  note: auto (short_story)
+  setting: S8
+lawson_billy_boils_brummy_usen:
+  note: auto (short_story)
+  setting: S7
+lawson_billy_boils_his_country_after_all:
+  note: auto (short_story)
+  setting: S7
+lawson_billy_boils_in_a_dry_season:
+  note: auto (short_story)
+  setting: S7
+lawson_billy_boils_in_a_wet_season:
+  note: auto (short_story)
+  setting: S7
+lawson_billy_boils_our_pipes:
+  note: auto (short_story)
+  setting: S8
+lawson_billy_boils_some_day:
+  note: auto (short_story)
+  setting: S5
+lawson_billy_boils_that_there_dog_of_mine:
+  note: auto (short_story)
+  setting: S6
+lawson_billy_boils_the_man_who_forgot:
+  note: auto (short_story)
+  setting: S6
+lawson_billy_boils_the_story_of_malachi:
+  note: auto (short_story)
+  setting: S7
+lawson_billy_boils_when_the_sun_went_down:
+  note: auto (short_story)
+  setting: S7
+mansfield_garden_bank_holiday:
+  note: auto (short_story)
+  setting: S5
+mansfield_garden_miss_brill:
+  note: auto (short_story)
+  setting: S7
+o_henry_an_adjustment_of_nature:
+  note: auto (short_story)
+  setting: S5
+o_henry_sixes_sevens_jimmy_hayes_and_muriel:
+  note: auto (short_story)
+  setting: S7
+o_henry_sixes_sevens_the_champion_of_the_weather:
+  note: auto (short_story)
+  setting: S5
+o_henry_sixes_sevens_the_lady_higher_up:
+  note: auto (short_story)
+  setting: S5
+o_henry_sixes_sevens_ulysses_and_the_dogman:
+  note: auto (short_story)
+  setting: S5
+o_henry_strictly_business_the_duel:
+  note: auto (short_story)
+  setting: S5
+o_henry_strictly_business_the_robe_of_peace:
+  note: auto (short_story)
+  setting: S5
+o_henry_strictly_business_the_unknown_quantity:
+  note: auto (short_story)
+  setting: S5
+o_henry_strictly_business_what_you_want:
+  note: auto (short_story)
+  setting: S5
+o_henry_trimmed_lamp_the_badge_of_policeman_oroon:
+  note: auto (short_story)
+  setting: S5
+o_henry_trimmed_lamp_the_making_of_a_new_yorker:
+  note: auto (short_story)
+  setting: S5
+o_henry_trimmed_lamp_the_social_triangle:
+  note: auto (short_story)
+  setting: S5
+o_henry_voice_city_a_philistine_in_bohemia:
+  note: auto (short_story)
+  setting: S5
+o_henry_voice_city_dougherty_s_eye_opener:
+  note: auto (short_story)
+  setting: S5
+o_henry_voice_city_little_speck_in_garnered_fruit:
+  note: auto (short_story)
+  setting: S5
+o_henry_voice_city_roses_ruses_and_romance:
+  note: auto (short_story)
+  setting: S5
+o_henry_voice_city_squaring_the_circle:
+  note: auto (short_story)
+  setting: S5
+o_henry_voice_city_the_city_of_dreadful_night:
+  note: auto (short_story)
+  setting: S9
+o_henry_voice_city_the_harbinger:
+  note: auto (short_story)
+  setting: S5
+o_henry_voice_city_the_rathskeller_and_the_rose:
+  note: auto (short_story)
+  setting: S5
+o_henry_voice_city_while_the_auto_waits:
+  note: auto (short_story)
+  setting: S5
+saki_beasts_a_touch_of_realism:
+  note: auto (short_story)
+  setting: S7
+saki_beasts_on_approval:
+  note: auto (short_story)
+  setting: S5
+saki_beasts_the_boar_pig:
+  note: auto (short_story)
+  setting: S7
+saki_beasts_the_brogue:
+  note: auto (short_story)
+  setting: S7
+saki_beasts_the_elk:
+  note: auto (short_story)
+  setting: S8
+saki_beasts_the_lull:
+  note: auto (short_story)
+  setting: S6
+saki_beasts_the_philanthropist_and_the_happy_cat:
+  note: auto (short_story)
+  setting: S6
+saki_beasts_the_story_teller:
+  note: auto (short_story)
+  setting: S7
+saki_clovis_esme:
+  note: auto (short_story)
+  setting: S7
+saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped:
+  note: auto (short_story)
+  setting: S8
+saki_clovis_mrs_packletide_s_tiger:
+  note: auto (short_story)
+  setting: S5
+saki_clovis_sredni_vashtar:
+  note: auto (short_story)
+  setting: S8
+saki_clovis_the_background:
+  note: auto (short_story)
+  setting: S6
+saki_clovis_the_chaplet:
+  note: auto (short_story)
+  setting: S5
+saki_clovis_the_peace_offering:
+  note: auto (short_story)
+  setting: S6
+saki_clovis_the_quest:
+  note: auto (short_story)
+  setting: S6
+saki_clovis_the_recessional:
+  note: auto (short_story)
+  setting: S7
+saki_clovis_wratislav:
+  note: auto (short_story)
+  setting: S6
+scott_viger_the_desjardins:
+  note: auto (short_story)
+  setting: S7
+tolstoy_stories_children_bulka_and_the_wild_boar:
+  note: auto (translation)
+  setting: S6
+tolstoy_stories_children_how_i_learned_to_ride:
+  note: auto (translation)
+  setting: S6
+tolstoy_stories_children_ilyas:
+  note: auto (translation)
+  setting: S7
+tolstoy_stories_children_the_fiend_persists_but_god_resists:
+  note: auto (translation)
+  setting: S7
+tolstoy_stories_children_the_two_brothers_and_the_gold:
+  note: auto (translation)
+  setting: S5
+twain_a_mysterious_visit:
+  note: auto (sketch)
+  setting: S5
+twain_after_dinner_speech:
+  note: auto (sketch)
+  setting: S5
+twain_curing_a_cold:
+  note: auto (sketch)
+  setting: S5
+twain_disgraceful_persecution_of_a_boy:
+  note: auto (sketch)
+  setting: S5
+twain_first_interview_with_artemus_ward:
+  note: auto (sketch)
+  setting: S6
+twain_lionizing_murderers:
+  note: auto (sketch)
+  setting: S6
+twain_my_bloody_massacre:
+  note: auto (sketch)
+  setting: S5
+twain_my_first_literary_venture:
+  note: auto (sketch)
+  setting: S6
+twain_my_late_senatorial_secretaryship:
+  note: auto (sketch)
+  setting: S5
+twain_running_for_governor:
+  note: auto (sketch)
+  setting: S5
+twain_speech_at_the_scottish_banquet_in_london:
+  note: auto (sketch)
+  setting: S5
+twain_the_petrified_man:
+  note: auto (sketch)
+  setting: S5
+twain_the_scriptural_panoramist:
+  note: auto (sketch)
+  setting: S5
+twain_the_siamese_twins:
+  note: auto (sketch)
+  setting: S7
+twain_the_story_of_the_good_little_boy:
+  note: auto (sketch)
+  setting: S5

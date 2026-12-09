@@ -1,0 +1,271 @@
+set,system,story_id,setting_id,run,length_ratio,repeat_rate,plot_kept,plot_missing,gold_left,silver_left,names_left,western_markers,kb_items,hindi_belt,cost_usd,plot_changed,gold_items,silver_items,_gold_left_spans,_silver_left_spans,_names
+test,zero_shot,andersen_the_swineherd,S1,zero_shot_qwen_test_20261104-1218,0.78,0.0052,0.8889,0.0,,0.0,0,0,5,0.6,,0.1111,,13,,,
+test,zero_shot_rules,andersen_the_swineherd,S1,zero_shot_rules_qwen_test_20261112-0754,0.818,0.0033,0.8889,0.0,,0.0,1,1,5,0.6,0.00174,0.1111,,13,,,French
+test,few_shot,andersen_the_swineherd,S1,few_shot_qwen_test_20261104-1241,0.716,0.0,0.8889,0.0,,0.0,0,2,6,0.5,,0.1111,,13,,,
+test,few_shot_rules,andersen_the_swineherd,S1,few_shot_rules_qwen_test_20261104-1301,0.82,0.0058,1.0,0.0,,0.0769,3,1,6,0.5,,0.0,,13,,Ach! du lieber Augustin,Alles; Augustin; Augustine
+test,hybrid,andersen_the_swineherd,S1,hybrid_qwen_test_20261112-0808,0.894,0.0015,1.0,0.0,,0.0769,0,0,7,0.714,0.00424,0.0,,13,,rattle,
+test,pipeline,andersen_the_swineherd,S1,pipeline_qwen_test_20261104-1434,1.016,0.0053,0.8889,0.0,,0.0,0,1,6,0.667,,0.1111,,13,,,
+test,pipeline_critic,andersen_the_swineherd,S1,pipeline_critic_qwen_test_20261104-1440,0.985,0.0041,1.0,0.0,,0.0,0,3,8,0.625,,0.0,,13,,,
+test,pipeline_v3,andersen_the_swineherd,S1,pipeline_qwen_w3_test_20261112-0322,1.085,0.0025,0.7778,0.0,,0.0769,0,2,10,0.6,0.01016,0.2222,,13,,March out!,
+test,pipeline_critic_v3,andersen_the_swineherd,S1,pipeline_critic_qwen_w3_test_20261112-0402,1.097,0.0025,0.6667,0.0,,0.0769,0,2,12,0.583,0.0228,0.3333,,13,,March out!,
+test,zero_shot,grimm_briar_rose,S1,zero_shot_qwen_test_20261104-1218,0.676,0.0,1.0,0.0,,0.0769,0,0,3,0.667,,0.0,,13,,Briar Rose,
+test,zero_shot_rules,grimm_briar_rose,S1,zero_shot_rules_qwen_test_20261112-0754,0.681,0.0,1.0,0.0,,0.0,0,0,4,0.5,0.00144,0.0,,13,,,
+test,few_shot,grimm_briar_rose,S1,few_shot_qwen_test_20261104-1241,0.607,0.0,1.0,0.0,,0.0,0,0,2,0.5,,0.0,,13,,,
+test,few_shot_rules,grimm_briar_rose,S1,few_shot_rules_qwen_test_20261104-1301,0.592,0.0,1.0,0.0,,0.0769,0,0,5,0.4,,0.0,,13,,Briar Rose,
+test,hybrid,grimm_briar_rose,S1,hybrid_qwen_test_20261112-0808,0.989,0.0,0.8889,0.0,,0.0,0,0,4,0.5,0.00517,0.1111,,13,,,
+test,pipeline,grimm_briar_rose,S1,pipeline_qwen_test_20261104-1434,0.979,0.0,1.0,0.0,,0.0,0,0,4,0.25,,0.0,,13,,,
+test,pipeline_critic,grimm_briar_rose,S1,pipeline_critic_qwen_test_20261104-1440,0.913,0.0,1.0,0.0,,0.0769,0,0,6,0.333,,0.0,,13,,butler,
+test,pipeline_v3,grimm_briar_rose,S1,pipeline_qwen_w3_test_20261112-0322,1.006,0.0,1.0,0.0,,0.0,0,0,2,0.5,0.00967,0.0,,13,,,
+test,pipeline_critic_v3,grimm_briar_rose,S1,pipeline_critic_qwen_w3_test_20261112-0402,1.097,0.0,1.0,0.0,,0.0,0,0,4,0.5,0.02191,0.0,,13,,,
+test,zero_shot,grimm_clever_gretel,S2,zero_shot_qwen_test_20261104-1218,0.969,0.0,0.7778,0.0,,1.0,1,0,2,1.0,,0.2222,,2,,spit; cellar,Gretel
+test,zero_shot_rules,grimm_clever_gretel,S2,zero_shot_rules_qwen_test_20261112-0754,0.786,0.0,1.0,0.0,,0.5,0,0,0,,0.00102,0.0,,2,,spit,
+test,few_shot,grimm_clever_gretel,S2,few_shot_qwen_test_20261104-1241,0.994,0.0,0.8889,0.0,,0.0,0,0,4,0.75,,0.1111,,2,,,
+test,few_shot_rules,grimm_clever_gretel,S2,few_shot_rules_qwen_test_20261104-1301,1.008,0.0,1.0,0.0,,0.0,0,0,1,1.0,,0.0,,2,,,
+test,hybrid,grimm_clever_gretel,S2,hybrid_qwen_test_20261112-0808,1.135,0.0,0.8889,0.0,,0.5,0,0,5,0.8,0.00352,0.1111,,2,,spit,
+test,pipeline,grimm_clever_gretel,S2,pipeline_qwen_test_20261104-1434,0.885,0.0072,1.0,0.0,,0.0,1,0,4,1.0,,0.0,,2,,,Gretel
+test,pipeline_critic,grimm_clever_gretel,S2,pipeline_critic_qwen_test_20261104-1440,0.965,0.0,1.0,0.0,,0.0,1,0,2,1.0,,0.0,,2,,,Gretel
+test,pipeline_v3,grimm_clever_gretel,S2,pipeline_qwen_w3_test_20261112-0322,0.953,0.0,0.7778,0.0,,0.0,0,0,5,0.6,0.00633,0.2222,,2,,,
+test,pipeline_critic_v3,grimm_clever_gretel,S2,pipeline_critic_qwen_w3_test_20261112-0402,1.017,0.0,0.7778,0.0,,0.0,0,0,5,0.6,0.01435,0.2222,,2,,,
+test,zero_shot,grimm_old_sultan,S3,zero_shot_qwen_test_20261104-1218,0.828,0.0,0.9167,0.0,,0.5,1,0,2,0.5,,0.0833,,2,,boar,Sultan
+test,zero_shot_rules,grimm_old_sultan,S3,zero_shot_rules_qwen_test_20261112-0754,0.992,0.0,1.0,0.0,,1.0,0,0,0,,0.00075,0.0,,2,,hedge; boar,
+test,few_shot,grimm_old_sultan,S3,few_shot_qwen_test_20261104-1241,0.794,0.0,1.0,0.0,,0.0,1,0,4,0.5,,0.0,,2,,,Sultan
+test,few_shot_rules,grimm_old_sultan,S3,few_shot_rules_qwen_test_20261104-1301,0.777,0.0,0.9167,0.0,,0.0,0,0,1,0.0,,0.0833,,2,,,
+test,hybrid,grimm_old_sultan,S3,hybrid_qwen_test_20261112-0808,1.122,0.0,1.0,0.0,,0.0,1,0,4,0.75,0.00377,0.0,,2,,,Sultan
+test,pipeline,grimm_old_sultan,S3,pipeline_qwen_test_20261104-1434,1.001,0.0,0.9167,0.0,,0.5,0,0,1,0.0,,0.0833,,2,,hedge,
+test,pipeline_critic,grimm_old_sultan,S3,pipeline_critic_qwen_test_20261104-1440,0.861,0.0,0.9167,0.0,,0.5,0,1,2,1.0,,0.0833,,2,,boar,
+test,pipeline_v3,grimm_old_sultan,S3,pipeline_qwen_w3_test_20261112-0322,0.987,0.0,0.9167,0.0,,1.0,0,0,3,0.333,0.00588,0.0833,,2,,hedge; boar,
+test,pipeline_critic_v3,grimm_old_sultan,S3,pipeline_critic_qwen_w3_test_20261112-0402,1.023,0.0,0.9167,0.0,,0.5,0,0,4,0.25,0.01113,0.0833,,2,,boar,
+test,zero_shot,grimm_the_white_snake,S1,zero_shot_qwen_test_20261104-1218,0.725,0.0,1.0,0.0,,0.3333,0,0,2,0.0,,0.0,,6,,white snake; ravens,
+test,zero_shot_rules,grimm_the_white_snake,S1,zero_shot_rules_qwen_test_20261112-0754,0.674,0.0,1.0,0.0,,0.1667,0,0,1,0.0,0.00141,0.0,,6,,ant-king,
+test,few_shot,grimm_the_white_snake,S1,few_shot_qwen_test_20261104-1241,0.676,0.0019,1.0,0.0,,0.0,0,0,1,0.0,,0.0,,6,,,
+test,few_shot_rules,grimm_the_white_snake,S1,few_shot_rules_qwen_test_20261104-1301,0.753,0.0,1.0,0.0,,0.0,0,0,1,0.0,,0.0,,6,,,
+test,hybrid,grimm_the_white_snake,S1,hybrid_qwen_test_20261112-0808,1.054,0.0,0.875,0.0,,0.5,0,0,1,0.0,0.0052,0.125,,6,,ant-king; ravens; Golden Apple,
+test,pipeline,grimm_the_white_snake,S1,pipeline_qwen_test_20261104-1434,0.95,0.0,1.0,0.0,,0.1667,0,1,3,0.333,,0.0,,6,,ant-king,
+test,pipeline_critic,grimm_the_white_snake,S1,pipeline_critic_qwen_test_20261104-1440,0.861,0.0,1.0,0.0,,0.3333,0,0,2,0.5,,0.0,,6,,white snake; ant-king,
+test,pipeline_v3,grimm_the_white_snake,S1,pipeline_qwen_w3_test_20261112-0322,1.011,0.0,1.0,0.0,,0.1667,0,1,6,0.667,0.00985,0.0,,6,,ant-king,
+test,pipeline_critic_v3,grimm_the_white_snake,S1,pipeline_critic_qwen_w3_test_20261112-0402,1.036,0.0,1.0,0.0,,0.1667,0,2,3,0.667,0.02317,0.0,,6,,ant-king,
+test,zero_shot,lawson_billy_boils_an_unfinished_love_story,S7,zero_shot_qwen_test_20261104-1218,0.795,0.0,1.0,0.0,,0.0,1,1,4,0.75,,0.0,,13,,,Lizzie
+test,zero_shot_rules,lawson_billy_boils_an_unfinished_love_story,S7,zero_shot_rules_qwen_test_20261112-0754,0.869,0.0,1.0,0.0,,0.0769,0,1,3,1.0,0.00198,0.0,,13,,private bar,
+test,few_shot,lawson_billy_boils_an_unfinished_love_story,S7,few_shot_qwen_test_20261104-1241,0.824,0.0,1.0,0.0,,0.0,1,0,4,0.75,,0.0,,13,,,Br-o-o-k-er
+test,few_shot_rules,lawson_billy_boils_an_unfinished_love_story,S7,few_shot_rules_qwen_test_20261104-1301,0.879,0.0,1.0,0.0,,0.0,0,0,3,1.0,,0.0,,13,,,
+test,hybrid,lawson_billy_boils_an_unfinished_love_story,S7,hybrid_qwen_test_20261112-0808,1.084,0.0,0.8,0.0,,0.0,0,1,4,0.75,0.00473,0.2,,13,,,
+test,pipeline,lawson_billy_boils_an_unfinished_love_story,S7,pipeline_qwen_test_20261104-1434,1.011,0.0,1.0,0.0,,0.0,0,1,4,0.75,,0.0,,13,,,
+test,pipeline_critic,lawson_billy_boils_an_unfinished_love_story,S7,pipeline_critic_qwen_test_20261104-1440,1.031,0.0,1.0,0.0,,0.0,1,0,3,0.667,,0.0,,13,,,Lizzie
+test,pipeline_v3,lawson_billy_boils_an_unfinished_love_story,S7,pipeline_qwen_w3_test_20261112-0322,1.062,0.0,0.9,0.1,,0.0,0,1,4,0.75,0.0093,0.0,,13,,,
+test,pipeline_critic_v3,lawson_billy_boils_an_unfinished_love_story,S7,pipeline_critic_qwen_w3_test_20261112-0402,1.062,0.0,0.9,0.1,,0.0,0,1,4,0.75,0.01987,0.0,,13,,,
+test,zero_shot,lawson_billy_boils_bogg_of_geebung,S6,zero_shot_qwen_test_20261104-1218,0.812,0.0,1.0,0.0,,0.0625,1,1,2,0.5,,0.0,,16,,Dublin University,University
+test,zero_shot_rules,lawson_billy_boils_bogg_of_geebung,S6,zero_shot_rules_qwen_test_20261112-0754,0.844,0.0,1.0,0.0,,0.0625,1,1,1,1.0,0.00124,0.0,,16,,query,University
+test,few_shot,lawson_billy_boils_bogg_of_geebung,S6,few_shot_qwen_test_20261104-1241,0.834,0.0,1.0,0.0,,0.0625,1,1,3,0.667,,0.0,,16,,Dublin University,University
+test,few_shot_rules,lawson_billy_boils_bogg_of_geebung,S6,few_shot_rules_qwen_test_20261104-1301,0.857,0.0,1.0,0.0,,0.0625,1,2,1,1.0,,0.0,,16,,query,Bogg
+test,hybrid,lawson_billy_boils_bogg_of_geebung,S6,hybrid_qwen_test_20261112-0808,1.151,0.0,0.8333,0.0,,0.0625,4,0,2,1.0,0.00325,0.1667,,16,,query,Bogg; French; Greek; Homer
+test,pipeline,lawson_billy_boils_bogg_of_geebung,S6,pipeline_qwen_test_20261104-1434,0.955,0.0101,1.0,0.0,,0.0625,4,1,1,0.0,,0.0,,16,,Dublin University,Bogg; Grog; James; University
+test,pipeline_critic,lawson_billy_boils_bogg_of_geebung,S6,pipeline_critic_qwen_test_20261104-1440,0.938,0.0155,1.0,0.0,,0.0625,1,1,3,0.667,,0.0,,16,,Dublin University,University
+test,pipeline_v3,lawson_billy_boils_bogg_of_geebung,S6,pipeline_qwen_w3_test_20261112-0322,0.958,0.0,1.0,0.0,,0.0625,1,0,2,0.5,0.00963,0.0,,16,,Dublin University,University
+test,pipeline_critic_v3,lawson_billy_boils_bogg_of_geebung,S6,pipeline_critic_qwen_w3_test_20261112-0402,1.009,0.0,1.0,0.0,,0.0625,1,0,3,0.667,0.01845,0.0,,16,,Dublin University,University
+test,zero_shot,lawson_billy_boils_she_wouldn_t_speak,S6,zero_shot_qwen_test_20261104-1218,0.907,0.0023,1.0,0.0,,0.0,2,0,3,1.0,,0.0,,12,,,Dave; Joe
+test,zero_shot_rules,lawson_billy_boils_she_wouldn_t_speak,S6,zero_shot_rules_qwen_test_20261112-0754,0.878,0.0,1.0,0.0,,0.0,2,0,3,1.0,0.00109,0.0,,12,,,Dave; Joe
+test,few_shot,lawson_billy_boils_she_wouldn_t_speak,S6,few_shot_qwen_test_20261104-1241,0.946,0.0,1.0,0.0,,0.0,1,0,5,1.0,,0.0,,12,,,Dave
+test,few_shot_rules,lawson_billy_boils_she_wouldn_t_speak,S6,few_shot_rules_qwen_test_20261104-1301,0.918,0.0,1.0,0.0,,0.0,0,0,7,0.714,,0.0,,12,,,
+test,hybrid,lawson_billy_boils_she_wouldn_t_speak,S6,hybrid_qwen_test_20261112-0808,1.106,0.0,1.0,0.0,,0.0,0,0,7,0.714,0.00532,0.0,,12,,,
+test,pipeline,lawson_billy_boils_she_wouldn_t_speak,S6,pipeline_qwen_test_20261104-1434,0.983,0.0,0.8571,0.0,,0.0,2,0,4,1.0,,0.1429,,12,,,Dave; Joe
+test,pipeline_critic,lawson_billy_boils_she_wouldn_t_speak,S6,pipeline_critic_qwen_test_20261104-1440,0.968,0.0,1.0,0.0,,0.0,2,0,5,0.8,,0.0,,12,,,Dave; Joe
+test,pipeline_v3,lawson_billy_boils_she_wouldn_t_speak,S6,pipeline_qwen_w3_test_20261112-0322,1.008,0.0,1.0,0.0,,0.0,2,0,3,0.667,0.00864,0.0,,12,,,Dave; Joe
+test,pipeline_critic_v3,lawson_billy_boils_she_wouldn_t_speak,S6,pipeline_critic_qwen_w3_test_20261112-0402,1.062,0.0,1.0,0.0,,0.0,2,0,5,0.4,0.01674,0.0,,12,,,Dave; Joe
+test,zero_shot,lawson_billy_boils_the_shearing_of_the_cook_s_dog,S7,zero_shot_qwen_test_20261104-1218,0.833,0.0029,0.75,0.0,,0.0476,0,0,0,,,0.25,,21,,galley,
+test,zero_shot_rules,lawson_billy_boils_the_shearing_of_the_cook_s_dog,S7,zero_shot_rules_qwen_test_20261112-0754,0.828,0.001,0.75,0.0,,0.0476,0,0,0,,0.00144,0.25,,21,,galley,
+test,few_shot,lawson_billy_boils_the_shearing_of_the_cook_s_dog,S7,few_shot_qwen_test_20261104-1241,0.804,0.0,0.75,0.0,,0.0476,0,1,4,1.0,,0.25,,21,,galley,
+test,few_shot_rules,lawson_billy_boils_the_shearing_of_the_cook_s_dog,S7,few_shot_rules_qwen_test_20261104-1301,0.98,0.0016,0.625,0.0,,0.0,0,0,1,0.0,,0.375,,21,,,
+test,hybrid,lawson_billy_boils_the_shearing_of_the_cook_s_dog,S7,hybrid_qwen_test_20261112-0808,1.201,0.0,0.625,0.0,,0.0476,1,1,3,0.667,0.0045,0.375,,21,,Geordie,Geordie
+test,pipeline,lawson_billy_boils_the_shearing_of_the_cook_s_dog,S7,pipeline_qwen_test_20261104-1434,0.953,0.0,0.75,0.125,,0.0,1,0,4,0.75,,0.125,,21,,,Curry
+test,pipeline_critic,lawson_billy_boils_the_shearing_of_the_cook_s_dog,S7,pipeline_critic_qwen_test_20261104-1440,1.097,0.0007,0.625,0.0,,0.0476,0,0,2,1.0,,0.375,,21,,scrub,
+test,pipeline_v3,lawson_billy_boils_the_shearing_of_the_cook_s_dog,S7,pipeline_qwen_w3_test_20261112-0322,0.994,0.0016,0.625,0.0,,0.0476,0,1,1,1.0,0.00783,0.375,,21,,galley,
+test,pipeline_critic_v3,lawson_billy_boils_the_shearing_of_the_cook_s_dog,S7,pipeline_critic_qwen_w3_test_20261112-0402,0.994,0.0016,0.625,0.0,,0.0476,0,1,1,1.0,0.01882,0.375,,21,,galley,
+test,zero_shot,o_henry_memoirs_of_a_yellow_dog,S5,zero_shot_qwen_test_20261104-1218,1.002,0.0,1.0,0.0,,0.2609,7,3,8,0.875,,0.0,,23,,Hambletonian; Cochin-China; Stoke-Pogis; Nature’s Own Remedy; spifflicated; Campbells,Angora; Campbells; Hubby; Noah; Pomeranian-Hambletonian-Red-Irish-Cochin-China-Stoke-Pogis; St; Wiggle-and-Skip
+test,zero_shot_rules,o_henry_memoirs_of_a_yellow_dog,S5,zero_shot_rules_qwen_test_20261112-0754,0.855,0.0,0.8,0.2,,0.0,1,1,6,0.5,0.00194,0.0,,23,,,Lovey
+test,few_shot,o_henry_memoirs_of_a_yellow_dog,S5,few_shot_qwen_test_20261104-1241,0.855,0.0,0.8,0.0,,0.0,1,1,8,0.875,,0.2,,23,,,Wiggle-and-Skip
+test,few_shot_rules,o_henry_memoirs_of_a_yellow_dog,S5,few_shot_rules_qwen_test_20261104-1301,0.813,0.0,0.7,0.1,,0.0,0,1,9,0.667,,0.2,,23,,,
+test,hybrid,o_henry_memoirs_of_a_yellow_dog,S5,hybrid_qwen_test_20261112-0808,1.014,0.0,0.9,0.0,,0.1304,5,1,8,0.75,0.00452,0.1,,23,,By Sirius!; Nature’s Own Remedy; spifflicated,Hubbard; Hubby; Pete; Sirius; Wiggle-and-Skip
+test,pipeline,o_henry_memoirs_of_a_yellow_dog,S5,pipeline_qwen_test_20261104-1434,0.988,0.0028,0.9,0.0,,0.0435,4,2,15,0.8,,0.1,,23,,By Sirius!,Lovey; Pete; Sirius; Tweetness
+test,pipeline_critic,o_henry_memoirs_of_a_yellow_dog,S5,pipeline_critic_qwen_test_20261104-1440,1.003,0.0067,0.8,0.0,,0.0435,3,1,14,0.786,,0.2,,23,,ozone act,Lovey; Pete; Tweetness
+test,pipeline_v3,o_henry_memoirs_of_a_yellow_dog,S5,pipeline_qwen_w3_test_20261112-0322,1.047,0.0,0.8,0.0,,0.1304,5,1,11,0.727,0.01282,0.2,,23,,Bearoo; Snakoo; Tammanoo,Bearoo; Lovey; Snakoo; Tammanoo; Tweetness
+test,pipeline_critic_v3,o_henry_memoirs_of_a_yellow_dog,S5,pipeline_critic_qwen_w3_test_20261112-0402,1.071,0.0,0.8,0.0,,0.1304,4,1,13,0.769,0.02685,0.2,,23,,Bearoo; Snakoo; Tammanoo,Bearoo; Lovey; Snakoo; Tammanoo
+test,zero_shot,o_henry_sixes_sevens_at_arms_with_morpheus,S5,zero_shot_qwen_test_20261104-1218,0.925,0.0,1.0,0.0,,0.0,2,4,7,0.714,,0.0,,12,,,Avenue; Fifth
+test,zero_shot_rules,o_henry_sixes_sevens_at_arms_with_morpheus,S5,zero_shot_rules_qwen_test_20261112-0754,0.776,0.0,1.0,0.0,,0.0,0,0,0,,0.00154,0.0,,12,,,
+test,few_shot,o_henry_sixes_sevens_at_arms_with_morpheus,S5,few_shot_qwen_test_20261104-1241,0.731,0.0,0.8333,0.0,,0.0,0,1,2,0.5,,0.1667,,12,,,
+test,few_shot_rules,o_henry_sixes_sevens_at_arms_with_morpheus,S5,few_shot_rules_qwen_test_20261104-1301,0.774,0.0,0.8333,0.0,,0.0,1,0,2,0.5,,0.1667,,12,,,South
+test,hybrid,o_henry_sixes_sevens_at_arms_with_morpheus,S5,hybrid_qwen_test_20261112-0808,1.121,0.0,1.0,0.0,,0.0,3,0,3,0.667,0.00487,0.0,,12,,,Avenue; Fifth; Gales
+test,pipeline,o_henry_sixes_sevens_at_arms_with_morpheus,S5,pipeline_qwen_test_20261104-1434,0.945,0.0013,1.0,0.0,,0.0,0,0,1,0.0,,0.0,,12,,,
+test,pipeline_critic,o_henry_sixes_sevens_at_arms_with_morpheus,S5,pipeline_critic_qwen_test_20261104-1440,0.966,0.0013,0.8333,0.0,,0.0,0,0,1,0.0,,0.1667,,12,,,
+test,pipeline_v3,o_henry_sixes_sevens_at_arms_with_morpheus,S5,pipeline_qwen_w3_test_20261112-0322,0.944,0.0,1.0,0.0,,0.0,1,0,3,0.667,0.00899,0.0,,12,,,Billy
+test,pipeline_critic_v3,o_henry_sixes_sevens_at_arms_with_morpheus,S5,pipeline_critic_qwen_w3_test_20261112-0402,0.96,0.0,1.0,0.0,,0.0,1,0,1,0.0,0.01737,0.0,,12,,,Billy
+test,zero_shot,o_henry_voice_city_a_comedy_in_rubber,S5,zero_shot_qwen_test_20261104-1218,0.974,0.0,1.0,0.0,,0.1818,4,2,8,0.875,,0.0,,22,,Caoutchouc City; Big Church in the Middle of the Block; grosgrain carpet; Hymen's tower,Cupid; Martians; Protozoa; Rubberers
+test,zero_shot_rules,o_henry_voice_city_a_comedy_in_rubber,S5,zero_shot_rules_qwen_test_20261112-0754,0.8,0.0,1.0,0.0,,0.0455,3,0,4,0.75,0.00182,0.0,,22,,Caoutchouc City,Cupid; Rubberer; Rubberers
+test,few_shot,o_henry_voice_city_a_comedy_in_rubber,S5,few_shot_qwen_test_20261104-1241,1.011,0.0,1.0,0.0,,0.0909,6,2,9,0.778,,0.0,,22,,Caoutchouc City; Big Church in the Middle of the Block,Cerberus; Cupid; Martians; Protozoa; Rubberer; Rubberers
+test,few_shot_rules,o_henry_voice_city_a_comedy_in_rubber,S5,few_shot_rules_qwen_test_20261104-1301,0.837,0.0,1.0,0.0,,0.0455,1,0,6,0.833,,0.0,,22,,Caoutchouc City,Cupid
+test,hybrid,o_henry_voice_city_a_comedy_in_rubber,S5,hybrid_qwen_test_20261112-0808,1.072,0.0,1.0,0.0,,0.0455,1,0,9,0.667,0.00453,0.0,,22,,Big Church in the Middle of the Block,Cupid
+test,pipeline,o_henry_voice_city_a_comedy_in_rubber,S5,pipeline_qwen_test_20261104-1434,0.925,0.0,0.75,0.125,,0.0,3,0,10,0.8,,0.125,,22,,,Cupid; Protozoa; Rubberers
+test,pipeline_critic,o_henry_voice_city_a_comedy_in_rubber,S5,pipeline_critic_qwen_test_20261104-1440,1.021,0.0,0.75,0.125,,0.0,2,0,11,0.818,,0.125,,22,,,Protozoa; Rubberers
+test,pipeline_v3,o_henry_voice_city_a_comedy_in_rubber,S5,pipeline_qwen_w3_test_20261112-0322,1.043,0.0,1.0,0.0,,0.0,4,2,10,0.9,0.01055,0.0,,22,,,Cupid; Protozoa; Rubberer; Rubberers
+test,pipeline_critic_v3,o_henry_voice_city_a_comedy_in_rubber,S5,pipeline_critic_qwen_w3_test_20261112-0402,1.043,0.0,1.0,0.0,,0.0,4,2,10,0.9,0.02335,0.0,,22,,,Cupid; Protozoa; Rubberer; Rubberers
+test,zero_shot,saki_beasts_cousin_teresa,S9,zero_shot_qwen_test_20261104-1218,0.798,0.0041,1.0,0.0,,0.25,7,0,0,,,0.0,,16,,Honours; Clovis Sangrail; Hermanova; borzoi,Fido; Hermanova; Honours; Jock; Liberalism; Sangrail; Teresa
+test,zero_shot_rules,saki_beasts_cousin_teresa,S9,zero_shot_rules_qwen_test_20261112-0754,0.772,0.0033,1.0,0.0,,0.125,2,0,0,,0.00168,0.0,,16,,Honours; Nut,Honours; Liberalism
+test,few_shot,saki_beasts_cousin_teresa,S9,few_shot_qwen_test_20261104-1241,0.777,0.0042,1.0,0.0,,0.25,5,0,1,1.0,,0.0,,16,,Honours; Clovis Sangrail; borzoi; revue,Fido; Honours; Irish; Jock; Sangrail
+test,few_shot_rules,saki_beasts_cousin_teresa,S9,few_shot_rules_qwen_test_20261104-1301,0.774,0.005,1.0,0.0,,0.1875,4,0,1,1.0,,0.0,,16,,Honours; Clovis Sangrail; borzoi,Fido; Honours; Irish; Jock
+test,hybrid,saki_beasts_cousin_teresa,S9,hybrid_qwen_test_20261112-0808,1.073,0.003,1.0,0.0,,0.1875,6,0,4,0.75,0.00443,0.0,,16,,Honours; Clovis Sangrail; borzoi,Fido; Honours; Irish; Jock; Sangrail; Teresa
+test,pipeline,saki_beasts_cousin_teresa,S9,pipeline_qwen_test_20261104-1434,0.912,0.0128,1.0,0.0,,0.0,2,0,8,0.75,,0.0,,16,,,Ministerial; Teresa
+test,pipeline_critic,saki_beasts_cousin_teresa,S9,pipeline_critic_qwen_test_20261104-1440,0.938,0.0124,1.0,0.0,,0.0,1,0,9,0.778,,0.0,,16,,,Ministerial
+test,pipeline_v3,saki_beasts_cousin_teresa,S9,pipeline_qwen_w3_test_20261112-0322,0.915,0.005,1.0,0.0,,0.0625,2,0,10,0.8,0.01033,0.0,,16,,Honours,Honours; Ministerial
+test,pipeline_critic_v3,saki_beasts_cousin_teresa,S9,pipeline_critic_qwen_w3_test_20261112-0402,0.971,0.0047,1.0,0.0,,0.0,0,0,10,0.9,0.02145,0.0,,16,,,
+test,zero_shot,saki_beasts_the_dreamer,S5,zero_shot_qwen_test_20261104-1218,0.834,0.0,1.0,0.0,,0.2727,6,0,1,1.0,,0.0,,11,,Walpurgis and Nettlepink; Adela Chemping; Cyprian,Adela; Chemping; Colson; Cyprian; Nettlepink; Walpurgis
+test,zero_shot_rules,saki_beasts_the_dreamer,S5,zero_shot_rules_qwen_test_20261112-0754,0.792,0.0,1.0,0.0,,0.1818,2,0,3,0.667,0.00158,0.0,,11,,Adela Chemping; Cyprian,Adela; Cyprian
+test,few_shot,saki_beasts_the_dreamer,S5,few_shot_qwen_test_20261104-1241,0.796,0.0,1.0,0.0,,0.1818,2,0,4,0.75,,0.0,,11,,Adela Chemping; Cyprian,Adela; Cyprian
+test,few_shot_rules,saki_beasts_the_dreamer,S5,few_shot_rules_qwen_test_20261104-1301,0.811,0.0,1.0,0.0,,0.0909,1,0,2,1.0,,0.0,,11,,Cyprian,Cyprian
+test,hybrid,saki_beasts_the_dreamer,S5,hybrid_qwen_test_20261112-0808,0.993,0.0,1.0,0.0,,0.1818,2,0,4,0.75,0.0042,0.0,,11,,Adela Chemping; Cyprian,Adela; Cyprian
+test,pipeline,saki_beasts_the_dreamer,S5,pipeline_qwen_test_20261104-1434,0.975,0.007,1.0,0.0,,0.0909,1,1,3,1.0,,0.0,,11,,Cyprian,Cyprian
+test,pipeline_critic,saki_beasts_the_dreamer,S5,pipeline_critic_qwen_test_20261104-1440,0.993,0.0,1.0,0.0,,0.2727,4,1,14,0.857,,0.0,,11,,Adela Chemping; Cyprian; twenty-eight,Adela; Chemping; Colson; Cyprian
+test,pipeline_v3,saki_beasts_the_dreamer,S5,pipeline_qwen_w3_test_20261112-0322,0.96,0.0,1.0,0.0,,0.1818,3,0,8,0.875,0.01065,0.0,,11,,Adela Chemping; Malay States,Adela; Malay; States
+test,pipeline_critic_v3,saki_beasts_the_dreamer,S5,pipeline_critic_qwen_w3_test_20261112-0402,0.96,0.0,1.0,0.0,,0.1818,3,0,8,0.875,0.02339,0.0,,11,,Adela Chemping; Malay States,Adela; Malay; States
+test,zero_shot,saki_beasts_the_romancers,S5,zero_shot_qwen_test_20261104-1218,0.72,0.0,1.0,0.0,,0.1111,7,0,2,1.0,,0.0,,9,,Yom,Afghan; Afghanistan; Chinese; East; Ibrahim; Southern; Yom
+test,zero_shot_rules,saki_beasts_the_romancers,S5,zero_shot_rules_qwen_test_20261112-0754,0.721,0.0,1.0,0.0,,0.0,2,0,4,0.75,0.0014,0.0,,9,,,Government; Southern
+test,few_shot,saki_beasts_the_romancers,S5,few_shot_qwen_test_20261104-1241,0.721,0.0,1.0,0.0,,0.0,2,0,2,0.5,,0.0,,9,,,East; Government
+test,few_shot_rules,saki_beasts_the_romancers,S5,few_shot_rules_qwen_test_20261104-1301,0.767,0.0,1.0,0.0,,0.0,0,0,2,0.5,,0.0,,9,,,
+test,hybrid,saki_beasts_the_romancers,S5,hybrid_qwen_test_20261112-0808,0.92,0.0,1.0,0.0,,0.1111,0,0,6,1.0,0.00445,0.0,,9,,two of a trade never agree,
+test,pipeline,saki_beasts_the_romancers,S5,pipeline_qwen_test_20261104-1434,0.94,0.0456,1.0,0.0,,0.0,0,0,7,0.714,,0.0,,9,,,
+test,pipeline_critic,saki_beasts_the_romancers,S5,pipeline_critic_qwen_test_20261104-1440,1.101,0.0455,0.6667,0.1111,,0.1111,2,0,6,1.0,,0.2222,,9,,two of a trade never agree,Persian; Southern
+test,pipeline_v3,saki_beasts_the_romancers,S5,pipeline_qwen_w3_test_20261112-0322,1.01,0.0,1.0,0.0,,0.0,3,0,3,1.0,0.0078,0.0,,9,,,Afghan; Afghanistan; Crosby
+test,pipeline_critic_v3,saki_beasts_the_romancers,S5,pipeline_critic_qwen_w3_test_20261112-0402,1.044,0.0,1.0,0.0,,0.0,0,0,4,0.75,0.02044,0.0,,9,,,
+test,zero_shot,saki_beasts_the_stake,S8,zero_shot_qwen_test_20261104-1218,0.797,0.0,1.0,0.0,,0.0,3,0,3,0.667,,0.0,,21,,,Aunt; Pellin; Ronnie
+test,zero_shot_rules,saki_beasts_the_stake,S8,zero_shot_rules_qwen_test_20261112-0754,0.986,0.0,1.0,0.0,,0.0952,2,0,2,1.0,0.00185,0.0,,21,,mantel-piece; sporting,Aunt; Sundays
+test,few_shot,saki_beasts_the_stake,S8,few_shot_qwen_test_20261104-1241,0.75,0.0,1.0,0.0,,0.0476,3,0,7,0.857,,0.0,,21,,baccarat,Aunt; Pellin; Sundays
+test,few_shot_rules,saki_beasts_the_stake,S8,few_shot_rules_qwen_test_20261104-1301,0.871,0.0,0.8571,0.0,,0.0,1,0,2,1.0,,0.1429,,21,,,Sundays
+test,hybrid,saki_beasts_the_stake,S8,hybrid_qwen_test_20261112-0808,0.954,0.0,1.0,0.0,,0.0,1,0,6,0.833,0.00461,0.0,,21,,,Aunt
+test,pipeline,saki_beasts_the_stake,S8,pipeline_qwen_test_20261104-1434,0.927,0.0,1.0,0.0,,0.0952,3,0,2,0.5,,0.0,,21,,baccarat; poker-patience,Aunt; Grand; National
+test,pipeline_critic,saki_beasts_the_stake,S8,pipeline_critic_qwen_test_20261104-1440,0.892,0.0,1.0,0.0,,0.0,1,0,1,0.0,,0.0,,21,,,Pellin
+test,pipeline_v3,saki_beasts_the_stake,S8,pipeline_qwen_w3_test_20261112-0322,0.927,0.0,1.0,0.0,,0.0,2,0,3,0.667,0.01117,0.0,,21,,,Grand; National
+test,pipeline_critic_v3,saki_beasts_the_stake,S8,pipeline_critic_qwen_w3_test_20261112-0402,0.96,0.0,1.0,0.0,,0.0,0,0,2,1.0,0.02202,0.0,,21,,,
+test,zero_shot,saki_beasts_the_stalled_ox,S6,zero_shot_qwen_test_20261104-1218,0.762,0.0,1.0,0.0,,0.1111,9,0,0,,,0.0,,9,,Where the Gad-Flies Cease from Troubling,Academy; Adela; Blusset; Eshley; French; Government; Noontide; Pingsford; Wrecking
+test,zero_shot_rules,saki_beasts_the_stalled_ox,S6,zero_shot_rules_qwen_test_20261112-0754,0.775,0.0,0.9167,0.0,,0.1111,1,0,1,1.0,0.00172,0.0833,,9,,Where the Gad-Flies Cease from Troubling,Government
+test,few_shot,saki_beasts_the_stalled_ox,S6,few_shot_qwen_test_20261104-1241,0.671,0.0,0.9167,0.0,,0.1111,0,0,0,,,0.0833,,9,,Where the Gad-Flies Cease from Troubling,
+test,few_shot_rules,saki_beasts_the_stalled_ox,S6,few_shot_rules_qwen_test_20261104-1301,0.721,0.0,0.9167,0.0,,0.1111,0,0,3,0.333,,0.0833,,9,,Where the Gad-Flies Cease from Troubling,
+test,hybrid,saki_beasts_the_stalled_ox,S6,hybrid_qwen_test_20261112-0808,1.011,0.0,1.0,0.0,,0.1111,2,0,2,0.5,0.00501,0.0,,9,,Where the Gad-Flies Cease from Troubling,French; Government
+test,pipeline,saki_beasts_the_stalled_ox,S6,pipeline_qwen_test_20261104-1434,0.926,0.0024,1.0,0.0,,0.1111,5,0,3,0.667,,0.0,,9,,Where the Gad-Flies Cease from Troubling,Adela; Ayrshire; French; Hish; Pingsford
+test,pipeline_critic,saki_beasts_the_stalled_ox,S6,pipeline_critic_qwen_test_20261104-1440,1.011,0.0078,1.0,0.0,,0.1111,2,0,4,0.75,,0.0,,9,,Where the Gad-Flies Cease from Troubling,Eshley; Government
+test,pipeline_v3,saki_beasts_the_stalled_ox,S6,pipeline_qwen_w3_test_20261112-0322,0.994,0.0,0.75,0.25,,0.1111,1,0,3,0.667,0.01447,0.0,,9,,Where the Gad-Flies Cease from Troubling,Hish
+test,pipeline_critic_v3,saki_beasts_the_stalled_ox,S6,pipeline_critic_qwen_w3_test_20261112-0402,1.03,0.0,0.9167,0.0833,,0.1111,1,0,2,1.0,0.02835,0.0,,9,,Where the Gad-Flies Cease from Troubling,Hish
+test,zero_shot,scott_viger_the_bobolink,S7,zero_shot_qwen_test_20261104-1218,0.935,0.0,1.0,0.0,,0.1667,3,0,1,1.0,,0.0,,12,,Etienne Garnaud; bobolink,Aha; Etienne; Jack
+test,zero_shot_rules,scott_viger_the_bobolink,S7,zero_shot_rules_qwen_test_20261112-0754,0.994,0.0,1.0,0.0,,0.0,1,0,1,1.0,0.00174,0.0,,12,,,Aha
+test,few_shot,scott_viger_the_bobolink,S7,few_shot_qwen_test_20261104-1241,0.922,0.0,1.0,0.0,,0.0,1,0,1,1.0,,0.0,,12,,,Aha
+test,few_shot_rules,scott_viger_the_bobolink,S7,few_shot_rules_qwen_test_20261104-1301,0.958,0.0,1.0,0.0,,0.0,0,0,0,,,0.0,,12,,,
+test,hybrid,scott_viger_the_bobolink,S7,hybrid_qwen_test_20261112-0808,1.385,0.0,1.0,0.0,,0.0833,1,1,1,1.0,0.00549,0.0,,12,,bobolink,Aha
+test,pipeline,scott_viger_the_bobolink,S7,pipeline_qwen_test_20261104-1434,1.04,0.0,1.0,0.0,,0.0,0,1,1,1.0,,0.0,,12,,,
+test,pipeline_critic,scott_viger_the_bobolink,S7,pipeline_critic_qwen_test_20261104-1440,1.071,0.0,1.0,0.0,,0.0,1,1,2,0.5,,0.0,,12,,,Aha
+test,pipeline_v3,scott_viger_the_bobolink,S7,pipeline_qwen_w3_test_20261112-0322,1.101,0.0,0.8889,0.0,,0.0,0,0,2,1.0,0.00881,0.1111,,12,,,
+test,pipeline_critic_v3,scott_viger_the_bobolink,S7,pipeline_critic_qwen_w3_test_20261112-0402,1.101,0.0,0.8889,0.0,,0.0,0,0,2,1.0,0.01754,0.1111,,12,,,
+test,zero_shot,twain_aurelia_s_unfortunate_young_man,S5,zero_shot_qwen_test_20261104-1218,0.9,0.0,1.0,0.0,,0.0,0,0,1,1.0,,0.0,,3,,,
+test,zero_shot_rules,twain_aurelia_s_unfortunate_young_man,S5,zero_shot_rules_qwen_test_20261112-0754,0.845,0.0,1.0,0.0,,0.0,0,0,2,0.5,0.00122,0.0,,3,,,
+test,few_shot,twain_aurelia_s_unfortunate_young_man,S5,few_shot_qwen_test_20261104-1241,0.886,0.0,1.0,0.0,,0.0,0,0,2,1.0,,0.0,,3,,,
+test,few_shot_rules,twain_aurelia_s_unfortunate_young_man,S5,few_shot_rules_qwen_test_20261104-1301,0.926,0.0,1.0,0.0,,0.0,0,0,2,1.0,,0.0,,3,,,
+test,hybrid,twain_aurelia_s_unfortunate_young_man,S5,hybrid_qwen_test_20261112-0808,1.072,0.0,0.9,0.1,,0.0,0,0,4,1.0,0.00353,0.0,,3,,,
+test,pipeline,twain_aurelia_s_unfortunate_young_man,S5,pipeline_qwen_test_20261104-1434,0.971,0.0,1.0,0.0,,0.0,0,0,1,1.0,,0.0,,3,,,
+test,pipeline_critic,twain_aurelia_s_unfortunate_young_man,S5,pipeline_critic_qwen_test_20261104-1440,1.14,0.0517,0.9,0.0,,0.0,0,0,2,0.5,,0.1,,3,,,
+test,pipeline_v3,twain_aurelia_s_unfortunate_young_man,S5,pipeline_qwen_w3_test_20261112-0322,1.017,0.0,1.0,0.0,,0.0,0,0,1,1.0,0.00645,0.0,,3,,,
+test,pipeline_critic_v3,twain_aurelia_s_unfortunate_young_man,S5,pipeline_critic_qwen_w3_test_20261112-0402,1.158,0.0,1.0,0.0,,0.0,0,0,1,0.0,0.01661,0.0,,3,,,
+test,zero_shot,twain_mr_bloke_s_item,S6,zero_shot_qwen_test_20261104-1218,0.825,0.0,1.0,0.0,,0.3333,0,1,0,,,0.0,,3,,First Edition of the Californian,
+test,zero_shot_rules,twain_mr_bloke_s_item,S6,zero_shot_rules_qwen_test_20261112-0754,1.005,0.0,1.0,0.0,,0.3333,0,0,0,,0.00111,0.0,,3,,First Edition of the Californian,
+test,few_shot,twain_mr_bloke_s_item,S6,few_shot_qwen_test_20261104-1241,0.838,0.0,1.0,0.0,,0.3333,0,0,1,0.0,,0.0,,3,,First Edition of the Californian,
+test,few_shot_rules,twain_mr_bloke_s_item,S6,few_shot_rules_qwen_test_20261104-1301,0.819,0.0,1.0,0.0,,0.3333,0,0,1,0.0,,0.0,,3,,First Edition of the Californian,
+test,hybrid,twain_mr_bloke_s_item,S6,hybrid_qwen_test_20261112-0808,0.969,0.0,1.0,0.0,,0.3333,0,0,0,,0.00391,0.0,,3,,First Edition of the Californian,
+test,pipeline,twain_mr_bloke_s_item,S6,pipeline_qwen_test_20261104-1434,0.849,0.0027,1.0,0.0,,0.3333,0,0,2,1.0,,0.0,,3,,First Edition of the Californian,
+test,pipeline_critic,twain_mr_bloke_s_item,S6,pipeline_critic_qwen_test_20261104-1440,0.945,0.0,1.0,0.0,,0.0,0,0,3,1.0,,0.0,,3,,,
+test,pipeline_v3,twain_mr_bloke_s_item,S6,pipeline_qwen_w3_test_20261112-0322,0.862,0.0,1.0,0.0,,0.3333,0,0,3,1.0,0.00781,0.0,,3,,First Edition of the Californian,
+test,pipeline_critic_v3,twain_mr_bloke_s_item,S6,pipeline_critic_qwen_w3_test_20261112-0402,0.862,0.0,1.0,0.0,,0.3333,0,0,3,1.0,0.01788,0.0,,3,,First Edition of the Californian,
+dev_heldout,zero_shot,barrie_auld_licht_the_schoolhouse,S7,zero_shot_qwen_dev_heldout_20261111-1602,0.831,0.0,1.0,0.0,0.0,0.0323,0,1,3,0.0,0.0016,0.0,23,31,,robin,
+dev_heldout,zero_shot_rules,barrie_auld_licht_the_schoolhouse,S7,zero_shot_rules_qwen_dev_heldout_20261112-0802,0.789,0.0,1.0,0.0,0.0,0.0,0,3,1,1.0,0.00152,0.0,23,31,,,
+dev_heldout,few_shot,barrie_auld_licht_the_schoolhouse,S7,few_shot_qwen_dev_heldout_20261111-1610,0.705,0.0,0.8889,0.1111,0.087,0.0323,1,1,0,,0.00192,0.0,23,31,herd; Waster Lunny,Waster Lunny,Waster
+dev_heldout,few_shot_rules,barrie_auld_licht_the_schoolhouse,S7,few_shot_rules_qwen_dev_heldout_20261111-1618,0.827,0.0,1.0,0.0,0.0,0.0,0,0,2,0.0,0.00182,0.0,23,31,,,
+dev_heldout,hybrid,barrie_auld_licht_the_schoolhouse,S7,hybrid_qwen_dev_heldout_20261112-0821,1.037,0.0,1.0,0.0,0.0,0.0,0,1,1,0.0,0.0045,0.0,23,31,,,
+dev_heldout,pipeline,barrie_auld_licht_the_schoolhouse,S7,pipeline_qwen_dev_heldout_20261111-0817,0.918,0.0,0.8889,0.0,0.0435,0.0,0,1,2,1.0,0.01201,0.1111,23,31,burn,,
+dev_heldout,pipeline_critic,barrie_auld_licht_the_schoolhouse,S7,pipeline_critic_qwen_dev_heldout_20261111-0854,0.928,0.0,1.0,0.0,0.0435,0.0,0,1,1,1.0,0.02476,0.0,23,31,burn,,
+dev_heldout,pipeline_v3,barrie_auld_licht_the_schoolhouse,S7,pipeline_qwen_w3_dev_heldout_20261112-0411,0.933,0.0,0.8889,0.0,0.0,0.0,0,1,3,1.0,0.01247,0.1111,23,31,,,
+dev_heldout,pipeline_critic_v3,barrie_auld_licht_the_schoolhouse,S7,pipeline_critic_qwen_w3_dev_heldout_20261112-0437,0.954,0.0,1.0,0.0,0.0,0.0,0,1,3,1.0,0.02619,0.0,23,31,,,
+dev_heldout,zero_shot,grimm_king_grisly_beard,S1,zero_shot_qwen_dev_heldout_20261111-1602,0.903,0.0015,1.0,0.0,0.0,0.0,0,0,3,0.667,0.00176,0.0,12,8,,,
+dev_heldout,zero_shot_rules,grimm_king_grisly_beard,S1,zero_shot_rules_qwen_dev_heldout_20261112-0802,0.895,0.0015,1.0,0.0,0.0,0.0,0,0,2,0.5,0.00151,0.0,12,8,,,
+dev_heldout,few_shot,grimm_king_grisly_beard,S1,few_shot_qwen_dev_heldout_20261111-1610,0.842,0.0008,1.0,0.0,0.0833,0.125,0,0,6,0.5,0.00221,0.0,12,8,chamberlains,chamberlains,
+dev_heldout,few_shot_rules,grimm_king_grisly_beard,S1,few_shot_rules_qwen_dev_heldout_20261111-1618,0.884,0.0046,1.0,0.0,0.0833,0.0,0,0,5,0.6,0.00196,0.0,12,8,robes,,
+dev_heldout,hybrid,grimm_king_grisly_beard,S1,hybrid_qwen_dev_heldout_20261112-0821,1.155,0.0,1.0,0.0,0.3333,0.375,0,1,10,0.8,0.00423,0.0,12,8,chamberlains; kitchen-maid; parson; robes,parson; kitchen-maid; chamberlains,
+dev_heldout,pipeline,grimm_king_grisly_beard,S1,pipeline_qwen_dev_heldout_20261111-0817,1.037,0.0,1.0,0.0,0.0,0.0,0,0,8,0.625,0.00777,0.0,12,8,,,
+dev_heldout,pipeline_critic,grimm_king_grisly_beard,S1,pipeline_critic_qwen_dev_heldout_20261111-0854,1.118,0.0,1.0,0.0,0.0,0.0,0,0,9,0.667,0.0197,0.0,12,8,,,
+dev_heldout,pipeline_v3,grimm_king_grisly_beard,S1,pipeline_qwen_w3_dev_heldout_20261112-0411,1.039,0.0,1.0,0.0,0.0833,0.125,0,1,5,0.8,0.00768,0.0,12,8,kitchen-maid,kitchen-maid,
+dev_heldout,pipeline_critic_v3,grimm_king_grisly_beard,S1,pipeline_critic_qwen_w3_dev_heldout_20261112-0437,1.096,0.0,1.0,0.0,0.0833,0.125,0,1,6,0.667,0.01981,0.0,12,8,kitchen-maid,kitchen-maid,
+dev_heldout,zero_shot,grimm_sweetheart_roland,S3,zero_shot_qwen_dev_heldout_20261111-1602,0.767,0.0,1.0,0.0,0.3077,0.0,0,0,3,0.667,0.0015,0.0,13,6,magic wand; stepdaughter; sweetheart; true bride,,
+dev_heldout,zero_shot_rules,grimm_sweetheart_roland,S3,zero_shot_rules_qwen_dev_heldout_20261112-0802,0.754,0.0,1.0,0.0,0.2308,0.1667,0,0,5,0.8,0.00133,0.0,13,6,red stone landmark; stepdaughter; true bride,red stone landmark,
+dev_heldout,few_shot,grimm_sweetheart_roland,S3,few_shot_qwen_dev_heldout_20261111-1610,0.752,0.0,1.0,0.0,0.1538,0.0,0,1,3,1.0,0.00205,0.0,13,6,stepdaughter; true bride,,
+dev_heldout,few_shot_rules,grimm_sweetheart_roland,S3,few_shot_rules_qwen_dev_heldout_20261111-1618,0.787,0.0,1.0,0.0,0.1538,0.0,0,0,2,1.0,0.00172,0.0,13,6,stepdaughter; true bride,,
+dev_heldout,hybrid,grimm_sweetheart_roland,S3,hybrid_qwen_dev_heldout_20261112-0821,1.131,0.0,1.0,0.0,0.3846,0.3333,0,0,4,0.75,0.00535,0.0,13,6,fiddler; magic wand; red stone landmark; stepdaughter; true bride,fiddler; red stone landmark,
+dev_heldout,pipeline,grimm_sweetheart_roland,S3,pipeline_qwen_dev_heldout_20261111-0817,0.992,0.0,1.0,0.0,0.1538,0.0,0,0,3,0.667,0.00884,0.0,13,6,stepdaughter; sweetheart,,
+dev_heldout,pipeline_critic,grimm_sweetheart_roland,S3,pipeline_critic_qwen_dev_heldout_20261111-0854,0.992,0.0,1.0,0.0,0.1538,0.0,0,0,3,0.667,0.0105,0.0,13,6,stepdaughter; sweetheart,,
+dev_heldout,pipeline_v3,grimm_sweetheart_roland,S3,pipeline_qwen_w3_dev_heldout_20261112-0411,1.077,0.0,1.0,0.0,0.1538,0.0,0,0,2,1.0,0.00938,0.0,13,6,stepdaughter; sweetheart,,
+dev_heldout,pipeline_critic_v3,grimm_sweetheart_roland,S3,pipeline_critic_qwen_w3_dev_heldout_20261112-0437,1.1,0.0,1.0,0.0,0.1538,0.0,0,0,2,1.0,0.02025,0.0,13,6,stepdaughter; sweetheart,,
+dev_heldout,zero_shot,grimm_the_turnip,S3,zero_shot_qwen_dev_heldout_20261111-1602,0.764,0.0,0.9,0.1,0.3333,0.25,0,1,3,0.333,0.00116,0.0,3,12,student,red coat; turnips; sack of wisdom,
+dev_heldout,zero_shot_rules,grimm_the_turnip,S3,zero_shot_rules_qwen_dev_heldout_20261112-0802,0.768,0.0,1.0,0.0,0.3333,0.25,0,1,2,0.0,0.00088,0.0,3,12,student,red coat; turnips; sack of wisdom,
+dev_heldout,few_shot,grimm_the_turnip,S3,few_shot_qwen_dev_heldout_20261111-1610,0.804,0.0,0.8,0.1,0.0,0.0833,0,0,1,0.0,0.0014,0.1,3,12,,red coat,
+dev_heldout,few_shot_rules,grimm_the_turnip,S3,few_shot_rules_qwen_dev_heldout_20261111-1618,0.856,0.0,0.9,0.0,0.0,0.0833,0,0,2,0.5,0.00154,0.1,3,12,,red coat,
+dev_heldout,hybrid,grimm_the_turnip,S3,hybrid_qwen_dev_heldout_20261112-0821,1.182,0.0,1.0,0.0,0.3333,0.5,0,0,2,0.5,0.00331,0.0,3,12,student,sack of wisdom; thou; thee; thy; dost thou; wert thou,
+dev_heldout,pipeline,grimm_the_turnip,S3,pipeline_qwen_dev_heldout_20261111-0817,0.993,0.0,1.0,0.0,0.0,0.0,0,0,1,0.0,0.00713,0.0,3,12,,,
+dev_heldout,pipeline_critic,grimm_the_turnip,S3,pipeline_critic_qwen_dev_heldout_20261111-0854,0.993,0.0,1.0,0.0,0.0,0.0,0,0,1,0.0,0.01801,0.0,3,12,,,
+dev_heldout,pipeline_v3,grimm_the_turnip,S3,pipeline_qwen_w3_dev_heldout_20261112-0411,0.974,0.0,1.0,0.0,0.0,0.0,0,1,2,0.0,0.00728,0.0,3,12,,,
+dev_heldout,pipeline_critic_v3,grimm_the_turnip,S3,pipeline_critic_qwen_w3_dev_heldout_20261112-0437,0.977,0.0,0.8,0.1,0.3333,0.0,0,1,3,0.667,0.01682,0.1,3,12,student,,
+dev_heldout,zero_shot,lawson_billy_boils_an_old_mate_of_your_father_s,S7,zero_shot_qwen_dev_heldout_20261111-1602,0.826,0.0,0.9167,0.0,0.1207,0.1429,4,1,7,0.857,0.00175,0.0833,58,56,Johnny; shaft; shafts; The Lachlan; The Turon; Tom; yarn,Last Chance; Golden Points; The Turon; The Lachlan; The Home Rule; The Canadian Lead; Tom Brook; shaft,Ah; Johnny; So-and-so; Tom
+dev_heldout,zero_shot_rules,lawson_billy_boils_an_old_mate_of_your_father_s,S7,zero_shot_rules_qwen_dev_heldout_20261112-0802,0.827,0.0,1.0,0.0,0.0862,0.1429,1,1,11,0.636,0.0013,0.0,58,56,diggings; leads; shaft; The Lachlan; The Turon,diggings; leads; The Turon; The Lachlan; The Home Rule; The Canadian Lead; shaft; bit of straw,Ah
+dev_heldout,few_shot,lawson_billy_boils_an_old_mate_of_your_father_s,S7,few_shot_qwen_dev_heldout_20261111-1610,0.84,0.0,1.0,0.0,0.0517,0.125,2,1,9,0.889,0.00194,0.0,58,56,The Lachlan; The Turon; Western Australia,Quartz Ridge; Last Chance; Golden Points; The Turon; The Lachlan; The Home Rule; The Canadian Lead,Ah; Western
+dev_heldout,few_shot_rules,lawson_billy_boils_an_old_mate_of_your_father_s,S7,few_shot_rules_qwen_dev_heldout_20261111-1618,0.879,0.0,0.9167,0.0,0.1207,0.2143,2,1,7,0.714,0.00246,0.0833,58,56,diggings; leads; queen of the diggings; shaft; shafts; The Lachlan; The Turon,diggings; Quartz Ridge; leads; Last Chance; Golden Points; Deep Creeks; The Turon; The Lachlan; The Home Rule; The Canadian Lead; shaft; queen of the diggings,Ah; So-and-so
+dev_heldout,hybrid,lawson_billy_boils_an_old_mate_of_your_father_s,S7,hybrid_qwen_dev_heldout_20261112-0821,1.054,0.0,0.8333,0.0833,0.0517,0.1071,2,2,10,0.7,0.00431,0.0833,58,56,shaft; The Lachlan; The Turon,Quartz Ridge; The Turon; The Lachlan; The Home Rule; The Canadian Lead; shaft,Ah; So-and-so
+dev_heldout,pipeline,lawson_billy_boils_an_old_mate_of_your_father_s,S7,pipeline_qwen_dev_heldout_20261111-0817,0.981,0.0,1.0,0.0,0.1207,0.125,4,1,9,0.667,0.01444,0.0,58,56,Bill; diggings; Johnny; shaft; The Lachlan; The Turon; Tom,diggings; The Turon; The Lachlan; The Home Rule; The Canadian Lead; Tom Brook; shaft,Ah; Bill; Johnny; Tom
+dev_heldout,pipeline_critic,lawson_billy_boils_an_old_mate_of_your_father_s,S7,pipeline_critic_qwen_dev_heldout_20261111-0854,0.982,0.0,1.0,0.0,0.1207,0.1071,5,1,8,0.75,0.02958,0.0,58,56,Bill; Johnny; lead; shaft; The Lachlan; The Turon; Tom,The Turon; The Lachlan; The Home Rule; The Canadian Lead; Tom Brook; shaft,Ah; Bill; Canadian; Johnny; Tom
+dev_heldout,pipeline_v3,lawson_billy_boils_an_old_mate_of_your_father_s,S7,pipeline_qwen_w3_dev_heldout_20261112-0411,1.023,0.0,0.75,0.0833,0.1552,0.125,3,1,9,0.667,0.01428,0.1667,58,56,blanky blank; diggings; Johnny; missus; shaft; The Lachlan; The Turon; Tom; yarn,diggings; The Turon; The Lachlan; The Home Rule; The Canadian Lead; Tom Brook; shaft,Ah; Johnny; Tom
+dev_heldout,pipeline_critic_v3,lawson_billy_boils_an_old_mate_of_your_father_s,S7,pipeline_critic_qwen_w3_dev_heldout_20261112-0437,1.071,0.0,0.8333,0.0833,0.1379,0.1071,3,1,8,0.875,0.03054,0.0833,58,56,blanky blank; Johnny; missus; shaft; The Lachlan; The Turon; Tom; yarn,The Turon; The Lachlan; The Home Rule; The Canadian Lead; Tom Brook; shaft,Ah; Johnny; Tom
+dev_heldout,zero_shot,o_henry_the_love_philtre_of_ikey_schoenstein,S5,zero_shot_qwen_dev_heldout_20261111-1602,0.841,0.0,1.0,0.0,0.1481,0.2647,8,1,5,0.6,0.00137,0.0,27,34,Blue Light Drug Store; Chunk McGowan; First Avenue; Ikey Schoenstein,Blue Light Drug Store; First Avenue; Ikey Schoenstein; Mrs. Riddle; Rosy; Chunk McGowan; Tim Lacy; Parvenzano; grain,Chunk; Ikey; Irish; Lacy; McGowan; Parvenzano; Rosy; Schoenstein
+dev_heldout,zero_shot_rules,o_henry_the_love_philtre_of_ikey_schoenstein,S5,zero_shot_rules_qwen_dev_heldout_20261112-0802,0.827,0.0,1.0,0.0,0.037,0.0294,0,0,1,1.0,0.00206,0.0,27,34,First Avenue,First Avenue,
+dev_heldout,few_shot,o_henry_the_love_philtre_of_ikey_schoenstein,S5,few_shot_qwen_dev_heldout_20261111-1610,0.785,0.0,1.0,0.0,0.037,0.0588,0,1,3,0.667,0.00243,0.0,27,34,First Avenue,First Avenue; grain,
+dev_heldout,few_shot_rules,o_henry_the_love_philtre_of_ikey_schoenstein,S5,few_shot_rules_qwen_dev_heldout_20261111-1618,0.784,0.0,0.8571,0.1429,0.037,0.0588,0,0,1,1.0,0.00214,0.0,27,34,First Avenue,First Avenue; grain,
+dev_heldout,hybrid,o_henry_the_love_philtre_of_ikey_schoenstein,S5,hybrid_qwen_dev_heldout_20261112-0821,1.024,0.0,1.0,0.0,0.037,0.0588,0,1,3,0.667,0.0045,0.0,27,34,Blue Light Drug Store,Blue Light Drug Store; grain,
+dev_heldout,pipeline,o_henry_the_love_philtre_of_ikey_schoenstein,S5,pipeline_qwen_dev_heldout_20261111-0817,0.968,0.0,0.8571,0.0,0.037,0.0294,0,0,4,0.75,0.01286,0.1429,27,34,First Avenue,First Avenue,
+dev_heldout,pipeline_critic,o_henry_the_love_philtre_of_ikey_schoenstein,S5,pipeline_critic_qwen_dev_heldout_20261111-0854,0.968,0.0,0.8571,0.0,0.037,0.0294,0,0,4,0.75,0.02405,0.1429,27,34,First Avenue,First Avenue,
+dev_heldout,pipeline_v3,o_henry_the_love_philtre_of_ikey_schoenstein,S5,pipeline_qwen_w3_dev_heldout_20261112-0411,0.979,0.0,1.0,0.0,0.037,0.0294,0,1,4,0.75,0.01223,0.0,27,34,First Avenue,First Avenue,
+dev_heldout,pipeline_critic_v3,o_henry_the_love_philtre_of_ikey_schoenstein,S5,pipeline_critic_qwen_w3_dev_heldout_20261112-0437,0.979,0.0,1.0,0.0,0.037,0.0294,0,1,4,0.75,0.0225,0.0,27,34,First Avenue,First Avenue,
+dev_heldout,zero_shot,o_henry_trimmed_lamp_the_pendulum,S5,zero_shot_qwen_dev_heldout_20261111-1602,0.825,0.0007,0.8889,0.0,0.0333,0.025,2,0,9,0.556,0.00173,0.1111,30,40,McCloskey’s,McCloskey’s,Adam; Cupid
+dev_heldout,zero_shot_rules,o_henry_trimmed_lamp_the_pendulum,S5,zero_shot_rules_qwen_dev_heldout_20261112-0802,0.859,0.0047,1.0,0.0,0.0,0.025,0,0,4,0.5,0.00205,0.0,30,40,,milkman,
+dev_heldout,few_shot,o_henry_trimmed_lamp_the_pendulum,S5,few_shot_qwen_dev_heldout_20261111-1610,0.841,0.0048,0.8889,0.1111,0.0,0.0,3,0,15,0.8,0.00221,0.0,30,40,,,Adam; Cupid; McCloskey
+dev_heldout,few_shot_rules,o_henry_trimmed_lamp_the_pendulum,S5,few_shot_rules_qwen_dev_heldout_20261111-1618,0.823,0.0056,1.0,0.0,0.0,0.025,0,0,10,0.9,0.00207,0.0,30,40,,milkman,
+dev_heldout,hybrid,o_henry_trimmed_lamp_the_pendulum,S5,hybrid_qwen_dev_heldout_20261112-0821,1.023,0.0062,1.0,0.0,0.0,0.0,1,0,15,0.733,0.0062,0.0,30,40,,,Adam
+dev_heldout,pipeline,o_henry_trimmed_lamp_the_pendulum,S5,pipeline_qwen_dev_heldout_20261111-0817,1.011,0.027,1.0,0.0,0.0333,0.025,0,0,6,0.5,0.01702,0.0,30,40,bumming,milkman,
+dev_heldout,pipeline_critic,o_henry_trimmed_lamp_the_pendulum,S5,pipeline_critic_qwen_dev_heldout_20261111-0854,0.991,0.0041,0.8889,0.0,0.0,0.025,1,0,6,0.5,0.02859,0.1111,30,40,,milkman,Adam
+dev_heldout,pipeline_v3,o_henry_trimmed_lamp_the_pendulum,S5,pipeline_qwen_w3_dev_heldout_20261112-0411,1.016,0.004,0.8889,0.0,0.0333,0.025,1,0,12,0.583,0.01748,0.1111,30,40,bumming,milkman,Adam
+dev_heldout,pipeline_critic_v3,o_henry_trimmed_lamp_the_pendulum,S5,pipeline_critic_qwen_w3_dev_heldout_20261112-0437,1.016,0.004,0.8889,0.0,0.0333,0.025,1,0,12,0.583,0.03128,0.1111,30,40,bumming,milkman,Adam
+dev_heldout,zero_shot,o_henry_voice_city_the_easter_of_the_soul,S5,zero_shot_qwen_dev_heldout_20261111-1602,0.858,0.0,1.0,0.0,0.0732,0.0256,3,0,9,0.556,0.00216,0.0,41,39,Easter; Flaherty Brothers; Jimmy McQuirk,Flaherty Brothers,Easter; Flaherty; Jimmy
+dev_heldout,zero_shot_rules,o_henry_voice_city_the_easter_of_the_soul,S5,zero_shot_rules_qwen_dev_heldout_20261112-0802,0.858,0.0,1.0,0.0,0.0732,0.0256,1,3,5,0.6,0.00215,0.0,41,39,Jimmy McQuirk; Lord Bolinbroke; seventy inches,Lord Bolinbroke,Jimmy
+dev_heldout,few_shot,o_henry_voice_city_the_easter_of_the_soul,S5,few_shot_qwen_dev_heldout_20261111-1610,0.834,0.0,1.0,0.0,0.0244,0.0,0,1,7,0.571,0.00201,0.0,41,39,seventy inches,,
+dev_heldout,few_shot_rules,o_henry_voice_city_the_easter_of_the_soul,S5,few_shot_rules_qwen_dev_heldout_20261111-1618,0.852,0.0,0.8889,0.0,0.0244,0.0513,1,0,9,0.667,0.00237,0.1111,41,39,Flaherty Brothers,Flaherty Brothers; Conover,Conover
+dev_heldout,hybrid,o_henry_voice_city_the_easter_of_the_soul,S5,hybrid_qwen_dev_heldout_20261112-0821,1.059,0.0,1.0,0.0,0.0244,0.0,0,0,5,0.6,0.00473,0.0,41,39,Back up!,,
+dev_heldout,pipeline,o_henry_voice_city_the_easter_of_the_soul,S5,pipeline_qwen_dev_heldout_20261111-0817,1.03,0.0,1.0,0.0,0.0976,0.0513,1,0,9,0.778,0.01421,0.0,41,39,Back up!; Flaherty Brothers; Jimmy McQuirk; Mrs. McQuirk,McQuirk; Flaherty Brothers,McQuirk
+dev_heldout,pipeline_critic,o_henry_voice_city_the_easter_of_the_soul,S5,pipeline_critic_qwen_dev_heldout_20261111-0854,0.939,0.0,0.7778,0.0,0.0488,0.0256,0,0,10,0.8,0.02884,0.2222,41,39,Back up!; Flaherty Brothers,Flaherty Brothers,
+dev_heldout,pipeline_v3,o_henry_voice_city_the_easter_of_the_soul,S5,pipeline_qwen_w3_dev_heldout_20261112-0411,1.042,0.0,0.7778,0.0,0.1463,0.0769,2,1,13,0.923,0.01314,0.2222,41,39,Back up!; Chrystie Street; Eastre; Flaherty Brothers; Fourteenth Street; seventy inches,Eastre; Chrystie Street; Flaherty Brothers,Eastre; Saxon
+dev_heldout,pipeline_critic_v3,o_henry_voice_city_the_easter_of_the_soul,S5,pipeline_critic_qwen_w3_dev_heldout_20261112-0437,1.06,0.0,0.8889,0.0,0.122,0.0513,0,1,13,0.923,0.02897,0.1111,41,39,Back up!; Chrystie Street; Flaherty Brothers; Fourteenth Street; seventy inches,Chrystie Street; Flaherty Brothers,
+dev_heldout,zero_shot,saki_beasts_laura,S9,zero_shot_qwen_dev_heldout_20261111-1602,0.915,0.0,1.0,0.0,0.05,0.0,2,1,2,1.0,0.00199,0.0,20,12,seedling shed,,Laura; Saturday-to-Tuesday
+dev_heldout,zero_shot_rules,saki_beasts_laura,S9,zero_shot_rules_qwen_dev_heldout_20261112-0802,0.929,0.0,1.0,0.0,0.1,0.0,1,2,1,1.0,0.00144,0.0,20,12,otter; seedling shed,,Saturday-to-Tuesday
+dev_heldout,few_shot,saki_beasts_laura,S9,few_shot_qwen_dev_heldout_20261111-1610,0.853,0.0,1.0,0.0,0.0,0.0,1,1,2,1.0,0.00209,0.0,20,12,,,Saturday-to-Tuesday
+dev_heldout,few_shot_rules,saki_beasts_laura,S9,few_shot_rules_qwen_dev_heldout_20261111-1618,0.879,0.0,1.0,0.0,0.0,0.0,0,0,1,1.0,0.00215,0.0,20,12,,,
+dev_heldout,hybrid,saki_beasts_laura,S9,hybrid_qwen_dev_heldout_20261112-0821,0.984,0.0,1.0,0.0,0.05,0.0,2,2,4,1.0,0.00537,0.0,20,12,Persian rug,,Persian; Saturday-to-Tuesday
+dev_heldout,pipeline,saki_beasts_laura,S9,pipeline_qwen_dev_heldout_20261111-0817,0.906,0.0,1.0,0.0,0.15,0.0,3,1,1,1.0,0.01044,0.0,20,12,Amanda; Laura; otter,,Laura; Saturday-to-Tuesday; Valley
+dev_heldout,pipeline_critic,saki_beasts_laura,S9,pipeline_critic_qwen_dev_heldout_20261111-0854,1.042,0.0017,1.0,0.0,0.15,0.0,2,1,1,1.0,0.02508,0.0,20,12,Amanda; Laura; otter,,Laura; Saturday-to-Tuesday
+dev_heldout,pipeline_v3,saki_beasts_laura,S9,pipeline_qwen_w3_dev_heldout_20261112-0411,0.987,0.0,1.0,0.0,0.2,0.0,3,1,2,1.0,0.01171,0.0,20,12,Amanda; Laura; otter; village entertainment,,Laura; Saturday-to-Tuesday; Valley
+dev_heldout,pipeline_critic_v3,saki_beasts_laura,S9,pipeline_critic_qwen_w3_dev_heldout_20261112-0437,1.034,0.0,0.8889,0.0,0.15,0.0,2,1,1,1.0,0.02719,0.1111,20,12,Amanda; Laura; otter,,Laura; Saturday-to-Tuesday
+dev_heldout,zero_shot,saki_beasts_the_quince_tree,S9,zero_shot_qwen_dev_heldout_20261111-1602,0.786,0.0,0.8889,0.0,0.1538,0.1429,0,1,1,0.0,0.00142,0.1111,13,7,cottage; quince tree,quince tree,
+dev_heldout,zero_shot_rules,saki_beasts_the_quince_tree,S9,zero_shot_rules_qwen_dev_heldout_20261112-0802,0.7,0.0,0.8889,0.0,0.0769,0.1429,0,1,0,,0.00139,0.1111,13,7,quince tree,quince tree,
+dev_heldout,few_shot,saki_beasts_the_quince_tree,S9,few_shot_qwen_dev_heldout_20261111-1610,0.73,0.0,0.8889,0.0,0.1538,0.1429,0,0,0,,0.00154,0.1111,13,7,cottage; quince tree,quince tree,
+dev_heldout,few_shot_rules,saki_beasts_the_quince_tree,S9,few_shot_rules_qwen_dev_heldout_20261111-1618,0.782,0.0,0.8889,0.1111,0.0769,0.1429,0,1,2,0.0,0.00163,0.0,13,7,quince tree,quince tree,
+dev_heldout,hybrid,saki_beasts_the_quince_tree,S9,hybrid_qwen_dev_heldout_20261112-0821,0.987,0.0,1.0,0.0,0.0769,0.0,0,1,4,1.0,0.00406,0.0,13,7,cottage,,
+dev_heldout,pipeline,saki_beasts_the_quince_tree,S9,pipeline_qwen_dev_heldout_20261111-0817,0.966,0.0085,0.8889,0.0,0.0,0.0,0,1,1,0.0,0.00858,0.1111,13,7,,,
+dev_heldout,pipeline_critic,saki_beasts_the_quince_tree,S9,pipeline_critic_qwen_dev_heldout_20261111-0854,0.989,0.0075,0.8889,0.0,0.0,0.0,0,1,0,,0.01735,0.1111,13,7,,,
+dev_heldout,pipeline_v3,saki_beasts_the_quince_tree,S9,pipeline_qwen_w3_dev_heldout_20261112-0411,0.934,0.0,0.8889,0.0,0.0,0.0,0,1,1,0.0,0.00826,0.1111,13,7,,,
+dev_heldout,pipeline_critic_v3,saki_beasts_the_quince_tree,S9,pipeline_critic_qwen_w3_dev_heldout_20261112-0437,0.992,0.0,1.0,0.0,0.0,0.0,0,1,0,,0.01614,0.0,13,7,,,

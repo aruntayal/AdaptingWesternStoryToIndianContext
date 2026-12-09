@@ -1,0 +1,109 @@
+STORY: tolstoy_stories_children_ilyas
+
+== SKELETON ==
+CHARACTERS:
+- Ilyás (C1): the husband; husband of Sham-shemagi; father of eldest son; father of younger son; father of daughter. Arc: goes from pride in wealth to humility and inner peace through loss and service
+- Sham-shemagi (C2): the wife; wife of Ilyás; mother of eldest son; mother of younger son; mother of daughter. Arc: goes from shared anxiety in wealth to contentment and spiritual clarity in poverty
+- eldest son (C3): the eldest son; son of Ilyás; son of Sham-shemagi. Arc: becomes spoiled by wealth and dies in violence
+- younger son (C4): the younger son; son of Ilyás; son of Sham-shemagi. Arc: becomes proud and disobedient, separates from family
+- daughter (C5): the daughter; daughter of Ilyás; daughter of Sham-shemagi. Arc: dies before the family's final hardship
+- Muhamedshah (C6): the neighbour; neighbour of Ilyás. Arc: shows compassion and learns wisdom from the old couple's revelation
+- guest (C7): a visiting match-maker. Arc: moves from curiosity to astonishment and reflection
+- mulla (C8): a religious man. Arc: confirms the truth of the old couple's words with religious authority
+EVENTS:
+- E1 [tolstoy_stories_children_ilyas_01] the husband begins with few animals and works constantly with his wife to grow his wealth over many years.
+- E2 [tolstoy_stories_children_ilyas_01] the husband becomes very wealthy and is admired and envied by others. (because of E1)
+- E3 [tolstoy_stories_children_ilyas_01] the husband's sons stop working and become spoiled, one dies in a fight and the other disobeys his father. (because of E2)
+- E4 [tolstoy_stories_children_ilyas_02] the husband gives property to the younger son, reducing his own wealth. (because of E3)
+- E5 [tolstoy_stories_children_ilyas_02] a series of disasters strikes: disease kills many sheep, famine kills cattle, and thieves steal horses. (because of E4)
+- E6 [tolstoy_stories_children_ilyas_02] the husband sells all his possessions and ends up with nothing but the clothes on his back and his wife. (because of E5)
+- E7 [tolstoy_stories_children_ilyas_02] the neighbour takes pity on the old couple and offers them shelter and work. (because of E6)
+- E8 [tolstoy_stories_children_ilyas_03] the old couple begins working for the neighbour and adjusts to their new life. (because of E7)
+- E9 [tolstoy_stories_children_ilyas_03] guests and a religious man visit the neighbour, and a sheep is killed for the meal.
+- E10 [tolstoy_stories_children_ilyas_03] the husband prepares the meal and walks past the guests, unrecognized at first. (because of E9)
+- E11 [tolstoy_stories_children_ilyas_03] the neighbour tells the guests that the old man was once the richest man in the region. (because of E10)
+- E12 [tolstoy_stories_children_ilyas_04] the guest expresses surprise and asks to speak with the old man. (because of E11)
+- E13 [tolstoy_stories_children_ilyas_04] the neighbour invites the old couple to drink kumys with the guests. (because of E12)
+- E14 [tolstoy_stories_children_ilyas_04] the guest asks the old man if he feels sorrow over his lost wealth. (because of E13)
+- E15 [tolstoy_stories_children_ilyas_04] the old man says the guest should ask his wife for the truth. (because of E14)
+- E16 [tolstoy_stories_children_ilyas_05] the wife speaks from behind a curtain and says they were not happy when rich but are happy now in poverty. (because of E15)
+- E17 [tolstoy_stories_children_ilyas_06] the wife explains that wealth brought constant worry and conflict, while poverty brings peace and unity. (because of E16)
+- E18 [tolstoy_stories_children_ilyas_06] the guests laugh at first, but the old man tells them this is not a joke but a truth about life. (because of E17)
+- E19 [tolstoy_stories_children_ilyas_06] the religious man confirms that the old couple's words are true and supported by sacred teachings. (because of E18)
+- E20 [tolstoy_stories_children_ilyas_06] the guests stop laughing and become thoughtful. (because of E19)
+CONFLICT: The conflict is between the pursuit of material wealth and the search for true happiness, as experienced by a once-rich man and his wife who lose everything and must confront the meaning of their lives.
+RESOLUTION: The old couple discovers that their happiness lies not in possessions but in peace, unity, and simple service, a truth they share with others who come to understand it.
+THEME: True happiness comes not from wealth and status but from peace, simplicity, and harmonious relationships.
+TONE: Reflective, humble, and quietly wise, with moments of surprise and revelation.
+
+== CSIs (36) ==
+scene | span | category | foreignness
+01 | Ufá | names | 3
+01 | Bashkir | names | 3
+01 | Ilyás | names | 2
+01 | mares | ecology | 2
+01 | kumys | material_culture | 3
+01 | butter | material_culture | 1
+01 | cheese | material_culture | 1
+01 | sherbet | material_culture | 1
+01 | mutton | material_culture | 1
+02 | Kirgizes | names | 3
+02 | furs | material_culture | 3
+02 | rugs | material_culture | 1
+02 | saddles | material_culture | 2
+02 | tents | material_culture | 2
+02 | Sham-shemagi | names | 3
+02 | Muhamedshah | names | 3
+02 | truck-garden | material_culture | 3
+03 | Muhamedshah | names | 3
+03 | match-makers | social_culture | 1
+03 | mulla | institutions | 1
+03 | kumys | material_culture | 3
+03 | down cushions | material_culture | 2
+03 | rugs | material_culture | 1
+03 | bowls | material_culture | 1
+04 | Babay | gestures_habits | 3
+04 | Babay | names | 3
+04 | prayer | institutions | 1
+04 | kumys | material_culture | 3
+04 | curtain | material_culture | 1
+04 | saluted | gestures_habits | 2
+04 | made a bow | gestures_habits | 2
+05 | granny | gestures_habits | 1
+05 | Sham-shemagi | names | 3
+06 | dung chips | material_culture | 1
+06 | fur coat | material_culture | 3
+06 | Holy Writ | institutions | 2
+
+== PLAN ==
+- Ufá: leave out
+- Bashkir: leave out
+- Ilyás (Ilyás) -> Ramesh [localization] (job: husband's name)
+- mares (mares) -> buffalo [transformation] (job: source of wealth and kumys)
+- kumys (kumys) -> doodh soda [transformation] (job: fermented drink symbolizing wealth and hospitality)
+- butter (butter) -> makhan [localization] (job: dairy product showing prosperity)
+- cheese (cheese) -> paneer [transformation] (job: dairy product showing prosperity)
+- sherbet (sherbet) -> sharbat [localization] (job: refreshment for guests)
+- mutton (mutton) -> mutton [localization] (job: feast meat for guests)
+- Kirgizes (Kirgizes) -> cattle smugglers [transformation] (job: thieves who steal horses)
+- furs (furs) -> woolen blankets [transformation] (job: valuable possessions sold in poverty)
+- rugs (rugs) -> durries [localization] (job: floor covering and possession)
+- saddles (saddles) -> bullock cart fittings [transformation] (job: horse equipment, sign of wealth)
+- tents (tents) -> mats and tarpaulins [transformation] (job: shelter and wealth symbol)
+- Sham-shemagi (Sham-shemagi) -> Sushila [localization] (job: wife's name)
+- Muhamedshah (Muhamedshah) -> Gopal [localization] (job: neighbour's name)
+- truck-garden (truck-garden) -> vegetable plot [localization] (job: place for seasonal work)
+- match-makers (match-makers) -> wedding planners [transformation] (job: guests who visit for social purpose)
+- mulla (mulla) -> pandit [transformation] (job: religious man who confirms truth)
+- down cushions (down cushions) -> cotton bolsters [localization] (job: seating for guests)
+- bowls (bowls) -> steel glasses [localization] (job: drinking vessels)
+- Babay (Babay) -> Babuji [localization] (job: term of respect for old man)
+- prayer (prayer) -> pranam [transformation] (job: religious greeting)
+- curtain: keep
+- salute (saluted) -> folded hands [transformation] (job: gesture of respect)
+- bowing (made a bow) -> namaste with slight bow [transformation] (job: sign of humility)
+- granny (granny) -> Dadi [localization] (job: term for old woman)
+- dung chips: keep
+- fur coat (fur coat) -> woolen shawl [transformation] (job: warm clothing in poverty)
+- Holy Writ (Holy Writ) -> Gita [transformation] (job: scriptural confirmation of truth)
+- Bashkia: leave out

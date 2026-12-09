@@ -1,0 +1,80 @@
+STORY: jacobs_more_english_fairy_the_buried_moon
+
+== SKELETON ==
+CHARACTERS:
+- the Moon (C1): a celestial being who takes human form. Arc: from selfless protector to captured and nearly destroyed, then restored to her role with renewed gratitude
+- the traveler (C2): a man lost in the bogs. Arc: from terrified and disoriented to saved, then forgetful of his savior's plight
+- the Wise Woman (C3): a seer who guides the community. Arc: from uncertain observer to decisive guide after receiving crucial information
+- the community (C4): a group of marsh dwellers. Arc: from fearful and confused to united and purposeful in rescue
+- the Evil Things (C5): malevolent spirits of the dark. Arc: from dominant and triumphant to defeated and driven back
+EVENTS:
+- E1 [jacobs_more_english_fairy_the_buried_moon_01] The celestial being decides to descend to the marsh to witness the dangers that arise in her absence.
+- E2 [jacobs_more_english_fairy_the_buried_moon_02] The celestial being becomes trapped by a black snag while trying to help a lost man. (because of E1)
+- E3 [jacobs_more_english_fairy_the_buried_moon_02] The man sees a flickering light on the snag resembling a dying candle and moves toward it, mistaking it for safety.
+- E4 [jacobs_more_english_fairy_the_buried_moon_02] The celestial being reveals her light by uncovering her shining hair, guiding the man to safety. (because of E3)
+- E5 [jacobs_more_english_fairy_the_buried_moon_03] The man escapes without realizing the celestial being needs help, while she rejoices in his safety. (because of E4)
+- E6 [jacobs_more_english_fairy_the_buried_moon_03] The celestial being struggles to free herself, falls to her knees, and her hood covers her, extinguishing her light. (because of E5)
+- E7 [jacobs_more_english_fairy_the_buried_moon_04] The Evil Things attack the celestial being, submerge her in water, and place a stone on her to keep her buried. (because of E6)
+- E8 [jacobs_more_english_fairy_the_buried_moon_05] The community notices the Moon's absence and suffers from increased danger in the dark. (because of E7)
+- E9 [jacobs_more_english_fairy_the_buried_moon_05] The Wise Woman attempts to locate the Moon using a brewpot, mirror, and Book, but fails. (because of E8)
+- E10 [jacobs_more_english_fairy_the_buried_moon_05] The traveler recalls his experience and reveals where the Moon was seen. (because of E5)
+- E11 [jacobs_more_english_fairy_the_buried_moon_06] The Wise Woman gives instructions to the community after hearing the traveler's story. (because of E10)
+- E12 [jacobs_more_english_fairy_the_buried_moon_06] The community follows the instructions, placing a stone in their mouth and carrying a hazel-twig for protection. (because of E11)
+- E13 [jacobs_more_english_fairy_the_buried_moon_06] The community sees a stone resembling a coffin, a snag with arms like a cross, and a flickering light like a dying candle. (because of E12)
+- E14 [jacobs_more_english_fairy_the_buried_moon_06] The community kneels in the mud and silently prays for protection before approaching the stone. (because of E13)
+- E15 [jacobs_more_english_fairy_the_buried_moon_06] The community moves the stone from the water, releasing the celestial being. (because of E14)
+- E16 [jacobs_more_english_fairy_the_buried_moon_07] The celestial being returns to the sky, shining once more over the land. (because of E15)
+CONFLICT: The celestial being is captured and buried by evil spirits after saving a lost man, plunging the world into darkness and danger.
+RESOLUTION: The community, guided by a seer and the man's memory, locates and frees the celestial being, restoring light and safety.
+THEME: Selfless acts of kindness may go unrecognized, but collective memory and action can restore what has been lost.
+TONE: Mythic and somber, with moments of wonder and quiet triumph.
+
+== CSIs (22) ==
+scene | span | category | foreignness
+01 | Carland | names | 3
+01 | bogs | ecology | 3
+01 | mools | ecology | 3
+02 | snag | ecology | 3
+02 | tuft | ecology | 3
+02 | Bogles | names | 3
+02 | Crawling Horrors | names | 3
+03 | Quicks | names | 3
+04 | witch-bodies | names | 3
+04 | Will-o-the-wykes | names | 3
+05 | pennies | currency_units | 2
+05 | straws in their caps | social_culture | 3
+05 | Wise Woman | institutions | 3
+05 | old mill | material_culture | 3
+05 | brewpot | material_culture | 3
+05 | My faicks! | slang_idiom | 3
+06 | settle | material_culture | 3
+06 | Inn | material_culture | 2
+06 | darklings | social_culture | 3
+06 | hazel-twig | material_culture | 3
+06 | coffin, a candle, and a cross | festivals_rituals | 3
+06 | Our Lord | slang_idiom | 2
+
+== PLAN ==
+- Carland (Carland) -> Purva Desh [localization] (job: names the region, evokes a wild, boggy landscape)
+- bogs (bogs) -> jhars [localization] (job: creates dangerous, impassable terrain)
+- mools (mools) -> kachcha mitti [localization] (job: describes squishy, unstable ground)
+- snag (snag) -> dead kewda tree [localization] (job: entangles the Moon, forms cross-like branches)
+- tuft (tuft) -> bunch grass [localization] (job: stepping stones across wet ground)
+- Bogles (Bogles) -> bhoots [localization] (job: names malevolent spirits)
+- Crawling Horrors (Crawling Horrors) -> chalti chudails [localization] (job: names additional evil creatures)
+- Quicks (Quicks) -> kachcha kue [localization] (job: names dangerous sucking mud)
+- witch-bodies (witch-bodies) -> dakinis [localization] (job: names evil spirits that curse and attack)
+- Will-o-the-wykes (Will-o-the-wykes) -> chir batti [localization] (job: spirit lights that guard the trapped Moon)
+- pennies (pennies) -> cowrie shells [localization] (job: small offering for the Moon's return)
+- straws in caps (straws in their caps) -> neem leaves in turbans [transformation] (job: ritual preparation for Moon's return)
+- Wise Woman (Wise Woman) -> dai-ma [localization] (job: spiritual guide and seer)
+- old mill (old mill) -> abandoned pucca well [localization] (job: dwelling of the Wise Woman)
+- brewpot (brewpot) -> tokni [localization] (job: tool for divination)
+- My faicks (My faicks!) -> Arre waah [localization] (job: exclamation of sudden realization)
+- settle (settle) -> charpoy [localization] (job: furniture in gathering place)
+- Inn (Inn) -> chaupal [localization] (job: gathering place for community)
+- darklings (darklings) -> mehndi raat [localization] (job: time of night when spirits are active)
+- hazel-twig (hazel-twig) -> tulsi stalk [localization] (job: protective charm against evil)
+- coffin candle cross (coffin, a candle, and a cross) -> earthen lamp, burial mound, and tulsi chauk [transformation] (job: symbolic trio marking sacred rescue site)
+- Our Lord (Our Lord) -> Hey Ram [localization] (job: prayer phrase for protection)
+- Drat (Drat) -> Chhod [localization] (job: curse word expressing anger)

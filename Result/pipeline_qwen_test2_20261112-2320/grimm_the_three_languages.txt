@@ -1,0 +1,68 @@
+STORY: grimm_the_three_languages
+
+== SKELETON ==
+CHARACTERS:
+- the youth (C1): the count's son; son of the count. Arc: transforms from being seen as useless and foolish to becoming a wise and capable leader through understanding non-human languages
+- the count (C2): the father; father of the youth. Arc: moves from disappointment and rejection to indirect acceptance through his son's success
+- C3 (C3): the lord of the castle
+- C4 (C4): the Pope
+- C5 (C5): cardinals
+- C6 (C6): two doves
+EVENTS:
+- E1 [grimm_the_three_languages_01] The count sends his son away to learn from a master because he cannot learn anything at home.
+- E2 [grimm_the_three_languages_01] After a year, the youth returns and says he has learned to understand dogs, which disappoints his father. (because of E1)
+- E3 [grimm_the_three_languages_01] The father sends the youth to a second master in another town. (because of E2)
+- E4 [grimm_the_three_languages_01] After another year, the youth returns and says he has learned to understand birds, which angers his father. (because of E3)
+- E5 [grimm_the_three_languages_01] The father sends the youth to a third master, threatening to disown him if he learns nothing. (because of E4)
+- E6 [grimm_the_three_languages_01] After a third year, the youth returns and says he has learned to understand frogs, which causes his father to order him killed. (because of E5)
+- E7 [grimm_the_three_languages_01] The servants take the youth into the forest but spare his life out of pity, and bring back animal parts as proof. (because of E6)
+- E8 [grimm_the_three_languages_02] The youth arrives at a fortress and volunteers to spend the night in a tower haunted by wild dogs. (because of E7)
+- E9 [grimm_the_three_languages_02] The youth calms the wild dogs by feeding them and understanding their language. (because of E8)
+- E10 [grimm_the_three_languages_02] The youth learns from the dogs that they are cursed to guard a treasure and tells the lord how to free them. (because of E9)
+- E11 [grimm_the_three_languages_02] The youth retrieves the treasure, the dogs disappear, and the land is freed from their howling. (because of E10)
+- E12 [grimm_the_three_languages_03] The youth decides to travel to a distant city and passes through a marsh where frogs are croaking. (because of E11)
+- E13 [grimm_the_three_languages_03] The youth understands the frogs' speech and becomes sad upon learning he is destined to become a leader. (because of E12)
+- E14 [grimm_the_three_languages_03] The youth arrives in the city where the religious leader has died and a successor must be chosen. (because of E13)
+- E15 [grimm_the_three_languages_03] Two white doves land on the youth's shoulders, which is seen as a divine sign. (because of E14)
+- E16 [grimm_the_three_languages_03] The religious authorities choose the youth as the new leader because of the sign from the doves. (because of E15)
+- E17 [grimm_the_three_languages_03] The youth accepts the role after being encouraged by the doves. (because of E16)
+- E18 [grimm_the_three_languages_03] The youth is formally appointed and performs his duties with the help of the doves. (because of E17)
+CONFLICT: The youth is rejected by his father and society for failing to learn conventional knowledge, but must prove his worth through unusual abilities others do not understand.
+RESOLUTION: The youth uses his unique understanding of animal languages to solve problems and is ultimately chosen for a high leadership role, fulfilling his destiny.
+THEME: True wisdom and value may come from unexpected sources, and what seems like failure can lead to great success.
+TONE: Folktale-like, with a tone of quiet wonder and moral clarity
+
+== CSIs (15) ==
+scene | span | category | foreignness
+01 | count | institutions | 3
+01 | Switzerland | names | 2
+01 | master | social_culture | 2
+01 | Lord have mercy on us | slang_idiom | 3
+02 | fortress | material_culture | 2
+02 | lord of the castle | institutions | 3
+02 | tower | material_culture | 2
+03 | Rome | names | 1
+03 | Pope | institutions | 2
+03 | cardinals | institutions | 3
+03 | divine and miraculous token | institutions | 3
+03 | anointed and consecrated | festivals_rituals | 3
+03 | mass | festivals_rituals | 3
+03 | his Holiness the Pope | institutions | 3
+03 | doves | ecology | 2
+
+== PLAN ==
+- count (count) -> Thakur [localization]
+- Switzerland: leave out
+- master (master) -> sadhu [localization]
+- Lord have mercy on us: leave out
+- fortress (fortress) -> garh [localization]
+- lord of the castle (lord of the castle) -> zamindar [localization]
+- tower (tower) -> burj [localization]
+- Rome (Rome) -> Kashi [transformation]
+- Pope (Pope) -> Jagadguru [localization]
+- cardinals (cardinals) -> pandits [localization]
+- divine and miraculous token (divine and miraculous token) -> divine sign [transformation]
+- papal consecration (anointed and consecrated) -> abhishek [localization]
+- mass (mass) -> satsang [transformation]
+- his Holiness the Pope (his Holiness the Pope) -> Jagadguru [localization]
+- doves (doves) -> doves [localization]

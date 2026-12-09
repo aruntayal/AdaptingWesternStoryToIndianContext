@@ -1,0 +1,13 @@
+{
+  "id": "kb1",
+  "source": "DIWALI",
+  "concept": "chai",
+  "facet": "drink",
+  "description": "Tea served with milk and sugar",
+  "confidence": 0.9,
+  "sub_region": "hindi-belt",
+  "norm": null,
+  "licence": "CC-BY-4.0",
+  "state": "Uttar Pradesh",
+  "url": "https://example.org/chai"
+}

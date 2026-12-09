@@ -1,0 +1,74 @@
+STORY: twain_riley_newspaper_correspondent
+
+== SKELETON ==
+CHARACTERS:
+- Riley (C1): newspaper correspondent. Arc: maintains his integrity and humor despite professional constraints, and expresses wit in a socially difficult moment
+EVENTS:
+- E1 [twain_riley_newspaper_correspondent_01] Riley works as a correspondent in Washington and writes serious letters for his newspaper despite being naturally humorous.
+- E2 [twain_riley_newspaper_correspondent_01] Riley explains that his employer demands factual reporting and rejects humor, which they misinterpret as dangerous. (because of E1)
+- E3 [twain_riley_newspaper_correspondent_01] Riley sometimes writes humorous passages for personal satisfaction, then deletes them to keep his job. (because of E2)
+- E4 [twain_riley_newspaper_correspondent_02] Riley shares stories of his varied past jobs and adventures with a roommate. (because of E1)
+- E5 [twain_riley_newspaper_correspondent_03] Riley tells a fictional story about publishing a newspaper on a drifting iceberg that eventually sinks. (because of E4)
+- E6 [twain_riley_newspaper_correspondent_04] Riley is described as helpful, skilled, and consistently kind to others.
+- E7 [twain_riley_newspaper_correspondent_04] Riley predicts the landlady will be emotionally overwhelmed after a neighbor's death and advises silence to avoid affecting the food.
+- E8 [twain_riley_newspaper_correspondent_05] The landlady becomes deeply emotional at breakfast, crying over the details of the woman's death. (because of E7)
+- E9 [twain_riley_newspaper_correspondent_05] The landlady asks Riley to suggest a tombstone epitaph that reflects the tragic manner of death. (because of E8)
+- E10 [twain_riley_newspaper_correspondent_05] Riley delivers a serious-faced, ironic response by quoting a biblical phrase that contrasts with the gruesome details. (because of E9)
+CONFLICT: Riley struggles to express his true personality through humor while conforming to the strict, serious expectations of his job and social environment.
+RESOLUTION: Riley finds a subtle way to express his wit in a moment of social tension, maintaining outward seriousness while delivering an ironic remark.
+THEME: The tension between personal expression and professional or social conformity can be navigated with wit and restraint.
+TONE: Humorous and ironic, with a surface of solemnity
+
+== CSIs (25) ==
+scene | span | category | foreignness
+01 | Washington | names | 2
+01 | San Francisco | names | 2
+01 | dailies | material_culture | 2
+02 | Isthmus | names | 3
+02 | San Juan River | names | 3
+02 | tenpins | social_culture | 3
+02 | tending bar | social_culture | 2
+02 | dancing-schools | institutions | 2
+03 | Alaska | names | 2
+03 | walruses | ecology | 3
+03 | Russia | names | 1
+03 | English flag | institutions | 2
+03 | British Possessions | institutions | 2
+03 | Stars and Stripes | institutions | 2
+03 | Mexico | names | 2
+03 | northeast trades | ecology | 3
+03 | Sandwich Islands | names | 3
+03 | Cannibal flag | institutions | 3
+03 | human barbecue | taboo | 3
+03 | the better a man liked a friend the better he enjoyed him | taboo | 3
+04 | negro | offensive | 3
+05 | Christmas | festivals_rituals | 2
+05 | tombstone | material_culture | 2
+05 | epitaph | institutions | 2
+05 | Well done, good and faithful servant | slang_idiom | 3
+
+== PLAN ==
+- Washington (Washington) -> Delhi [localization]
+- San Francisco (San Francisco) -> Mumbai [localization]
+- dailies (dailies) -> Sunday Book Market [localization]
+- Isthmus: leave out
+- San Juan River: leave out
+- tenpins (tenpins) -> lawn cricket [transformation]
+- tending bar (tending bar) -> running a paan shop [transformation]
+- dancing-schools (dancing-schools) -> classical music classes [transformation]
+- Alaska (Alaska) -> Ladakh [localization]
+- walruses (walruses) -> yaks [transformation]
+- Russia: keep
+- English flag (English flag) -> Union Jack [localization]
+- British Possessions (British Possessions) -> former princely states [localization]
+- Stars and Stripes (Stars and Stripes) -> Tricolour [localization]
+- Mexico (Mexico) -> Nepal [localization]
+- northeast trades (northeast trades) -> monsoon winds [transformation]
+- Sandwich Islands: leave out
+- Cannibal flag: leave out
+- human barbecue: leave out
+- negro: leave out
+- Christmas (Christmas) -> Holi [transformation]
+- tombstone (tombstone) -> stone carving [localization]
+- epitaph (epitaph) -> shilalekh [localization]
+- Well done, good and faithful servant (Well done, good and faithful servant) -> Satyam Shivam Sundaram [transformation]

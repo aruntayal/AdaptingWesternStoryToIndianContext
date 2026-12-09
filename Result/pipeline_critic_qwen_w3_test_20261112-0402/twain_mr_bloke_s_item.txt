@@ -1,0 +1,70 @@
+STORY: twain_mr_bloke_s_item
+
+== SKELETON ==
+CHARACTERS:
+- Mr. Bloke (C1): a man who submits a news item. Arc: He begins in deep emotional distress over an event involving a friend, but his emotional state leads to confusion rather than clarity; by the end, he is absent and his intentions remain misunderstood.
+- Sub-editor (C2): the person in charge of the newspaper temporarily. Arc: He starts as compassionate and eager to help, then becomes confused and frustrated after reading the unclear item, ending in regret and irritation over his decision to publish.
+- Head editor (C3): the superior in charge of the newspaper. Arc: He reacts with anger upon discovering the published item, expressing disapproval, but does not change; his role is to highlight the consequences of the sub-editor's actions.
+- Mr. Schuyler (C4): a man mentioned in the news item
+EVENTS:
+- E1 [twain_mr_bloke_s_item_01] Mr. Bloke enters the newspaper office late at night looking deeply distressed.
+- E2 [twain_mr_bloke_s_item_01] Mr. Bloke places a written item on the desk and leaves without further explanation. (because of E1)
+- E3 [twain_mr_bloke_s_item_01] Before leaving, Mr. Bloke speaks emotionally about the item being about a friend and becomes tearful. (because of E2)
+- E4 [twain_mr_bloke_s_item_01] The sub-editor, moved by Mr. Bloke's emotion, decides to publish the item despite the late hour. (because of E3)
+- E5 [twain_mr_bloke_s_item_01] The sub-editor stops the printing process to insert the item into the newspaper. (because of E4)
+- E6 [twain_mr_bloke_s_item_02] The newspaper publishes a confusing news item about a man named Mr. Schuyler and an unspecified distressing accident. (because of E5)
+- E7 [twain_mr_bloke_s_item_03] The head editor returns and angrily criticizes the sub-editor for publishing the item. (because of E6)
+- E8 [twain_mr_bloke_s_item_03] The sub-editor reflects on how his kindness led to the decision to publish without reading the item carefully. (because of E7)
+- E9 [twain_mr_bloke_s_item_03] The sub-editor decides to read the item for the first time to understand the problem. (because of E8)
+- E10 [twain_mr_bloke_s_item_04] After reading the item once, the sub-editor finds it confusing and decides to read it again. (because of E9)
+- E11 [twain_mr_bloke_s_item_05] The sub-editor reads the item multiple times but cannot determine what the accident was or who was affected. (because of E10)
+- E12 [twain_mr_bloke_s_item_05] The sub-editor questions the logic of the story, including how the man could be injured by a horse that had already passed him. (because of E11)
+- E13 [twain_mr_bloke_s_item_05] The sub-editor cannot understand the connection between the story and the warning about drinking. (because of E11)
+- E14 [twain_mr_bloke_s_item_05] The sub-editor becomes increasingly frustrated and suspects the item is meaningless. (because of E12, E13)
+- E15 [twain_mr_bloke_s_item_06] The sub-editor blames Mr. Bloke for writing an unclear and misleading item. (because of E14)
+- E16 [twain_mr_bloke_s_item_06] The sub-editor regrets his decision to publish and feels mentally overwhelmed by the confusion. (because of E15)
+- E17 [twain_mr_bloke_s_item_06] The sub-editor demands that future submissions from Mr. Bloke include clear explanations. (because of E16)
+CONFLICT: The sub-editor is emotionally manipulated into publishing a news item that turns out to be completely unclear and illogical, leading to professional consequences and personal frustration.
+RESOLUTION: The sub-editor realizes he was misled by emotion and resolves to require clarity in future submissions, though the original confusion remains unresolved.
+THEME: Emotional appeals can obscure truth and lead to poor decisions when clarity and critical thinking are ignored.
+TONE: Satirical and increasingly frustrated, highlighting confusion and absurdity.
+
+== CSIs (18) ==
+scene | span | category | foreignness
+01 | Mr. John William Bloke | names | 2
+01 | Virginia City | names | 3
+01 | sub-editor | institutions | 2
+02 | Mr. William Schuyler | names | 2
+02 | South Park | names | 3
+02 | 1850 | festivals_rituals | 1
+02 | runaway horse | ecology | 2
+02 | his wife's mother | social_norms | 2
+02 | reconnoitering | slang_idiom | 3
+02 | the fire of 1849 | festivals_rituals | 1
+02 | Christian woman | institutions | 2
+02 | glorious resurrection | institutions | 3
+02 | intoxicating bowl | material_culture | 3
+03 | head editor | institutions | 2
+03 | kicking the furniture | gestures_habits | 3
+03 | abusing me like a pickpocket | slang_idiom | 3
+05 | get my just deserts | slang_idiom | 3
+06 | intoxicating bowl | material_culture | 3
+
+== PLAN ==
+- John William Bloke (Mr. John William Bloke) -> Rajesh Kumar Mishra [localization]
+- Virginia City: leave out
+- sub-editor: keep
+- William Schuyler (Mr. William Schuyler) -> Ramesh Tiwari [localization]
+- South Park: leave out
+- 1850 (1850) -> 1992 [localization]
+- runaway horse (runaway horse) -> runaway tractor [localization]
+- mother-in-law: keep
+- reconnoitering (reconnoitering) -> checking the fields [transformation]
+- 1849 fire (the fire of 1849) -> Holi bonfire [localization]
+- Christian (Christian woman) -> Muslim [localization]
+- resurrection (glorious resurrection) -> afterlife reunion [transformation]
+- intoxicating bowl (intoxicating bowl) -> thandai with bhang [localization]
+- head editor: keep
+- kicking furniture in anger (kicking the furniture) -> slamming desk with hand [transformation]
+- abusing like a pickpocket (abusing me like a pickpocket) -> shouting like at a street thief [transformation]
+- just deserts (get my just deserts) -> face the consequences [transformation]

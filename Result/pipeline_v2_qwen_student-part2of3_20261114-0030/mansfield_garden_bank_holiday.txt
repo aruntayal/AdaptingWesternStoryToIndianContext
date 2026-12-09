@@ -1,0 +1,122 @@
+STORY: mansfield_garden_bank_holiday
+
+== SKELETON ==
+CHARACTERS:
+- C1 (C1): the stout man playing guitar
+- C2 (C2): the little chap playing flute
+- C3 (C3): the tall thin fiddler
+- C4 (C4): a young girl with a basket of strawberries
+- C5 (C5): the Australian soldier
+- C6 (C6): an old woman in a three-cornered hat
+- C7 (C7): a shrivelled Italian fortune-teller
+- C8 (C8): an auctioneer
+- C9 (C9): an elderly couple in a barouche; wife of C10; husband of C10
+- C10 (C10): the other elderly person in the barouche; wife of C9; husband of C9
+- C11 (C11): Professor Leonard
+- C12 (C12): a mother with a baby; mother of C13
+- C13 (C13): the baby; child of C12
+- C14 (C14): the father; husband of C12; father of C13
+EVENTS:
+- E1 [mansfield_garden_bank_holiday_01] three musicians play together in the sunlight, drawing a crowd
+- E2 [mansfield_garden_bank_holiday_01] the crowd gathers, eating fruit and sharing food (because of E1)
+- E3 [mansfield_garden_bank_holiday_01] the Australian soldier teases the young girl about eating strawberries (because of E2)
+- E4 [mansfield_garden_bank_holiday_02] the music breaks into bright pieces and dissolves, causing the crowd to scatter (because of E1)
+- E5 [mansfield_garden_bank_holiday_02] the crowd moves up the hill past stalls selling toys and feathers (because of E4)
+- E6 [mansfield_garden_bank_holiday_02] babies are seen wearing feathers threaded through their bonnets (because of E5)
+- E7 [mansfield_garden_bank_holiday_02] an old woman in a three-cornered hat gives final advice to buy and wear such a hat (because of E5)
+- E8 [mansfield_garden_bank_holiday_02] the wind and sun shift, creating a fleeting, lively atmosphere (because of E4)
+- E9 [mansfield_garden_bank_holiday_03] people drink lemonade and spill it while children gather around the ice-cream cart (because of E5)
+- E10 [mansfield_garden_bank_holiday_03] a fortune-teller uses birds to predict the future for onlookers (because of E9)
+- E11 [mansfield_garden_bank_holiday_03] a motor-car with a blonde woman rushes past, interrupting the fortune-telling (because of E10)
+- E12 [mansfield_garden_bank_holiday_03] an auctioneer displays his licence and fails to sell a watch (because of E9)
+- E13 [mansfield_garden_bank_holiday_04] a barouche with an elderly couple rolls down the hill
+- E14 [mansfield_garden_bank_holiday_04] Professor Leonard reads fortunes from faces under a tree (because of E13)
+- E15 [mansfield_garden_bank_holiday_04] the crowd reaches the top of the hill and enters the public-house (because of E14)
+- E16 [mansfield_garden_bank_holiday_04] the father brings a drink to the mother sitting on the pavement (because of E15)
+- E17 [mansfield_garden_bank_holiday_04] the father elbows his way back into the public-house (because of E16)
+- E18 [mansfield_garden_bank_holiday_04] children gather thickly outside the public-house doors (because of E15)
+- E19 [mansfield_garden_bank_holiday_04] the sun burns fiercely as people continue climbing the hill with their purchases (because of E5)
+- E20 [mansfield_garden_bank_holiday_04] the crowd is drawn upward into the bright radiance, suggesting a collective movement toward fleeting joy (because of E19)
+CONFLICT: The tension between fleeting joy and the inevitable return to ordinary life underlies the celebration.
+RESOLUTION: The crowd ascends into radiant light, suspended in a moment of collective exhilaration with no resolution beyond the moment itself.
+THEME: The transient beauty of communal festivity and the human desire to grasp joy before it vanishes.
+TONE: Lyrical and ephemeral, capturing joy that is vivid yet fragile, heightened by sensory detail and fleeting impressions.
+
+== CSIs (35) ==
+scene | span | category | foreignness
+01 | flannel trousers | material_culture | 2
+01 | straw hat | material_culture | 2
+01 | felt hat | material_culture | 2
+01 | button boots | material_culture | 3
+01 | velvet bodices | material_culture | 3
+01 | muslins | material_culture | 2
+01 | khaki | material_culture | 1
+01 | sailors | social_culture | 2
+01 | hospital boys | social_culture | 3
+01 | Australian soldier | names | 2
+01 | ’Ool ’ave a tickler? | slang_idiom | 3
+02 | tickler | material_culture | 3
+02 | tuppence | currency_units | 3
+02 | golliwog | material_culture | 3
+02 | jumping donkey | material_culture | 3
+02 | chewing gum | material_culture | 2
+02 | three-cornered ’at | material_culture | 3
+02 | feathers | material_culture | 2
+02 | flying day | social_culture | 3
+03 | lemonade | material_culture | 2
+03 | ice-cream cart | material_culture | 2
+03 | love-birds | material_culture | 3
+03 | motor-car | material_culture | 1
+03 | chauffeur | social_culture | 2
+03 | auctioneer | institutions | 2
+03 | licence | institutions | 2
+04 | barouche | material_culture | 3
+04 | Professor Leonard | names | 2
+04 | cap and gown | material_culture | 3
+04 | London, Paris and Brussels Exhibition | names | 2
+04 | sixpence | currency_units | 3
+04 | public-house | material_culture | 3
+04 | beer | taboo | 2
+04 | dark, brownish stuff | material_culture | 3
+04 | swing-doors | material_culture | 2
+
+== PLAN ==
+- flannel trousers (flannel trousers) -> a faded cotton kurta-pyjama [localization] (job: marks the stout man as oddly dressed)
+- straw hat (straw hat) -> a torn gamchha tied as a turban [localization] (job: absurd, ill-fitting headwear adding to comic appearance)
+- felt hat (felt hat) -> a soiled safa (turban) [localization] (job: hides the flute player's face, adds mystery)
+- button boots (button boots) -> worn plastic chappals with broken straps [localization] (job: emphasizes the fiddler's shabbiness and oddity)
+- velvet bodices (velvet bodices) -> old brocade cholis [localization] (job: evokes old-fashioned, gaudy women's wear)
+- muslins (muslins) -> cotton muslin sarees [localization] (job: suggests light, airy women's summer clothing)
+- khaki (khaki) -> khaki police uniforms [localization] (job: denotes men in uniform or service roles)
+- sailors (sailors) -> pilgrims with cloth bundles [transformation] (job: adds to the crowd's cosmopolitan variety)
+- hospital boys (hospital boys) -> medical interns in white coats [transformation] (job: suggests young working-class men in uniform)
+- Australian soldier (Australian soldier) -> a tourist from Australia in casual clothes [transformation] (job: foreign presence, adds playful, teasing energy)
+- ’Ool ’ave a tickler? (’Ool ’ave a tickler?) -> “Wanna try some thandai?” [transformation] (job: slangy, flirtatious offer of a treat)
+- tickler (tickler) -> thandai cup [localization] (job: a whimsical treat sold at a fair)
+- tuppence (tuppence) -> ten rupees [localization] (job: small coin, establishes price and value)
+- golliwog (golliwog) -> a terracotta golu doll [localization] (job: a strange toy for sale, part of fairground clutter)
+- jumping donkey (jumping donkey) -> a string-operated kathputli [localization] (job: a whimsical toy that moves, draws children)
+- chewing gum (chewing gum) -> paan [localization] (job: a modern treat sold at a stall)
+- three-cornered hat (three-cornered ’at) -> a paper topi with three peaks [localization] (job: absurd, symbolic headwear, final advice)
+- feathers (feathers) -> colored tassels on baby caps [localization] (job: bright, decorative, worn by babies for festivity)
+- flying day (flying day) -> a windy Holi morning with swirling colors [localization] (job: evokes a lively, shifting atmosphere of wind and sun)
+- lemonade (lemonade) -> nimbu pani [localization] (job: a refreshing drink consumed in heat)
+- ice-cream cart (ice-cream cart) -> a kulfi cart with brass containers [localization] (job: a bright, attractive vendor drawing children)
+- love-birds (love-birds) -> caged doves [localization] (job: caged birds used in fortune-telling)
+- motor-car (motor-car) -> a speeding auto-rickshaw [localization] (job: sudden, disruptive movement interrupting a ritual)
+- chauffeur (chauffeur) -> auto-rickshaw driver [localization] (job: driver of a motor vehicle, part of modern intrusion)
+- auctioneer (auctioneer) -> a street vendor with a loudspeaker [localization] (job: a performer selling goods with legal authority)
+- licence (licence) -> a government-issued street vendor ID [transformation] (job: proof of legitimacy, adds stakes to auctioneer's claim)
+- barouche (barouche) -> a decorated cycle rickshaw [localization] (job: an old-fashioned carriage drawing attention)
+- Professor Leonard (Professor Leonard) -> Pandit Ji from the Kashi Vidvat Parishad [localization] (job: a fortune-teller with academic pretensions)
+- cap and gown (cap and gown) -> a dhoti-kurta with a shawl and tilak [localization] (job: academic costume, adds gravitas and absurdity)
+- London, Paris and Brussels Exhibition (London, Paris and Brussels Exhibition) -> the All-India Astrology and Palmistry Mela [transformation] (job: lends false grandeur to the fortune-teller's claim)
+- sixpence (sixpence) -> twenty rupees [localization] (job: small coin paid for a fortune)
+- public-house (public-house) -> a crowded chai dhaba with a rooftop [transformation] (job: a place of drinking and loud gathering)
+- beer (beer; dark, brownish stuff) -> sweet, milky tea with elaichi [transformation] (job: suggests intoxication and adult revelry)
+- swing-doors (swing-doors) -> a curtained doorway [localization] (job: entrance where children cluster, visual bottleneck)
+- Aren (Aren) -> “Arre wah!” [transformation] (job: exclamation of delight, slightly posh tone)
+- Fevvers (Fevvers) -> “Balle balle!” [transformation] (job: brand name or cry of excitement)
+- Italian (Italian) -> a Tamil astrologer with a parrot [transformation] (job: foreign fortune-teller, adds exoticism)
+- Jews (Jews) -> Sikh businessmen in suits [transformation] (job: denotes a distinct, well-dressed minority)
+- Ticklers (Ticklers) -> Thandai King [transformation] (job: brand name for a whimsical product)

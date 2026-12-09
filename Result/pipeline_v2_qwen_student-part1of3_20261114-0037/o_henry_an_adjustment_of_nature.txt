@@ -1,0 +1,160 @@
+STORY: o_henry_an_adjustment_of_nature
+
+== SKELETON ==
+CHARACTERS:
+- Kraft (C1): a painter and one of the narrator's friends; friend of Judkins; friend of the narrator. Arc: reveals that his actions were partly self-serving, not purely idealistic
+- Judkins (C2): a poet and one of the narrator's friends; friend of Kraft; friend of the narrator
+- the narrator (C3): a writer and one of the trio; friend of Kraft; friend of Judkins. Arc: comes to understand the mixed motives behind a past act of loyalty
+- the Klondiker (C4): a recently arrived miner with sudden wealth. Arc: goes from confident and eager to disoriented and incapacitated
+- Milly (C5): a waitress at the restaurant. Arc: remains unchanged, symbolizing a fixed point in the world
+- Cypher (C6): the owner of the restaurant
+EVENTS:
+- E1 [o_henry_an_adjustment_of_nature_01] the narrator, Kraft, and Judkins regularly eat at a restaurant where they sometimes pay and sometimes do not
+- E2 [o_henry_an_adjustment_of_nature_02] the friends admire Milly, the waitress, as a perfect part of the restaurant’s atmosphere (because of E1)
+- E3 [o_henry_an_adjustment_of_nature_03] the friends fear that Milly will be taken from the restaurant by a wealthy outsider who will marry her (because of E2)
+- E4 [o_henry_an_adjustment_of_nature_04] the Klondiker arrives at the restaurant and immediately bonds with the narrator, Kraft, and Judkins (because of E3)
+- E5 [o_henry_an_adjustment_of_nature_05] the Klondiker sees Milly and declares his intention to marry her (because of E4)
+- E6 [o_henry_an_adjustment_of_nature_05] the narrator, Kraft, and Judkins cheerfully take the Klondiker out to drink (because of E5)
+- E7 [o_henry_an_adjustment_of_nature_06] Kraft spends all his money buying drinks for the group (because of E6)
+- E8 [o_henry_an_adjustment_of_nature_06] Judkins and the narrator spend their remaining money to continue buying drinks (because of E7)
+- E9 [o_henry_an_adjustment_of_nature_06] Kraft insults the Klondiker by implying he is stingy, provoking him to spend his own money on drinks (because of E8)
+- E10 [o_henry_an_adjustment_of_nature_06] the Klondiker spends large amounts of money on alcohol (because of E9)
+- E11 [o_henry_an_adjustment_of_nature_06] the Klondiker becomes disoriented and babbling from drinking (because of E10)
+- E12 [o_henry_an_adjustment_of_nature_06] the narrator, Kraft, and Judkins have the Klondiker taken to a small hotel and put to bed with his belongings (because of E11)
+- E13 [o_henry_an_adjustment_of_nature_06] the friends return to the restaurant and celebrate with Milly (because of E12)
+- E14 [o_henry_an_adjustment_of_nature_07] the friends later gain money and stop eating at the restaurant (because of E13)
+- E15 [o_henry_an_adjustment_of_nature_07] the narrator sees a painting by Kraft and recognizes its connection to Milly (because of E14)
+- E16 [o_henry_an_adjustment_of_nature_07] the narrator visits Kraft and learns that their actions were partly motivated by self-interest (because of E15)
+CONFLICT: the friends fear that a wealthy outsider will remove Milly from her natural place in the restaurant, disrupting the harmony they cherish
+RESOLUTION: they prevent the Klondiker from proposing to Milly by getting him too disoriented to act, preserving her role in the restaurant
+THEME: idealism can mask self-interest, and human actions often serve multiple motives
+TONE: wry, nostalgic, and gently ironic
+
+== CSIs (54) ==
+scene | span | category | foreignness
+01 | $5,000 | currency_units | 3
+01 | Eighth Avenue | names | 3
+01 | Cypher’s | names | 3
+01 | Napoleon III. | names | 3
+01 | Hendrik Hudson | names | 3
+01 | clams | material_culture | 3
+02 | Minerva | names | 3
+02 | Venus | names | 3
+02 | Palisades | names | 3
+02 | Hudson River | names | 3
+02 | Pharaoh | names | 2
+02 | Yosemite | names | 3
+03 | Haydn | names | 3
+03 | pistache ice cream | material_culture | 2
+03 | Caesar | names | 3
+03 | Brutus | names | 3
+03 | Carnegie medal | names | 3
+03 | Morgan | names | 3
+03 | Wisconsin | names | 3
+03 | Badgers | names | 3
+03 | beanery | material_culture | 3
+03 | Sunday newspaper | material_culture | 2
+04 | Alaska | names | 3
+04 | North River | names | 3
+04 | dog team | material_culture | 3
+04 | hash house | material_culture | 3
+04 | camps | social_culture | 3
+04 | trail | material_culture | 3
+04 | Chilcoot | names | 3
+04 | Klondiker | names | 3
+04 | nuggets | material_culture | 3
+04 | ptarmigans | ecology | 3
+04 | bead work | material_culture | 3
+04 | seal pelts | material_culture | 3
+05 | bank drafts | material_culture | 3
+05 | canned peaches | material_culture | 2
+05 | mushed | ecology | 3
+05 | Pullmans | material_culture | 3
+05 | niggers | offensive | 3
+05 | Mount Saint Elias | names | 3
+05 | gulch | ecology | 3
+05 | diamond tiaras | material_culture | 3
+05 | hand-embroidered silk Paris gowns | material_culture | 3
+05 | skillet | material_culture | 2
+06 | whiskey and milk | material_culture | 3
+06 | silver | currency_units | 3
+06 | notes | currency_units | 3
+06 | fluids | material_culture | 3
+06 | dairy restaurant | material_culture | 3
+06 | Indian dance | social_culture | 3
+07 | Boadicea | names | 3
+07 | Bronx | names | 3
+07 | corned-beef hash with poached egg | material_culture | 3
+07 | cottage | material_culture | 3
+
+== PLAN ==
+- dollar ($5,000) -> lakh [localization] (job: denotes large sum of money in art sale)
+- Eighth Avenue (Eighth Avenue) -> Godowlia [localization] (job: names restaurant street location)
+- Cypher’s (Cypher’s) -> Chai Gully [localization] (job: names the restaurant)
+- Napoleon III (Napoleon III.) -> district magistrate [transformation] (job: compares restaurant owner's authority)
+- Hendrik Hudson (Hendrik Hudson) -> British collector [transformation] (job: evokes distant historical eater)
+- clams (clams) -> pilau rice [transformation] (job: exotic food from past era)
+- Minerva (Minerva) -> Saraswati [transformation] (job: mythological comparison to Milly's role)
+- Venus (Venus) -> Rambha [transformation] (job: mythological comparison to flirtation)
+- Palisades (Palisades) -> ghats [transformation] (job: dramatic natural landmark metaphor)
+- Hudson River (Hudson River) -> Ganga [localization] (job: foggy river setting for metaphor)
+- Pharaoh (Pharaoh) -> Ravana [transformation] (job: mythic source of plagues/pests)
+- Yosemite (Yosemite) -> Kedarnath [transformation] (job: evokes sublime natural beauty)
+- Haydn (Haydn) -> Ravi Shankar [transformation] (job: represents refined harmony in art)
+- pistache ice cream (pistache ice cream) -> heeralal kulfi [localization] (job: exotic dessert paired with art)
+- Caesar (Caesar) -> Ashoka [transformation] (job: symbol of downfall by betrayal)
+- Brutus (Brutus) -> Dronacharya [transformation] (job: betrayer archetype)
+- Carnegie medal (Carnegie medal) -> Padma Shri [transformation] (job: ironic award for heroism)
+- Morgan (Morgan) -> real estate tycoon [transformation] (job: patron corrupting art)
+- Wisconsin (Wisconsin) -> Chhattisgarh [transformation] (job: distant rural American state)
+- beanery (beanery) -> dhaba [localization] (job: cheap restaurant for workers)
+- Sunday newspaper (Sunday newspaper) -> Sunday supplement [localization] (job: source of sensational headlines)
+- Alaska (Alaska) -> Arunachal [transformation] (job: remote mining frontier)
+- North River (North River) -> Assi Ghat [localization] (job: ferry location in city)
+- dog team (dog team) -> jeep [transformation] (job: symbol of frontier travel)
+- hash house (hash house) -> mess [localization] (job: derogatory term for cheap eatery)
+- camps (camps) -> labour lines [transformation] (job: frontier social code)
+- trail (trail) -> forest track [transformation] (job: frontier path of hardship)
+- Chilcoot (Chilcoot) -> Nathu La [transformation] (job: iconic frontier pass)
+- Klondiker (Klondiker) -> coal miner [localization] (job: gold miner with sudden wealth)
+- nuggets (nuggets) -> gold biscuits [transformation] (job: tangible proof of mining wealth)
+- ptarmigan (ptarmigans) -> wood carvings [transformation] (job: exotic frontier souvenir)
+- bead work (bead work) -> bead jewelry [localization] (job: frontier craft souvenir)
+- seal pelts (seal pelts) -> shawl [transformation] (job: wild frontier animal product)
+- bank drafts (bank drafts) -> demand drafts [localization] (job: proof of large wealth)
+- canned peaches (canned peaches) -> imported mangoes [transformation] (job: luxury processed food)
+- mushed (mushed) -> rattled [transformation] (job: frontier travel verb)
+- Pullmans (Pullmans) -> AC coach [localization] (job: luxury train car)
+- niggers: leave out
+- Mount Saint Elias (Mount Saint Elias) -> Kailash [transformation] (job: towering natural monument)
+- gulch (gulch) -> alley [transformation] (job: narrow valley with sudden light)
+- tiaras (diamond tiaras) -> maang tikka [transformation] (job: symbol of aristocratic marriage)
+- Paris gowns (hand-embroidered silk Paris gowns) -> designer lehenga [transformation] (job: luxury Western clothing)
+- skillet (skillet) -> tawa [localization] (job: symbol of humble domestic life)
+- whiskey and milk (whiskey and milk) -> whisky with milk [localization] (job: alcoholic drink order)
+- silver (silver) -> cash [localization] (job: currency for drinking spree)
+- notes (notes) -> rupee notes [localization] (job: paper money spent freely)
+- fluids (fluids) -> drinks [localization] (job: euphemism for alcohol)
+- dairy restaurant (dairy restaurant) -> dhaba [localization] (job: cheap eatery where proposal might happen)
+- Indian dance (Indian dance) -> bhangra [localization] (job: celebratory group dance)
+- Boadicea (Boadicea) -> Rani of Jhansi [transformation] (job: painting title evoking heroic woman)
+- Bronx (Bronx) -> Noida [transformation] (job: distant suburb bought with money)
+- corned-beef hash (corned-beef hash with poached egg) -> aloo paratha [transformation] (job: nostalgic comfort food)
+- cottage (cottage) -> flat [localization] (job: suburban home bought with windfall)
+- Adjustment: keep
+- Alaskan (Alaskan) -> coal miner [localization] (job: miner from frontier)
+- Bill (Bill) -> Vijay [localization] (job: first name of poet)
+- Enlivening (Enlivening) -> Nourishing [transformation] (job: whimsical title for Milly)
+- Evehood (Evehood) -> innocence [transformation] (job: quality of primal womanhood)
+- Judkins (Judkins) -> Dubey [localization] (job: poet's surname)
+- Kraft (Kraft) -> Arvind [localization] (job: painter's name)
+- Milly (Milly) -> Meera [localization] (job: waitress name)
+- Pittsburger (Pittsburger) -> Gulf returnee [transformation] (job: wealthy outsider suitor)
+- Satan (Satan) -> cunning fox [transformation] (job: evokes cunning persuasion)
+- Seattle (Seattle) -> Dibrugarh [transformation] (job: distant city of origin)
+- Unerring: keep
+- Winsome: keep
+- York: keep
+- Wagnerian: keep
+- Woodsman: keep
+- Badgers: keep

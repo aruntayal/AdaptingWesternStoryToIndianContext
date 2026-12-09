@@ -1,0 +1,30 @@
+{
+ "test": [
+  "andersen_the_swineherd",
+  "grimm_clever_gretel",
+  "grimm_the_white_snake",
+  "grimm_briar_rose",
+  "grimm_old_sultan",
+  "twain_aurelia_s_unfortunate_young_man",
+  "twain_mr_bloke_s_item",
+  "o_henry_memoirs_of_a_yellow_dog",
+  "o_henry_sixes_sevens_at_arms_with_morpheus",
+  "o_henry_voice_city_a_comedy_in_rubber",
+  "saki_beasts_cousin_teresa",
+  "saki_beasts_the_dreamer",
+  "saki_beasts_the_romancers",
+  "saki_beasts_the_stake",
+  "saki_beasts_the_stalled_ox",
+  "scott_viger_the_bobolink",
+  "lawson_billy_boils_the_shearing_of_the_cook_s_dog",
+  "lawson_billy_boils_she_wouldn_t_speak",
+  "lawson_billy_boils_bogg_of_geebung",
+  "lawson_billy_boils_an_unfinished_love_story"
+ ],
+ "replaced": {
+  "twain_the_petrified_man": "o_henry_memoirs_of_a_yellow_dog",
+  "mansfield_garden_bank_holiday": "saki_beasts_cousin_teresa",
+  "lawson_billy_boils_in_a_wet_season": "lawson_billy_boils_the_shearing_of_the_cook_s_dog",
+  "lawson_billy_boils_remailed": "lawson_billy_boils_an_unfinished_love_story"
+ }
+}

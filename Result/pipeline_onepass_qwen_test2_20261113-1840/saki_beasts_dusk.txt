@@ -1,0 +1,57 @@
+STORY: saki_beasts_dusk
+
+== SKELETON ==
+CHARACTERS:
+- Norman Gortsby (C1): a man on a bench. Arc: moves from cynical detachment to self-doubt and humility
+- the young man (C2): a distressed youth. Arc: shifts from desperate deception to momentary vulnerability
+- the elderly gentleman (C3): a defeated older man. Arc: revealed as the true victim of forgetfulness
+EVENTS:
+- E1 [saki_beasts_dusk_01] a man on a bench observes the dusk as a time for the defeated
+- E2 [saki_beasts_dusk_03] an elderly gentleman with a defeated air leaves the bench
+- E3 [saki_beasts_dusk_03] a young man takes the seat beside the man on the bench (because of E2)
+- E4 [saki_beasts_dusk_04] the young man claims to have lost his hotel and all his money (because of E3)
+- E5 [saki_beasts_dusk_05] the man on the bench doubts the story because the young man cannot produce the soap (because of E4)
+- E6 [saki_beasts_dusk_05] the young man leaves in apparent frustration (because of E5)
+- E7 [saki_beasts_dusk_06] the man on the bench finds a cake of soap by the bench (because of E6)
+- E8 [saki_beasts_dusk_06] the man on the bench chases after the young man to return the soap (because of E7)
+- E9 [saki_beasts_dusk_06] the man on the bench lends the young man a small coin after accepting the story as true (because of E8)
+- E10 [saki_beasts_dusk_07] the young man accepts the money and flees (because of E9)
+- E11 [saki_beasts_dusk_07] the man on the bench sees the elderly gentleman searching under the bench (because of E10)
+- E12 [saki_beasts_dusk_07] the elderly gentleman reveals he lost a cake of soap (because of E11)
+CONFLICT: a man must judge whether a stranger's desperate story is true, based on circumstantial evidence.
+RESOLUTION: the man believes the story when he finds the soap, but later learns the soap belonged to someone else, revealing his misjudgment.
+THEME: the danger of relying on appearances and the fallibility of human judgment.
+TONE: cynical, observant, and ultimately ironic
+
+== CSIs (13) ==
+scene | span | category | foreignness
+01 | Norman Gortsby | names | 2
+01 | the Park | names | 3
+01 | the Row | names | 3
+01 | Hyde Park Corner | names | 3
+03 | half-crown | currency_units | 3
+03 | ninepence | currency_units | 3
+04 | Patagonian Hotel | names | 3
+04 | Berkshire Square | names | 3
+04 | a shilling | currency_units | 3
+04 | twopence | currency_units | 3
+06 | sovereign | currency_units | 3
+06 | Knightsbridge | names | 3
+07 | the Embankment | names | 3
+
+== PLAN ==
+- Norman Gortsby (Norman Gortsby) -> Amitabh Malhotra [localization] (job: name of the main observer character)
+- the Park (the Park) -> Dashashwamedh Promenade [localization] (job: public urban space where people sit and interact)
+- the Row (the Row) -> Assi Road [localization] (job: major road with traffic and urban energy)
+- Hyde Park Corner (Hyde Park Corner) -> Lal Bahadur Shastri Chowk [localization] (job: landmark with traffic and city noise)
+- half-crown (half-crown) -> fifty rupees [localization] (job: small sum of money indicating modest luxury)
+- ninepence (ninepence) -> ten rupees [localization] (job: small sum for a minor personal adornment)
+- Patagonian Hotel (Patagonian Hotel) -> Ganges View Hotel [localization] (job: fictitious upscale hotel to sound credible)
+- Berkshire Square (Berkshire Square) -> Sarnath Enclave [localization] (job: fictional upscale address to sound legitimate)
+- shilling (a shilling) -> a hundred rupees [localization] (job: modest sum of money carried on person)
+- twopence (twopence) -> two ten-rupee coins [localization] (job: trivial remaining sum, showing destitution)
+- sovereign (sovereign) -> five hundred rupees [localization] (job: larger loan amount offered in good faith)
+- Knightsbridge (Knightsbridge) -> Cantt Market [localization] (job: bustling urban area to flee toward)
+- the Embankment (the Embankment) -> Assi Ghat [localization] (job: urban riverside area to move toward)
+- Consul (Consul) -> district welfare officer [localization] (job: official authority one could approach for help)
+- London (London) -> Varanasi [localization] (job: large city where one might be friendless)

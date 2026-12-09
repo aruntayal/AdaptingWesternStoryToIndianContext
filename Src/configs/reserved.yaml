@@ -1,0 +1,6 @@
+# Stories used as B1 worked examples. They are never evaluated and never used for training.
+# Every selection script must read this list and exclude these ids.
+b1_examples:
+  - grimm_the_old_man_and_his_grandson
+  - andersen_the_real_princess
+  - grimm_the_straw_the_coal_and_the_bean

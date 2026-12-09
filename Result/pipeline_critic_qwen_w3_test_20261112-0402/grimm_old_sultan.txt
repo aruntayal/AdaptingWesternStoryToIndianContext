@@ -1,0 +1,56 @@
+STORY: grimm_old_sultan
+
+== SKELETON ==
+CHARACTERS:
+- Sultan (C1): an old dog; master of the shepherd; friend of the wolf. Arc: goes from fearing abandonment to being valued and secure, then stands by his principles and gains respect
+- the shepherd (C2): the dog's master; master of Sultan; spouse of the shepherd's wife. Arc: changes from wanting to discard the dog to appreciating and protecting him
+- the wolf (C3): a wild animal and the dog's friend; friend of Sultan. Arc: goes from helpful ally to vengeful enemy, then to humbled and reconciled
+- the shepherd's wife (C4): the dog's defender; spouse of the shepherd
+- the boar (C5): an animal ally of the wolf; ally of the wolf
+- the cat (C6): a three-legged farm animal; ally of Sultan. Arc: gains unexpected importance despite physical limitations
+EVENTS:
+- E1 [grimm_old_sultan_01] The shepherd decides to kill his old dog because the dog can no longer work.
+- E2 [grimm_old_sultan_01] The shepherd's wife argues to spare the dog due to his long service. (because of E1)
+- E3 [grimm_old_sultan_01] The dog overhears the conversation and becomes afraid for his life. (because of E1)
+- E4 [grimm_old_sultan_02] The dog seeks help from his friend the wolf. (because of E3)
+- E5 [grimm_old_sultan_02] The wolf suggests a plan for the dog to appear to save the child and earn his keep. (because of E4)
+- E6 [grimm_old_sultan_02] The wolf pretends to steal the child, and the dog rescues it. (because of E5)
+- E7 [grimm_old_sultan_02] The shepherd and his wife thank the dog and promise to care for him. (because of E6)
+- E8 [grimm_old_sultan_03] The wolf returns and asks the dog to allow him to steal sheep in the future. (because of E7)
+- E9 [grimm_old_sultan_03] The dog refuses to betray his master and warns him about the wolf's plan. (because of E8)
+- E10 [grimm_old_sultan_03] The shepherd catches the wolf trying to steal a sheep and beats him. (because of E9)
+- E11 [grimm_old_sultan_03] The wolf becomes angry and vows revenge on the dog. (because of E10)
+- E12 [grimm_old_sultan_03] The wolf sends the boar to challenge the dog to a fight. (because of E11)
+- E13 [grimm_old_sultan_03] The dog brings the three-legged cat as his second. (because of E12)
+- E14 [grimm_old_sultan_04] The wolf and boar misinterpret the cat's appearance and movements as threatening. (because of E13)
+- E15 [grimm_old_sultan_04] The boar hides but reveals himself when the cat attacks his ear, thinking it is a mouse. (because of E14)
+- E16 [grimm_old_sultan_04] The dog and cat discover the wolf hiding in a tree. (because of E15)
+- E17 [grimm_old_sultan_04] The dog and cat shame the wolf and boar for their cowardice. (because of E16)
+- E18 [grimm_old_sultan_04] The wolf promises to make peace with the dog. (because of E17)
+CONFLICT: The old dog must save himself from being killed by proving his worth, then faces a moral choice between loyalty and self-interest, followed by a threat from a vengeful former ally.
+RESOLUTION: The dog proves his loyalty, thwarts the wolf's revenge, and forces reconciliation through cleverness and courage.
+THEME: Loyalty and integrity lead to lasting security and respect, even in old age.
+TONE: Folktale-like, with moments of tension, humor, and moral clarity.
+
+== CSIs (9) ==
+scene | span | category | foreignness
+01 | shepherd | social_culture | 2
+01 | Sultan | names | 2
+02 | wolf | ecology | 3
+02 | hedge | material_culture | 3
+02 | cushion | material_culture | 2
+03 | cudgel | material_culture | 2
+03 | boar | ecology | 3
+03 | three-legged cat | ecology | 2
+04 | barn | material_culture | 3
+
+== PLAN ==
+- shepherd (shepherd) -> gochara (cattle herder) from a Yadav family [localization]
+- Sultan (Sultan) -> Buddhu [localization]
+- wolf: keep
+- hedge (hedge) -> thorny babul hedge [localization]
+- cushion (cushion) -> gadda (cotton-filled mat) [localization]
+- cudgel (cudgel) -> lathi (bamboo staff) [localization]
+- boar: keep
+- cat (three-legged cat) -> teen-paavli billi (three-legged cat) [localization]
+- barn (barn) -> goshala (cattle shed) [localization]

@@ -1,0 +1,35 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+andersen_the_happy_family_01,dock-leaf,ecology,3,word,dock-leaf,paper
+andersen_the_happy_family_01,apron,material_culture,2,word,apron,paper
+andersen_the_happy_family_01,burdock,ecology,3,word,burdock,paper
+andersen_the_happy_family_01,white snails,ecology,2,word,white snails,paper
+andersen_the_happy_family_01,manor-house,material_culture,3,word,manor-house,"paper; written ""manor house"""
+andersen_the_happy_family_01,fricassees,,,word,fricassees,"paper; written ""fricasses""; cat and foreignness left blank on the sheet"
+andersen_the_happy_family_01,silver dish,material_culture,2,word,silver dish,"paper; written ""silver-dish"""
+andersen_the_happy_family_01,chafers,ecology,3,word,chafers,paper
+andersen_the_happy_family_01,plum-tree,ecology,2,word,plum-tree,paper
+andersen_the_happy_family_01,genteel,social_norms,3,word,genteel,paper
+andersen_the_happy_family_02,Dame,names,3,word,Dame,paper
+andersen_the_happy_family_02,stalk,ecology,3,word,stalk,paper
+andersen_the_happy_family_02,burdock,ecology,3,word,burdock,auto-repeat from scene 01
+andersen_the_happy_family_02,white snails,ecology,2,word,white snails,auto-repeat from scene 01
+andersen_the_happy_family_02,manor-house,material_culture,3,word,manor-house,auto-repeat from scene 01
+andersen_the_happy_family_02,silver dish,material_culture,2,word,silver dish,auto-repeat from scene 01
+andersen_the_happy_family_03,black snails,ecology,2,word,black snails,paper
+andersen_the_happy_family_03,burdocks,ecology,3,word,burdock,auto-repeat from scene 01
+andersen_the_happy_family_03,manor-house,material_culture,3,word,manor-house,auto-repeat from scene 01
+andersen_the_happy_family_03,silver dish,material_culture,2,word,silver dish,auto-repeat from scene 01
+andersen_the_happy_family_03,dame,names,3,word,Dame,auto-repeat from scene 02
+andersen_the_happy_family_03,stalk,ecology,3,word,stalk,auto-repeat from scene 02
+andersen_the_happy_family_04,white gnats,ecology,3,word,white gnats,paper
+andersen_the_happy_family_04,ant-hill,ecology,2,word,ant-hill,paper
+andersen_the_happy_family_04,gooseberry bush,ecology,3,word,gooseberry bush,paper
+andersen_the_happy_family_04,old enough to be married,social_norms,2,word,old enough to be married,paper
+andersen_the_happy_family_04,burdocks,ecology,3,word,burdock,auto-repeat from scene 01
+andersen_the_happy_family_05,dowry,social_norms,1,word,dowry,paper
+andersen_the_happy_family_05,inheritance,social_norms,2,word,inheritance,paper
+andersen_the_happy_family_05,progeny,ecology,3,word,progeny,paper
+andersen_the_happy_family_05,burdocks,ecology,3,word,burdock,auto-repeat from scene 01
+andersen_the_happy_family_05,manor-house,material_culture,3,word,manor-house,auto-repeat from scene 01
+andersen_the_happy_family_05,silver dishes,material_culture,2,word,silver dish,auto-repeat from scene 01
+andersen_the_happy_family_05,Dame,names,3,word,Dame,auto-repeat from scene 02

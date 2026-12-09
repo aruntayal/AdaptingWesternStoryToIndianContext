@@ -1,0 +1,68 @@
+STORY: grimm_clever_gretel
+
+== SKELETON ==
+CHARACTERS:
+- Gretel (C1): the cook; employee of of the master. Arc: becomes increasingly self-indulgent and takes advantage of her position, but uses quick thinking to avoid punishment
+- the master (C2): the household owner; employer of of Gretel. Arc: remains unchanged; ends up deceived and outwitted
+- the guest (C3): a visitor. Arc: flees out of fear and misunderstanding, remains unchanged
+EVENTS:
+- E1 [grimm_clever_gretel_01] Gretel is told by her master to prepare two fowls for an evening guest.
+- E2 [grimm_clever_gretel_01] Gretel prepares the fowls and roasts them, but the guest does not arrive. (because of E1)
+- E3 [grimm_clever_gretel_01] The master decides to go fetch the guest, leaving Gretel alone. (because of E2)
+- E4 [grimm_clever_gretel_01] Gretel drinks wine from the cellar to quench her thirst. (because of E3)
+- E5 [grimm_clever_gretel_02] Gretel tastes the roasting fowls and decides one wing is burning, so she cuts it off and eats it. (because of E2, E4)
+- E6 [grimm_clever_gretel_02] Gretel eats the first whole fowl, fearing the master will notice if only part is missing. (because of E5)
+- E7 [grimm_clever_gretel_02] Gretel drinks more wine and eats the second fowl as well. (because of E6)
+- E8 [grimm_clever_gretel_03] The master returns and announces the guest is coming immediately. (because of E3)
+- E9 [grimm_clever_gretel_03] The master sharpens the carving knife outside while preparing the table. (because of E8)
+- E10 [grimm_clever_gretel_03] The guest arrives and knocks at the door. (because of E8)
+- E11 [grimm_clever_gretel_03] Gretel sees the guest, warns him falsely that the master plans to harm him, and tells him to flee. (because of E10, E9)
+- E12 [grimm_clever_gretel_03] The guest hears the sound of the knife being sharpened and runs away in fear. (because of E11, E9)
+- E13 [grimm_clever_gretel_03] Gretel runs to the master and falsely claims the guest stole the fowls and ran away. (because of E12)
+- E14 [grimm_clever_gretel_03] The master laments losing the fowls and wishes at least one had been left for him to eat. (because of E13)
+- E15 [grimm_clever_gretel_03] The master chases the guest with the knife, shouting for him to leave one fowl behind. (because of E14)
+- E16 [grimm_clever_gretel_03] The guest misunderstands the shout and believes he must keep both of his ears, so he runs faster. (because of E15)
+CONFLICT: The cook must hide her theft of the food meant for a guest while avoiding blame from her master.
+RESOLUTION: Gretel deceives both the guest and her master, escaping punishment by shifting blame onto the fleeing visitor.
+THEME: Cleverness and deception can allow someone to escape consequences, even when they have done wrong.
+TONE: Humorous and ironic, with a light touch despite the dishonesty and trickery.
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | shoes with red heels | material_culture | 2
+01 | wine | material_culture | 2
+01 | draught of wine | material_culture | 2
+01 | fowls | material_culture | 2
+01 | scalded them, plucked them | social_culture | 3
+01 | spit | material_culture | 3
+01 | cellar | material_culture | 3
+01 | jug | material_culture | 2
+01 | God bless it for you | gestures_habits | 2
+02 | basted them | social_culture | 3
+02 | one fowl has been cut into | material_culture | 2
+02 | another drink | material_culture | 2
+02 | enormous drink | material_culture | 2
+02 | chicken | material_culture | 2
+03 | table was properly laid | social_culture | 2
+03 | great knife | material_culture | 2
+03 | sharpened it on the steps | social_culture | 3
+03 | knocked politely and courteously | gestures_habits | 2
+03 | put her finger to her lips | gestures_habits | 2
+03 | cut off your two ears | offensive | 3
+
+== PLAN ==
+- red-heeled shoes: leave out
+- wine (wine; draught of wine) -> kanji [localization]
+- fowls (fowls; one fowl has been cut into) -> tandoori chicken [localization]
+- scalding poultry (scalded them, plucked them) -> plucking and cleaning fowls [transformation]
+- spit (spit) -> tandoor [localization]
+- cellar (cellar) -> cool storeroom [localization]
+- jug (jug) -> matka [localization]
+- God bless it (God bless it for you) -> Khuda hafiz [localization]
+- basting meat (basted them) -> basting with ghee [transformation]
+- formal table setting (table was properly laid) -> dastarkhan [localization]
+- carving knife (great knife) -> loha ka chhura [localization]
+- sharpening knife on stone (sharpened it on the steps) -> sharpening on chakmak [localization]
+- polite knocking (knocked politely and courteously) -> calling from gate [localization]
+- finger to lips: keep
+- cutting off ears (cut off your two ears) -> cutting off ears metaphorically [transformation]

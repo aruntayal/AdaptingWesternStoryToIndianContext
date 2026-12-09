@@ -1,0 +1,71 @@
+STORY: grimm_the_seven_ravens
+
+== SKELETON ==
+CHARACTERS:
+- C1 (C1): the father; father of C2; father of C3. Arc: regrets his hasty curse and lives with loss until reconciliation
+- C2 (C2): the youngest daughter; daughter of C1; sister of C3. Arc: grows from innocence to determination and sacrifice, then achieves reunion
+- C3 (C3): the seven sons; sons of C1; brothers of C2. Arc: transformed into birds, then restored through sister's sacrifice
+EVENTS:
+- E1 [grimm_the_seven_ravens_01] the father has seven sons and later one daughter.
+- E2 [grimm_the_seven_ravens_01] the seven sons drop their pitchers into the well while rushing to draw water. (because of E1)
+- E3 [grimm_the_seven_ravens_01] the father, angry at the delay, wishes his sons turned into ravens. (because of E2)
+- E4 [grimm_the_seven_ravens_01] the seven sons are transformed into ravens. (because of E3)
+- E5 [grimm_the_seven_ravens_02] the daughter learns from others that her brothers were lost for her sake. (because of E4)
+- E6 [grimm_the_seven_ravens_02] the daughter asks her parents about her brothers and learns the truth. (because of E5)
+- E7 [grimm_the_seven_ravens_02] the daughter decides to journey into the world to free her brothers. (because of E6)
+- E8 [grimm_the_seven_ravens_03] the daughter takes a ring, a loaf, a pitcher of water, and a stool, and sets out. (because of E7)
+- E9 [grimm_the_seven_ravens_03] the daughter visits the sun, the moon, and the stars in turn. (because of E8)
+- E10 [grimm_the_seven_ravens_03] the morning star gives the daughter a piece of wood to unlock the castle on the glass-mountain. (because of E9)
+- E11 [grimm_the_seven_ravens_03] the daughter loses the piece of wood given by the morning star. (because of E10)
+- E12 [grimm_the_seven_ravens_03] the daughter cuts off her little finger to use as a key to open the castle door. (because of E11)
+- E13 [grimm_the_seven_ravens_04] a dwarf tells the daughter that her brothers are not home but invites her to wait. (because of E12)
+- E14 [grimm_the_seven_ravens_04] the daughter eats a small piece from each of the seven plates and drinks a drop from each glass. (because of E13)
+- E15 [grimm_the_seven_ravens_04] the daughter drops her ring into the seventh glass. (because of E14)
+- E16 [grimm_the_seven_ravens_04] the seven ravens return and notice that someone has eaten and drunk from their plates and glasses. (because of E14)
+- E17 [grimm_the_seven_ravens_04] the seventh raven finds the ring and recognizes it as his parents’. (because of E15)
+- E18 [grimm_the_seven_ravens_04] the seventh raven says that if their little sister comes, they will be free. (because of E17)
+- E19 [grimm_the_seven_ravens_04] the daughter reveals herself to her brothers. (because of E18)
+- E20 [grimm_the_seven_ravens_04] the seven ravens regain their human form and the family is reunited. (because of E19)
+CONFLICT: a family is torn apart by a father's rash curse, and the sister must undertake a perilous journey to reverse its effects.
+RESOLUTION: the sister's sacrifice and recognition by her brothers break the curse and restore the family.
+THEME: redemption through love, sacrifice, and perseverance.
+TONE: fairy-tale solemnity with moments of wonder and emotional depth
+
+== CSIs (17) ==
+scene | span | category | foreignness
+01 | christened | festivals_rituals | 2
+01 | spring | ecology | 2
+01 | pitchers | material_culture | 2
+01 | ravens | ecology | 3
+01 | coal | ecology | 2
+02 | Heaven | institutions | 2
+03 | sun | ecology | 1
+03 | moon | ecology | 1
+03 | stars | ecology | 1
+03 | morning star | ecology | 2
+03 | glass-mountain | ecology | 3
+03 | little stool | material_culture | 2
+03 | cut off her little finger | taboo | 3
+04 | dwarf | social_culture | 3
+04 | plates | material_culture | 2
+04 | glasses | material_culture | 2
+04 | Caw! Caw! well I ween Mortal lips have this way been. | slang_idiom | 3
+
+== PLAN ==
+- christening (christened) -> namkaran [localization] (job: marks the newborn's entry into the family and society)
+- spring: keep
+- pitcher (pitchers) -> ghara [localization] (job: vessel used to carry water, dropped into the well)
+- raven (ravens) -> kaga [localization] (job: form the brothers take after the curse)
+- coal (coal) -> kajal [localization] (job: describes the blackness of the transformed brothers)
+- Heaven (Heaven) -> karma [localization] (job: used to explain the curse as divine will)
+- sun: keep
+- moon: keep
+- stars: keep
+- morning star (morning star) -> shukra [localization] (job: gives the key to unlock the glass-mountain castle)
+- glass-mountain (glass-mountain) -> crystal palace atop Vindhyachal hill [transformation] (job: enchanted location where brothers are held)
+- stool (little stool) -> pattak [localization] (job: portable seat for resting during journey)
+- self-mutilation: keep
+- dwarf (dwarf) -> gupad [localization] (job: gatekeeper who speaks to the daughter)
+- plate (plates) -> thali [localization] (job: holds food for each brother, eaten from by sister)
+- glass (glasses) -> jhar [localization] (job: holds drink for each brother, ring dropped in seventh)
+- Caw! Caw! well I ween (Caw! Caw! well I ween Mortal lips have this way been.) -> Kaan! Kaan! koi jeev yahan! [localization] (job: ravens' speech revealing they sensed human presence)

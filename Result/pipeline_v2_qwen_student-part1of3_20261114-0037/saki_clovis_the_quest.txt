@@ -1,0 +1,84 @@
+STORY: saki_clovis_the_quest
+
+== SKELETON ==
+CHARACTERS:
+- Clovis (C1): a paying guest. Arc: remains detached and ironic throughout
+- Mrs. Momeby (C2): the mother; wife of Arnold; mother of Erik. Arc: moves from frantic grief to relief, then to cold rejection of the mistaken child
+- Arnold (C3): the father; husband of Mrs. Momeby; father of Erik. Arc: remains passive, briefly attempts to soothe the child
+- Erik (C4): the missing infant; son of Mrs. Momeby; son of Arnold. Arc: is found after hiding, returns to family
+- Rose-Marie Gilpet (C5): a neighbour who practices faith healing. Arc: moves from confident faith to humiliation and distress
+- nursemaid (C6): a servant from a neighbouring villa; caretaker of Percy
+- Percy (C7): a child mistaken for the missing infant; child in her care of nursemaid. Arc: is returned to his caretaker after being wrongly identified
+EVENTS:
+- E1 [saki_clovis_the_quest_01] the mother tells the paying guest that the infant has disappeared
+- E2 [saki_clovis_the_quest_01] the paying guest suggests the infant was taken by a wild beast (because of E1)
+- E3 [saki_clovis_the_quest_03] the neighbour claims the infant can be found through faith alone (because of E1)
+- E4 [saki_clovis_the_quest_03] the mother challenges the neighbour to use her faith to find the infant (because of E3)
+- E5 [saki_clovis_the_quest_04] the neighbour finds a child on the road and brings it back as the missing infant (because of E4)
+- E6 [saki_clovis_the_quest_05] the real infant crawls out of a garden roller where he had been hiding
+- E7 [saki_clovis_the_quest_05] the family recognizes the real infant and rejects the child brought by the neighbour (because of E6)
+- E8 [saki_clovis_the_quest_06] the neighbour is forced to admit she brought the wrong child (because of E7)
+- E9 [saki_clovis_the_quest_06] a servant arrives and claims the mistaken child as her charge (because of E8)
+- E10 [saki_clovis_the_quest_06] the paying guest ensures the asparagus sauce is properly prepared
+CONFLICT: a child goes missing and two different explanations—one based on faith, one on physical reality—compete to resolve the crisis.
+RESOLUTION: the real child is found in a hiding place, exposing the failure of the faith-based search and the accidental misidentification of another child.
+THEME: the clash between belief and reality, and the absurdity of mistaking coincidence for divine intervention.
+TONE: ironic and satirical, with a detached, mocking humor toward human folly and self-deception.
+
+== CSIs (25) ==
+scene | span | category | foreignness
+01 | Villa Elsinore | names | 3
+01 | Momebys | names | 3
+01 | Clovis | names | 3
+01 | hammock | material_culture | 2
+01 | asparagus | material_culture | 3
+01 | hollandaise | material_culture | 3
+02 | Surrey | names | 3
+02 | Nonconformist | institutions | 3
+02 | Wesleyan | institutions | 3
+02 | hyaena | ecology | 2
+03 | Miss Gilpet | names | 3
+03 | Villa Peterhof | names | 3
+03 | rheumatism | social_culture | 2
+04 | Rose-Marie Gilpet | names | 3
+04 | Christian Science | institutions | 3
+04 | motor-car | material_culture | 1
+04 | buttercups | ecology | 3
+04 | tow-coloured hair | ecology | 3
+05 | roly-poly | material_culture | 3
+05 | garden roller | material_culture | 3
+06 | Navy | institutions | 2
+06 | Admiralty | institutions | 3
+06 | Villa Charlottenburg | names | 3
+06 | nursemaid | social_culture | 3
+06 | little Percy | names | 3
+
+== PLAN ==
+- Villa Elsinore (Villa Elsinore) -> haveli of the Sharmas [localization] (job: upper-class residence, setting for the story)
+- Momebys (Momebys) -> Sharma [localization] (job: family name of the parents)
+- Clovis (Clovis) -> Karan [localization] (job: name of the paying guest, ironic tone)
+- hammock (hammock) -> jharokha daybed [localization] (job: object where guest naps, suggests leisure)
+- asparagus (asparagus) -> baby corn [localization] (job: foreign vegetable, signals elite taste)
+- hollandaise (hollandaise) -> white sauce [localization] (job: foreign sauce, joke about taste)
+- Surrey (Surrey) -> Kanpur [localization] (job: foreign place, implies safety)
+- Nonconformist (Nonconformist) -> temple trustee [localization] (job: religious identity, mocked in headline)
+- Wesleyan (Wesleyan) -> Vaishnavite [localization] (job: denomination, adds religious specificity)
+- hyaena (hyaena) -> jackal [localization] (job: wild beast, absurd threat)
+- Miss Gilpet (Miss Gilpet) -> Mrs. Meenakshi [localization] (job: name of faith healer)
+- Villa Peterhof (Villa Peterhof) -> house near temple lane [localization] (job: neighbour's home, foreign name)
+- rheumatism (rheumatism) -> joint pain [localization] (job: ailment denied by faith healer)
+- Rose-Marie Gilpet (Rose-Marie Gilpet) -> Meenakshi Devi [localization] (job: full name of faith healer)
+- Christian Science (Christian Science) -> faith healing through mantra [transformation] (job: faith healing system, basis of satire)
+- motor-car: keep
+- buttercups (buttercups) -> marigold petals [localization] (job: flowers child plays with)
+- tow-coloured hair (tow-coloured hair) -> white cotton frock [transformation] (job: distinctive hair color, mistaken identity)
+- roly-poly (roly-poly) -> spinning top [localization] (job: garden toy, distracts child)
+- garden roller (garden roller) -> empty water drum [localization] (job: hiding place for infant)
+- Navy (Navy) -> IPS officer [localization] (job: future career, joke about boy's fate)
+- Admiralty (Admiralty) -> UPSC [localization] (job: bureaucracy, absurd authority)
+- Villa Charlottenburg (Villa Charlottenburg) -> neighbouring house [localization] (job: neighbouring villa, source of nursemaid)
+- nursemaid (nursemaid) -> ayah [localization] (job: servant caring for another child)
+- Percy (little Percy) -> Piyush [localization] (job: name of mistaken child)
+- Arnold (Arnold) -> Amit [localization] (job: father's name)
+- Daddy (Daddy) -> Papa [localization] (job: term of endearment for father)
+- Erik (Erik) -> Arjun [localization] (job: missing infant's name)

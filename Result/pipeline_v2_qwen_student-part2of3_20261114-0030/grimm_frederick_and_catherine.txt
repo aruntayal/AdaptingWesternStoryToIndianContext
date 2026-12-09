@@ -1,0 +1,91 @@
+STORY: grimm_frederick_and_catherine
+
+== SKELETON ==
+CHARACTERS:
+- Frederick (C1): the husband; husband of Catherine. Arc: becomes increasingly exasperated by his wife's actions but ultimately benefits from her unintentional success
+- Catherine (C2): the wife; wife of Frederick. Arc: remains consistently literal-minded and well-intentioned; her misunderstanding of instructions leads to chaos but also accidental success
+EVENTS:
+- E1 [grimm_frederick_and_catherine_01] The husband tells the wife to prepare a meal and ale for his return from work.
+- E2 [grimm_frederick_and_catherine_01] The wife begins cooking meat and leaves it unattended to fetch ale from the cellar. (because of E1)
+- E3 [grimm_frederick_and_catherine_01] A dog steals the meat while the wife is in the cellar. (because of E2)
+- E4 [grimm_frederick_and_catherine_02] The ale overflows in the cellar because the wife forgets to close the tap. (because of E2)
+- E5 [grimm_frederick_and_catherine_02] The wife spills the saved ale by placing a sack of meal on top of the jug. (because of E4)
+- E6 [grimm_frederick_and_catherine_02] The wife uses the meal to soak up the spilled ale, wasting the entire sack. (because of E5)
+- E7 [grimm_frederick_and_catherine_03] The husband hides gold and refers to it as yellow buttons, warning the wife not to touch them. (because of E6)
+- E8 [grimm_frederick_and_catherine_03] The wife trades the hidden gold to pedlars for plates and dishes, believing they are yellow buttons. (because of E7)
+- E9 [grimm_frederick_and_catherine_04] The wife applies butter to trees to protect them from cart damage.
+- E10 [grimm_frederick_and_catherine_04] One cheese rolls down a hill and the wife sends the second after it to find the first.
+- E11 [grimm_frederick_and_catherine_05] The husband sends the wife back home to lock the door and bring food. (because of E10)
+- E12 [grimm_frederick_and_catherine_05] The wife takes the front door off its hinges, believing this is the safest way to lock it. (because of E11)
+- E13 [grimm_frederick_and_catherine_05] The wife fastens a container of vinegar and a bag of nuts to the door before rejoining the husband. (because of E12)
+- E14 [grimm_frederick_and_catherine_05] The husband is given only dry bread to eat because the butter, cheese, nuts, and vinegar are lost or carried on the door. (because of E13)
+- E15 [grimm_frederick_and_catherine_06] The couple climb a tree to spend the night, carrying the door with them. (because of E14)
+- E16 [grimm_frederick_and_catherine_06] Thieves arrive and make a fire under the tree where the couple is hiding. (because of E15)
+- E17 [grimm_frederick_and_catherine_06] The wife drops the nuts from the tree, making the thieves think it is hailing. (because of E16)
+- E18 [grimm_frederick_and_catherine_06] The wife pours vinegar from the tree, making the thieves believe heavy dew is falling. (because of E17)
+- E19 [grimm_frederick_and_catherine_06] The wife drops the door on the thieves, causing them to flee in fear. (because of E18)
+- E20 [grimm_frederick_and_catherine_07] The couple finds the gold left behind by the fleeing thieves. (because of E19)
+CONFLICT: The wife's literal interpretation of instructions and lack of judgment repeatedly undermine the husband's plans and lead to escalating losses.
+RESOLUTION: The wife's final act of dropping the door scares away thieves and recovers the lost gold, turning her foolishness into accidental success.
+THEME: Foolish actions can sometimes lead to fortunate outcomes, and patience is tested by incompetence.
+TONE: Humorous and ironic, with a light-hearted portrayal of marital folly and unintended consequences.
+
+== CSIs (27) ==
+scene | span | category | foreignness
+01 | Frederick | names | 2
+01 | Catherine | names | 2
+01 | Kate | names | 2
+01 | ale | material_culture | 2
+01 | steak | material_culture | 2
+01 | cellar | material_culture | 3
+01 | cask | material_culture | 3
+01 | jug | material_culture | 2
+01 | what can’t be cured must be endured | slang_idiom | 2
+02 | meal | material_culture | 2
+02 | fair | social_culture | 2
+03 | pedlars | social_culture | 2
+03 | earthenware plates and dishes | material_culture | 2
+04 | butter | material_culture | 1
+04 | cheese | material_culture | 2
+04 | cart wheels | material_culture | 2
+04 | trees | ecology | 1
+05 | nuts | material_culture | 2
+05 | vinegar | material_culture | 2
+05 | bolted the back door | material_culture | 2
+05 | took off the hinges | material_culture | 3
+06 | wood | ecology | 2
+06 | climbed up into a tree | social_culture | 2
+06 | stones | ecology | 1
+06 | fir-apples | ecology | 3
+06 | hailing | ecology | 3
+06 | dew | ecology | 2
+
+== PLAN ==
+- Frederick (Frederick) -> Ramesh [localization] (job: husband's name, used in dialogue and narration)
+- Catherine (Catherine) -> Sita [localization] (job: wife's name, used in dialogue and narration)
+- Kate (Kate) -> Sita [localization] (job: nickname for wife, used in calling her)
+- ale (ale) -> mattha [localization] (job: alcoholic drink served with meal, must overflow and spill)
+- steak (steak) -> meat salan [localization] (job: meat dish cooking on fire, stolen by dog)
+- cellar (cellar) -> earthen pot in cool storeroom [transformation] (job: underground storage, where liquid overflows)
+- cask (cask) -> matka [localization] (job: container holding ale, tapped to fill jug)
+- jug (jug) -> ghara [localization] (job: vessel to carry ale, spills when overloaded)
+- what can’t be cured must be endured: keep
+- meal (meal) -> atta [localization] (job: dry grain used to soak spilled liquid)
+- fair (fair) -> mela [localization] (job: event where goods are bought, establishes value)
+- pedlars (pedlars) -> pedlars [localization] (job: travelling sellers who trick wife with trade)
+- earthenware (earthenware plates and dishes) -> terracotta plates [localization] (job: cheap pottery traded for gold, looks similar)
+- butter (butter) -> makhan [localization] (job: greasy food smeared on trees, later eaten)
+- cheese (cheese) -> chhena [localization] (job: round dairy food that rolls, sent to find other)
+- cart (cart wheels) -> bullock cart [localization] (job: vehicle that damages trees, justifies butter)
+- trees: keep
+- nuts (nuts) -> badam [localization] (job: dry food fastened to door, mistaken for hail)
+- vinegar (vinegar) -> sirka [localization] (job: sour liquid fastened to door, mistaken for dew)
+- bolting door (bolted the back door) -> latch the back door [transformation] (job: securing door, wife misunderstands method)
+- removing door from hinges: keep
+- wood (wood) -> forest [localization] (job: forest area where couple hides in tree)
+- sleeping in tree: keep
+- stones (stones) -> stones [localization] (job: thrown to scare thieves, mistaken for natural event)
+- fir-apples (fir-apples) -> mangoes from tree [transformation] (job: mistaken for falling stones, natural explanation)
+- hail: keep
+- dew: keep
+- Hark (Hark) -> Listen [transformation] (job: interjection to get attention, starts dialogue)

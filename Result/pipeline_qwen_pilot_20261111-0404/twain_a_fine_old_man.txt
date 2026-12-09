@@ -1,0 +1,84 @@
+STORY: twain_a_fine_old_man
+
+== SKELETON ==
+CHARACTERS:
+- John Wagner (C1): an elderly man. Arc: remains unchanged; presented as a figure of exaggerated vitality and humor
+- Jim Sturgis (C2): a lawyer. Arc: transforms from a worried defender into a clever strategist who turns a losing case into a victory through wit
+- Judge (C3): the presiding judge in the trial. Arc: shifts from skepticism to acceptance of an unconventional solution
+- Deacon Job (C4): a religious witness and juror for the 'chance' side. Arc: experiences financial loss and changes belief about the nature of the game
+- Deacon Peters (C5): a religious witness and juror for the 'chance' side. Arc: learns through experience that belief in chance leads to loss
+- Dominie Wirt (C6): a religious witness
+- Dominie Miggles (C7): a religious witness and juror for the 'chance' side. Arc: learns through personal loss that the game favors skill over luck
+- John Wheeler (C8): one of the accused players
+- The 'science' players (C9): experienced card players representing skill. Arc: prove their expertise through practical demonstration
+EVENTS:
+- E1 [twain_a_fine_old_man_01] John Wagner, aged one hundred and four, walks a mile and a half over two weeks and is described as lively and active.
+- E2 [twain_a_fine_old_man_01] John Wagner votes in a rainstorm and claims to have voted for forty-seven presidents, which is false.
+- E3 [twain_a_fine_old_man_01] John Wagner receives new hair and teeth and is set to marry a woman nearly his age after an eighty-year engagement.
+- E4 [twain_a_fine_old_man_02] Jim Sturgis is hired to defend a group of men accused of betting money on a card game.
+- E5 [twain_a_fine_old_man_02] Sturgis realizes he cannot deny the facts, so he devises a plan to argue that the game is not one of chance. (because of E4)
+- E6 [twain_a_fine_old_man_02] Sturgis declares in court that the card game is a game of science, not chance. (because of E5)
+- E7 [twain_a_fine_old_man_02] Religious witnesses testify that the game is one of chance. (because of E6)
+- E8 [twain_a_fine_old_man_03] Sturgis counters by bringing in expert players to testify that the game is one of skill. (because of E7)
+- E9 [twain_a_fine_old_man_03] The judge admits he cannot decide based on testimony alone and asks for a fair solution. (because of E8)
+- E10 [twain_a_fine_old_man_03] Sturgis proposes a jury composed equally of chance believers and science players to test the game through play. (because of E9)
+- E11 [twain_a_fine_old_man_03] A mixed jury is impaneled and sent to play the game through the night. (because of E10)
+- E12 [twain_a_fine_old_man_03] Overnight, the chance-side jurors repeatedly borrow money, indicating they are losing. (because of E11)
+- E13 [twain_a_fine_old_man_04] The jury returns with a verdict that the game is one of science, based on the outcome of the night's play. (because of E12)
+- E14 [twain_a_fine_old_man_04] The verdict states that the chance players lost every game and ran out of money, while the science players won consistently. (because of E13)
+- E15 [twain_a_fine_old_man_04] The court accepts the verdict, and the game is legally classified as a game of science. (because of E14)
+CONFLICT: The legal system must determine whether a card game is a game of chance, which would make it illegal, or a game of skill, which would allow it to be played without penalty.
+RESOLUTION: A practical test is conducted, and the side representing skill wins all the money, leading to the official recognition of the game as one of science.
+THEME: Practical experience and demonstrated skill can outweigh theoretical belief and authority.
+TONE: Humorous and satirical, using exaggeration and irony to question legal and social assumptions.
+
+== CSIs (23) ==
+scene | span | category | foreignness
+01 | Buffalo | names | 2
+01 | John Wagner | names | 2
+01 | Grant | names | 2
+01 | Rhode Island | names | 2
+01 | whisky | material_culture | 2
+01 | New York | names | 1
+01 | Philadelphia | names | 2
+01 | Kentucky | names | 2
+01 | Mr. K----- | names | 2
+02 | seven up | social_culture | 3
+02 | old sledge | social_culture | 3
+02 | Jim Sturgis | names | 2
+02 | grand jury | institutions | 3
+02 | true bill | institutions | 3
+03 | Deacons Job, Peters, Burke, and Johnson | names | 2
+03 | Dominies Wirt and Miggles | names | 2
+03 | Dominies | institutions | 3
+03 | Deacons | institutions | 3
+03 | Bull's Corners | names | 3
+04 | Commonwealth of Kentucky | institutions | 3
+04 | John Wheeler | names | 2
+04 | VERDICT | institutions | 3
+04 | statute-books | institutions | 3
+
+== PLAN ==
+- Buffalo (Buffalo) -> water buffalo [localization]
+- John Wagner (John Wagner) -> Giridhar Sharma [localization]
+- Grant: leave out
+- Rhode Island: leave out
+- whisky (whisky) -> thandai [localization]
+- New York: leave out
+- Philadelphia: leave out
+- Kentucky: leave out
+- Mr. K-----: leave out
+- seven-up (seven up) -> pachisi [localization]
+- old sledge (old sledge) -> ganjifa [localization]
+- Jim Sturgis (Jim Sturgis) -> Amitabh Mehrotra [localization]
+- grand jury (grand jury) -> local panchayat [transformation]
+- true bill (true bill) -> panchayat endorsement [transformation]
+- Deacon Job (Deacons Job, Peters, Burke, and Johnson) -> Pandit Arvind [localization]
+- Dominie Wirt (Dominies Wirt and Miggles) -> Pandit Harish [localization]
+- Dominie (Dominies) -> Pandit [localization]
+- Deacon (Deacons) -> Pandit [localization]
+- Bull's Corners (Bull's Corners) -> Godowlia [localization]
+- Commonwealth of Kentucky (Commonwealth of Kentucky) -> Uttar Pradesh government [transformation]
+- John Wheeler (John Wheeler) -> Rajiv Verma [localization]
+- VERDICT (VERDICT) -> panchayat decision [transformation]
+- statute-books (statute-books) -> government regulations [transformation]

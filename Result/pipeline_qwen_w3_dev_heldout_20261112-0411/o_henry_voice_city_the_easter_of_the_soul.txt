@@ -1,0 +1,163 @@
+STORY: o_henry_voice_city_the_easter_of_the_soul
+
+== SKELETON ==
+CHARACTERS:
+- Jimmy McQuirk (C1): a young man out of work due to a strike; mother of Mrs. McQuirk; younger brother of Tim; love interest of Annie Maria Doyle. Arc: moves from confusion and restlessness to clarity and emotional openness, embracing love and hope despite external conditions
+- Mrs. McQuirk (C2): the mother; son of Jimmy McQuirk; son of Tim
+- Tim (C3): younger brother; older brother of Jimmy McQuirk; mother of Mrs. McQuirk
+- Annie Maria Doyle (C4): the woman the protagonist loves; love interest of Jimmy McQuirk. Arc: moves from playful skepticism to emotional acceptance and connection
+- Lutz (C5): a barber and friend of the protagonist; friend of Jimmy McQuirk
+- Bartender (C6): a bartender at the saloon
+- Conover (C7): a rival the protagonist fights
+- Red-haired shop clerk (C8): a clerk in a notion and news shop
+EVENTS:
+- E1 [S1] Jimmy McQuirk wakes up feeling restless and confused about his emotions.
+- E2 [S1] Tim teases Jimmy about being in love, which Jimmy dismisses with physical force. (because of E1)
+- E3 [S2] Jimmy's mother suggests his mood is due to the coming of spring. (because of E1)
+- E4 [S2] Jimmy rejects the idea of spring, noting snow and cold weather. (because of E3)
+- E5 [S3] Jimmy notices signs of spring in the city but remains skeptical. (because of E1)
+- E6 [S3] Jimmy enters a saloon, orders a drink, then changes his mind and leaves it untouched. (because of E5)
+- E7 [S4] Jimmy talks with his friend Lutz, who claims to feel spring in the air. (because of E6)
+- E8 [S4] Lutz says poets, lovers, and widows are the first to feel spring. (because of E7)
+- E9 [S5] Jimmy fights with his rival Conover after encountering him on the street. (because of E1)
+- E10 [S5] After the fight, Jimmy goes to a shop looking for a song about spring. (because of E9)
+- E11 [S5] The shop clerk dismisses the old song and offers a different one about comfort. (because of E10)
+- E12 [S6] Jimmy visits Annie Maria Doyle and asks her if spring is really in the air. (because of E10)
+- E13 [S6] Annie Maria says she feels spring as a hopeful emotion, not a physical sign. (because of E12)
+- E14 [S6] Jimmy realizes his restlessness is love for Annie Maria and proposes a future together. (because of E13)
+- E15 [S6] Annie Maria accepts Jimmy's feelings, recognizing the emotional arrival of spring. (because of E14)
+- E16 [S7] Snow begins to fall again, reversing the earlier signs of spring.
+- E17 [S7] Lutz observes the snow and declares winter has returned. (because of E16)
+- E18 [S7] Jimmy, now in shirt-sleeves and smoking, insists it is spring regardless of the snow. (because of E15, E16)
+CONFLICT: The protagonist struggles to understand his inner restlessness, which he initially misinterprets as physical discomfort or seasonal confusion, but is actually the awakening of love.
+RESOLUTION: He recognizes his feelings as love, confesses to the woman he cares for, and embraces emotional renewal even as external conditions turn cold again.
+THEME: True change comes from within and can persist despite external circumstances.
+TONE: Warm, observant, and gently ironic, with a touch of humor and emotional sincerity.
+
+== CSIs (62) ==
+scene | span | category | foreignness
+01 | Eastre | names | 3
+01 | Easter | festivals_rituals | 2
+01 | Fifth Avenue | names | 3
+01 | Chilkoot Pass | names | 3
+01 | Patagonian | names | 3
+01 | Beau Brummell | names | 3
+01 | chignon | material_culture | 3
+01 | skull-strewn flat | material_culture | 3
+01 | Chrystie Street | names | 3
+01 | Tiger | names | 2
+01 | McQuirk | names | 3
+01 | looking glass | material_culture | 2
+01 | shaved | gestures_habits | 2
+01 | marble-cutter | social_culture | 3
+01 | strike | institutions | 2
+01 | Tim | names | 2
+02 | I don't know-what-you-call-its | slang_idiom | 2
+02 | earthworms | ecology | 1
+02 | pipsissewa | ecology | 3
+02 | gentian bark | ecology | 3
+02 | druggist's | institutions | 2
+02 | corrugated mirror | material_culture | 3
+02 | green-and-purple ascot | material_culture | 3
+02 | amethyst tombstone pin | material_culture | 3
+02 | Flaherty Brothers | names | 3
+02 | saloon | institutions | 3
+02 | bootblack's stand | material_culture | 3
+02 | Coney Island | names | 3
+02 | pop-corn | material_culture | 2
+02 | elephant houdahs | material_culture | 2
+03 | Lent | institutions | 3
+03 | organ-grinders | social_culture | 3
+03 | milliners' windows | material_culture | 3
+03 | Easter hats | festivals_rituals | 2
+03 | kimonoed arms | material_culture | 2
+03 | East River | names | 3
+03 | Capricornus | names | 3
+03 | bock | material_culture | 3
+03 | nickel | currency_units | 3
+04 | Lord Bolinbroke | names | 3
+04 | chiny vase | material_culture | 2
+04 | gold-lined épergne | material_culture | 3
+04 | Lutz | names | 3
+04 | Dutch | names | 2
+04 | frankfurters | material_culture | 2
+04 | bicnics | social_culture | 2
+04 | kegs of beer | material_culture | 3
+05 | poetry | social_culture | 2
+05 | Second Avenue | names | 3
+05 | furnished room | material_culture | 2
+05 | buckwheat cakes | material_culture | 3
+05 | Conover | names | 3
+05 | Cheese it | slang_idiom | 3
+05 | cop | names | 2
+06 | gum-drops | material_culture | 3
+06 | ice-bound steppes of the counter | slang_idiom | 3
+06 | song book | material_culture | 2
+06 | Annie Maria Doyle | names | 3
+06 | on the level | slang_idiom | 3
+07 | Donnerwetter | slang_idiom | 3
+07 | winter furs | material_culture | 3
+07 | florists' windows | material_culture | 2
+
+== PLAN ==
+- Eastre (Eastre) -> Holi [localization]
+- Easter (Easter; Easter hats) -> Holi [localization]
+- Fifth Avenue (Fifth Avenue) -> Godowlia [localization]
+- Chilkoot Pass: leave out
+- Patagonian: leave out
+- Beau Brummell: leave out
+- chignon (chignon) -> braid with oil [transformation]
+- skull-strewn flat: leave out
+- Chrystie Street (Chrystie Street) -> Bhelupur Market [localization]
+- Tiger: keep
+- McQuirk (McQuirk) -> Jitendra Kumar [localization]
+- mirror (looking glass) -> looking glass [localization]
+- daily shaving (shaved) -> morning wash and comb [transformation]
+- marble-cutter (marble-cutter) -> stone carver [localization]
+- labor strike: keep
+- Tim (Tim) -> Titu [localization]
+- I don't know-what-you-call-its (I don't know-what-you-call-its) -> jo bhi hai [localization]
+- earthworms: keep
+- pipsissewa: leave out
+- gentian bark: leave out
+- druggist (druggist's) -> medical store [localization]
+- corrugated mirror (corrugated mirror) -> distorted glass piece [localization]
+- ascot (green-and-purple ascot) -> gamcha around neck [transformation]
+- tombstone pin: leave out
+- Flaherty Brothers (Flaherty Brothers) -> Sharma Brothers [localization]
+- saloon (saloon) -> chai tapri [localization]
+- bootblack stand (bootblack's stand) -> shoe polish boy [localization]
+- Coney Island (Coney Island) -> Ramnagar Fort [localization]
+- popcorn (pop-corn) -> phool jalebi [localization]
+- houdah: leave out
+- Lent: leave out
+- organ-grinders (organ-grinders) -> street musicians with harmonium [localization]
+- milliners (milliners' windows) -> sari shop windows [localization]
+- kimono (kimonoed arms) -> saree pallu [transformation]
+- East River (East River) -> Ganga River [localization]
+- Capricornus: leave out
+- bock (bock) -> glass of lassi [localization]
+- nickel (nickel) -> ten-rupee coin [localization]
+- Lord Bolinbroke: leave out
+- chiny vase (chiny vase) -> terracotta diya [localization]
+- épergne (gold-lined épergne) -> brass panchpatra [localization]
+- Lutz (Lutz) -> Lalu [localization]
+- Dutch (Dutch) -> old friend [transformation]
+- frankfurters (frankfurters) -> samosas [localization]
+- picnics (bicnics) -> temple outing [localization]
+- keg (kegs of beer) -> steel container of lassi [localization]
+- poetry (poetry) -> ghazal [localization]
+- Second Avenue (Second Avenue) -> Assi Ghat Road [localization]
+- furnished room (furnished room) -> rented room with cot [localization]
+- buckwheat cakes (buckwheat cakes) -> pua with kheer [localization]
+- Conover (Conover) -> Chotu [localization]
+- Cheese it (Cheese it) -> Bhago yahan se [localization]
+- cop (cop) -> policewala [localization]
+- gum-drops (gum-drops) -> mithai [localization]
+- ice-bound steppes (ice-bound steppes of the counter) -> frozen counter of sweet shop [transformation]
+- song book (song book) -> ghazal cassette [localization]
+- Annie Maria Doyle (Annie Maria Doyle) -> Anamika Dubey [localization]
+- on the level (on the level) -> sach bol raha hoon [localization]
+- Donnerwetter (Donnerwetter) -> Arre bhai! [localization]
+- winter furs (winter furs) -> woolen shawl [localization]
+- florists (florists' windows) -> flower sellers at temple [localization]

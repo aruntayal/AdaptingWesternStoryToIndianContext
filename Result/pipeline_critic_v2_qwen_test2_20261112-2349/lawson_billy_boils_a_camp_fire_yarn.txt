@@ -1,0 +1,105 @@
+STORY: lawson_billy_boils_a_camp_fire_yarn
+
+== SKELETON ==
+CHARACTERS:
+- Mitchell (C1): a young carpenter. Arc: becomes cautious about proposing marriage after repeated humiliation and flight
+- Bridget Page (C2): an older, plain woman. Arc: remains determined and assertive, unshaken in her claim
+- Mary (C3): the youngest daughter; daughter of the old man
+- the old man (C4): a widowed father; father of Mary. Arc: provokes his daughter with a boast but does not change
+- Mitchell's mate (C5): a listener and storyteller
+EVENTS:
+- E1 [lawson_billy_boils_a_camp_fire_yarn_01] the old man says he will marry again before his daughter does, in response to her mocking him
+- E2 [lawson_billy_boils_a_camp_fire_yarn_01] the youngest daughter is deeply hurt by her father's remark and withdraws (because of E1)
+- E3 [lawson_billy_boils_a_camp_fire_yarn_02] the young carpenter offers to marry the youngest daughter to comfort her after she is hurt (because of E2)
+- E4 [lawson_billy_boils_a_camp_fire_yarn_02] the youngest daughter rejects the young carpenter's proposal (because of E3)
+- E5 [lawson_billy_boils_a_camp_fire_yarn_02] the young carpenter becomes insecure about his marriageability (because of E4)
+- E6 [lawson_billy_boils_a_camp_fire_yarn_03] the young carpenter jokingly proposes to an older, plain woman (because of E5)
+- E7 [lawson_billy_boils_a_camp_fire_yarn_03] the older, plain woman accepts the proposal and begins acting as a fiancée (because of E6)
+- E8 [lawson_billy_boils_a_camp_fire_yarn_03] the older, plain woman visits the young carpenter's family and declares their engagement (because of E7)
+- E9 [lawson_billy_boils_a_camp_fire_yarn_03] the young carpenter sends a mate to tell the older, plain woman the proposal was a joke and that he is already married (because of E8)
+- E10 [lawson_billy_boils_a_camp_fire_yarn_03] the older, plain woman does not believe the message and continues to claim the engagement (because of E9)
+- E11 [lawson_billy_boils_a_camp_fire_yarn_03] the young carpenter flees to Newcastle to escape the older, plain woman (because of E10)
+- E12 [lawson_billy_boils_a_camp_fire_yarn_03] the young carpenter's mates warn him that the older, plain woman is coming to Newcastle (because of E11)
+- E13 [lawson_billy_boils_a_camp_fire_yarn_03] the young carpenter flees again upon learning the older, plain woman is approaching (because of E12)
+- E14 [lawson_billy_boils_a_camp_fire_yarn_04] the older, plain woman arrives at the boarding-house where the young carpenter is staying (because of E13)
+- E15 [lawson_billy_boils_a_camp_fire_yarn_04] the older, plain woman rents a double room and buys household items to establish a domestic presence (because of E14)
+- E16 [lawson_billy_boils_a_camp_fire_yarn_04] the young carpenter returns and sees the older, plain woman, then passively accepts her claim (because of E15)
+- E17 [lawson_billy_boils_a_camp_fire_yarn_04] the older, plain woman demands the young carpenter go with her to get married (because of E16)
+- E18 [lawson_billy_boils_a_camp_fire_yarn_04] the young carpenter goes with the older, plain woman to get married without resistance (because of E17)
+- E19 [lawson_billy_boils_a_camp_fire_yarn_04] the older, plain woman asserts control over the young carpenter on their wedding night by calling him and directing him (because of E18)
+- E20 [lawson_billy_boils_a_camp_fire_yarn_04] the older, plain woman forces the young carpenter to kiss her in front of others the next morning (because of E19)
+CONFLICT: a young man's impulsive and insincere proposal triggers a chain of events in which an older woman asserts an unshakable claim, forcing him into marriage through persistence and social pressure rather than consent
+RESOLUTION: the young carpenter is married to the older, plain woman and submits to her authority in public and private
+THEME: the consequences of careless words and the power of unwavering determination over hesitation
+TONE: wry, ironic, and slightly grim, told through the lens of masculine discomfort and dark humor
+
+== CSIs (32) ==
+scene | span | category | foreignness
+01 | yarn | slang_idiom | 2
+01 | mate | gestures_habits | 2
+01 | bench | material_culture | 2
+01 | washtub | material_culture | 3
+01 | tea-time | social_culture | 2
+02 | kitchen | material_culture | 2
+02 | washing up | social_culture | 2
+02 | Venus | slang_idiom | 3
+02 | Lascar | offensive | 3
+03 | sliprails | material_culture | 3
+03 | dashed | slang_idiom | 2
+03 | hugged and kissed mother and the girls all round | gestures_habits | 3
+03 | bridesmaids | festivals_rituals | 3
+03 | best man | festivals_rituals | 3
+03 | gammon | slang_idiom | 3
+04 | hash-house | material_culture | 3
+04 | boarding-house | material_culture | 3
+04 | rent a double room | social_norms | 3
+04 | buy some cups and saucers to start housekeeping with | material_culture | 3
+04 | cleared from the church door | festivals_rituals | 3
+05 | slobbered over him | gestures_habits | 3
+05 | dressing-gown | material_culture | 3
+05 | curl papers | material_culture | 3
+05 | Come and kiss me, Bobbie | gestures_habits | 3
+05 | Sappho Smith | names | 3
+05 | Sydney _Bulletin_ | names | 3
+05 | Sydney | names | 1
+05 | Albany | names | 3
+05 | Newcastle | names | 3
+05 | Jack Mitchell | names | 3
+05 | Bridget Page | names | 3
+05 | Bobbie | names | 3
+
+== PLAN ==
+- yarn (yarn) -> baat-cheet [localization] (job: casual storytelling among men)
+- mate (mate) -> dost [localization] (job: male friend and confidant)
+- bench (bench) -> charpai [localization] (job: workplace seating for carpenter)
+- washtub (washtub) -> paani ki balti [localization] (job: domestic chore symbolizing women's labor)
+- tea-time (tea-time) -> chai ki pehli pasand [localization] (job: domestic moment marking emotional shift)
+- kitchen (kitchen) -> aangan [localization] (job: private space for emotional conversation)
+- washing up (washing up) -> battiyan saaf kar rahi thi [transformation] (job: shows daughter's domestic role)
+- Venus (Venus) -> Rani Mukherjee [localization] (job: ironic contrast in beauty)
+- Lascar: leave out
+- sliprails (sliprails) -> gaon ke pul ki chaukhat [localization] (job: rural meeting point for casual encounter)
+- dashed (dashed) -> bilkul bekaar [localization] (job: expresses frustration and self-pity)
+- public hugging and kissing (hugged and kissed mother and the girls all round) -> sabke saamne haath pakad kar namaste kiya [transformation] (job: shocking display of affection)
+- bridesmaids (bridesmaids) -> saajna [localization] (job: wedding role causing social pressure)
+- best man (best man) -> doli ka saathi [localization] (job: wedding role causing teasing)
+- gammon (gammon) -> jhooth bol raha tha [localization] (job: pretending something false is true)
+- hash-house (hash-house) -> dhaba [localization] (job: cheap lodging with meals)
+- boarding-house (boarding-house) -> mess [localization] (job: urban lodging for migrant worker)
+- unmarried woman renting room (rent a double room) -> akelay kamre ki maalik ban gayi [transformation] (job: defies norms, shows determination)
+- cups and saucers for housekeeping (buy some cups and saucers to start housekeeping with) -> katora-chamach [localization] (job: domestic claim and preparation)
+- church wedding escape (cleared from the church door) -> mandir ke dwar se bhag gaya [transformation] (job: failed attempt to avoid marriage)
+- slobbered over (slobbered over him) -> uske kapdon ko saaf karne lagi [transformation] (job: disgusting display of affection)
+- dressing-gown (dressing-gown) -> angrakha [transformation] (job: improper morning attire)
+- curl papers (curl papers) -> baliyan bandhne ke kapde [localization] (job: ridiculous appearance showing lack of shame)
+- public kissing demand (Come and kiss me, Bobbie) -> aam logon ke saamne haath pakad [transformation] (job: humiliating public control)
+- Sappho Smith: leave out
+- Sydney Bulletin: leave out
+- Sydney (Sydney) -> Mumbai [localization] (job: distant city reference)
+- Albany (Albany) -> Jhansi [localization] (job: distant place in anecdote)
+- Newcastle (Newcastle) -> Lucknow [localization] (job: escape destination)
+- Jack Mitchell (Jack Mitchell) -> Raju [localization] (job: carpenter's name)
+- Bridget Page (Bridget Page) -> Lalita Devi [localization] (job: older woman's name)
+- Bobbie (Bobbie) -> Raju [localization] (job: nickname showing control)
+- Lord (Lord) -> Bhagwan [localization] (job: exclamation of surprise)
+- Mary (Mary) -> Pooja [localization] (job: young daughter's name)

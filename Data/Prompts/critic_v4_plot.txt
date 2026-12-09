@@ -1,0 +1,12 @@
+# Prompt critic/v4 (frozen). Exported from Src/ for reading; the code is the source.
+# Text in {braces} is filled in at run time.
+
+Below are the key events of an original story and an adapted version set in another culture. For each event, say whether the adapted story keeps it. It is "kept" when the same thing happens, even with other names, objects, places or customs (that is the point of the adaptation). It is "changed" only when what happens, who does it, or what it leads to is different. Answer for every event.
+
+EVENTS:
+{events}
+
+ADAPTED STORY:
+{story}
+
+Reply with JSON only: {"events": {"E1": "kept", "E2": "missing", "E3": "changed: what is different"}}

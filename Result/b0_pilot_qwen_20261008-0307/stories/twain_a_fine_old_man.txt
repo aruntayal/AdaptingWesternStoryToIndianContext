@@ -1,0 +1,127 @@
+STORY: twain_a_fine_old_man
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b0/v2
+SETTING: S5 · a Hindi-belt city (e.g. Lucknow, Kanpur, Varanasi) · present-day
+WORDS: source 1122, adapted 971   COST: $0.0010
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Adapt the story below for this cultural setting.
+
+Setting: a Hindi-belt city (e.g. Lucknow, Kanpur, Varanasi). Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: A Fine Old Man
+
+STORY:
+John Wagner, the oldest man in Buffalo--one hundred and four years old --recently walked a mile and a half in two weeks.
+
+He is as cheerful and bright as any of these other old men that charge around so persistently and tiresomely in the newspapers, and in every way as remarkable.
+
+Last November he walked five blocks in a rainstorm, without any shelter but an umbrella, and cast his vote for Grant, remarking that he had voted for forty-seven presidents--which was a lie.
+
+His “second crop” of rich brown hair arrived from New York yesterday, and he has a new set of teeth coming--from Philadelphia.
+
+He is to be married next week to a girl one hundred and two years old, who still takes in washing.
+
+They have been engaged eighty years, but their parents persistently refused their consent until three days ago.
+
+John Wagner is two years older than the Rhode Island veteran, and yet has never tasted a drop of liquor in his life--unless--unless you count whisky.
+
+SCIENCE V.S. LUCK--[Written about 1867.]
+
+At that time, in Kentucky (said the Hon. Mr. K-----); the law was very strict against what is termed “games of chance.”  About a dozen of the boys were detected playing “seven up” or “old sledge” for money, and the grand jury found a true bill against them.  Jim Sturgis was retained to defend them when the case came up, of course. The more he studied over the matter, and looked into the evidence, the plainer it was that he must lose a case at last--there was no getting around that painful fact. Those boys had certainly been betting money on a game of chance.  Even public sympathy was roused in behalf of Sturgis.  People said it was a pity to see him mar his successful career with a big prominent case like this, which must go against him.
+
+But after several restless nights an inspired idea flashed upon Sturgis, and he sprang out of bed delighted.  He thought he saw his way through. The next day he whispered around a little among his clients and a few friends, and then when the case came up in court he acknowledged the seven-up and the betting, and, as his sole defense, had the astounding effrontery to put in the plea that old sledge was not a game of chance! There was the broadest sort of a smile all over the faces of that sophisticated audience.  The judge smiled with the rest.  But Sturgis maintained a countenance whose earnestness was even severe.  The opposite counsel tried to ridicule him out of his position, and did not succeed. The judge jested in a ponderous judicial way about the thing, but did not move him.  The matter was becoming grave.  The judge lost a little of his patience, and said the joke had gone far enough.  Jim Sturgis said he knew of no joke in the matter--his clients could not be punished for indulging in what some people chose to consider a game of chance until it was proven that it was a game of chance.  Judge and counsel said that would be an easy matter, and forthwith called Deacons Job, Peters, Burke, and Johnson, and Dominies Wirt and Miggles, to testify; and they unanimously and with strong feeling put down the legal quibble of Sturgis by pronouncing that old sledge was a game of chance.
+
+“What do you call it now?” said the judge.
+
+“I call it a game of science!” retorted Sturgis; “and I'll prove it, too!”
+
+They saw his little game.
+
+He brought in a cloud of witnesses, and produced an overwhelming mass of testimony, to show that old sledge was not a game of chance but a game of science.
+
+Instead of being the simplest case in the world, it had somehow turned out to be an excessively knotty one.  The judge scratched his head over it awhile, and said there was no way of coming to a determination, because just as many men could be brought into court who would testify on one side as could be found to testify on the other.  But he said he was willing to do the fair thing by all parties, and would act upon any suggestion Mr. Sturgis would make for the solution of the difficulty.
+
+Mr. Sturgis was on his feet in a second.
+
+“Impanel a jury of six of each, Luck versus Science.  Give them candles and a couple of decks of cards.  Send them into the jury-room, and just abide by the result!”
+
+There was no disputing the fairness of the proposition.  The four deacons and the two dominies were sworn in as the “chance” jurymen, and six inveterate old seven-up professors were chosen to represent the “science” side of the issue.  They retired to the jury-room.
+
+In about two hours Deacon Peters sent into court to borrow three dollars from a friend.  [Sensation.]  In about two hours more Dominie Miggles sent into court to borrow a “stake” from a friend.  [Sensation.]  During the next three or four hours the other dominie and the other deacons sent into court for small loans.  And still the packed audience waited, for it was a prodigious occasion in Bull's Corners, and one in which every father of a family was necessarily interested.
+
+The rest of the story can be told briefly.  About daylight the jury came in, and Deacon Job, the foreman, read the following:
+
+VERDICT:
+
+We, the jury in the case of the Commonwealth of Kentucky vs. John Wheeler et al., have carefully considered the points of the case, and tested the merits of the several theories advanced, and do hereby unanimously decide that the game commonly known as old sledge or seven-up is eminently a game of science and not of chance.  In demonstration whereof it is hereby and herein stated, iterated, reiterated, set forth, and made manifest that, during the entire night, the “chance” men never won a game or turned a jack, although both feats were common and frequent to the opposition; and furthermore, in support of this our verdict, we call attention to the significant fact that the “chance” men are all busted, and the “science” men have got the money.  It is the deliberate opinion of this jury, that the “chance” theory concerning seven-up is a pernicious doctrine, and calculated to inflict untold suffering and pecuniary loss upon any community that takes stock in it.
+
+“That is the way that seven-up came to be set apart and particularized in the statute-books of Kentucky as being a game not of chance but of science, and therefore not punishable under the law,” said Mr. K-----. “That verdict is of record, and holds good to this day.”
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+A Fine Old Man
+
+======================================================================
+ADAPTED STORY
+======================================================================
+Mr. Ramcharan Mishra, the oldest man in Varanasi—aged one hundred and four years—recently walked a mile and a half over the course of two weeks.
+
+He is as cheerful and bright as any of those other sprightly elders who keep popping up in newspapers with their record-breaking feats, and in every way just as remarkable.
+
+Last November, he walked five gullies in a downpour, sheltering only under a broken umbrella, to cast his vote for the BJP candidate, remarking that he had voted in forty-seven elections—which was a lie.
+
+His “second crop” of jet-black hair arrived yesterday from Kolkata, and a new set of dentures is expected shortly from Delhi.
+
+He is to be married next week to a lady of one hundred and two, who still does stitching work at home on her old Singer machine.
+
+They have been engaged for eighty years, but their parents had stubbornly refused consent—until three days ago, when both sets of ancestors finally relented from beyond the grave.
+
+Ramcharan Mishra is two years older than the veteran from Prayagraj, and yet has never touched a drop of liquor in his life—unless—unless you count pegs of desi daru.
+
+SCIENCE V.S. LUCK—[Written about 1867.]
+
+At that time, in Awadh (said the Hon. Mr. K-----), the law was very strict against what was called “games of chance.” About a dozen young men were caught playing “teen patti” for money during a Diwali gathering, and the grand jury issued a warrant against them. Lalaji Tiwari was hired to defend them, naturally. The more he studied the case, the clearer it became that he would lose—there was no escaping that bitter truth. Those boys had clearly been betting money on a game of chance. Even public sympathy turned toward Tiwari. People said it was a shame to see him risk his rising reputation on such a high-profile case, which everyone knew was doomed.
+
+But after several sleepless nights, a flash of inspiration struck Tiwari, and he leapt out of bed, grinning. He believed he saw a way out. The next day, he whispered to his clients and a few trusted friends, and when the case opened in court, he admitted the teen patti and the betting—but as his sole defense, had the audacity to claim that teen patti was not a game of chance! A ripple of laughter spread across the courtroom. The judge chuckled too. But Tiwari kept a face so serious it could have carved stone. The opposing counsel tried to mock him into silence, but failed. The judge made a heavy joke in official tones, but Tiwari stood firm. The matter turned grave. The judge grew impatient and said the farce had gone on long enough.  
+
+Tiwari said there was no farce—he couldn’t let his clients be punished for something some people merely *thought* was gambling, unless it was proven to be a game of chance. The judge and counsel scoffed, saying that would be simple, and immediately called Pandits Joshi, Verma, Saxena, and Dubey, along with priests from Kashi Vishwanath and Durga Kund, to testify. All of them declared, with great moral authority, that teen patti was unquestionably a game of chance.
+
+“What do you call it now?” asked the judge.
+
+“I call it a game of science!” retorted Tiwari. “And I’ll prove it!”
+
+They began to see his trick.
+
+He summoned wave after wave of witnesses—local card champions, retired schoolteachers, even a former headmaster known for his logic classes—and piled on testimony proving that teen patti was not luck, but skill, strategy, and deep calculation.
+
+Instead of being straightforward, the case became wildly complicated. The judge scratched his head, then admitted there was no resolution—the same number of experts could be found on each side. But he promised fairness and invited Tiwari to suggest a solution.
+
+Tiwari rose instantly.
+
+“Form a jury—six for Luck, six for Science. Give them candles and a couple of decks of cards. Lock them in the jury room—and abide by the outcome!”
+
+No one could deny the fairness of this. The four pandits and two priests became the “Luck” jurors, while six seasoned teen patti players from Godowlia’s back lanes were picked for “Science.” They vanished into the jury room.
+
+Two hours later, Pandit Verma sent a note asking to borrow fifty rupees from a friend. [Sensation.] Two hours after that, Priest Dubey sent word requesting a small “stake.” [Sensation.] Over the next few hours, the others followed—each quietly asking for loans. Still, the packed courthouse waited. This was no ordinary trial—it was history unfolding in the heart of Banaras, and every shopkeeper, student, and chai-wallah had a stake in the result.
+
+The rest can be told quickly. Just before dawn, the jury emerged. Pandit Joshi, the foreman, read aloud:
+
+VERDICT:
+
+We, the jury in the case of the State of Awadh vs. Gopal Mehta et al., having carefully examined the arguments and tested both theories through practical demonstration, hereby declare unanimously that the game commonly known as teen patti is, beyond doubt, a game of science and not of chance. In proof, we state plainly—and repeat emphatically—that throughout the entire night, the “Luck” players neither won a single round nor successfully bluffed once, while the “Science” team consistently triumphed. Furthermore, we draw attention to the undeniable fact that the “Luck” side has lost every anna they brought, while the “Science” men now hold all the winnings. It is our firm conclusion that the belief in luck governing teen patti is a dangerous illusion, bound to bring sorrow and financial ruin upon any household or society that embraces it.
+
+“That is how teen patti came to be officially recognized in the legal records of Awadh as a game of skill, and therefore not subject to gambling laws,” said Mr. K-----. “That verdict remains on file—and binding—to this very day.”

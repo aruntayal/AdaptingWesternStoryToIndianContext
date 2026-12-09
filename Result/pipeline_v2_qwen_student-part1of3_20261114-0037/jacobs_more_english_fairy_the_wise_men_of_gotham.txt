@@ -1,0 +1,115 @@
+STORY: jacobs_more_english_fairy_the_wise_men_of_gotham
+
+== SKELETON ==
+CHARACTERS:
+- C1 (C1): a man going to market to buy sheep
+- C2 (C2): a man returning from market
+- C3 (C3): a third man from Gotham with a sack of meal
+- C4 (C4): a man taking cheeses to market
+- C5 (C5): a man involved in sending rent
+- C6 (C6): a man involved in sending rent
+- C7 (C7): a hare
+- C8 (C8): a courtier
+- C9 (C9): one of twelve men who went fishing
+- C10 (C10): one of twelve men who went fishing
+- C11 (C11): one of twelve men who went fishing
+- C12 (C12): one of twelve men who went fishing
+- C13 (C13): one of twelve men who went fishing
+- C14 (C14): one of twelve men who went fishing
+- C15 (C15): one of twelve men who went fishing
+- C16 (C16): one of twelve men who went fishing
+- C17 (C17): one of twelve men who went fishing
+- C18 (C18): one of twelve men who went fishing
+- C19 (C19): one of twelve men who went fishing
+- C20 (C20): one of twelve men who went fishing
+- C21 (C21): one of twelve men who went fishing
+- C22 (C22): one of twelve men who went fishing
+EVENTS:
+- E1 [jacobs_more_english_fairy_the_wise_men_of_gotham_01] a man going to market meets a man returning from market on a bridge.
+- E2 [jacobs_more_english_fairy_the_wise_men_of_gotham_01] the man going to market says he will buy sheep and bring them over the bridge. (because of E1)
+- E3 [jacobs_more_english_fairy_the_wise_men_of_gotham_01] the man returning from market claims the sheep cannot cross the bridge. (because of E2)
+- E4 [jacobs_more_english_fairy_the_wise_men_of_gotham_01] the two men pretend to guard imaginary sheep by clashing staves. (because of E3)
+- E5 [jacobs_more_english_fairy_the_wise_men_of_gotham_01] a third man arrives with a sack of meal and sees the two arguing about nothing. (because of E4)
+- E6 [jacobs_more_english_fairy_the_wise_men_of_gotham_01] the third man empties his sack of meal into the river. (because of E5)
+- E7 [jacobs_more_english_fairy_the_wise_men_of_gotham_01] the third man asks how much meal is left in the sack, and the others say none. (because of E6)
+- E8 [jacobs_more_english_fairy_the_wise_men_of_gotham_01] the third man says the two have as much wit as meal in the sack. (because of E7)
+- E9 [jacobs_more_english_fairy_the_wise_men_of_gotham_02] the men of Gotham build a hedge to keep a cuckoo from flying away.
+- E10 [jacobs_more_english_fairy_the_wise_men_of_gotham_02] the cuckoo flies away as soon as it is enclosed. (because of E9)
+- E11 [jacobs_more_english_fairy_the_wise_men_of_gotham_02] the men blame the low height of the hedge for the cuckoo's escape. (because of E10)
+- E12 [jacobs_more_english_fairy_the_wise_men_of_gotham_03] a man rolls cheeses down a hill after one escapes from his wallet.
+- E13 [jacobs_more_english_fairy_the_wise_men_of_gotham_03] the man tells the cheeses to meet him at the market. (because of E12)
+- E14 [jacobs_more_english_fairy_the_wise_men_of_gotham_03] the man asks others if they saw his cheeses arrive at the market. (because of E13)
+- E15 [jacobs_more_english_fairy_the_wise_men_of_gotham_03] the man believes his cheeses ran beyond the market to a distant town. (because of E14)
+- E16 [jacobs_more_english_fairy_the_wise_men_of_gotham_04] the men of Gotham put salt fish into a pond to breed for next year.
+- E17 [jacobs_more_english_fairy_the_wise_men_of_gotham_04] the men find only a large eel in the pond the next year. (because of E16)
+- E18 [jacobs_more_english_fairy_the_wise_men_of_gotham_04] the men blame the eel for eating all the fish. (because of E17)
+- E19 [jacobs_more_english_fairy_the_wise_men_of_gotham_04] the men decide to drown the eel in another pond. (because of E18)
+- E20 [jacobs_more_english_fairy_the_wise_men_of_gotham_05] twelve men go fishing and return, one claiming one may be drowned.
+- E21 [jacobs_more_english_fairy_the_wise_men_of_gotham_05] each man counts eleven others, failing to count himself. (because of E20)
+- E22 [jacobs_more_english_fairy_the_wise_men_of_gotham_05] the men mourn the loss of one they believe drowned. (because of E21)
+- E23 [jacobs_more_english_fairy_the_wise_men_of_gotham_05] a courtier arrives and offers to find the missing man. (because of E22)
+- E24 [jacobs_more_english_fairy_the_wise_men_of_gotham_05] the men promise all their money to the courtier if he finds the missing man. (because of E23)
+- E25 [jacobs_more_english_fairy_the_wise_men_of_gotham_05] the courtier strikes each man and declares the last one the missing man. (because of E24)
+- E26 [jacobs_more_english_fairy_the_wise_men_of_gotham_05] the men rejoice that the missing man has been found. (because of E25)
+- E27 [jacobs_more_english_fairy_the_wise_men_of_gotham_03] a man sends a hare to deliver rent with a letter and money tied to its neck.
+- E28 [jacobs_more_english_fairy_the_wise_men_of_gotham_03] the hare runs off the highway and is not stopped. (because of E27)
+CONFLICT: the people of Gotham repeatedly act on flawed reasoning, mistaking imagination for reality and failing to understand basic logic.
+RESOLUTION: in each case, the folly is exposed either by an outsider or by the inevitable failure of their plans.
+THEME: the absurdity of collective foolishness and the value of simple wisdom.
+TONE: mocking and humorous, highlighting absurdity through irony
+
+== CSIs (25) ==
+scene | span | category | foreignness
+01 | Gotham | names | 3
+01 | Nottingham | names | 3
+01 | Nottingham bridge | names | 3
+01 | By Robin Hood | slang_idiom | 3
+01 | By Maid Marion | slang_idiom | 3
+02 | meal | material_culture | 2
+02 | sack | material_culture | 2
+02 | horse | ecology | 2
+03 | cheese | material_culture | 2
+03 | wallet | material_culture | 2
+03 | York | names | 3
+04 | Good Friday | festivals_rituals | 2
+04 | white herrings | material_culture | 3
+04 | red herrings | material_culture | 3
+04 | sprats | material_culture | 3
+04 | salt fish | material_culture | 2
+04 | pond | ecology | 2
+05 | Lancaster | names | 3
+05 | Loughborough | names | 3
+05 | Newarke | names | 3
+05 | landlord | institutions | 2
+05 | hare | ecology | 3
+05 | purse | material_culture | 2
+05 | letter | material_culture | 2
+05 | courtier | institutions | 3
+
+== PLAN ==
+- Gotham (Gotham) -> Bara Gaon [localization] (job: name of a place whose people are foolish)
+- Nottingham (Nottingham) -> Prayagraj [localization] (job: distant market town)
+- Nottingham bridge (Nottingham bridge) -> the old stone bridge over the Saryu [localization] (job: meeting place over water)
+- By Robin Hood (By Robin Hood) -> By Hanuman's tail [transformation] (job: oath invoking local legend)
+- By Maid Marion (By Maid Marion) -> By Sita's virtue [transformation] (job: oath in reply to challenge)
+- meal (meal) -> fine atta [localization] (job: fine grain emptied to show futility)
+- sack (sack) -> sack made of coarse cotton [localization] (job: container for meal)
+- horse (horse) -> horse [localization] (job: mount for travel to distant town)
+- cheese (cheese) -> petha [localization] (job: round food that rolls downhill)
+- wallet (wallet) -> leather jholi [localization] (job: pouch that loses one item)
+- York (York) -> Varanasi [localization] (job: distant city where lost items might go)
+- Good Friday: leave out
+- herrings (white herrings; red herrings) -> dried rohu [localization] (job: salt fish placed in pond)
+- sprats (sprats) -> dried chilchila [localization] (job: small salt fish added to pond)
+- salt fish (salt fish) -> dried fish [localization] (job: fish preserved for breeding)
+- pond (pond) -> village pond [localization] (job: body of water for fish breeding)
+- Lancaster: leave out
+- Loughborough: leave out
+- Newarke: leave out
+- landlord (landlord) -> zamindar [localization] (job: authority receiving rent)
+- hare (hare) -> blackbuck [localization] (job: fast animal carrying rent)
+- purse (purse) -> leather purse [localization] (job: container for money)
+- letter (letter) -> letter on latak [localization] (job: written message tied to animal)
+- courtier (courtier) -> traveling pandit [localization] (job: outsider who solves counting error)
+- Cuckoo (Cuckoo) -> koel [localization] (job: bird that sings and flies away)
+- Hedging (Hedging) -> building a bamboo enclosure [transformation] (job: act of enclosing to trap bird)

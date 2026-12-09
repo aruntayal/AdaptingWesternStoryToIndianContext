@@ -1,0 +1,19 @@
+# Word lists for checks.py, written by hand. Fixed before the full run; change them only with a note.
+keep: [god, dr, hon, english, india, indian, hindi, sir, madam, mr, mrs, miss, captain, major, doctor, new, year, eve,
+  monday, tuesday, wednesday, thursday, friday, saturday, sunday, january, february, march, april, may, june,
+  july, august, september, october, november, december]
+named_categories: [festival, holiday, religion, currency, architectural_style]
+western_titles: [lord, lady, duke, duchess, baron, baroness, earl, count, countess, squire, knight, bishop, parson, vicar, curate, rector, pope]
+currency: [pound, pounds, shilling, shillings, penny, pence, dollar, dollars, cent, cents, guinea, guineas, farthing, sovereign, crown]
+units: [mile, miles, inch, inches, yard, yards, furlong, fathom, ounce, ounces]
+geography: [snow, snowflake, snowflakes, snowed, snowing, snowman, sleigh, sledge, glacier, iceberg, frost, frosty, sea, seas, ocean, galleon, harbour, lighthouse, seashore, coast, fjord, moor, heath]
+modern_items: [car, cars, suv, suvs, bike, motorcycle, scooter, phone, phones, mobile, smartphone, whatsapp, internet, email, tv, television, laptop, computer, bus, train, airplane, aeroplane, plastic]
+communities:
+  hindu: [temple, mandir, puja, pooja, pandit, panditji, mahant, aarti, bhajan, prasad, tilak, shivling, ganga]
+  muslim: [mosque, masjid, maulana, maulvi, imam, namaz, azaan, allah, eid, ramzan, ramadan, dargah, haji]
+  christian: [church, bishop, pope, vicar, parson, pastor, bible, jesus, christ, christmas, easter, sunday-school, cathedral, chapel]
+thresholds:
+  words: [0.8, 1.25]
+  paragraphs: [0.7, 1.4]
+  dialogue: [0.7, 1.4]
+  min_count_for_ratio: 3

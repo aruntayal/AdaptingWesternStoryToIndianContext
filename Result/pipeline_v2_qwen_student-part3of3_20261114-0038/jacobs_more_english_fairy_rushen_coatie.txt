@@ -1,0 +1,68 @@
+STORY: jacobs_more_english_fairy_rushen_coatie
+
+== SKELETON ==
+CHARACTERS:
+- Rushen Coatie (C1): the king's daughter; father of C2; stepmother of C3; stepsister of C4; stepsister of C5; stepsister of C6; prince of C7. Arc: from mistreated and isolated to recognized and elevated
+- C2 (C2): the king; daughter of Rushen Coatie; wife of C3
+- C3 (C3): the stepmother; wife of C2; daughter of C4; daughter of C5; daughter of C6; stepdaughter of Rushen Coatie. Arc: from dominant and cruel to defeated
+- C4 (C4): the eldest stepsister; mother of C3; sister of C5; sister of C6; stepsister of Rushen Coatie
+- C5 (C5): the second stepsister; mother of C3; sister of C4; sister of C6; stepsister of Rushen Coatie
+- C6 (C6): the third stepsister; mother of C3; sister of C4; sister of C5; stepsister of Rushen Coatie. Arc: from scheming to exposed and rejected
+- C7 (C7): the prince; bride of Rushen Coatie. Arc: from unaware to discerning and committed
+- C8 (C8): a magical red calf. Arc: from living helper to posthumous guide
+EVENTS:
+- E1 [jacobs_more_english_fairy_rushen_coatie_01] The king's daughter is left in the care of her father after her mother's death.
+- E2 [jacobs_more_english_fairy_rushen_coatie_01] The king marries a new wife who brings three daughters and mistreats the king's daughter. (because of E1)
+- E3 [jacobs_more_english_fairy_rushen_coatie_01] The king's daughter is stripped of her fine clothes and given a coat made of rushes. (because of E2)
+- E4 [jacobs_more_english_fairy_rushen_coatie_01] A magical red calf appears and provides food to the king's daughter when she is hungry. (because of E3)
+- E5 [jacobs_more_english_fairy_rushen_coatie_02] The stepmother discovers the red calf is helping the king's daughter and orders it killed. (because of E4)
+- E6 [jacobs_more_english_fairy_rushen_coatie_02] The red calf instructs the king's daughter to collect its bones and place them under a grey stone. (because of E5)
+- E7 [jacobs_more_english_fairy_rushen_coatie_03] The king's daughter wishes to attend a family harvest feast, but is forbidden and mocked. (because of E6)
+- E8 [jacobs_more_english_fairy_rushen_coatie_03] The spirit of the red calf returns and gives the king's daughter fine clothes and glass slippers to wear to the feast. (because of E7)
+- E9 [jacobs_more_english_fairy_rushen_coatie_03] The king's daughter uses a magical phrase to prepare the meal while she attends the feast. (because of E8)
+- E10 [jacobs_more_english_fairy_rushen_coatie_03] The king's daughter attends the feast in grand attire and is admired by a prince. (because of E9)
+- E11 [jacobs_more_english_fairy_rushen_coatie_04] The king's daughter returns home before the others and resumes her humble appearance. (because of E10)
+- E12 [jacobs_more_english_fairy_rushen_coatie_04] The king's daughter attends the feast two more times in increasingly fine clothes. (because of E11)
+- E13 [jacobs_more_english_fairy_rushen_coatie_04] The prince sets guards to catch the mysterious woman, but she escapes, losing one glass slipper. (because of E12)
+- E14 [jacobs_more_english_fairy_rushen_coatie_05] The prince declares that whoever fits the glass slipper will become his bride. (because of E13)
+- E15 [jacobs_more_english_fairy_rushen_coatie_05] Many women try and fail to wear the glass slipper. (because of E14)
+- E16 [jacobs_more_english_fairy_rushen_coatie_05] The stepmother has the third stepsister's toes and heels cut to fit the glass slipper, a deception. (because of E15)
+- E17 [jacobs_more_english_fairy_rushen_coatie_05] A bird reveals the deception by singing of bloodied feet. (because of E16)
+- E18 [jacobs_more_english_fairy_rushen_coatie_06] The prince sees the blood and rejects the third stepsister. (because of E17)
+- E19 [jacobs_more_english_fairy_rushen_coatie_06] The prince insists on trying the slipper on the girl in the kitchen. (because of E18)
+- E20 [jacobs_more_english_fairy_rushen_coatie_06] The red calf helps the king's daughter dress, the slipper fits perfectly, and she marries the prince. (because of E19)
+CONFLICT: The king's daughter is oppressed by her stepmother and sisters, who seek to deny her dignity and opportunity, while she relies on magical aid to survive and eventually claim her rightful place.
+RESOLUTION: The prince discovers the truth through the fitting of the glass slipper and marries the king's daughter, restoring her to honor and status.
+THEME: True worth cannot be hidden forever, and justice prevails over cruelty and deception.
+TONE: Folktale with magical elements, moral clarity, and a tone of quiet resilience leading to triumph.
+
+== CSIs (25) ==
+scene | span | category | foreignness
+01 | rushes | material_culture | 3
+01 | kitchen nook | material_culture | 3
+01 | thimbleful | currency_units | 2
+01 | barley | ecology | 2
+02 | sweetbread | material_culture | 3
+02 | butcher | social_culture | 2
+02 | Yuletide | festivals_rituals | 3
+02 | church | institutions | 2
+03 | glass slippers | material_culture | 3
+03 | peat | material_culture | 3
+03 | t'other | slang_idiom | 3
+03 | Yuleday | festivals_rituals | 3
+04 | glass slippers | material_culture | 3
+05 | proclamation | institutions | 2
+05 | ambassadors | institutions | 2
+05 | fleet horse | material_culture | 2
+05 | glass shoe | material_culture | 3
+05 | hacked off the toes and heels | taboo | 3
+05 | raven | ecology | 2
+05 | bush | ecology | 2
+05 | Hackèd Heels and Pinchèd Toes | slang_idiom | 3
+06 | birdie | gestures_habits | 2
+06 | dripping with blood | taboo | 3
+06 | chipping or paring | slang_idiom | 3
+06 | bravest dress | material_culture | 3
+
+== PLAN ==
+

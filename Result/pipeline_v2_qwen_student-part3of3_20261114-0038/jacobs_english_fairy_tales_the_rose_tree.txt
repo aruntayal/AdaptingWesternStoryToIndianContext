@@ -1,0 +1,72 @@
+STORY: jacobs_english_fairy_tales_the_rose_tree
+
+== SKELETON ==
+CHARACTERS:
+- the girl (C1): the youngest daughter; sister of the boy; stepchild of the stepmother; daughter of the father. Arc: transformed from a living child into a bird spirit seeking justice
+- the boy (C2): the younger brother; brother of the girl; son of the stepmother; half-brother of the father. Arc: moves from grief to reunion and restoration
+- the stepmother (C3): the wicked stepmother; mother of the boy; stepmother of the girl; wife of the father. Arc: revealed as a murderer and meets violent death
+- the father (C4): the good man; father of the girl; father of the boy; husband of the stepmother. Arc: moves from ignorance to awareness and joy
+EVENTS:
+- E1 [jacobs_english_fairy_tales_the_rose_tree_01] the stepmother sends the girl to buy candles with money.
+- E2 [jacobs_english_fairy_tales_the_rose_tree_01] a dog steals the candles three times while the girl crosses a stile. (because of E1)
+- E3 [jacobs_english_fairy_tales_the_rose_tree_01] the girl returns crying after losing all the money and candles. (because of E2)
+- E4 [jacobs_english_fairy_tales_the_rose_tree_02] the stepmother pretends to comb the girl's hair but makes her fetch a billet of wood and an axe. (because of E3)
+- E5 [jacobs_english_fairy_tales_the_rose_tree_02] the stepmother beheads the girl with the axe. (because of E4)
+- E6 [jacobs_english_fairy_tales_the_rose_tree_02] the stepmother cooks the girl's heart and liver and serves them for supper. (because of E5)
+- E7 [jacobs_english_fairy_tales_the_rose_tree_02] the father eats the meal and finds the taste strange. (because of E6)
+- E8 [jacobs_english_fairy_tales_the_rose_tree_02] the boy refuses to eat the meal and runs into the garden. (because of E6)
+- E9 [jacobs_english_fairy_tales_the_rose_tree_02] the boy retrieves the girl's body, places it in a box, and buries it under a rose-tree. (because of E8)
+- E10 [jacobs_english_fairy_tales_the_rose_tree_02] the boy visits the rose-tree every day and weeps until his tears water the box. (because of E9)
+- E11 [jacobs_english_fairy_tales_the_rose_tree_03] the rose-tree flowers and a white bird appears that sings a song revealing the murder. (because of E10)
+- E12 [jacobs_english_fairy_tales_the_rose_tree_03] the bird trades a repetition of the song for a pair of red shoes from a shoemaker. (because of E11)
+- E13 [jacobs_english_fairy_tales_the_rose_tree_03] the bird trades the song again for a gold watch and chain from a watchmaker. (because of E12)
+- E14 [jacobs_english_fairy_tales_the_rose_tree_03] the bird sings the song to three millers, who complete the refrain in unison. (because of E13)
+- E15 [jacobs_english_fairy_tales_the_rose_tree_03] the bird demands the millers place a millstone around its neck in exchange for singing again. (because of E14)
+- E16 [jacobs_english_fairy_tales_the_rose_tree_03] the bird flies home with the red shoes, watch and chain, and the millstone around its neck. (because of E15)
+- E17 [jacobs_english_fairy_tales_the_rose_tree_03] the bird rattles the millstone against the house, causing the stepmother to believe it is thunder. (because of E16)
+- E18 [jacobs_english_fairy_tales_the_rose_tree_03] the boy runs out and receives the red shoes when they fall from the bird. (because of E17)
+- E19 [jacobs_english_fairy_tales_the_rose_tree_03] the father runs out and receives the watch and chain when they fall. (because of E17)
+- E20 [jacobs_english_fairy_tales_the_rose_tree_03] the stepmother runs out and the millstone falls on her head, killing her. (because of E17)
+CONFLICT: a stepmother murders her stepdaughter out of jealousy and conceals the crime, but the truth emerges through supernatural means.
+RESOLUTION: the murdered girl returns as a bird to reveal the crime, reward the innocent, and cause the murderer's death.
+THEME: justice and truth will out, even when buried by evil.
+TONE: dark and lyrical, with a haunting blend of sorrow and retribution
+
+== CSIs (17) ==
+scene | span | category | foreignness
+01 | grocer's shop | material_culture | 2
+01 | pound | currency_units | 3
+01 | candles | material_culture | 2
+01 | stile | material_culture | 3
+02 | billet of wood | material_culture | 3
+02 | axe | material_culture | 2
+02 | rose-tree | ecology | 2
+03 | cobbler's shop | material_culture | 2
+03 | little red shoes | material_culture | 2
+03 | shoemaker | social_culture | 2
+03 | watchmaker's | material_culture | 3
+03 | gold watch and chain | material_culture | 2
+03 | jeweller | social_culture | 2
+03 | millers | social_culture | 2
+03 | millstone | material_culture | 2
+03 | eaves | material_culture | 3
+03 | thunders | slang_idiom | 2
+
+== PLAN ==
+- grocer's shop (grocer's shop) -> kirana store [localization] (job: place to buy candles; establishes errand)
+- pound (pound) -> seer [localization] (job: unit of weight for candles)
+- candles (candles) -> diyas [localization] (job: item to be bought; stolen by dog)
+- stile (stile) -> kachcha path over bund [localization] (job: obstacle where dog steals candles)
+- billet of wood (billet of wood) -> wooden log [localization] (job: object to rest head on for beheading)
+- axe (axe) -> kodali [localization] (job: murder weapon)
+- rose-tree (rose-tree) -> rakhi plant [localization] (job: site of burial and rebirth)
+- cobbler's shop (cobbler's shop) -> chamarmi ki dukaan [localization] (job: place to get red shoes)
+- red shoes (little red shoes) -> red chappals [localization] (job: token of truth; traded for song)
+- shoemaker (shoemaker) -> chamarmi [localization] (job: owner of shop; gives red shoes)
+- watchmaker's (watchmaker's) -> jeweller's stall at market [localization] (job: place to get gold watch and chain)
+- gold watch and chain (gold watch and chain) -> gold locket and chain [localization] (job: token of truth; traded for song)
+- jeweller (jeweller) -> sonari [localization] (job: gives gold watch and chain)
+- millers (millers) -> chakki walas [localization] (job: workers who complete refrain; place millstone)
+- millstone: keep
+- eaves (eaves) -> chhat ke kinare [localization] (job: place where millstone rattles, mistaken for thunder)
+- thunders (thunders) -> baarish hone wali hai [localization] (job: word stepmother says when hearing noise)

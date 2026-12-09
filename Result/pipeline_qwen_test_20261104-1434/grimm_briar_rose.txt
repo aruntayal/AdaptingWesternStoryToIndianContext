@@ -1,0 +1,128 @@
+STORY: grimm_briar_rose
+
+== SKELETON ==
+CHARACTERS:
+- Briar Rose (C1): the king's daughter; parent of the king; parent of the queen; spouse of the prince. Arc: She grows from an infant into a curious young woman, experiences a magical sleep, and awakens to take her place in the world as an adult.
+- the king (C2): father of the princess; parent of Briar Rose; spouse of the queen. Arc: He moves from sorrow over childlessness to joy, then fear for his daughter, and finally relief and wonder at her awakening.
+- the queen (C3): mother of the princess; parent of Briar Rose; spouse of the king. Arc: She transitions from grief over infertility to joy, then anxiety, and finally reunion and restoration.
+- C4 (C4): a magical creature granting wishes
+- C5 (C5): a wronged fairy
+- C6 (C6): a benevolent fairy
+- the prince (C7): a young royal from another land; spouse of Briar Rose. Arc: He begins as a determined outsider, overcomes danger through timing and courage, and becomes a husband and leader.
+EVENTS:
+- E1 [grimm_briar_rose_01] The queen, saddened by her inability to have a child, helps a small creature in distress.
+- E2 [grimm_briar_rose_01] The creature grants the queen a wish, predicting she will have a daughter. (because of E1)
+- E3 [grimm_briar_rose_01] The queen gives birth to a daughter, and the king celebrates with a feast. (because of E2)
+- E4 [grimm_briar_rose_01] Twelve fairies are invited to bless the child, but one is left out due to a lack of resources. (because of E3)
+- E5 [grimm_briar_rose_02] Eleven fairies give gifts of virtue and fortune to the princess. (because of E4)
+- E6 [grimm_briar_rose_02] The uninvited fairy arrives and curses the princess to be wounded by a spindle and fall dead in her fifteenth year. (because of E4)
+- E7 [grimm_briar_rose_02] The twelfth fairy softens the curse, changing death to a hundred-year sleep. (because of E6)
+- E8 [grimm_briar_rose_02] The king orders all spindles in the kingdom to be destroyed to protect his daughter. (because of E7)
+- E9 [grimm_briar_rose_03] On her fifteenth birthday, the princess explores the palace and finds an old woman spinning with a spindle. (because of E8)
+- E10 [grimm_briar_rose_03] The princess touches the spindle, is wounded, and falls into a deep sleep. (because of E9)
+- E11 [grimm_briar_rose_03] A magical sleep spreads to everyone and everything in the palace and its grounds. (because of E10)
+- E12 [grimm_briar_rose_03] A thick hedge of thorns grows around the palace, hiding it completely. (because of E11)
+- E13 [grimm_briar_rose_04] Over the years, many princes try and fail to reach the palace, dying in the thorns. (because of E12)
+- E14 [grimm_briar_rose_04] A young prince hears the story and decides to attempt the journey despite warnings. (because of E13)
+- E15 [grimm_briar_rose_05] On the hundredth year, the thorns turn to blooming shrubs, allowing the prince to pass safely. (because of E14)
+- E16 [grimm_briar_rose_05] The prince finds the sleeping princess in the tower and kisses her. (because of E15)
+- E17 [grimm_briar_rose_05] The princess awakens, and the spell lifts from everyone and everything in the palace. (because of E16)
+- E18 [grimm_briar_rose_05] The prince and princess marry and begin a new life together. (because of E17)
+CONFLICT: A curse placed on a princess causes her to fall into a deep sleep, isolating her and her entire household from the world for a century.
+RESOLUTION: A prince arrives at the exact moment the curse ends, awakens the princess, and breaks the spell, restoring life and connection.
+THEME: Fate, patience, and the power of timing can overcome even the strongest curses.
+TONE: Magical and timeless, with moments of tension and wonder, ending in hope and renewal.
+
+== CSIs (45) ==
+scene | span | category | foreignness
+01 | king | institutions | 1
+01 | queen | institutions | 2
+01 | fairies | institutions | 3
+01 | coach | material_culture | 2
+01 | golden dishes | material_culture | 2
+01 | high red cap | material_culture | 3
+01 | red shoes with high heels | material_culture | 3
+01 | long white wand | material_culture | 3
+01 | kinsmen | social_norms | 2
+01 | nobles | institutions | 2
+01 | feast | social_culture | 1
+01 | great feast | social_culture | 2
+01 | make merry | social_culture | 2
+01 | show the child to all the land | social_norms | 3
+02 | black cap | material_culture | 3
+02 | black shoes | material_culture | 3
+02 | broomstick | material_culture | 3
+02 | spindle | material_culture | 2
+02 | fall down dead | slang_idiom | 2
+02 | a hundred years | institutions | 2
+03 | palace | material_culture | 1
+03 | old tower | material_culture | 2
+03 | narrow staircase | material_culture | 2
+03 | golden key | material_culture | 2
+03 | old lady | social_norms | 1
+03 | Spinning | social_culture | 2
+03 | buzz! went the wheel | slang_idiom | 3
+03 | fire on the hearth | material_culture | 3
+03 | jack | material_culture | 3
+03 | spit | material_culture | 2
+03 | goose | material_culture | 2
+03 | kitchen-boy | social_culture | 2
+03 | box on the ear | gestures_habits | 2
+03 | butler | social_culture | 3
+03 | ale | material_culture | 3
+04 | hedge of thorns | material_culture | 2
+04 | Briar Rose | names | 3
+04 | kings’ sons | social_norms | 1
+04 | thicket | ecology | 2
+05 | flowering shrubs | ecology | 2
+05 | couch | material_culture | 2
+05 | gave her a kiss | gestures_habits | 2
+05 | wedding feast | festivals_rituals | 1
+05 | married | festivals_rituals | 1
+05 | lived happily together all their lives long | social_norms | 1
+
+== PLAN ==
+- king: keep
+- queen: keep
+- fairies (fairies) -> yakshinis [localization]
+- coach (coach) -> ratha [localization]
+- golden dishes (golden dishes) -> swarna patra [localization]
+- red cap (high red cap) -> saffron turban [localization]
+- high heels (red shoes with high heels) -> mojari [localization]
+- wand (long white wand) -> danda [localization]
+- kinsmen (kinsmen) -> kulbhrata [localization]
+- nobles (nobles) -> samanta [localization]
+- feast (feast; great feast) -> mahabhoj [localization]
+- make merry (make merry) -> raga-rang [localization]
+- public display of child (show the child to all the land) -> darshan of newborn in temple [transformation]
+- black cap (black cap) -> dark shawl [localization]
+- black shoes (black shoes) -> juti [localization]
+- broomstick (broomstick) -> jhadoo [localization]
+- spindle (spindle) -> takli [localization]
+- fall down dead (fall down dead) -> supta ho jaye [localization]
+- hundred years: keep
+- palace (palace) -> rajmahal [localization]
+- tower (old tower) -> prasad [localization]
+- staircase (narrow staircase) -> sopan [localization]
+- golden key (golden key) -> swarna chabi [localization]
+- old lady (old lady) -> dai-ma [localization]
+- spinning (Spinning) -> katora charkha [localization]
+- buzz (buzz! went the wheel) -> ghunghunu [localization]
+- hearth (fire on the hearth) -> chulha [localization]
+- jack (jack) -> chakki [localization]
+- spit (spit) -> bhasma [localization]
+- goose (goose) -> hamsa [localization]
+- kitchen-boy (kitchen-boy) -> bawarchi ka beta [localization]
+- box on the ear: leave out
+- butler (butler) -> pradhan sewak [localization]
+- ale (ale) -> panakam [localization]
+- hedge (hedge of thorns) -> kantila vedi [localization]
+- Briar Rose (Briar Rose) -> Kumari Shailaja [localization]
+- kings’ sons (kings’ sons) -> rajaputras [localization]
+- thicket (thicket) -> jangal [localization]
+- shrubs (flowering shrubs) -> pushpita lavan [localization]
+- couch (couch) -> manja [localization]
+- kiss (gave her a kiss) -> touching forehead with flowers [transformation]
+- wedding feast (wedding feast) -> vivaha saptaka [localization]
+- marriage (married) -> vivaha [localization]
+- lifelong marriage (lived happily together all their lives long) -> saha charira dharma [localization]

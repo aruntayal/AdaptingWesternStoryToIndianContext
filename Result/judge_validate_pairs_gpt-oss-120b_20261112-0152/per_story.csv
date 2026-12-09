@@ -1,0 +1,21 @@
+story_id,human_fit_diff,human,judge,votes,consistent
+andersen_the_little_match_girl,2,1,0,"[1, -1]",False
+barrie_auld_licht_davit_lunan_s_political_reminiscences,0,0,0,"[-1, 1]",False
+chopin_bayou_madame_celestin_s_divorce,2,1,0,"[1, -1]",False
+gale_friendship_village_covers_for_seven,3,1,-1,"[-1, -1]",True
+grimm_doctor_knowall,3,1,0,"[1, -1]",False
+grimm_little_red_cap_little_red_riding_hood,0,0,1,"[1, 1]",True
+grimm_rumpelstiltskin,4,1,1,"[1, 1]",True
+grimm_the_pink,2,1,1,"[1, 1]",True
+grimm_the_wedding_of_mrs_fox,2,1,-1,"[-1, -1]",True
+lawson_billy_boils_baldy_thompson,5,1,0,"[1, -1]",False
+lawson_billy_boils_steelman_s_pupil,4,1,1,"[1, 1]",True
+o_henry_by_courier,3,1,1,"[1, 1]",True
+o_henry_man_about_town,0,0,1,"[1, 1]",True
+saki_beasts_a_defensive_diamond,1,1,0,"[1, -1]",False
+saki_beasts_down_pens,0,0,0,"[1, -1]",False
+saki_beasts_the_forbidden_buzzards,3,1,1,"[1, 1]",True
+saki_beasts_the_treasure_ship,4,1,0,"[-1, 1]",False
+twain_a_fine_old_man,2,1,0,"[1, -1]",False
+twain_riley_newspaper_correspondent,0,0,-1,"[-1, -1]",True
+twain_the_story_of_the_bad_little_boy,1,1,0,"[1, -1]",False

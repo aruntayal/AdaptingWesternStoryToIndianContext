@@ -1,0 +1,155 @@
+STORY: o_henry_strictly_business_what_you_want
+
+== SKELETON ==
+CHARACTERS:
+- Old Tom Crowley (C1): a wealthy man. Arc: seeks purpose through helping others but learns his wealth cannot buy connection or respect
+- James Turner (C2): a hat cleaner. Arc: values independence and personal satisfaction over material wealth and rejects external offers of help
+EVENTS:
+- E1 [o_henry_strictly_business_what_you_want_01] a wealthy man decides to anonymously help strangers in the city
+- E2 [o_henry_strictly_business_what_you_want_02] the wealthy man leaves his home to walk the city in disguise (because of E1)
+- E3 [o_henry_strictly_business_what_you_want_03] a hat cleaner finishes work and plans to buy second-hand books
+- E4 [o_henry_strictly_business_what_you_want_04] the hat cleaner visits a bookstall to search for novels (because of E3)
+- E5 [o_henry_strictly_business_what_you_want_04] the wealthy man approaches the hat cleaner after observing him (because of E1, E4)
+- E6 [o_henry_strictly_business_what_you_want_05] the wealthy man reveals his fortune and offers to pay for the hat cleaner's education and future (because of E5)
+- E7 [o_henry_strictly_business_what_you_want_06] the hat cleaner dismisses the wealthy man's offer with suspicion and mockery (because of E6)
+- E8 [o_henry_strictly_business_what_you_want_07] the wealthy man insists on his sincerity and desire to do good (because of E7)
+- E9 [o_henry_strictly_business_what_you_want_07] the hat cleaner accuses the wealthy man of being a fraud (because of E8)
+- E10 [o_henry_strictly_business_what_you_want_07] a physical fight breaks out between the wealthy man and the hat cleaner (because of E9)
+- E11 [o_henry_strictly_business_what_you_want_07] a police officer arrests both men for fighting and disorderly conduct (because of E10)
+- E12 [o_henry_strictly_business_what_you_want_07] the sergeant sets bail at three hundred dollars (because of E11)
+- E13 [o_henry_strictly_business_what_you_want_07] the wealthy man cannot produce enough cash to pay bail immediately (because of E12)
+- E14 [o_henry_strictly_business_what_you_want_07] the hat cleaner reflects that knowing what you want is as valuable as great wealth (because of E13)
+- E15 [o_henry_strictly_business_what_you_want_08] the hat cleaner finds a book by Clark Russell under his cot (because of E14)
+- E16 [o_henry_strictly_business_what_you_want_08] the hat cleaner places his feet against the cold bars of the cell door for relief (because of E15)
+- E17 [o_henry_strictly_business_what_you_want_08] the wealthy man pays his own bail and offers to bail out the hat cleaner (because of E13)
+- E18 [o_henry_strictly_business_what_you_want_08] a jail employee informs the hat cleaner that the wealthy man wants to bail him out (because of E17)
+- E19 [o_henry_strictly_business_what_you_want_08] the hat cleaner refuses the offer to be bailed out (because of E18)
+CONFLICT: a wealthy man tries to impose his idea of generosity on a poor man who values independence and personal satisfaction over material wealth
+RESOLUTION: the hat cleaner rejects the wealthy man's offer, affirming his own sense of worth and autonomy
+THEME: true wealth lies in knowing and fulfilling one's own desires, not in money or external validation
+TONE: ironic and reflective, with a touch of urban wit and social commentary
+
+== CSIs (58) ==
+scene | span | category | foreignness
+01 | Bagdad-on-the-Subway | names | 3
+01 | H. A. Rashid | names | 3
+01 | Little Hunchback | names | 2
+01 | Sinbad the Sailor | names | 1
+01 | Fitbad the Tailor | names | 3
+01 | Beautiful Persian | names | 2
+01 | one-eyed Calenders | names | 2
+01 | Ali Baba and Forty Robbers | names | 1
+01 | Barber and his Six Brothers | names | 2
+01 | old Bagdad | names | 1
+02 | Old Tom Crowley | names | 3
+02 | Madison Avenue | names | 3
+02 | Cardiff giant | names | 3
+02 | Persian dates | slang_idiom | 3
+02 | sequins | currency_units | 3
+02 | Government jobs | institutions | 2
+02 | Allons! | slang_idiom | 3
+03 | James Turner | names | 3
+03 | Sixth Avenue | names | 3
+03 | champagne | material_culture | 2
+03 | twelve dollars per week | currency_units | 3
+03 | boarding-house | material_culture | 2
+03 | small steak | material_culture | 3
+03 | Bessemer potatoes | material_culture | 3
+03 | stooed (not stewed) apples | material_culture | 3
+03 | infusion of chicory | material_culture | 3
+03 | fifth-floor-back hall room | material_culture | 3
+03 | Clark Russell’s sea yarns | names | 3
+04 | Sartor Resartus | names | 3
+04 | A Mad Marriage | names | 3
+04 | Beat it | slang_idiom | 2
+04 | Hankipoo, New Jersey | names | 3
+04 | Teddy bear | material_culture | 2
+05 | Aunt Patty’s Silver Soap | material_culture | 3
+05 | chloride of sodium | material_culture | 3
+05 | caustic potash | material_culture | 3
+05 | corn and wheat futures | institutions | 3
+06 | Mike | names | 3
+06 | shoe laces | material_culture | 2
+06 | egg in your shoe | slang_idiom | 3
+06 | fountain pens | material_culture | 2
+06 | gold spectacles | material_culture | 2
+06 | trust company certificate house clearings | institutions | 3
+06 | Helicon Hall | names | 3
+06 | Harunish tones | slang_idiom | 3
+07 | Old Book Shop | names | 3
+07 | sixty-three cents | currency_units | 3
+07 | four dollars | currency_units | 3
+07 | station house | material_culture | 2
+07 | cop | social_culture | 2
+07 | sergeant | institutions | 2
+07 | three hundred dollars bail | currency_units | 3
+08 | gazabo | slang_idiom | 3
+08 | ’phoned | material_culture | 2
+08 | roll of yellowbacks | material_culture | 3
+08 | Pullman car pillow | material_culture | 3
+08 | doorman | social_culture | 2
+08 | A Sailor’s Sweetheart | names | 3
+
+== PLAN ==
+- Bagdad-on-the-Subway (Bagdad-on-the-Subway) -> Kashi of a thousand domes [localization] (job: evokes a mythical, exotic city)
+- H. A. Rashid (H. A. Rashid) -> Harun al-Rashid [localization] (job: suggests a caliph-like figure)
+- Little Hunchback (Little Hunchback) -> Buddha the Hunchback [localization] (job: references Arabian Nights character)
+- Sinbad the Sailor (Sinbad the Sailor) -> Vetala the Wanderer [localization] (job: Arabian Nights reference for fantasy)
+- Fitbad the Tailor: leave out
+- Beautiful Persian (Beautiful Persian) -> Nautch girl of Avadh [localization] (job: exotic character from tales)
+- one-eyed Calenders (one-eyed Calenders) -> one-eyed sadhu [localization] (job: Arabian Nights reference)
+- Ali Baba and Forty Robbers (Ali Baba and Forty Robbers) -> Daku Man Singh and Forty Thugs [localization] (job: symbol of folk tale adventure)
+- Barber and his Six Brothers (Barber and his Six Brothers) -> Chaurasi Bania and his kin [localization] (job: Arabian Nights reference)
+- old Bagdad (old Bagdad) -> ancient Kashi [localization] (job: symbol of ancient wonder)
+- Old Tom Crowley (Old Tom Crowley) -> Rajan Malhotra [localization] (job: wealthy man's name)
+- Madison Avenue (Madison Avenue) -> Cantonment Road [localization] (job: symbol of wealth and luxury)
+- Cardiff giant (Cardiff giant) -> Nala the Disguised King [localization] (job: mythical figure of disguise)
+- Persian dates (Persian dates) -> secret ghat meetings [transformation] (job: pun on romantic meetings)
+- sequins (sequins) -> gold mohurs [localization] (job: archaic currency)
+- Government jobs: keep
+- Allons!: leave out
+- James Turner (James Turner) -> Ramu Chaudhary [localization] (job: hat cleaner's name)
+- Sixth Avenue (Sixth Avenue) -> Godowlia [localization] (job: urban location)
+- champagne (champagne) -> sugarcane juice with elaichi [localization] (job: luxury drink)
+- dollar (twelve dollars per week; four dollars) -> rupees [localization] (job: currency unit for wages and bail)
+- boarding-house (boarding-house) -> dharamshala room [localization] (job: low-cost urban lodging)
+- steak (small steak) -> aloo sabzi with roti [localization] (job: modest meal)
+- Bessemer potatoes (Bessemer potatoes) -> sukha aloo [localization] (job: specific food item)
+- stooed apples (stooed (not stewed) apples) -> stewed apple chutney [localization] (job: cooked fruit side dish)
+- chicory (infusion of chicory) -> kaapi haldiram [localization] (job: coffee substitute)
+- fifth-floor-back hall room (fifth-floor-back hall room) -> top-floor chhatri room [localization] (job: cramped, hot living space)
+- Clark Russell (Clark Russell’s sea yarns) -> Vishnu Prabhakar [localization] (job: author of sea adventure novels)
+- Sartor Resartus (Sartor Resartus) -> Gaban [localization] (job: serious book title for irony)
+- A Mad Marriage (A Mad Marriage) -> Patita [localization] (job: sensational novel title)
+- Beat it (Beat it) -> Hato yahan se [localization] (job: dismissive slang)
+- Hankipoo, New Jersey (Hankipoo, New Jersey) -> Bhootnath Colony [localization] (job: nonsense place for fraud)
+- Teddy bear (Teddy bear) -> plastic Hanuman toy [localization] (job: symbol of childishness)
+- Aunt Patty’s Silver Soap (Aunt Patty’s Silver Soap) -> Ganga White Soap [localization] (job: fictional product for wealth origin)
+- chloride of sodium: keep
+- caustic potash: keep
+- futures: keep
+- Mike (Mike) -> Bhaiya [localization] (job: casual address)
+- shoe laces (shoe laces) -> shoe polish tins [localization] (job: ridiculous sales item)
+- egg in your shoe (egg in your shoe) -> roti in your pocket [transformation] (job: absurd threat)
+- fountain pens (fountain pens) -> refill pens [localization] (job: fraudulent goods)
+- gold spectacles (gold spectacles) -> gold-plated sunglasses [localization] (job: fake valuable item)
+- trust company (trust company certificate house clearings) -> chit fund [localization] (job: fraudulent financial scheme)
+- Helicon Hall (Helicon Hall) -> Kashi Vidyapeeth hostel [localization] (job: fictional place of scandal)
+- Old Book Shop (Old Book Shop) -> Laxmi Book Stall [localization] (job: place to buy second-hand books)
+- cent (sixty-three cents) -> rupee coins [localization] (job: small currency unit)
+- station house: keep
+- cop (cop) -> policeman [localization] (job: police officer)
+- sergeant (sergeant) -> inspector [localization] (job: police rank setting bail)
+- gazabo (gazabo) -> pagal kaka [localization] (job: slang for strange old man)
+- telephone: keep
+- yellowbacks (roll of yellowbacks) -> wad of notes [localization] (job: slang for cash)
+- Pullman car (Pullman car pillow) -> AC coach [localization] (job: luxury object for size comparison)
+- doorman (doorman) -> chowkidar [localization] (job: jail attendant delivering message)
+- A Sailor’s Sweetheart (A Sailor’s Sweetheart) -> Nadi ka Pankh [localization] (job: specific book title under cot)
+- Arabia (Arabia) -> Kashi [localization] (job: exotic, magical land)
+- Arabian (Arabian) -> Kashiwalas [localization] (job: collective term for folk characters)
+- Europe (Europe) -> Delhi and museums [localization] (job: distant land for cultural pursuit)
+- General: leave out
+- Haman (Haman) -> as high as a kite on Diwali [transformation] (job: biblical reference for suspension)
+- Turkish: keep
+- Harunish: keep

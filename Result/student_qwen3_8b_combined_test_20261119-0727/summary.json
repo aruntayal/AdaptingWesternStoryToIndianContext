@@ -1,0 +1,6 @@
+{
+ "system": "student_qwen3_8b_combined",
+ "set": "test",
+ "items": 20,
+ "source": "Data/Train/student_outputs_qwen3_8b_combined.jsonl"
+}

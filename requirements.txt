@@ -1,0 +1,10 @@
+pydantic>=2.5
+pyyaml>=6
+litellm>=1.40
+pandas>=2
+jupyter
+pytest>=8
+datasets
+sentence-transformers  # plan/v2: KB items closest to each CSI (kb.closest)
+python-docx  # makeTestRatingForm.py: rating forms (Word)
+openpyxl  # makeTestRatingForm.py: rating sheets (Excel)

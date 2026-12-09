@@ -1,0 +1,113 @@
+STORY: grimm_the_travelling_musicians
+
+== SKELETON ==
+CHARACTERS:
+- ass (C1): the farm animal who leaves before being put down. Arc: gains confidence and a new purpose through collective action
+- dog (C2): the hunting animal who escapes being killed due to old age. Arc: finds safety and value in cooperation
+- cat (C3): the house animal who escapes being drowned. Arc: transforms from helpless victim to active defender
+- cock (C4): the farmyard bird who escapes being killed for a guest meal. Arc: uses his voice not just to warn but to empower
+- robber (C5): the intruder who returns to the house. Arc: flees in terror after misinterpreting the animals' actions
+- robber captain (C6): the leader of the robbers; leader of robber
+EVENTS:
+- E1 [grimm_the_travelling_musicians_01] the farm animal who leaves before being put down decides to go to the great city to become a musician
+- E2 [grimm_the_travelling_musicians_01] the farm animal who leaves before being put down meets the hunting animal who escaped being killed and invites him to join as a musician (because of E1)
+- E3 [grimm_the_travelling_musicians_01] the house animal who escaped being drowned joins the group after being invited to become a musician (because of E2)
+- E4 [grimm_the_travelling_musicians_01] the farmyard bird joins the group after learning he is to be killed for broth because guests are coming (because of E3)
+- E5 [grimm_the_travelling_musicians_02] the group sleeps in a wood for the night (because of E4)
+- E6 [grimm_the_travelling_musicians_02] the farmyard bird sees a light in the distance and alerts the others (because of E5)
+- E7 [grimm_the_travelling_musicians_02] the group moves toward the light seen by the farmyard bird (because of E6)
+- E8 [grimm_the_travelling_musicians_03] the farm animal who leaves before being put down looks through the window and sees robbers feasting (because of E7)
+- E9 [grimm_the_travelling_musicians_03] the animals stack themselves to reach the window (because of E8)
+- E10 [grimm_the_travelling_musicians_03] the animals make loud noises and then break through the window into the robbers' house (because of E9)
+- E11 [grimm_the_travelling_musicians_03] the robbers flee the house in fear of a supernatural attack (because of E10)
+- E12 [grimm_the_travelling_musicians_03] the animals eat the food left behind by the robbers (because of E11)
+- E13 [grimm_the_travelling_musicians_03] the animals settle in the house and go to sleep in different places (because of E12)
+- E14 [grimm_the_travelling_musicians_04] a robber returns to the house at midnight to investigate (because of E11)
+- E15 [grimm_the_travelling_musicians_04] the robber mistakes the house animal's eyes for live coals and tries to light a match from them (because of E14)
+- E16 [grimm_the_travelling_musicians_04] the house animal attacks the robber's face in response to being poked (because of E15)
+- E17 [grimm_the_travelling_musicians_04] the hunting animal bites the robber's leg as he flees through the door (because of E16)
+- E18 [grimm_the_travelling_musicians_04] the farm animal who leaves before being put down kicks the robber in the yard (because of E17)
+- E19 [grimm_the_travelling_musicians_04] the farmyard bird crows loudly from the roof, adding to the robber's terror (because of E18)
+- E20 [grimm_the_travelling_musicians_04] the robber reports to the robber captain that supernatural beings are in the house, and the robbers abandon it (because of E19)
+- E21 [grimm_the_travelling_musicians_04] the animals take up permanent residence in the house (because of E20)
+CONFLICT: fearful outcasts must defend a stolen home from its former violent occupants using only their instincts and voices
+RESOLUTION: the animals use their natural traits in sequence to repel the robbers, who believe they are facing supernatural forces
+THEME: the powerless can become strong through unity and reinterpreting their weaknesses as strengths
+TONE: playful and subversive, with dark undertones beneath a whimsical surface
+
+== CSIs (34) ==
+scene | span | category | foreignness
+01 | ass | ecology | 2
+01 | great city | material_culture | 2
+01 | musician | social_culture | 2
+01 | dog | ecology | 2
+01 | hunting | social_culture | 3
+01 | cat | ecology | 2
+01 | drown | taboo | 3
+02 | cock | ecology | 2
+02 | washing-day | social_culture | 3
+02 | broth | material_culture | 2
+02 | Sunday | festivals_rituals | 1
+02 | Master Chanticleer | names | 3
+02 | wood | ecology | 2
+02 | tree | ecology | 1
+02 | branches | ecology | 1
+02 | gate | material_culture | 2
+03 | window | material_culture | 2
+03 | table spread | material_culture | 2
+03 | robbers | institutions | 2
+03 | hobgoblin | slang_idiom | 3
+03 | yard | material_culture | 2
+03 | straw | material_culture | 2
+03 | mat | material_culture | 2
+03 | hearth | material_culture | 3
+03 | warm ashes | material_culture | 3
+03 | beam | material_culture | 2
+04 | midnight | festivals_rituals | 1
+04 | match | material_culture | 2
+04 | candle | material_culture | 2
+04 | spat | gestures_habits | 2
+04 | stabbed | taboo | 2
+04 | club | material_culture | 2
+04 | devil | institutions | 2
+04 | Throw the rascal up here | slang_idiom | 3
+
+== PLAN ==
+- ass: keep
+- great city (great city) -> Varanasi [localization] (job: distant place of hope and opportunity)
+- musician (musician) -> ghazal singer [localization] (job: aspired profession offering dignity and survival)
+- dog (dog) -> village watchdog [transformation] (job: hunting animal escaping death, joins group)
+- hunting (hunting) -> guarding the fields [transformation] (job: reason dog is no longer useful)
+- cat: keep
+- drown: keep
+- cock: keep
+- washing-day (washing-day) -> clothes drying after monsoon rains [transformation] (job: excuse rooster gives for crowing)
+- broth (broth) -> handi meal [localization] (job: reason rooster is to be killed)
+- Sunday (Sunday) -> tomorrow [transformation] (job: time reference for when rooster will be killed)
+- Master Chanticleer (Master Chanticleer) -> Kokil Singh [localization] (job: rooster's name, adds dignity and humor)
+- wood (wood) -> mango grove [localization] (job: place where group sleeps overnight)
+- tree (tree) -> mango tree [localization] (job: where animals rest at night)
+- branches: keep
+- gate (gate) -> compound gate [localization] (job: where rooster is perched)
+- window (window) -> jharokha window [localization] (job: viewpoint into robbers' house)
+- table spread (table spread) -> thali meal on charpai [localization] (job: robbers' feast seen inside)
+- robbers: keep
+- hobgoblin (hobgoblin) -> bhoot [localization] (job: supernatural fear attributed to animals)
+- yard (yard) -> aangan [localization] (job: where donkey sleeps)
+- straw: keep
+- mat (mat) -> khaat [localization] (job: where dog sleeps)
+- hearth (hearth) -> chulha [localization] (job: where cat sleeps)
+- warm ashes: keep
+- beam (beam) -> wooden roof beam [localization] (job: where rooster perches)
+- midnight: keep
+- match (match) -> diya wick [localization] (job: used to light candle, mistaken for live coals)
+- candle (candle) -> diya [localization] (job: light source robber wants to ignite)
+- spat: keep
+- stabbed (stabbed) -> slashed with sickle [transformation] (job: robber's false report of knife attack)
+- club (club) -> lathi [localization] (job: weapon robber imagines)
+- devil (devil) -> pishach [localization] (job: supernatural being robber believes is in house)
+- Throw the rascal up here (Throw the rascal up here) -> Beat him with a lathi! [transformation] (job: command showing robber captain's fear and anger)
+- Bravo (Bravo) -> Wah! [transformation] (job: exclamation of praise)
+- Donkey (Donkey) -> Gadha [localization] (job: name used in dialogue)
+- Hark (Hark) -> Sun! [transformation] (job: call to attention)
+- Heaven (Heaven) -> Bhagwan! [transformation] (job: exclamation of surprise)

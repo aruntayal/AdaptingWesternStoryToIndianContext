@@ -1,0 +1,54 @@
+STORY: grimm_mother_holle
+
+== SKELETON ==
+CHARACTERS:
+- the beautiful and industrious girl (C1): the stepdaughter; stepdaughter of the widow. Arc: grows from mistreated worker to rewarded and respected
+- the ugly and lazy girl (C2): the daughter; daughter of the widow. Arc: remains lazy and selfish, punished for her lack of care
+- the widow (C3): the mother; stepmother of the beautiful and industrious girl; mother of the ugly and lazy girl
+- the old woman (C4): a powerful being. Arc: reveals herself as a judge of character through rewards and punishments
+- the cock (C5): a speaking animal
+EVENTS:
+- E1 [grimm_mother_holle_01] the stepmother forces the stepdaughter to spin by the well until her fingers bleed
+- E2 [grimm_mother_holle_01] blood from the stepdaughter's finger stains the spindle, and it falls into the well (because of E1)
+- E3 [grimm_mother_holle_01] the stepmother orders the stepdaughter to jump into the well to retrieve the spindle (because of E2)
+- E4 [grimm_mother_holle_01] the stepdaughter jumps into the well after the spindle (because of E3)
+- E5 [grimm_mother_holle_01] the stepdaughter wakes in a sunny meadow full of flowers (because of E4)
+- E6 [grimm_mother_holle_02] the stepdaughter removes bread from an oven when the loaves cry out to be saved (because of E5)
+- E7 [grimm_mother_holle_02] the stepdaughter shakes an apple tree until all the ripe apples fall, then gathers them (because of E6)
+- E8 [grimm_mother_holle_02] the stepdaughter agrees to work for the old woman after being frightened but reassured (because of E7)
+- E9 [grimm_mother_holle_02] the stepdaughter diligently makes the old woman's bed, shaking it so feathers fly (because of E8)
+- E10 [grimm_mother_holle_03] the stepdaughter confesses she is homesick and wishes to return home (because of E9)
+- E11 [grimm_mother_holle_03] the old woman sends the stepdaughter home through a gateway with a shower of gold covering her (because of E10)
+- E12 [grimm_mother_holle_03] the cock announces the return of the golden daughter (because of E11)
+- E13 [grimm_mother_holle_03] the mother sends her own daughter to repeat the journey and gain gold (because of E11)
+- E14 [grimm_mother_holle_04] the lazy daughter fakes injury, throws the spindle into the well, and jumps in (because of E13)
+- E15 [grimm_mother_holle_04] the lazy daughter ignores the pleas of the bread in the oven (because of E14)
+- E16 [grimm_mother_holle_04] the lazy daughter refuses to shake the apple tree for fear of being hit (because of E15)
+- E17 [grimm_mother_holle_04] the lazy daughter works poorly for the old woman and neglects to shake the bed (because of E16)
+- E18 [grimm_mother_holle_04] the old woman expels the lazy daughter through the gateway, dousing her in pitch (because of E17)
+- E19 [grimm_mother_holle_04] the cock announces the return of the dirty daughter (because of E18)
+CONFLICT: a kind and hardworking girl is mistreated while a lazy girl is favored, and both are tested by supernatural forces that reward virtue and punish selfishness.
+RESOLUTION: the hardworking girl is rewarded with gold and returns home honored, while the lazy girl is punished with pitch and returns disgraced.
+THEME: moral character determines one's fate, and true worth is revealed through actions, not favoritism.
+TONE: moralistic and fantastical, with a clear distinction between virtue and vice
+
+== CSIs (15) ==
+scene | span | category | foreignness
+01 | well in the high road | material_culture | 2
+01 | spindle | material_culture | 2
+01 | Cinderella | names | 1
+02 | baker’s oven | material_culture | 2
+02 | bread-shovel | material_culture | 3
+02 | Mother Holle | names | 3
+02 | shake it thoroughly, so that the feathers fly about | social_culture | 3
+02 | roast and boiled meats | material_culture | 2
+03 | shower of gold | ecology | 3
+03 | cock | material_culture | 2
+03 | Cock-a-doodle-doo! Your golden daughter’s come back to you | gestures_habits | 3
+04 | thorn-bush | ecology | 2
+04 | pitch | material_culture | 3
+04 | bucketful of pitch | material_culture | 3
+04 | Cock-a-doodle-doo! Your dirty daughter’s come back to you | gestures_habits | 3
+
+== PLAN ==
+

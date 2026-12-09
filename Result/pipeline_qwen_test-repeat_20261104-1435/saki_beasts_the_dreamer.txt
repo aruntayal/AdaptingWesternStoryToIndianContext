@@ -1,0 +1,80 @@
+STORY: saki_beasts_the_dreamer
+
+== SKELETON ==
+CHARACTERS:
+- Adela (C1): the aunt; aunt of Cyprian. Arc: She begins as a practical, status-conscious shopper focused on bargains and appearances, but is shaken by an unexpected event involving her nephew, leading her to briefly lose composure; she ends the story without major change, returning to her routine.
+- Cyprian (C2): the youngest nephew; nephew of Adela. Arc: He starts as a quiet, dreamy youth disinterested in shopping, but gradually becomes absorbed in playing the role of a shop assistant, ultimately acting fully as one despite not being employed there, revealing his imaginative detachment from reality.
+EVENTS:
+- E1 [saki_beasts_the_dreamer_01] Adela decides to attend a store's sale event and invites her nephew Cyprian to accompany her, offering entertainment and meals as incentives.
+- E2 [saki_beasts_the_dreamer_01] Cyprian meets Adela at the store as planned, arriving without a hat. (because of E1)
+- E3 [saki_beasts_the_dreamer_02] Adela questions Cyprian about his lack of a hat, briefly fearing he might adopt an unconventional lifestyle. (because of E2)
+- E4 [saki_beasts_the_dreamer_02] Cyprian explains he left his hat at home to avoid the inconvenience of removing it while carrying parcels. (because of E3)
+- E5 [saki_beasts_the_dreamer_02] Adela accepts Cyprian's reasoning and leads him to the table-linen section to begin shopping. (because of E4)
+- E6 [saki_beasts_the_dreamer_03] Adela changes her shopping focus multiple times, buying vases, sunshades, and large quantities of writing paper and envelopes. (because of E5)
+- E7 [saki_beasts_the_dreamer_03] Adela asks Cyprian for an opinion on stationery color, and he gives a simple answer despite not knowing the recipient. (because of E6)
+- E8 [saki_beasts_the_dreamer_03] Adela selects blue writing paper and decides it is time for lunch. (because of E7)
+- E9 [saki_beasts_the_dreamer_04] Cyprian eats lunch quietly and refuses to buy a hat despite reduced prices and his aunt's suggestion. (because of E8)
+- E10 [saki_beasts_the_dreamer_04] Cyprian leaves the purchased parcels in the cloakroom, saying they will collect them later after more shopping. (because of E9)
+- E11 [saki_beasts_the_dreamer_04] Adela decides to revisit the napkins and instructs Cyprian to meet her later in the cutlery department. (because of E10)
+- E12 [saki_beasts_the_dreamer_04] Cyprian does not appear in the cutlery department when Adela arrives. (because of E11)
+- E13 [saki_beasts_the_dreamer_05] Adela sees Cyprian in the leather goods department and realizes a customer mistakes him for a shop assistant due to his hatless appearance. (because of E12)
+- E14 [saki_beasts_the_dreamer_05] Cyprian calmly provides pricing information and sells a handbag to the customer, accepting payment. (because of E13)
+- E15 [saki_beasts_the_dreamer_05] Adela faints from shock or the crowded environment after witnessing Cyprian's actions. (because of E14)
+- E16 [saki_beasts_the_dreamer_05] Several bystanders help Adela to the open air, attributing her collapse to the heat and crowd. (because of E15)
+- E17 [saki_beasts_the_dreamer_05] Adela finds Cyprian again in the book department, where he is selling books to customers as if employed by the store. (because of E16)
+CONFLICT: A young man's imaginative detachment from reality causes him to be mistaken for a store employee and to begin acting as one, conflicting with his aunt's expectations of proper behavior during a shopping trip.
+RESOLUTION: The aunt witnesses her nephew fully immersed in the role of a shop assistant, selling items to customers, but the story ends without direct confrontation or correction of his behavior.
+THEME: The tension between imaginative engagement and social reality can lead individuals to blur the lines between roles, revealing deeper truths about identity and perception.
+TONE: Wry and subtly humorous, with a detached observation of human behavior and social conventions.
+
+== CSIs (46) ==
+scene | span | category | foreignness
+01 | season of sales | social_culture | 2
+01 | Walpurgis and Nettlepink | names | 3
+01 | Arch-duchess | institutions | 3
+01 | influenza | ecology | 2
+01 | bargain hunter | slang_idiom | 2
+01 | cinematograph theatre | material_culture | 2
+01 | light refreshment | material_culture | 2
+01 | floral department | material_culture | 2
+01 | eleven | currency_units | 1
+01 | Cyprian | names | 3
+01 | house agent | social_culture | 3
+01 | sartorial quietude | material_culture | 2
+01 | ribbon seaweed | ecology | 3
+01 | parting | material_culture | 2
+01 | rendezvous | social_culture | 2
+02 | hat | material_culture | 2
+02 | Nut | slang_idiom | 3
+02 | take one’s hat off | gestures_habits | 2
+02 | orthodox | institutions | 2
+02 | table-linen counter | material_culture | 2
+02 | napkins | material_culture | 2
+03 | decanters | material_culture | 3
+03 | salad bowl | material_culture | 2
+03 | chrysanthemum vases | material_culture | 2
+03 | Christmas | festivals_rituals | 2
+03 | sunshades | material_culture | 2
+03 | Malay States | names | 3
+03 | writing paper | material_culture | 2
+03 | envelopes | material_culture | 2
+03 | lunch | material_culture | 2
+04 | refreshment department | material_culture | 2
+04 | fish cake | material_culture | 3
+04 | mince pie | material_culture | 3
+04 | coffee | material_culture | 1
+04 | men’s headwear | material_culture | 2
+04 | cloak-room attendant | social_culture | 2
+04 | cutlery department | material_culture | 2
+04 | corkscrew | material_culture | 3
+04 | suit-cases | material_culture | 2
+04 | portmanteaux | material_culture | 3
+05 | thirty-four shillings | currency_units | 3
+05 | twenty-eight | currency_units | 3
+05 | twenty-six shillings | currency_units | 3
+05 | handbag | material_culture | 2
+05 | books of devotion | material_culture | 2
+05 | Canon | institutions | 3
+
+== PLAN ==
+

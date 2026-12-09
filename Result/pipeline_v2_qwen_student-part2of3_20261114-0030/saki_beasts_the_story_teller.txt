@@ -1,0 +1,70 @@
+STORY: saki_beasts_the_story_teller
+
+== SKELETON ==
+CHARACTERS:
+- Bertha (C1): a very good little girl. Arc: goes from being celebrated for goodness to being destroyed by it
+- the bachelor (C2): a stranger who tells a story. Arc: goes from silent observer to active storyteller who wins the children's attention
+- the aunt (C3): guardian of the children; aunt of the bigger of the small girls; aunt of the smaller of the small girls; aunt of the small boy. Arc: goes from attempting to control the children through moral instruction to being undermined and defeated
+- the bigger of the small girls (C4): a child listener; niece of the aunt. Arc: goes from disinterested and critical to captivated by a subversive story
+- the smaller of the small girls (C5): a child listener; niece of the aunt. Arc: goes from passive and repetitive to expressing approval of a shocking story
+- the small boy (C6): a child listener; nephew of the aunt. Arc: goes from restless and questioning to fully engaged by a dark tale
+- the wolf (C7): a predator
+- the Prince (C8): a ruler who grants a privilege
+EVENTS:
+- E1 [saki_beasts_the_story_teller_01] The children are restless and disruptive in a railway carriage.
+- E2 [saki_beasts_the_story_teller_01] The aunt tries to control the children with repeated commands. (because of E1)
+- E3 [saki_beasts_the_story_teller_01] The bachelor remains silent but grows increasingly annoyed by the noise. (because of E1)
+- E4 [saki_beasts_the_story_teller_02] The aunt tells a dull, moralistic story to the children. (because of E2)
+- E5 [saki_beasts_the_story_teller_03] The children reject the aunt's story as boring and unbelievable. (because of E4)
+- E6 [saki_beasts_the_story_teller_03] The bachelor criticizes the aunt's storytelling ability. (because of E5)
+- E7 [saki_beasts_the_story_teller_03] The children demand that the bachelor tell a story. (because of E6)
+- E8 [saki_beasts_the_story_teller_04] The bachelor begins a story about a girl who is praised for being extraordinarily good. (because of E7)
+- E9 [saki_beasts_the_story_teller_05] The Prince allows the girl to enter his private park as a reward for her goodness. (because of E8)
+- E10 [saki_beasts_the_story_teller_06] The girl walks in the park and feels proud of her goodness, marked by the clinking medals. (because of E9)
+- E11 [saki_beasts_the_story_teller_06] A wolf enters the park to hunt. (because of E10)
+- E12 [saki_beasts_the_story_teller_07] The girl hides from the wolf in a thick bush. (because of E11)
+- E13 [saki_beasts_the_story_teller_07] The wolf cannot find the girl because the myrtle scent masks her presence. (because of E12)
+- E14 [saki_beasts_the_story_teller_07] The clinking of the girl's medals reveals her hiding place to the wolf. (because of E13)
+- E15 [saki_beasts_the_story_teller_07] The wolf finds and devours the girl. (because of E14)
+- E16 [saki_beasts_the_story_teller_08] The children praise the story for its shocking ending. (because of E15)
+- E17 [saki_beasts_the_story_teller_08] The aunt condemns the story as improper and damaging to moral instruction. (because of E16)
+- E18 [saki_beasts_the_story_teller_08] The bachelor leaves the carriage, satisfied that he has held the children's attention. (because of E17)
+CONFLICT: A storyteller challenges conventional moral instruction by telling a dark, subversive tale that captivates children and undermines adult authority.
+RESOLUTION: The bachelor's story succeeds in holding the children's attention and exposing the ineffectiveness of the aunt's moralizing, leaving her authority weakened.
+THEME: The power of truth and surprise in storytelling surpasses the influence of sanitized moral lessons.
+TONE: Satirical and ironic, with a darkly humorous edge.
+
+== CSIs (16) ==
+scene | span | category | foreignness
+01 | Templecombe | names | 3
+01 | Cyril | names | 2
+02 | On the Road to Mandalay | slang_idiom | 3
+03 | Bertha | names | 2
+03 | milk puddings | material_culture | 2
+03 | jam tarts | material_culture | 2
+04 | medals for obedience | social_culture | 3
+04 | medal for punctuality | social_culture | 3
+04 | medal for good behaviour | social_culture | 3
+04 | Prince of the country | institutions | 3
+05 | clock falling on him | social_culture | 3
+06 | parrots that said clever things | social_culture | 3
+06 | humming birds | ecology | 3
+06 | myrtle bushes | ecology | 3
+07 | pinafore | material_culture | 2
+08 | Templecombe station | names | 2
+
+== PLAN ==
+- Templecombe (Templecombe; Templecombe station) -> Prayagraj Junction [localization] (job: distant railway station marking time and place)
+- Cyril (Cyril) -> Arjun [localization] (job: child's name, signals foreignness and age)
+- On the Road to Mandalay (On the Road to Mandalay) -> Chaiyya Chaiyya [localization] (job: cultural reference that signals irrelevance and boredom)
+- Bertha (Bertha) -> Savitri [localization] (job: name of the good girl in the story within the story)
+- milk pudding (milk puddings) -> badam milk [localization] (job: food that good children eat without complaint)
+- jam tart (jam tarts) -> gulab jamun [localization] (job: delicious food used as a comparison to show enthusiasm)
+- medals for goodness (medals for obedience; medal for punctuality) -> rows of glass bangles on her arms [transformation] (job: visible symbol of excessive virtue that causes downfall)
+- Prince (Prince of the country) -> zamindar of the village [localization] (job: authority figure who grants special privilege)
+- fear of clock (clock falling on him) -> fear of black cats crossing his path [transformation] (job: absurd royal fear justifying odd park rules)
+- talking parrots as entertainment (parrots that said clever things) -> puppet shows in the garden [localization] (job: exotic park feature showing artificial wonder)
+- hummingbird (humming birds) -> caged songbirds that whistle film tunes [transformation] (job: fantastical creature adding whimsy to the park)
+- myrtle (myrtle bushes) -> mehndi bush [localization] (job: scented bush that hides the girl from predator)
+- pinafore (pinafore) -> white cotton frock [localization] (job: spotless garment that draws attention to the girl)
+- Aunt: keep

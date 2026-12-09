@@ -1,0 +1,72 @@
+STORY: jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury
+
+== SKELETON ==
+CHARACTERS:
+- King John (C1): the king
+- the Abbot of Canterbury (C2): a high-ranking religious leader; employer of the shepherd. Arc: fears losing status and life, then relieved when spared
+- the shepherd (C3): a servant of the Abbot; employee of the Abbot of Canterbury. Arc: transforms from humble servant to honored savior of his master
+EVENTS:
+- E1 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_01] the king summons the Abbot to court because he resents the Abbot's display of wealth and status
+- E2 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_01] the Abbot appears before the king with his full retinue (because of E1)
+- E3 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_01] the king accuses the Abbot of challenging royal dignity and threatens him with death (because of E2)
+- E4 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_02] the king gives the Abbot a chance to save himself by answering three impossible questions (because of E3)
+- E5 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_02] the Abbot fails to find answers and returns home in despair (because of E4)
+- E6 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_02] the Abbot meets his shepherd and tells him of the king's demand (because of E5)
+- E7 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_02] the shepherd offers to take the Abbot's place, proposing a deception (because of E6)
+- E8 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_02] the Abbot initially refuses, insisting he must face the danger himself (because of E7)
+- E9 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_02] the shepherd persuades the Abbot by arguing that his face will be hidden and no one will know (because of E8)
+- E10 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_03] the Abbot consents and gives the shepherd his clothes and retinue (because of E9)
+- E11 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_03] the shepherd arrives at court wearing a cowl that hides his face, accompanied by the Abbot's retinue (because of E10)
+- E12 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_03] the king asks the first question about the center of the world (because of E11)
+- E13 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_03] the shepherd answers by striking the ground with his staff and claiming it is the center (because of E12)
+- E14 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_03] the king asks the second question about how long it would take to ride around the world (because of E13)
+- E15 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_03] the shepherd answers that riding with the sun from dawn to dawn would circle the world (because of E14)
+- E16 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_03] the king asks the third question about what he is thinking (because of E15)
+- E17 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_03] the shepherd reveals he is not the Abbot, exposing the deception (because of E16)
+- E18 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_03] the king laughs and acknowledges the shepherd's wit (because of E17)
+- E19 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_03] the king grants the shepherd a pension for his cleverness (because of E18)
+- E20 [jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury_03] the king sends word that the Abbot is pardoned (because of E19)
+CONFLICT: the king challenges a religious leader's status, threatening death unless impossible questions are answered
+RESOLUTION: a humble servant answers the questions through wit and honesty, saving his master and earning reward
+THEME: true wisdom and courage can come from unexpected places, not just high status
+TONE: playful and ironic, with a moral undertone celebrating cleverness over rank
+
+== CSIs (15) ==
+scene | span | category | foreignness
+01 | King John | names | 2
+01 | Abbot of Canterbury | names | 2
+01 | Canterbury | names | 3
+01 | refectory | material_culture | 3
+01 | velvet coats and gold chains | material_culture | 2
+01 | My liege | gestures_habits | 2
+01 | proud prelate | slang_idiom | 3
+02 | Oxford | names | 2
+02 | learned doctor | institutions | 2
+02 | monks | institutions | 2
+02 | shepherd | social_culture | 2
+03 | crozier | material_culture | 3
+03 | By St. Botolph | slang_idiom | 3
+03 | By St. John | slang_idiom | 3
+03 | four nobles a week | currency_units | 3
+
+== PLAN ==
+- King John (King John) -> Raja Indravarma [localization] (job: ruler who resents religious leader's status)
+- Abbot of Canterbury (Abbot of Canterbury) -> Mahant of a large temple math [localization] (job: high religious figure with wealth and retinue)
+- Canterbury (Canterbury) -> the temple town of Ayodhya [localization] (job: seat of religious power)
+- refectory (refectory) -> bhandara hall [localization] (job: dining hall showing luxury)
+- velvet coats and gold chains (velvet coats and gold chains) -> brocade angarkhas and gold-tipped turbans [localization] (job: display of servant luxury)
+- My liege (My liege) -> Maharaj [localization] (job: deferential address to king)
+- proud prelate (proud prelate) -> arrogant mahant [transformation] (job: insult implying arrogance in clergy)
+- Oxford (Oxford) -> Nalanda [localization] (job: center of learning failing to help)
+- learned doctor (learned doctor) -> pandit [localization] (job: scholar unable to answer)
+- monks (monks) -> sanyasis [localization] (job: religious community to bid farewell)
+- shepherd (shepherd) -> gochara [localization] (job: humble servant offering to help)
+- crozier (crozier) -> danda of the mahant [localization] (job: symbol of religious authority planted)
+- By St. Botolph: leave out
+- By St. John: leave out
+- noble (four nobles a week) -> four silver rupees a week [localization] (job: unit of regular payment as reward)
+- Abbey (Abbey) -> temple math [localization] (job: religious estate with wealth)
+- England (England) -> this kingdom of Kosala [localization] (job: realm claimed by king)
+- London (London) -> the royal palace [localization] (job: capital where court is)
+- Lord (Lord) -> Mahant [localization] (job: title used in greeting Abbot)
+- Majesty (Majesty) -> Your Highness [localization] (job: royal title in dialogue)

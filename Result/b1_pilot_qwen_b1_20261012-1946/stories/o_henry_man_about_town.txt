@@ -1,0 +1,313 @@
+STORY: o_henry_man_about_town
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b1
+SETTING: S5 · a Hindi-belt city (e.g. Lucknow, Kanpur, Varanasi) · present-day
+WORDS: source 1724, adapted 1686   COST: $0.0000
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Here are 4 worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+EXAMPLE 1
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: THE OLD MAN AND HIS GRANDSON
+
+ORIGINAL STORY:
+There was once a very old man, whose eyes had become dim, his ears dull of hearing, his knees trembled, and when he sat at table he could hardly hold the spoon, and spilt the broth upon the table-cloth or let it run out of his mouth. His son and his son’s wife were disgusted at this, so the old grandfather at last had to sit in the corner behind the stove, and they gave him his food in an earthenware bowl, and not even enough of it. And he used to look towards the table with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they brought him a wooden bowl for a few half-pence, out of which he had to eat.
+
+They were once sitting thus when the little grandson of four years old began to gather together some bits of wood upon the ground. ‘What are you doing there?’ asked the father. ‘I am making a little trough,’ answered the child, ‘for father and mother to eat out of when I am big.’
+
+The man and his wife looked at each other for a while, and presently began to cry. Then they took the old grandfather to the table, and henceforth always let him eat with them, and likewise said nothing if he did spill a little of anything.
+
+ADAPTATION:
+TITLE: Dadaji and His Grandson
+
+There was once a very old man in a village in Uttar Pradesh, and everyone called him Dadaji. His eyes had grown dim, his ears dull of hearing, and his knees trembled. When he sat down to eat he could hardly hold the spoon, and he spilt the dal on the mat or let it run out of his mouth. His son and his son's wife were disgusted at this, so at last Dadaji had to sit in a corner near the chulha, and they gave him his food in an old clay bowl, and not even enough of it. He used to look towards the others with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they bought him a battered tin bowl for a few rupees, and he had to eat out of that.
+
+They were sitting like this one day when their little grandson, four years old, began to gather bits of wood and a little mud together on the ground. ‘What are you doing there?’ asked his father. ‘I am making a little trough,’ answered the child, ‘like the one for our buffalo. Papa and Mummy can eat from it when I am big.’
+
+The man and his wife looked at each other for a while, and then they began to cry. They took Dadaji to the mat and seated him between them, and from that day he always ate with them, and nobody said a word if he spilt a little.
+
+EXAMPLE 2
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Real Princess
+
+ORIGINAL STORY:
+There was once a Prince who wished to marry a Princess; but then she must be a real Princess. He travelled all over the world in hopes of finding such a lady; but there was always something wrong. Princesses he found in plenty; but whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a real Princess for his wife.
+
+One evening a fearful tempest arose, it thundered and lightened, and the rain poured down from the sky in torrents: besides, it was as dark as pitch. All at once there was heard a violent knocking at the door, and the old King, the Prince's father, went out himself to open it.
+
+It was a Princess who was standing outside the door. What with the rain and the wind, she was in a sad condition; the water trickled down from her hair, and her clothes clung to her body. She said she was a real Princess.
+
+“Ah! we shall soon see that!” thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead. She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+Upon this bed the Princess was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!”
+
+Now it was plain that the lady must be a real Princess, since she had been able to feel the three little peas through the twenty mattresses and twenty feather beds. None but a real Princess could have had such a delicate sense of feeling.
+
+The Prince accordingly made her his wife; being now convinced that he had found a real Princess. The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+Wasn't this a lady of real delicacy?
+
+ADAPTATION:
+TITLE: The True Rajkumari
+
+There was once a Rajkumar who wished to marry a rajkumari, but she must be a true rajkumari. He travelled through all the kingdoms of the land in the hope of finding such a lady, but there was always something wrong. Rajkumaris he found in plenty, but whether they were true rajkumaris he could not decide, for now one thing and now another seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a true rajkumari for his wife.
+
+One evening a fearful storm broke over the kingdom. It thundered and lightened, the monsoon rain poured down in torrents, and it was as dark as pitch. All at once there was a violent knocking at the palace gate, and the old Raja, the Rajkumar’s father, went out himself to open it.
+
+A young woman was standing outside. What with the rain and the wind she was in a sad condition: the water trickled down from her hair, and her dupatta and her clothes clung to her body. She said she was a true rajkumari.
+
+“Ah! we shall soon see that!” thought the old Rajmata. But she said not a word of what she meant to do. She went quietly into the guest chamber, took all the bedding off the bed, and laid three little peas on the bedstead. Over the peas she piled twenty gaddas, one upon another, and over the gaddas she spread twenty soft razais.
+
+On this bed the young woman was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night. I do not know what was in my bed, but there was something hard under me, and I am black and blue all over. It has hurt me so much!”
+
+Now it was plain that she must be a true rajkumari, since she had felt the three little peas through twenty gaddas and twenty razais. None but a true rajkumari could have such delicate skin.
+
+The Rajkumar accordingly made her his wife, being now sure that he had found a true rajkumari. The three peas were put away in the palace toshakhana, where they can still be seen, unless somebody has lost them.
+
+Was she not a lady of truly delicate feeling?
+
+EXAMPLE 3
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Garage Sale
+
+ORIGINAL STORY:
+Ellie Brooks had been planning the garage sale for two weeks. On Saturday morning she dragged a folding table to the end of the driveway, covered it with a checked cloth, and laid out everything her mother had agreed she could sell: three stuffed bears, a box of paperbacks, a lamp with a crooked shade, and a jar of pencils. She wrote a price on each thing in her neatest handwriting and put a pitcher of lemonade at the end for anyone who stopped. She needed twenty dollars. Her grandfather’s birthday was on Tuesday, and she wanted to buy him the book of bird pictures he had been admiring in the window of the bookshop on Main Street.
+
+By ten o’clock the neighbours were wandering past. Mrs. Pratt bought a bear for a dollar and said the lemonade was a bit sour. A boy from down the street haggled over the paperbacks until Ellie gave in at two dollars. By noon she had fifteen dollars and the cloth was nearly bare.
+
+Then her mother came out of the garage carrying an old record player in a worn brown case. “This was in the wrong box,” she said. “Let’s get it out of the way. Put five dollars on it.”
+
+Ellie did not look at it closely. A man walked up, Mr. Hollis from the corner house, who never smiled and always complained about the leaves from her family’s tree landing on his lawn. He paid the five dollars without a word, tucked the case under his arm, and went home.
+
+That evening Ellie counted her money and found twenty dollars. She did a little dance in the kitchen. Then her mother went pale. “That record player was your grandfather’s,” she said. “He has been looking for it for years.”
+
+The next morning, before breakfast, there was a knock at the door. Mr. Hollis stood on the porch holding the brown case. “I saw a name scratched inside the lid,” he said gruffly. “Thought someone would want it back.” Ellie held out the five dollars, but he would not take them. He left before she could thank him.
+
+ADAPTATION:
+TITLE: Pinki and Nanaji’s Gramophone
+
+Pinki Gupta had been waiting two weeks for the Diwali safai. Every year the storeroom was emptied, and every year Mummy let the children keep the raddi money. This year Pinki needed one hundred and fifty rupees. Nanaji’s birthday fell on Tuesday, and his eyes had grown too weak for the small print of his old Ramcharitmanas. She wanted to buy him the big-print one from the Gita Press shop near the clock tower.
+
+On Saturday she tied the old newspapers into bundles, collected the empty bottles, a broken pressure-cooker lid and a bent table lamp, and stacked her outgrown comics on top. Then she sat on the step to wait.
+
+The kabadiwala came down the lane at eleven, calling “Raddi-wala! Purana saaman!” from his cycle. Rafiq chacha was a thin, unsmiling man who had bought the Guptas’ newspapers for twelve years and complained every time about the stairs. He hung his scale from the verandah hook. “Twelve rupees a kilo,” he said. “Fourteen,” said Pinki, watching the needle as Mummy had taught her. He grunted and wrote six kilos in his notebook. When the bottles and the iron were weighed too, she had seventy rupees.
+
+Then Mummy came out of the storeroom with an old gramophone in a cracked brown case. “This is only taking up space,” she said. “Put it with the iron.” Rafiq chacha turned it over once, weighed it with the rest, counted out eighty rupees without a word, tied the case onto his carrier and pedalled away.
+
+That evening Pinki counted her money twice: exactly one hundred and fifty rupees. She was dancing round the kitchen when Mummy stopped, the rolling pin still in her hand. “That gramophone was Nanaji’s,” she said. “From his wedding. He asked about it only last Holi.”
+
+Next morning, before anyone had had tea, there was a knock. Rafiq chacha stood at the door with the brown case. “There is a name written inside the lid,” he said. “This is not kabad.” Pinki held out his eighty rupees. He would not take them. Mummy would not let him leave empty-handed either, and pressed a box of Diwali mithai into his hands. He took it, grumbled that the stairs got worse every year, and was gone before Pinki could say thank you.
+
+EXAMPLE 4
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Carving Knife
+
+ORIGINAL STORY:
+Every November, Margaret Cole wrote her son the same short letter: dinner at four, the usual table, the usual pie. For three years Daniel had not answered. He had walked out of the family hardware store in Ohio the day his father called his music “a hobby for children,” and he had been playing in a bar band in Chicago ever since.
+
+This year the letter was different. “Your father fell off the ladder in September,” his mother wrote. “He is all right, but his hands shake now. He says he will carve the turkey anyway. He won’t let anyone else do it.”
+
+Daniel read it twice and put it in a drawer.
+
+On Thanksgiving morning the snow came early. The highway was slow, and by the time he turned into the gravel drive the windows were lit and the family was already sitting down. Through the glass he saw his father stand, pick up the carving knife, and set it down again because his hand would not keep still.
+
+His sister Amy saw Daniel first. She did not say anything; she just got up and opened the door. The room went quiet. His mother put her napkin to her mouth.
+
+His father looked at him for a long moment. Then he held out the knife, handle first.
+
+Daniel carved. He made a mess of the first slices, the way his father always said he would, and nobody mentioned it.
+
+When the pie came out they went round the table, as they always did, each saying what they were thankful for. Amy was thankful for her new job. His mother could not finish her sentence. Daniel said he was thankful for the drive.
+
+His father went last. He cleared his throat and looked at his plate.
+
+“I’m thankful the roads were clear,” he said.
+
+The roads had not been clear. Everyone at the table knew exactly what he meant.
+
+ADAPTATION:
+TITLE: Papa’s Daura
+
+Every year, a week before Chhath, Maa sent Manish the same short message: the ghat, the dates, the thekua she would make. For three years Manish had not answered. He had walked out of the family hardware shop in Ballia the day Papa called his singing “naach-gaana for idle boys,” and he had been singing at weddings and stage shows in Delhi ever since.
+
+This year the message was different. “Your Papa fell from the ladder in the shop in Bhado,” Maa said. “He is all right, but his back is weak now. He says he will carry the daura to the ghat anyway. He won’t let anyone else touch it.”
+
+Manish listened to it twice and put the phone face down.
+
+On the day of the evening arghya the Chhath trains were packed to the doors. He stood most of the way from Delhi, and by the time he reached the Ganga ghat the sun was low and the family was already at the water. Through the crowd he saw Papa bend to lift the bamboo daura, heavy with sugarcane, fruit and thekua, and set it down again because his back would not straighten.
+
+His sister Rinki saw Manish first. She did not say anything; she just took his bag. Maa stood in the river with her hands folded and the end of her sari to her mouth.
+
+Papa looked at him for a long moment. Then he stepped back from the daura and nodded at it.
+
+Manish lifted it onto his head. He held it crooked at first, the sugarcane tipping, the way Papa always said he would, and nobody mentioned it.
+
+Next morning, after the dawn arghya, the family sat on the ghat steps sharing thekua, and the relatives asked each of them their news. Rinki had a new job at the bank. Maa could not finish her sentence. Manish said the train had been very crowded.
+
+Papa was asked last. He broke a thekua in half and looked at the river.
+
+“Train was on time this year,” he said.
+
+No train is on time at Chhath. Everyone on the steps knew exactly what he meant.
+
+Now the story to adapt.
+
+Adapt the story below for this cultural setting.
+
+Setting: a Hindi-belt city (e.g. Lucknow, Kanpur, Varanasi). Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: MAN ABOUT TOWN
+
+STORY:
+There were two or three things that I wanted to know. I do not care about a mystery. So I began to inquire.
+
+It took me two weeks to find out what women carry in dress suit cases. And then I began to ask why a mattress is made in two pieces. This serious query was at first received with suspicion because it sounded like a conundrum. I was at last assured that its double form of construction was designed to make lighter the burden of woman, who makes up beds. I was so foolish as to persist, begging to know why, then, they were not made in two equal pieces; whereupon I was shunned.
+
+The third draught that I craved from the fount of knowledge was enlightenment concerning the character known as A Man About Town. He was more vague in my mind than a type should be. We must have a concrete idea of anything, even if it be an imaginary idea, before we can comprehend it. Now, I have a mental picture of John Doe that is as clear as a steel engraving. His eyes are weak blue; he wears a brown vest and a shiny black serge coat. He stands always in the sunshine chewing something; and he keeps half-shutting his pocket knife and opening it again with his thumb. And, if the Man Higher Up is ever found, take my assurance for it, he will be a large, pale man with blue wristlets showing under his cuffs, and he will be sitting to have his shoes polished within sound of a bowling alley, and there will be somewhere about him turquoises.
+
+But the canvas of my imagination, when it came to limning the Man About Town, was blank. I fancied that he had a detachable sneer (like the smile of the Cheshire cat) and attached cuffs; and that was all. Whereupon I asked a newspaper reporter about him.
+
+“Why,” said he, “a ‘Man About Town’ is something between a ‘rounder’ and a ‘clubman.’ He isn’t exactly—well, he fits in between Mrs. Fish’s receptions and private boxing bouts. He doesn’t—well, he doesn’t belong either to the Lotos Club or to the Jerry McGeogheghan Galvanised Iron Workers’ Apprentices’ Left Hook Chowder Association. I don’t exactly know how to describe him to you. You’ll see him everywhere there’s anything doing. Yes, I suppose he’s a type. Dress clothes every evening; knows the ropes; calls every policeman and waiter in town by their first names. No; he never travels with the hydrogen derivatives. You generally see him alone or with another man.”
+
+My friend the reporter left me, and I wandered further afield. By this time the 3126 electric lights on the Rialto were alight. People passed, but they held me not. Paphian eyes rayed upon me, and left me unscathed. Diners, heimgangers, shop-girls, confidence men, panhandlers, actors, highwaymen, millionaires and outlanders hurried, skipped, strolled, sneaked, swaggered and scurried by me; but I took no note of them. I knew them all; I had read their hearts; they had served. I wanted my Man About Town. He was a type, and to drop him would be an error—a typograph—but no! let us continue.
+
+Let us continue with a moral digression. To see a family reading the Sunday paper gratifies. The sections have been separated. Papa is earnestly scanning the page that pictures the young lady exercising before an open window, and bending—but there, there! Mamma is interested in trying to guess the missing letters in the word N_w Yo_k. The oldest girls are eagerly perusing the financial reports, for a certain young man remarked last Sunday night that he had taken a flyer in Q., X. & Z. Willie, the eighteen-year-old son, who attends the New York public school, is absorbed in the weekly article describing how to make over an old skirt, for he hopes to take a prize in sewing on graduation day.
+
+Grandma is holding to the comic supplement with a two-hours’ grip; and little Tottie, the baby, is rocking along the best she can with the real estate transfers. This view is intended to be reassuring, for it is desirable that a few lines of this story be skipped. For it introduces strong drink.
+
+I went into a café to—and while it was being mixed I asked the man who grabs up your hot Scotch spoon as soon as you lay it down what he understood by the term, epithet, description, designation, characterisation or appellation, viz.: a “Man About Town.”
+
+“Why,” said he, carefully, “it means a fly guy that’s wise to the all-night push—see? It’s a hot sport that you can’t bump to the rail anywhere between the Flatirons—see? I guess that’s about what it means.”
+
+I thanked him and departed.
+
+On the sidewalk a Salvation lassie shook her contribution receptacle gently against my waistcoat pocket.
+
+“Would you mind telling me,” I asked her, “if you ever meet with the character commonly denominated as ‘A Man About Town’ during your daily wanderings?”
+
+“I think I know whom you mean,” she answered, with a gentle smile. “We see them in the same places night after night. They are the devil’s body guard, and if the soldiers of any army are as faithful as they are, their commanders are well served. We go among them, diverting a few pennies from their wickedness to the Lord’s service.”
+
+She shook the box again and I dropped a dime into it.
+
+In front of a glittering hotel a friend of mine, a critic, was climbing from a cab. He seemed at leisure; and I put my question to him. He answered me conscientiously, as I was sure he would.
+
+“There is a type of ‘Man About Town’ in New York,” he answered. “The term is quite familiar to me, but I don’t think I was ever called upon to define the character before. It would be difficult to point you out an exact specimen. I would say, offhand, that it is a man who had a hopeless case of the peculiar New York disease of wanting to see and know. At 6 o’clock each day life begins with him. He follows rigidly the conventions of dress and manners; but in the business of poking his nose into places where he does not belong he could give pointers to a civet cat or a jackdaw. He is the man who has chased Bohemia about the town from rathskeller to roof garden and from Hester street to Harlem until you can’t find a place in the city where they don’t cut their spaghetti with a knife. Your ‘Man About Town’ has done that. He is always on the scent of something new. He is curiosity, impudence and omnipresence. Hansoms were made for him, and gold-banded cigars; and the curse of music at dinner. There are not so many of him; but his minority report is adopted everywhere.
+
+“I’m glad you brought up the subject; I’ve felt the influence of this nocturnal blight upon our city, but I never thought to analyse it before. I can see now that your ‘Man About Town’ should have been classified long ago. In his wake spring up wine agents and cloak models; and the orchestra plays ‘Let’s All Go Up to Maud’s’ for him, by request, instead of Händel. He makes his rounds every evening; while you and I see the elephant once a week. When the cigar store is raided, he winks at the officer, familiar with his ground, and walks away immune, while you and I search among the Presidents for names, and among the stars for addresses to give the desk sergeant.”
+
+My friend, the critic, paused to acquire breath for fresh eloquence. I seized my advantage.
+
+“You have classified him,” I cried with joy. “You have painted his portrait in the gallery of city types. But I must meet one face to face. I must study the Man About Town at first hand. Where shall I find him? How shall I know him?”
+
+Without seeming to hear me, the critic went on. And his cab-driver was waiting for his fare, too.
+
+“He is the sublimated essence of Butt-in; the refined, intrinsic extract of Rubber; the concentrated, purified, irrefutable, unavoidable spirit of Curiosity and Inquisitiveness. A new sensation is the breath in his nostrils; when his experience is exhausted he explores new fields with the indefatigability of a—”
+
+“Excuse me,” I interrupted, “but can you produce one of this type? It is a new thing to me. I must study it. I will search the town over until I find one. Its habitat must be here on Broadway.”
+
+“I am about to dine here,” said my friend. “Come inside, and if there is a Man About Town present I will point him out to you. I know most of the regular patrons here.”
+
+“I am not dining yet,” I said to him. “You will excuse me. I am going to find my Man About Town this night if I have to rake New York from the Battery to Little Coney Island.”
+
+I left the hotel and walked down Broadway. The pursuit of my type gave a pleasant savour of life and interest to the air I breathed. I was glad to be in a city so great, so complex and diversified. Leisurely and with something of an air I strolled along with my heart expanding at the thought that I was a citizen of great Gotham, a sharer in its magnificence and pleasures, a partaker in its glory and prestige.
+
+I turned to cross the street. I heard something buzz like a bee, and then I took a long, pleasant ride with Santos-Dumont.
+
+When I opened my eyes I remembered a smell of gasoline, and I said aloud: “Hasn’t it passed yet?”
+
+A hospital nurse laid a hand that was not particularly soft upon my brow that was not at all fevered. A young doctor came along, grinned, and handed me a morning newspaper.
+
+“Want to see how it happened?” he asked cheerily. I read the article. Its headlines began where I heard the buzzing leave off the night before. It closed with these lines:
+
+“—Bellevue Hospital, where it was said that his injuries were not serious. He appeared to be a typical Man About Town.”
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+THE CITY SLICKER
+
+======================================================================
+ADAPTED STORY
+======================================================================
+There were two or three things that I wanted to know. I do not care about a mystery. So I began to inquire.
+
+It took me two weeks to find out what women carry in their tiffin boxes. And then I began to ask why a charpoy is made with knotted ropes instead of a solid base. This serious query was at first received with suspicion because it sounded like a riddle. I was at last assured that the criss-cross design allowed air to pass through and kept the sleeper cool. I was so foolish as to persist, begging to know why, then, the ropes weren’t woven tighter; whereupon I was shunned.
+
+The third draught that I craved from the fount of knowledge was enlightenment concerning the character known as A City Slicker. He was more vague in my mind than a type should be. We must have a concrete idea of anything, even if it be an imaginary idea, before we can comprehend it. Now, I have a mental picture of Panditji that is as clear as a temple fresco. His eyes are dull brown; he wears a stained dhoti and a frayed shawl. He sits always in the shade chewing paan, and keeps half-closing his spectacles and wiping them on his gamcha. And, if the Bureaucrat Above is ever found, take my assurance for it, he will be a stout man with grey socks showing under his kurta, and he will be sitting at a tea stall near a government office, and there will be somewhere about him files.
+
+But the canvas of my imagination, when it came to limning the City Slicker, was blank. I fancied that he had a detachable smirk (like the grin of a bengali ghost) and polished mojris; and that was all. Whereupon I asked a local journalist about him.
+
+“Why,” said he, “a ‘City Slicker’ is something between a ‘lounge lizard’ and a ‘socialite.’ He isn’t exactly—well, he fits in between wedding receptions at the Taj and private dhol parties in Jhansi Road. He doesn’t—well, he doesn’t belong either to the Rotary Club or to the Chaiwalas’ Union. I don’t exactly know how to describe him to you. You’ll see him everywhere there’s anything doing. Yes, I suppose he’s a type. Crisp kurta-pajamas every evening; knows the backdoors of every AC restaurant; calls every security guard and chai boy in the city by their first names. No; he never travels with the crowd from the bus stand. You generally see him alone or with another man.”
+
+My friend the reporter left me, and I wandered further afield. By this time the 3126 neon lights on MG Marg were alight. People passed, but they held me not. Coquettish eyes glanced at me, and left me unscathed. Diners, office-goers, shop-girls, conmen, beggars, actors, politicians, millionaires and tourists hurried, skipped, strolled, sneaked, swaggered and scurried by me; but I took no note of them. I knew them all; I had read their hearts; they had served. I wanted my City Slicker. He was a type, and to drop him would be an error—a typograph—but no! let us continue.
+
+Let us continue with a moral digression. To see a family reading the Sunday paper gratifies. The sections have been separated. Papa is earnestly scanning the page that pictures the young actress in a bikini, and bending—but there, there! Mamma is interested in trying to guess the missing letters in the word B_n_r_s_. The oldest girls are eagerly perusing the horoscope, for a certain young man remarked last Sunday night that he had taken a chance in the Gemini ascendant. Rohit, the eighteen-year-old son, who attends the city college, is absorbed in the weekly article describing how to style your hair like Ranveer, for he hopes to win the college talent show.
+
+Dadi is holding to the comic supplement with a two-hours’ grip; and little Bunty, the toddler, is chewing the real estate ads. This view is intended to be reassuring, for it is desirable that a few lines of this story be skipped. For it introduces strong drink.
+
+I went into a café to—and while it was being mixed I asked the waiter who snatches your spoon as soon as you lay it down what he understood by the term, epithet, description, designation, characterisation or appellation, viz.: a “City Slicker.”
+
+“Why,” said he, carefully, “it means a sharp fellow that’s in the know from the all-night dhabas to the rooftop bars—see? It’s a cool guy that you can’t shake off anywhere between Hazratganj and Alambagh—see? I guess that’s about what it means.”
+
+I thanked him and departed.
+
+On the sidewalk, a street preacher shook his donation tin gently against my kurta pocket.
+
+“Would you mind telling me,” I asked him, “if you ever meet with the character commonly denominated as ‘A City Slicker’ during your daily wanderings?”
+
+“I think I know whom you mean,” he answered, with a gentle smile. “We see them in the same places night after night. They are the devil’s foot soldiers, and if the soldiers of any army are as faithful as they are, their commanders are well served. We go among them, diverting a few coins from their vices to the Lord’s service.”
+
+He shook the tin again and I dropped a ten-rupee note into it.
+
+In front of a glittering hotel, a friend of mine, a theatre critic, was stepping out of a rickshaw. He seemed at leisure; and I put my question to him. He answered me conscientiously, as I was sure he would.
+
+“There is a type of ‘City Slicker’ in Lucknow,” he answered. “The term is quite familiar to me, but I don’t think I was ever called upon to define the character before. It would be difficult to point you out an exact specimen. I would say, offhand, that it is a man who has a hopeless case of the peculiar Lucknowi disease of wanting to see and know. At 7 o’clock each evening life begins with him. He follows rigidly the conventions of dress and manners; but in the business of poking his nose into places where he does not belong he could give pointers to a bandar or a crow. He is the man who has chased culture about the city from mushairas to lounge bars and from Aminabad to Gomti Nagar until you can’t find a place in town where they don’t serve cocktails with kebabs. Your ‘City Slicker’ has done that. He is always on the scent of something new. He is curiosity, impudence and omnipresence. Auto-rickshaws were made for him, and gold-tipped cigarettes; and the curse of remixes at weddings. There are not so many of him; but his minority report is adopted everywhere.
+
+“I’m glad you brought up the subject; I’ve felt the influence of this nocturnal blight upon our city, but I never thought to analyse it before. I can see now that your ‘City Slicker’ should have been classified long ago. In his wake spring up wine vendors and boutique owners; and the DJ plays ‘Desi Kalakaar’ for him, by request, instead of classical thumri. He makes his rounds every evening; while you and I see the film star once a month. When the bar is raided, he winks at the sub-inspector, familiar with his ground, and walks away untouched, while you and I search among the Presidents for names, and among the stars for addresses to give the police.”
+
+My friend, the critic, paused to acquire breath for fresh eloquence. I seized my advantage.
+
+“You have classified him,” I cried with joy. “You have painted his portrait in the gallery of city types. But I must meet one face to face. I must study the City Slicker at first hand. Where shall I find him? How shall I know him?”
+
+Without seeming to hear me, the critic went on. And his rickshaw-wallah was waiting for his fare, too.
+
+“He is the sublimated essence of Butt-in; the refined, intrinsic extract of Rubber; the concentrated, purified, irrefutable, unavoidable spirit of Curiosity and Inquisitiveness. A new sensation is the breath in his nostrils; when his experience is exhausted he explores new fields with the indefatigability of a—”
+
+“Excuse me,” I interrupted, “but can you produce one of this type? It is a new thing to me. I must study it. I will search the town over until I find one. Its habitat must be here on MG Marg.”
+
+“I am about to dine here,” said my friend. “Come inside, and if there is a City Slicker present I will point him out to you. I know most of the regulars here.”
+
+“I am not dining yet,” I said to him. “You will excuse me. I am going to find my City Slicker this night if I have to rake Lucknow from Charbagh to Hazratganj.”
+
+I left the hotel and walked down MG Marg. The pursuit of my type gave a pleasant savour of life and interest to the air I breathed. I was glad to be in a city so great, so complex and diversified. Leisurely and with something of an air I strolled along with my heart expanding at the thought that I was a citizen of this old city, a sharer in its gaiety and pleasures, a partaker in its charm and prestige.
+
+I turned to cross the street. I heard something buzz like a bee, and then I took a long, pleasant ride with a speeding scooter.
+
+When I opened my eyes I remembered a smell of petrol, and I said aloud: “Hasn’t it passed yet?”
+
+A nurse at the hospital laid a hand that was not particularly soft upon my brow that was not at all fevered. A young doctor came along, grinned, and handed me an evening newspaper.
+
+“Want to see how it happened?” he asked cheerily. I read the article. Its headlines began where I heard the buzzing leave off the night before. It closed with these lines:
+
+“—at Civil Hospital, where it was said that his injuries were not serious. He appeared to be a typical City Slicker.”

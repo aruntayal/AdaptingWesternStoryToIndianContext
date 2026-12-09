@@ -1,0 +1,49 @@
+STORY: grimm_the_wedding_of_mrs_fox
+
+== SKELETON ==
+CHARACTERS:
+- Mr Fox (C1): the old fox who tests his wife; spouse of Mrs Fox. Arc: He pretends to be dead to test his wife's loyalty, then reveals himself to stop her remarriage, showing he values faithfulness and control over his household.
+- Mrs Fox (C2): the widow who seeks a new husband; spouse of Mr Fox; employer of Miss Cat. Arc: She moves from mourning her husband to actively seeking a replacement, showing a shift from grief to desire for a new life, until confronted with her husband's return.
+- Miss Cat (C3): the maid who serves Mrs Fox; servant to of Mrs Fox
+- young fox (C4): a suitor with nine tails
+EVENTS:
+- E1 [grimm_the_wedding_of_mrs_fox_01] Mr Fox pretends to be dead by lying motionless under a bench.
+- E2 [grimm_the_wedding_of_mrs_fox_01] Mrs Fox locks herself in her room, believing her husband is dead. (because of E1)
+- E3 [grimm_the_wedding_of_mrs_fox_01] Miss Cat stays by the fire and cooks food. (because of E2)
+- E4 [grimm_the_wedding_of_mrs_fox_01] A young fox arrives and asks to court Mrs Fox.
+- E5 [grimm_the_wedding_of_mrs_fox_01] Miss Cat tells Mrs Fox about the suitor. (because of E4)
+- E6 [grimm_the_wedding_of_mrs_fox_01] Mrs Fox refuses the suitor because he does not have nine tails like her late husband. (because of E5)
+- E7 [grimm_the_wedding_of_mrs_fox_01] More suitors come, each with increasing numbers of tails, but all are rejected until one with nine tails arrives. (because of E6)
+- E8 [grimm_the_wedding_of_mrs_fox_01] Mrs Fox orders the old fox's body removed and prepares for marriage to the new suitor. (because of E7)
+- E9 [grimm_the_wedding_of_mrs_fox_01] Mr Fox reveals he is alive and drives out the suitors and Mrs Fox. (because of E8)
+- E10 [grimm_the_wedding_of_mrs_fox_02] In an alternate version, Mr Fox is truly dead.
+- E11 [grimm_the_wedding_of_mrs_fox_02] The wolf comes to court Mrs Fox. (because of E10)
+- E12 [grimm_the_wedding_of_mrs_fox_02] Mrs Fox rejects the wolf because he lacks specific physical traits her late husband had. (because of E11)
+- E13 [grimm_the_wedding_of_mrs_fox_02] Other animals come to court Mrs Fox, but each lacks one of the late Mr Fox’s traits. (because of E12)
+- E14 [grimm_the_wedding_of_mrs_fox_02] A young fox arrives who has all the physical traits of the late Mr Fox. (because of E13)
+- E15 [grimm_the_wedding_of_mrs_fox_02] Mrs Fox accepts the young fox as her new husband. (because of E14)
+- E16 [grimm_the_wedding_of_mrs_fox_02] Mrs Fox orders her servant to clean and prepare for the wedding, discarding reminders of her late husband. (because of E15)
+- E17 [grimm_the_wedding_of_mrs_fox_02] The wedding feast is held and the celebration begins. (because of E16)
+CONFLICT: Mrs Fox must choose a new husband after the death of her old one, but only accepts a suitor who matches her late husband’s exact traits, raising questions about loyalty, identity, and independence.
+RESOLUTION: In one version, the old fox reveals he was alive and stops the wedding; in the other, Mrs Fox marries a new fox who meets all her conditions, and the celebration continues indefinitely.
+THEME: Appearances and conditions can dictate acceptance in relationships, but true loyalty and identity are tested by actions, not traits.
+TONE: Folktale-like, with a mix of humor, irony, and moral undertones.
+
+== CSIs (7) ==
+scene | span | category | foreignness
+01 | bench | material_culture | 2
+01 | warm beer with butter | material_culture | 3
+01 | Mr Fox | names | 1
+01 | Miss Cat | names | 1
+02 | Mrs Cat of Kehrewit | names | 3
+03 | parlour | material_culture | 3
+03 | five gold rings | material_culture | 2
+
+== PLAN ==
+- bench (bench) -> charpai [localization]
+- beer with butter (warm beer with butter) -> sattu drink with ghee [localization]
+- Mr Fox: keep
+- Miss Cat: keep
+- Kehrewit: leave out
+- parlour (parlour) -> aangan [localization]
+- gold rings (five gold rings) -> lac bangles [localization]

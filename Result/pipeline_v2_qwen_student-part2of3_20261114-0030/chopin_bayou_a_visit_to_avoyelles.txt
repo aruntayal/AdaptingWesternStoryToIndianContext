@@ -1,0 +1,78 @@
+STORY: chopin_bayou_a_visit_to_avoyelles
+
+== SKELETON ==
+CHARACTERS:
+- Doudouce (C1): a farmhand; unrequited love of Mentine. Arc: moves from resignation to active compassion and renewed love
+- Mentine (C2): a worn mother; former love interest of Doudouce; wife of Jules; mother of a young boy; mother of a young girl. Arc: remains trapped in hardship, showing quiet endurance
+- Jules (C3): the husband; husband of Mentine
+- a young boy (C4): a child; son of Mentine
+- a young girl (C5): a child; daughter of Mentine
+- a baby (C6): an infant; child of Mentine
+EVENTS:
+- E1 [chopin_bayou_a_visit_to_avoyelles_01] The farmhand hears repeated reports that the woman he once loved is suffering in poverty and married to a man who is not kind.
+- E2 [chopin_bayou_a_visit_to_avoyelles_01] The farmhand decides he must see the woman and her situation for himself. (because of E1)
+- E3 [chopin_bayou_a_visit_to_avoyelles_02] The farmhand dreams of the woman in her wedding gown reaching out to him for rescue. (because of E2)
+- E4 [chopin_bayou_a_visit_to_avoyelles_02] The farmhand travels to the woman's home. (because of E3)
+- E5 [chopin_bayou_a_visit_to_avoyelles_02] The woman recognizes the farmhand and greets him with surprise and forced cheer. (because of E4)
+- E6 [chopin_bayou_a_visit_to_avoyelles_03] The farmhand lies that the woman looks unchanged, though he sees her physical decline. (because of E5)
+- E7 [chopin_bayou_a_visit_to_avoyelles_03] The woman says her family cannot afford to visit or improve their situation. (because of E6)
+- E8 [chopin_bayou_a_visit_to_avoyelles_04] The husband returns home and greets the farmhand with false friendliness and boasts of his burdens. (because of E7)
+- E9 [chopin_bayou_a_visit_to_avoyelles_04] The farmhand offers a small pony to the child so the family can travel to gatherings. (because of E8)
+- E10 [chopin_bayou_a_visit_to_avoyelles_04] The parents react with laughter and dismiss the gift as suitable only for a wild child. (because of E9)
+- E11 [chopin_bayou_a_visit_to_avoyelles_05] The farmhand leaves, overwhelmed by emotion and unshed tears. (because of E10)
+- E12 [chopin_bayou_a_visit_to_avoyelles_05] The farmhand realizes his love for the woman has deepened because of her suffering. (because of E11)
+- E13 [chopin_bayou_a_visit_to_avoyelles_05] The farmhand wishes to protect the woman and her children from her husband and hardship. (because of E12)
+- E14 [chopin_bayou_a_visit_to_avoyelles_05] The farmhand looks back and sees the woman watching her husband, not him. (because of E13)
+CONFLICT: A man confronts the painful reality of a lost love's suffering and his own enduring feelings, while she remains bound to a life of hardship and emotional neglect.
+RESOLUTION: The man reaffirms his love and desire to protect her, but takes no action, leaving her behind as she continues to look toward her husband.
+THEME: Love persists beyond beauty and circumstance, but is often powerless against duty and resignation.
+TONE: Melancholy and restrained, with quiet emotional intensity.
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | Avoyelles | names | 3
+01 | _Cher Maître!_ | slang_idiom | 3
+01 | pine-woods people | social_culture | 3
+01 | Cane River | names | 3
+02 | Marksville | names | 3
+02 | Pluto | names | 3
+02 | Achille | names | 3
+02 | Natchitoches | names | 3
+02 | 'Tit Jules | names | 3
+03 | hide-bottomed chair | material_culture | 3
+03 | Sunday coat | material_culture | 2
+03 | _Tiens_ | slang_idiom | 3
+04 | boiled salt pork | material_culture | 3
+04 | corn bread | material_culture | 3
+04 | molasses | material_culture | 2
+04 | li'le pony | material_culture | 2
+04 | mustang | material_culture | 3
+04 | ride 'im to church, Sundays | social_norms | 3
+04 | _Hein!_ | slang_idiom | 3
+05 | 'Tit sauvage | slang_idiom | 3
+
+== PLAN ==
+- Avoyelles (Avoyelles) -> Chunar [localization] (job: distant place associated with hardship and poverty)
+- _Cher Maître!_ (_Cher Maître!_) -> Arre waah! [transformation] (job: emotional exclamation of shock)
+- pine-woods people (pine-woods people) -> boatmen of the Ganga [localization] (job: symbol of extreme rural poverty)
+- Cane River (Cane River) -> Ganga floodplain [localization] (job: local landmark tied to farming)
+- Marksville (Marksville) -> Sarnath [localization] (job: nearby town for errands)
+- Pluto (Pluto) -> Kalu [localization] (job: dog name showing familiarity)
+- Achille (Achille) -> Bunty [localization] (job: child's name showing cultural distance)
+- Natchitoches (Natchitoches) -> Mirzapur [localization] (job: distant place where woman once lived)
+- 'Tit Jules ('Tit Jules) -> Chotu [localization] (job: diminutive for child, shows familiarity)
+- hide-bottomed chair (hide-bottomed chair) -> khat [localization] (job: uncomfortable rural furniture)
+- Sunday coat (Sunday coat) -> kurta-pyjama [localization] (job: formal wear causing discomfort)
+- _Tiens_ (_Tiens_) -> Achha [transformation] (job: casual self-address before decision)
+- boiled salt pork (boiled salt pork) -> arbi with chokha [localization] (job: humble, monotonous meal)
+- corn bread (corn bread) -> roti [localization] (job: basic staple food)
+- molasses (molasses) -> gur [localization] (job: sweetener in poor household)
+- mustang (mustang) -> Bhutia pony [localization] (job: tough, hardy small horse)
+- _Hein!_ (_Hein!_) -> Arre! [transformation] (job: sharp interjection to get attention)
+- 'Tit sauvage ('Tit sauvage) -> jangli baccha [localization] (job: mocking name for wild child)
+- Doudouce (Doudouce) -> Ramu [localization] (job: name of farmhand, unrequited lover)
+- Mentine (Mentine) -> Sita [localization] (job: name of worn mother, lost love)
+- Mista (Mista) -> Babu [localization] (job: title showing respect and distance)
+- Trodon (Trodon) -> Yadav [localization] (job: husband's surname, marks identity)
+- pony: keep
+- ride to church on Sundays: keep

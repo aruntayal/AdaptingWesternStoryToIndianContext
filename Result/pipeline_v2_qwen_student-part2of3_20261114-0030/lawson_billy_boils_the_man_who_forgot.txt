@@ -1,0 +1,120 @@
+STORY: lawson_billy_boils_the_man_who_forgot
+
+== SKELETON ==
+CHARACTERS:
+- Tom Marshall (C1): a shearer known for his curiosity and compassion. Arc: moves from protective belief in the stranger's condition to disillusionment and quiet resolve
+- Mitchell (C2): a cynical rouseabout. Arc: shifts from mockery to suspicion, then prompts collective action
+- Smith (C3): a stranger who claims to have forgotten his identity. Arc: revealed as a manipulator who exploits sympathy, then returns physically diminished but no longer pretending
+- the boss (C4): the station authority. Arc: asserts control when challenged, but fails to prevent theft
+- the shanty-keeper (C5): an observer and accomplice in uncovering the truth. Arc: assists in exposing the deception
+EVENTS:
+- E1 [lawson_billy_boils_the_man_who_forgot_01] a boundary-rider finds a stranger wandering on the plain and brings him to the station
+- E2 [lawson_billy_boils_the_man_who_forgot_01] the stranger claims to have forgotten who he is and all about himself (because of E1)
+- E3 [lawson_billy_boils_the_man_who_forgot_01] the shearer takes an interest in the stranger and uses his influence to get him work (because of E2)
+- E4 [lawson_billy_boils_the_man_who_forgot_02] the cynical rouseabout jokes about forming a syndicate to exploit the stranger (because of E2)
+- E5 [lawson_billy_boils_the_man_who_forgot_03] the men, including the cynical rouseabout, briefly try to help the stranger remember (because of E2)
+- E6 [lawson_billy_boils_the_man_who_forgot_04] the stranger borrows tobacco and forgets to return it (because of E3)
+- E7 [lawson_billy_boils_the_man_who_forgot_05] the stranger fails to appear for work and claims again not to know who or where he is (because of E6)
+- E8 [lawson_billy_boils_the_man_who_forgot_05] the boss confronts the stranger in his hut and orders him to leave the station (because of E7)
+- E9 [lawson_billy_boils_the_man_who_forgot_05] the shearer defends the stranger and swears at the boss, supported by others (because of E8)
+- E10 [lawson_billy_boils_the_man_who_forgot_06] the cynical rouseabout prompts the shearer to check his bunk for missing items (because of E9)
+- E11 [lawson_billy_boils_the_man_who_forgot_06] the shearer checks his bunk and finds his valuables missing (because of E10)
+- E12 [lawson_billy_boils_the_man_who_forgot_07] the cynical rouseabout prompts the other men to check their bunks (because of E11)
+- E13 [lawson_billy_boils_the_man_who_forgot_07] the men conduct a general search and discover that many of their valuables are missing (because of E12)
+- E14 [lawson_billy_boils_the_man_who_forgot_07] the shearer finds the stranger at a shanty drinking rum and talking to a drunken man (because of E13)
+- E15 [lawson_billy_boils_the_man_who_forgot_07] the shearer and the shanty-keeper secretly examine the stranger's swag and find the stolen goods inside (because of E14)
+- E16 [lawson_billy_boils_the_man_who_forgot_07] the shearer stirs the stranger's recollections instead of confronting him directly (because of E15)
+- E17 [lawson_billy_boils_the_man_who_forgot_07] the shearer leaves without forcing a return of the goods (because of E16)
+- E18 [lawson_billy_boils_the_man_who_forgot_07] the stranger returns weeks later, physically damaged but no longer pretending to have forgotten (because of E16)
+CONFLICT: a stranger who claims to have lost his memory is revealed to be exploiting the sympathy of the workers to steal from them, challenging their trust and sense of justice.
+RESOLUTION: the theft is discovered through investigation, and the stranger returns later no longer pretending, implying a form of retribution or consequence.
+THEME: the tension between compassion and gullibility, and the consequences of exploiting communal trust.
+TONE: ironic and restrained, with a buildup of quiet tension and understated moral judgment.
+
+== CSIs (39) ==
+scene | span | category | foreignness
+01 | The Oracle | names | 2
+01 | rouseabouts' hut | material_culture | 3
+01 | boundary-rider | social_culture | 3
+01 | station | material_culture | 3
+01 | swag-carrying | social_culture | 3
+01 | swag | material_culture | 3
+01 | shearer | social_culture | 2
+01 | had rats | slang_idiom | 3
+01 | Darling cod | ecology | 3
+02 | boss | social_norms | 2
+02 | picking up | material_culture | 3
+02 | chaps | gestures_habits | 2
+02 | chyack | slang_idiom | 3
+02 | perform | slang_idiom | 3
+02 | Morell Mackenzie | names | 3
+02 | thousand or two | currency_units | 2
+02 | Mitchell | names | 1
+02 | goat of the shed | slang_idiom | 3
+02 | syndicate | institutions | 2
+03 | lord or duke | institutions | 3
+03 | Jack the Ripper | names | 3
+03 | let the dead past bury its dead | slang_idiom | 2
+03 | cut out | social_culture | 3
+04 | Tichborne case | institutions | 3
+04 | graft | slang_idiom | 3
+05 | boss-over-the-board | names | 3
+05 | but | material_culture | 3
+05 | gory sheol | slang_idiom | 3
+05 | store | material_culture | 3
+05 | cheque | currency_units | 2
+06 | vallabels | slang_idiom | 3
+06 | bunk | material_culture | 2
+06 | swag | material_culture | 3
+06 | bridle | material_culture | 2
+06 | ketch yer horse | slang_idiom | 3
+07 | shanty | material_culture | 3
+07 | Bachelor of Arts | institutions | 2
+07 | rum | material_culture | 2
+07 | shanty-keeper | social_culture | 3
+
+== PLAN ==
+- The Oracle (The Oracle) -> Chintamani [localization] (job: nickname reflecting reputation for wisdom and curiosity)
+- rouseabouts' hut (rouseabouts' hut) -> mazdoor barraai [localization] (job: shared living space for laborers)
+- boundary-rider (boundary-rider) -> grazing watcher [transformation] (job: person who discovers the stranger on the edge of the property)
+- station (station) -> sugar mill compound [localization] (job: central workplace and authority location)
+- swag-carrying (swag-carrying) -> thaila-carrying [localization] (job: identity of itinerant laborer with belongings bundle)
+- swag (swag) -> thaila [localization] (job: bundle containing stolen goods)
+- shearer (shearer) -> sugar mill cutter [localization] (job: skilled worker with compassion and influence)
+- had rats (had rats) -> chakkar aa gaya [localization] (job: slang for mental instability)
+- Darling cod (Darling cod) -> Ganges shark [transformation] (job: absurd biological reference for irony)
+- boss (boss) -> sardar [localization] (job: authority figure who hires and fires)
+- picking up (picking up) -> chhoti-mitti ka kaam [localization] (job: casual labor assignment)
+- chaps (chaps) -> doston [localization] (job: colloquial term for fellow workers)
+- chyack (chyack) -> chidna [localization] (job: mock or harass someone)
+- perform (perform) -> hath uthana [localization] (job: slang for taking violent action)
+- Morell Mackenzie (Morell Mackenzie) -> Dr. Kaul [localization] (job: famous doctor reference for medical curiosity)
+- thousand (thousand or two) -> lakh [localization] (job: large sum of money for exaggeration)
+- Mitchell (Mitchell) -> Babloo [localization] (job: cynical rouseabout who mocks others)
+- goat of the shed (goat of the shed) -> mazaak ka pata [localization] (job: slang for the butt of jokes)
+- syndicate: keep
+- lord (lord or duke) -> zamindar [localization] (job: title in hypothetical identity guess)
+- Jack the Ripper (Jack the Ripper) -> Nanhe Don [localization] (job: infamous figure for dark humor)
+- let the dead past bury its dead (let the dead past bury its dead) -> jo beet gaya so beet gaya [transformation] (job: idiom advising to forget the past)
+- cut out (cut out) -> bahar kar dena [transformation] (job: slang for exclusion from activity)
+- Tichborne case (Tichborne case) -> Nanavati case [localization] (job: famous identity fraud case for irony)
+- graft (graft) -> kaam [localization] (job: slang for work)
+- boss-over-the-board (boss-over-the-board) -> meharbaan sardar [localization] (job: derogatory nickname for the boss)
+- but (but) -> godam [localization] (job: building where supplies are kept)
+- gory sheol (gory sheol) -> bhadwa ke aulad [localization] (job: swear word for anger and confusion)
+- store (store) -> khandani dukaan [localization] (job: place to collect wages and supplies)
+- cheque: keep
+- vallabels (vallabels) -> kimti cheezein [localization] (job: slang for valuables)
+- bunk (bunk) -> charpai [localization] (job: sleeping place where items are stored)
+- bridle (bridle) -> kamarkas [localization] (job: item taken to suggest horse-riding)
+- ketch yer horse (ketch yer horse) -> ghoda dhoondhne ja raha hai [transformation] (job: slang for leaving to confront someone)
+- shanty (shanty) -> sura ki dukaan [localization] (job: drinking place on the edge of town)
+- Bachelor of Arts (Bachelor of Arts) -> BA pass [localization] (job: educated man who flatters the stranger)
+- rum (rum) -> desi daru [localization] (job: alcohol that impairs memory)
+- shanty-keeper (shanty-keeper) -> sura ki dukaan wala [localization] (job: observer and accomplice in uncovering truth)
+- Bogan (Bogan) -> Langad [localization] (job: name of a rough laborer)
+- Jim (Jim) -> Ramu [localization] (job: common name in a past memory anecdote)
+- Marshall (Marshall) -> Yadav [localization] (job: surname of the shearer)
+- Scotty (Scotty) -> Suresh [localization] (job: name of a laborer whose bunk is near Tom's)
+- Smith: keep
+- Tom: keep

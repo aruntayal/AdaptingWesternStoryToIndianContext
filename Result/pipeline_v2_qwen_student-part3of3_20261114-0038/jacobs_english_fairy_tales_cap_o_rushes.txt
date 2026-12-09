@@ -1,0 +1,56 @@
+STORY: jacobs_english_fairy_tales_cap_o_rushes
+
+== SKELETON ==
+CHARACTERS:
+- the youngest daughter (C1): the youngest daughter; father of the father. Arc: goes from rejected and disguised to recognized and reconciled
+- the father (C2): a rich gentleman; daughter of the youngest daughter. Arc: goes from angry and dismissive to remorseful and reconciled
+- the master's son (C3): the young master. Arc: goes from lovesick and despairing to joyful and healed
+- the cook (C4): a servant
+EVENTS:
+- E1 [jacobs_english_fairy_tales_cap_o_rushes_01] the father asks each daughter how much she loves him
+- E2 [jacobs_english_fairy_tales_cap_o_rushes_01] the youngest daughter compares her love to how fresh meat loves salt (because of E1)
+- E3 [jacobs_english_fairy_tales_cap_o_rushes_01] the father drives the youngest daughter from his home (because of E2)
+- E4 [jacobs_english_fairy_tales_cap_o_rushes_01] the youngest daughter makes a cloak from rushes to hide her identity (because of E3)
+- E5 [jacobs_english_fairy_tales_cap_o_rushes_01] the youngest daughter finds work as a servant with no wages (because of E4)
+- E6 [jacobs_english_fairy_tales_cap_o_rushes_02] the servants go to a dance and the youngest daughter stays behind (because of E5)
+- E7 [jacobs_english_fairy_tales_cap_o_rushes_02] the youngest daughter removes her rush cloak, reveals her fine clothes, and attends the dance (because of E6)
+- E8 [jacobs_english_fairy_tales_cap_o_rushes_02] the master's son sees the youngest daughter at the dance and falls in love with her (because of E7)
+- E9 [jacobs_english_fairy_tales_cap_o_rushes_02] the youngest daughter leaves the dance before it ends and returns to the house disguised (because of E8)
+- E10 [jacobs_english_fairy_tales_cap_o_rushes_03] the youngest daughter repeats attending the dance in secret and the master's son dances only with her (because of E9)
+- E11 [jacobs_english_fairy_tales_cap_o_rushes_03] the master's son gives the youngest daughter a ring and says he will die if he does not see her again (because of E10)
+- E12 [jacobs_english_fairy_tales_cap_o_rushes_04] the master's son falls ill from longing for the mysterious lady (because of E11)
+- E13 [jacobs_english_fairy_tales_cap_o_rushes_04] the youngest daughter offers to make gruel for the master's son (because of E12)
+- E14 [jacobs_english_fairy_tales_cap_o_rushes_04] the youngest daughter hides the ring in the gruel (because of E13)
+- E15 [jacobs_english_fairy_tales_cap_o_rushes_04] the master's son finds the ring and demands to know who made the gruel (because of E14)
+- E16 [jacobs_english_fairy_tales_cap_o_rushes_05] the cook reveals that the youngest daughter made the gruel (because of E15)
+- E17 [jacobs_english_fairy_tales_cap_o_rushes_05] the youngest daughter reveals her true identity to the master's son (because of E16)
+- E18 [jacobs_english_fairy_tales_cap_o_rushes_05] the youngest daughter instructs the cook to prepare a family harvest feast with no salt (because of E17)
+- E19 [jacobs_english_fairy_tales_cap_o_rushes_05] the father tastes the unsalted food and realizes his daughter's love (because of E18)
+- E20 [jacobs_english_fairy_tales_cap_o_rushes_05] the youngest daughter reveals herself to her father and they are reconciled (because of E19)
+CONFLICT: The youngest daughter is cast out for expressing her love in an unconventional way and must reclaim her identity and family through secret acts of care and revelation.
+RESOLUTION: The youngest daughter is recognized by her beloved and reconciled with her father through a symbolic meal that proves her deep love.
+THEME: True love and loyalty are revealed not in flattery but in actions and symbols that carry deeper meaning.
+TONE: Folktale-like, with quiet justice, emotional revelation, and poetic symmetry.
+
+== CSIs (9) ==
+scene | span | category | foreignness
+01 | fen | ecology | 3
+01 | rushes | ecology | 2
+01 | great house | material_culture | 2
+02 | dance | social_culture | 2
+02 | Cap o' Rushes | names | 2
+03 | ring | material_culture | 2
+04 | gruel | material_culture | 3
+05 | wedding-day | festivals_rituals | 2
+05 | dinner | material_culture | 2
+
+== PLAN ==
+- fen (fen) -> a marshy patch near the Ganges backwater [localization] (job: source of rushes for the cloak that hides identity)
+- rushes (rushes) -> maach ki kothari (bulrush reeds) [localization] (job: material for cloak that hides her fine clothes)
+- great house (great house) -> a large haveli with courtyards and tiled roofs [localization] (job: employer's home where she works as servant)
+- dance (dance) -> a village mela with folk dancing [localization] (job: social event where she meets the master's son)
+- Cap o' Rushes (Cap o' Rushes) -> Dhobki [localization] (job: nickname mocking her appearance in the rush cloak)
+- ring (ring) -> a silver chooda with a tiny bell [localization] (job: token of love that proves identity later)
+- gruel (gruel) -> kanji [localization] (job: sickbed food that carries the hidden ring)
+- wedding (wedding-day) -> the wedding ceremony at the haveli [transformation] (job: final celebration of union between lovers)
+- dinner (dinner) -> bhoj [localization] (job: feast where unsalted food reveals love)

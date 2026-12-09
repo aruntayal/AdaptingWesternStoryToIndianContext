@@ -1,0 +1,102 @@
+STORY: lawson_billy_boils_the_union_buries_its_dead
+
+== SKELETON ==
+CHARACTERS:
+- Jim (C1): the drowned young man. Arc: He is introduced as a stranger and remains unknown; his identity is lost after death.
+- the narrator (C2): an observer at the funeral. Arc: Moves from casual observer to someone reflecting on the meaning of death and identity.
+- the drover (C3): a sentimental man walking with the narrator; companion of the narrator. Arc: Expresses cynicism and reflection but remains unchanged in the end.
+- the publican (C4): a prominent man at the funeral. Arc: Shows vanity and ignorance; remains unchallenged and unchanged.
+- the priest (C5): the man conducting the burial. Arc: Performs his duty quietly; remains detached and unaffected.
+- C6 (C6): the funeral attendees
+EVENTS:
+- E1 [lawson_billy_boils_the_union_buries_its_dead_01] A group of people on a boat sees a young man on horseback asking about the depth of the water.
+- E2 [lawson_billy_boils_the_union_buries_its_dead_01] The young man drowns the next day while trying to swim horses across a billabong. (because of E1)
+- E3 [lawson_billy_boils_the_union_buries_its_dead_01] A funeral gathers at a pub, mostly made up of Union members who drink and delay the procession. (because of E2)
+- E4 [lawson_billy_boils_the_union_buries_its_dead_01] The hearse arrives, but most of the funeral group is too drunk to follow it. (because of E3)
+- E5 [lawson_billy_boils_the_union_buries_its_dead_02] A small group of people walks in pairs toward the cemetery, joined briefly by a passing drover. (because of E4)
+- E6 [lawson_billy_boils_the_union_buries_its_dead_02] Pubs close their bar doors out of respect as the funeral passes. (because of E5)
+- E7 [lawson_billy_boils_the_union_buries_its_dead_02] Three shearers are seen by the roadside, one of whom is drunk and is corrected by the others. (because of E5)
+- E8 [lawson_billy_boils_the_union_buries_its_dead_03] The narrator and his companion realize the drowned man was the same man they saw the day before. (because of E1, E2)
+- E9 [lawson_billy_boils_the_union_buries_its_dead_04] The funeral arrives at the cemetery and the coffin is placed by the grave. (because of E5)
+- E10 [lawson_billy_boils_the_union_buries_its_dead_04] The priest begins the burial service under a tree while holy water is sprinkled on the coffin. (because of E9)
+- E11 [lawson_billy_boils_the_union_buries_its_dead_04] A publican holds a hat over the priest's head during the service, despite the priest being in the shade. (because of E10)
+- E12 [lawson_billy_boils_the_union_buries_its_dead_05] The coffin is lowered into the grave, and the grave-digger tries to soften the sound of the falling soil. (because of E10)
+- E13 [lawson_billy_boils_the_union_buries_its_dead_06] The dead man's name is revealed as James Tyson, though it is not his real name. (because of E2)
+- E14 [lawson_billy_boils_the_union_buries_its_dead_06] It is discovered that the man left no personal mementos, only Union-related papers. (because of E2)
+- E15 [lawson_billy_boils_the_union_buries_its_dead_06] The attendees later learn the man's real name but forget it soon after. (because of E13)
+CONFLICT: The tension between collective identity and personal anonymity is highlighted by the burial of a man known only through his affiliation, not his individuality.
+RESOLUTION: The man is buried with minimal recognition of his personal life, and his true identity is forgotten.
+THEME: The loss of individual identity in the face of social structures and the indifference of community rituals.
+TONE: Detached, ironic, and somber, with a focus on the emptiness of ceremony without personal connection.
+
+== CSIs (34) ==
+scene | span | category | foreignness
+01 | billabong | ecology | 3
+01 | Water | ecology | 2
+01 | plum pudding | material_culture | 2
+01 | joker | slang_idiom | 2
+01 | pub | material_culture | 2
+01 | hearse | material_culture | 2
+01 | dancing jigs | social_culture | 3
+01 | skylarking | social_culture | 3
+01 | Union | institutions | 2
+01 | swag | material_culture | 3
+01 | General Labourers' Union Office | institutions | 2
+01 | Roman | institutions | 2
+01 | creed | institutions | 2
+01 | Liquor | material_culture | 2
+02 | trap | material_culture | 3
+02 | landlord | social_norms | 2
+02 | drover | social_culture | 3
+02 | hooking at the air in front with his right hand and jobbing his left thumb over his shoulder in the direction of the bar | gestures_habits | 3
+02 | bushmen | social_culture | 3
+02 | shearers | social_culture | 3
+02 | covered their right ears with their hats | gestures_habits | 3
+03 | Byronic verses | slang_idiom | 3
+03 | ticket | material_culture | 2
+03 | G.L.U. ticket | institutions | 2
+04 | priest | institutions | 2
+04 | holy water | festivals_rituals | 2
+04 | straw hat | material_culture | 2
+04 | conical crown and a brim sloping down all round like a sunshade | material_culture | 3
+04 | publican | social_culture | 3
+05 | Rookwood | names | 3
+05 | wattle-bark | ecology | 3
+06 | swag | material_culture | 3
+06 | Great Australian Dailies | institutions | 3
+06 | Missing Friends Column | institutions | 3
+
+== PLAN ==
+- billabong (billabong) -> oxbow lake near a river [localization]
+- Water: keep
+- plum pudding: leave out
+- joker (joker) -> masti karne wala aadmi [transformation]
+- pub (pub) -> dhaba with liquor license [localization]
+- hearse (hearse) -> decorated tempo with curtains [localization]
+- dancing jigs: leave out
+- skylarking (skylarking) -> masti mein baatein karna [transformation]
+- Union (Union) -> labour union (Mazdoor Sangh) [localization]
+- swag (swag) -> cloth bundle on stick [localization]
+- General Labourers' Union (General Labourers' Union Office) -> Uttar Pradesh Mazdoor Kalyan Sangh [localization]
+- Roman (Roman) -> Hindu priest [transformation]
+- creed (creed) -> sampradaya (religious tradition) [transformation]
+- Liquor (Liquor) -> desi daru (local liquor) [localization]
+- trap (trap) -> horse-drawn cart [localization]
+- landlord (landlord) -> dhaba owner [localization]
+- drover (drover) -> cattle herder (gaupal) [localization]
+- beckoning gesture to bar (hooking at the air in front with his right hand and jobbing his left thumb over his shoulder in the direction of the bar) -> head tilt toward dhaba [transformation]
+- bushmen (bushmen) -> migrant laborers [localization]
+- shearers (shearers) -> cotton harvesters [localization]
+- covering right ear with hat: leave out
+- Byronic verses: leave out
+- ticket (ticket) -> union membership slip [localization]
+- G.L.U. ticket (G.L.U. ticket) -> Mazdoor Sangh membership slip [localization]
+- priest (priest) -> Hindu priest (pandit) [localization]
+- holy water (holy water) -> Ganga jal [localization]
+- straw hat (straw hat) -> gamcha on head [localization]
+- clerical hat design (conical crown and a brim sloping down all round like a sunshade) -> pandit's dhoti and shawl [transformation]
+- publican (publican) -> dhaba owner [localization]
+- Rookwood (Rookwood) -> Bareilly Central Cemetery [localization]
+- wattle-bark: leave out
+- Great Australian Dailies (Great Australian Dailies) -> local Hindi newspaper [localization]
+- Missing Friends Column (Missing Friends Column) -> lost and found notice board [localization]

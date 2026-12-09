@@ -1,0 +1,135 @@
+STORY: saki_clovis_the_background
+
+== SKELETON ==
+CHARACTERS:
+- Henri Deplis (C1): a commercial traveller. Arc: from a modest man seeking harmless indulgence to a broken figure clinging to delusions of artistic value
+- Signor Andreas Pincini (C2): a tattoo artist; husband of the widow Pincini
+- the widow Pincini (C3): the artist's widow; wife of Signor Andreas Pincini. Arc: from grieving widow to determined guardian of her husband's legacy
+- a German art expert (C4): an art critic
+- the editor of an Italian art journal (C5): a defender of national art
+- a fellow anarchist (C6): a radical activist
+EVENTS:
+- E1 [saki_clovis_the_background_01] the commercial traveller receives a small legacy
+- E2 [saki_clovis_the_background_01] the commercial traveller pays the tattoo artist to decorate his back with a large artwork (because of E1)
+- E3 [saki_clovis_the_background_01] the tattoo artist dies before being paid in full (because of E2)
+- E4 [saki_clovis_the_background_02] the commercial traveller offers partial payment to the artist's widow (because of E3)
+- E5 [saki_clovis_the_background_02] the artist's widow refuses the partial payment and donates the artwork to the municipality (because of E4)
+- E6 [saki_clovis_the_background_03] the commercial traveller is ejected from a vapour bath for exposing the artwork (because of E5)
+- E7 [saki_clovis_the_background_03] officials prohibit the commercial traveller from sea bathing to protect the artwork (because of E5)
+- E8 [saki_clovis_the_background_03] the commercial traveller is blocked from leaving Italy because the artwork is deemed a protected national treasure (because of E5)
+- E9 [saki_clovis_the_background_04] a German art expert inspects the artwork with official permission and declares it spurious (because of E5)
+- E10 [saki_clovis_the_background_04] the editor of an Italian art journal attacks the German expert's personal life in defense of the artwork (because of E9)
+- E11 [saki_clovis_the_background_04] two foreign students commit suicide over the controversy (because of E9, E10)
+- E12 [saki_clovis_the_background_04] the commercial traveller gradually joins a radical political group (because of E8, E9)
+- E13 [saki_clovis_the_background_04] the commercial traveller is repeatedly expelled and returned due to the artwork's protected status (because of E12)
+- E14 [saki_clovis_the_background_04] a fellow radical pours corrosive liquid on the commercial traveller's back during a political congress (because of E13)
+- E15 [saki_clovis_the_background_04] the artwork is destroyed beyond recognition (because of E14)
+- E16 [saki_clovis_the_background_04] the attacker is punished for both assaulting a person and defacing a national treasure (because of E14)
+- E17 [saki_clovis_the_background_04] the commercial traveller is hospitalized after the attack (because of E14)
+- E18 [saki_clovis_the_background_04] the commercial traveller is finally expelled from the country once the artwork is destroyed (because of E15, E17)
+- E19 [saki_clovis_the_background_04] the commercial traveller develops a delusion that he is a lost part of a famous sculpture (because of E18)
+CONFLICT: A man becomes trapped by a piece of art on his body that is declared a national treasure, preventing him from freedom of movement or identity.
+RESOLUTION: The artwork is destroyed, freeing the man from legal and social entanglement, but he is left psychologically broken.
+THEME: The absurdity of assigning national and artistic value to the human body, and the dehumanizing consequences of bureaucracy and cultural obsession.
+TONE: Satirical and darkly comic, with a tone of ironic detachment.
+
+== CSIs (48) ==
+scene | span | category | foreignness
+01 | Clovis | names | 3
+01 | journalist friend | social_culture | 2
+01 | art-jargon | slang_idiom | 2
+01 | growing on one | slang_idiom | 3
+01 | fungus | ecology | 2
+01 | Henri Deplis | names | 3
+01 | Grand Duchy of Luxemburg | names | 3
+01 | commercial traveller | social_culture | 3
+01 | Northern Italy | names | 2
+01 | legacy | institutions | 2
+01 | tattoo-needles | material_culture | 2
+01 | Signor Andreas Pincini | names | 3
+01 | Signor | gestures_habits | 3
+01 | six hundred francs | currency_units | 3
+01 | Fall of Icarus | festivals_rituals | 3
+01 | Wallenstein | names | 3
+01 | Thirty Years' War | institutions | 3
+01 | Monsieur Deplis | gestures_habits | 3
+01 | Pincini's masterpiece | social_culture | 2
+02 | widow Pincini | names | 3
+02 | six hundred francs | currency_units | 3
+02 | 430 francs | currency_units | 3
+02 | 170 francs | currency_units | 3
+02 | 405 francs | currency_units | 3
+02 | municipality of Bergamo | names | 3
+03 | vapour bath | material_culture | 3
+03 | steaming corridor | material_culture | 3
+03 | dip in the sea | social_culture | 2
+03 | substantial bathing garment | material_culture | 2
+03 | Bordeaux | names | 3
+03 | Franco-Italian frontier | names | 3
+03 | Luxemburgian | names | 3
+03 | Italian Governments | institutions | 3
+03 | European situation | institutions | 3
+04 | German art expert | names | 2
+04 | Italian art journal | social_culture | 3
+04 | Spanish Parliament | institutions | 3
+04 | University of Copenhagen | names | 3
+04 | gold medal | material_culture | 2
+04 | Polish schoolboys | names | 3
+04 | anarchist congress | institutions | 3
+04 | Genoa | names | 3
+04 | phial full of corrosive liquid | material_culture | 3
+04 | red shirt | material_culture | 2
+04 | seven years' imprisonment | institutions | 2
+04 | Ministry of Fine Arts | institutions | 3
+04 | Venus de Milo | names | 3
+04 | French Government | institutions | 3
+
+== PLAN ==
+- Clovis (Clovis) -> Arvind [localization] (job: speaker of art-jargon critique)
+- journalist (journalist friend) -> reporter for a Hindi daily [localization] (job: listener to anecdote)
+- art-jargon (art-jargon) -> art-school jargon [localization] (job: mocked pretentious language)
+- growing on one (growing on one) -> spreading like khesari mould [transformation] (job: pun likening art to fungus)
+- fungus (fungus) -> khesari mould [localization] (job: comic comparison to art)
+- Henri Deplis (Henri Deplis) -> Ramesh Mehrotra [localization] (job: main character, commercial traveller)
+- Grand Duchy of Luxemburg (Grand Duchy of Luxemburg) -> Dubai [localization] (job: foreign origin of protagonist)
+- commercial traveller: keep
+- Northern Italy (Northern Italy) -> Varanasi [localization] (job: foreign town setting)
+- legacy (legacy) -> inheritance from uncle in Dubai [localization] (job: sudden wealth enabling tattoo)
+- tattoo-needles (tattoo-needles) -> tattoo needles [localization] (job: tool for body art)
+- Signor Andreas Pincini (Signor Andreas Pincini) -> Gopal Verma [localization] (job: tattoo artist)
+- Signor (Signor) -> Mister [localization] (job: title of respect)
+- franc (six hundred francs; 430 francs) -> rupees [localization] (job: currency for transaction)
+- Fall of Icarus (Fall of Icarus) -> Samudra Mathan [localization] (job: tattoo design, mistaken identity)
+- Wallenstein (Wallenstein) -> Bhagat Singh [localization] (job: historical confusion)
+- Thirty Years' War (Thirty Years' War) -> freedom struggle [localization] (job: war misidentified by character)
+- Monsieur (Monsieur Deplis) -> Mr. [localization] (job: formal address)
+- art masterpiece (Pincini's masterpiece) -> Pandit ji's masterpiece [localization] (job: acclaimed body art)
+- widow Pincini (widow Pincini) -> Mrs. Gopal Verma [localization] (job: heir refusing partial payment)
+- Bergamo (municipality of Bergamo) -> Varanasi Municipal Corporation [localization] (job: municipality receiving donation)
+- vapour bath (vapour bath) -> public steam bath [localization] (job: public place where art is exposed)
+- steaming corridor (steaming corridor) -> steam chamber [localization] (job: space of exposure)
+- sea bathing (dip in the sea) -> Ganga snan [transformation] (job: leisure activity restricted)
+- bathing garment (substantial bathing garment) -> full-sleeve cotton kurta [localization] (job: clothing to hide art)
+- Bordeaux (Bordeaux) -> Mumbai [localization] (job: new job location abroad)
+- Franco-Italian frontier (Franco-Italian frontier) -> state border [localization] (job: border blocked due to art)
+- Luxemburgian (Luxemburgian) -> NRI [localization] (job: nationality in diplomatic conflict)
+- Italian Government (Italian Governments) -> Uttar Pradesh government [localization] (job: state protecting art)
+- European situation (European situation) -> national media storm [transformation] (job: international tension)
+- art journal (Italian art journal) -> art magazine in Delhi [localization] (job: publication defending national art)
+- Spanish Parliament (Spanish Parliament) -> Lok Sabha debate [transformation] (job: foreign legislative outrage)
+- University of Copenhagen (University of Copenhagen) -> Banaras Hindu University [localization] (job: foreign academic validation)
+- gold medal (gold medal) -> gold medal [localization] (job: academic honor)
+- anarchist congress (anarchist congress) -> youth protest meeting [transformation] (job: political gathering for attack)
+- Genoa (Genoa) -> Allahabad [localization] (job: location of political event)
+- phial of corrosive liquid (phial full of corrosive liquid) -> glass vial of acid [localization] (job: weapon destroying art)
+- red shirt (red shirt) -> red cotton kurta [localization] (job: clothing mitigating damage)
+- imprisonment for vandalism (seven years' imprisonment) -> seven years' jail for heritage damage [localization] (job: punishment for defacing art)
+- Ministry of Fine Arts (Ministry of Fine Arts) -> state culture department [localization] (job: cultural authority)
+- Venus de Milo (Venus de Milo) -> Nataraja statue [localization] (job: famous sculpture with missing part)
+- French Government (French Government) -> Archaeological Survey of India [localization] (job: state to buy lost part)
+- Germany (Germany) -> Delhi [localization] (job: nation in art dispute)
+- Paris (Paris) -> Delhi [localization] (job: foreign city of exile)
+- Rome (Rome) -> Lucknow [localization] (job: city of attempted escape)
+- Twentieth (Twentieth) -> late twentieth century [localization] (job: art period attribution)
+- German: keep
+- Polish: keep

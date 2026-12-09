@@ -1,0 +1,119 @@
+STORY: twain_the_story_of_the_bad_little_boy
+
+== SKELETON ==
+CHARACTERS:
+- Jim (C1): the bad little boy; mother of C2. Arc: remains consistently defiant and unrepentant, never changes his behavior despite repeated wrongdoing, and ultimately gains power and respect despite his immorality
+- C2 (C2): the mother; mother of Jim
+- George Wilson (C3): the moral boy; son of C4
+- C4 (C4): the widow; mother of George Wilson
+EVENTS:
+- E1 [twain_the_story_of_the_bad_little_boy_01] Jim is introduced as a boy who does not fit the typical pattern of bad boys in moral stories.
+- E2 [twain_the_story_of_the_bad_little_boy_01] Jim's mother is described as unaffectionate and unsentimental, unlike the pious, suffering mothers in moral tales.
+- E3 [twain_the_story_of_the_bad_little_boy_02] Jim steals jam from the pantry and replaces it with tar. (because of E1)
+- E4 [twain_the_story_of_the_bad_little_boy_02] Jim feels no guilt or remorse for his actions and mocks the consequences. (because of E3)
+- E5 [twain_the_story_of_the_bad_little_boy_02] Jim's mother discovers the tar, accuses him, and punishes him when he denies it. (because of E3, E4)
+- E6 [twain_the_story_of_the_bad_little_boy_03] Jim climbs a tree to steal apples and escapes injury. (because of E1)
+- E7 [twain_the_story_of_the_bad_little_boy_03] Jim defends himself from a dog with a brick and gets away unharmed. (because of E6)
+- E8 [twain_the_story_of_the_bad_little_boy_04] Jim steals a teacher's penknife and frames George Wilson for the theft. (because of E1)
+- E9 [twain_the_story_of_the_bad_little_boy_04] George is punished for the theft, and Jim feels satisfaction at the injustice. (because of E8)
+- E10 [twain_the_story_of_the_bad_little_boy_05] Jim goes boating on a religious day and does not drown. (because of E1)
+- E11 [twain_the_story_of_the_bad_little_boy_05] Jim is caught in a storm while fishing on a religious day and is not struck by lightning. (because of E10)
+- E12 [twain_the_story_of_the_bad_little_boy_05] Jim engages in other dangerous acts, such as giving tobacco to an elephant and handling household chemicals, but suffers no harm. (because of E1)
+- E13 [twain_the_story_of_the_bad_little_boy_05] Jim hunts with a gun on a religious day and does not injure himself. (because of E1)
+- E14 [twain_the_story_of_the_bad_little_boy_05] Jim physically harms his sister, but she recovers without dying. (because of E1)
+- E15 [twain_the_story_of_the_bad_little_boy_05] Jim runs away to sea and returns drunk, not sorrowful or reformed. (because of E1)
+- E16 [twain_the_story_of_the_bad_little_boy_05] Jim grows up, marries, and has a family. (because of E15)
+- E17 [twain_the_story_of_the_bad_little_boy_05] Jim kills his family with an ax. (because of E16)
+- E18 [twain_the_story_of_the_bad_little_boy_05] Jim becomes wealthy through dishonest means. (because of E17)
+- E19 [twain_the_story_of_the_bad_little_boy_05] Jim gains social status and is elected to a legislative body. (because of E18)
+CONFLICT: The story challenges the expectation that immoral behavior leads to punishment and that virtue is rewarded, by showing a boy who does wrong but faces no consequences.
+RESOLUTION: The boy continues his immoral behavior into adulthood, achieves wealth and status, and is accepted by society despite his actions.
+THEME: Moral tales often misrepresent reality by suggesting that good is always rewarded and evil punished, when in real life, outcomes are not always just.
+TONE: Satirical and ironic, with a tone of dry humor and critique toward moralistic storytelling.
+
+== CSIs (41) ==
+scene | span | category | foreignness
+01 | Jim | names | 1
+01 | James | names | 1
+01 | Sunday-school books | institutions | 2
+01 | Now, I lay me down | fslangs_idiom | 3
+01 | consumption | material_culture | 2
+02 | pantry | material_culture | 2
+02 | jam | material_culture | 2
+02 | tar | material_culture | 3
+03 | Farmer Acorn | names | 1
+03 | apple tree | ecology | 1
+03 | marbled backs | material_culture | 3
+03 | swallow-tailed coats | material_culture | 3
+03 | bell-crowned hats | material_culture | 3
+03 | pantaloons that are short in the legs | material_culture | 3
+03 | dresses under their arms | material_culture | 3
+03 | no hoops on | material_culture | 3
+04 | George Wilson | names | 1
+04 | Widow Wilson | names | 1
+04 | penknife | material_culture | 2
+04 | switch | material_culture | 2
+04 | white-haired, improbable justice of the peace | institutions | 3
+04 | homily | institutions | 3
+04 | forty cents a month | currency_units | 2
+05 | boating on Sunday | fslangs_idiom | 3
+05 | fishing on Sunday | fslangs_idiom | 3
+05 | storm | ecology | 1
+05 | lightning | ecology | 1
+05 | menagerie | material_culture | 3
+05 | plug of tobacco | material_culture | 2
+05 | trunk | ecology | 1
+05 | essence-of peppermint | material_culture | 2
+05 | aqua fortis | material_culture | 3
+05 | gun | material_culture | 1
+05 | Sabbath | fslangs_idiom | 3
+05 | temple | anatomy | 1
+05 | long summer days | ecology | 1
+05 | churchyard | material_culture | 3
+05 | vine-embowered home | material_culture | 3
+05 | drunk as a piper | slang_idiom | 3
+05 | station-house | institutions | 2
+05 | legislature | institutions | 2
+
+== PLAN ==
+- Jim (Jim) -> Kartik [localization]
+- James (James) -> Kartik [localization]
+- Sunday-school (Sunday-school books) -> Sanskrit pathshala [transformation]
+- Now I lay me down (Now, I lay me down) -> Saraswati Vandana [transformation]
+- consumption (consumption) -> paan chewing [localization]
+- pantry (pantry) -> godam [localization]
+- jam (jam) -> aam papad [localization]
+- tar (tar) -> ganda tel [localization]
+- Farmer Acorn (Farmer Acorn) -> Kisan Babu [localization]
+- apple (apple tree) -> amrood [localization]
+- marbled backs (marbled backs) -> marble artwork [localization]
+- swallow-tailed coats (swallow-tailed coats) -> sherwani [transformation]
+- bell-crowned hats (bell-crowned hats) -> topi [transformation]
+- pantaloons (pantaloons that are short in the legs) -> pyjama [transformation]
+- high-waisted dresses (dresses under their arms) -> ghagra [transformation]
+- hoop skirts: leave out
+- George Wilson (George Wilson) -> Amit [localization]
+- Widow Wilson (Widow Wilson) -> Sushila Devi [localization]
+- penknife (penknife) -> chaku [localization]
+- switch (switch) -> bamboo stick [localization]
+- justice of the peace (white-haired, improbable justice of the peace) -> panchayat elder [transformation]
+- homily (homily) -> moral lecture [transformation]
+- cents (forty cents a month) -> rupees [localization]
+- boating on Sunday (boating on Sunday) -> boating on Shivratri [transformation]
+- fishing on Sunday (fishing on Sunday) -> fishing on Shivratri [transformation]
+- storm: keep
+- lightning: keep
+- menagerie (menagerie) -> temple elephant [transformation]
+- plug of tobacco (plug of tobacco) -> paan with tobacco [localization]
+- trunk: keep
+- essence of peppermint (essence-of peppermint) -> pudina chutney [localization]
+- aqua fortis (aqua fortis) -> cleaning solution [transformation]
+- gun (gun) -> katta [localization]
+- Sabbath (Sabbath) -> Shivratri [transformation]
+- temple: keep
+- long summer days: keep
+- churchyard (churchyard) -> cremation ghat [transformation]
+- vine-embowered home (vine-embowered home) -> courtyard house with creepers [transformation]
+- drunk as a piper (drunk as a piper) -> drunk on desi daru [transformation]
+- station-house (station-house) -> thana [localization]
+- legislature (legislature) -> Vidhan Sabha [localization]

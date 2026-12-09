@@ -1,0 +1,22 @@
+{
+ "prompt": "pairwise/v1",
+ "model": "gemini/gemini-3.1-pro-preview",
+ "a": "few_shot_rules_v2",
+ "b": "pipeline_v2",
+ "run_a": "few_shot_rules_v2_qwen_test2_20261112-2041",
+ "run_b": "pipeline_v2_qwen_test2_20261112-2324",
+ "stories": 20,
+ "failed": 0,
+ "detail": {
+  "few_shot_rules_v2": 11,
+  "pipeline_v2": 7,
+  "tie": 2,
+  "p_sign_test": 0.481
+ },
+ "read": {
+  "few_shot_rules_v2": 12,
+  "pipeline_v2": 6,
+  "tie": 2,
+  "p_sign_test": 0.238
+ }
+}

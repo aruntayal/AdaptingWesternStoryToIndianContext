@@ -1,0 +1,81 @@
+STORY: jacobs_english_fairy_tales_the_ass_the_table_and_the_stick
+
+== SKELETON ==
+CHARACTERS:
+- Jack (C1): the lad; son of the father; lover of the maiden. Arc: goes from abused and fleeing youth to wealthy, confident man who reclaims what was stolen and chooses true love over false wealth
+- the father (C2): the lad's father; father of Jack
+- the maiden (C3): the only daughter of a poor widow; lover of Jack
+- the little old woman (C4): a magical woman in the wood
+- the innkeeper (C5): the host of an inn. Arc: goes from greedy deceiver to humbled and punished
+- the joiner (C6): a carpenter
+- the man by the river (C7): a worker building a bridge
+EVENTS:
+- E1 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_01] the lad runs away from home because of his father's ill-treatment
+- E2 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_01] the little old woman hires the lad as her servant for a twelvemonths and a day (because of E1)
+- E3 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_01] the little old woman gives the lad a magical ass that produces coins when its ears are pulled (because of E2)
+- E4 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_01] the innkeeper steals the magical ass and replaces it with an ordinary one (because of E3)
+- E5 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_02] the lad asks his father for permission to marry the maiden, but is refused without proof of wealth (because of E4)
+- E6 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_02] the lad fails to produce money from the stolen ass and is beaten by his father (because of E5)
+- E7 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_02] the joiner hires the lad as his servant for a twelvemonths and a day (because of E6)
+- E8 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_02] the joiner gives the lad a magical table that provides food when commanded (because of E7)
+- E9 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_03] the innkeeper steals the magical table and replaces it with an ordinary one (because of E8)
+- E10 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_03] the lad fails to make the stolen table provide food and is beaten by his father again (because of E9)
+- E11 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_03] the man by the river hires the lad to help build a bridge (because of E10)
+- E12 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_04] the man by the river gives the lad a magical stick that attacks on command (because of E11)
+- E13 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_04] the lad uses the magical stick to force the innkeeper to return the stolen ass and table (because of E12)
+- E14 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_04] the lad returns home to find his father dead (because of E13)
+- E15 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_04] the lad uses the ass to fill the stable with money (because of E14)
+- E16 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_05] the lad announces he will marry the richest girl in town (because of E15)
+- E17 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_05] the maiden brings only two copper coins to the gathering (because of E16)
+- E18 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_05] the lad pretends to reject the maiden for having no wealth (because of E17)
+- E19 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_05] the maiden's tears turn into diamonds (because of E18)
+- E20 [jacobs_english_fairy_tales_the_ass_the_table_and_the_stick_05] the lad uses the magical stick to knock down the other girls and gives their money to the maiden, declaring her the richest and his bride (because of E19)
+CONFLICT: the lad must overcome betrayal, poverty, and rejection to prove his worth and win his true love.
+RESOLUTION: the lad reclaims his magical items, gains wealth, and chooses the maiden whose love is proven true through humility and emotion.
+THEME: true wealth lies not in gold but in love and integrity, and justice prevails through cleverness and magical aid.
+TONE: playful and moralistic, with elements of justice, transformation, and folkloric wonder.
+
+== CSIs (21) ==
+scene | span | category | foreignness
+01 | Jack | names | 1
+01 | twelvemonths and a day | social_culture | 3
+01 | Neddy | names | 2
+01 | ee--aw | slang_idiom | 2
+01 | silver sixpences | currency_units | 3
+01 | half crowns | currency_units | 3
+01 | golden guineas | currency_units | 3
+01 | inn | material_culture | 2
+01 | host | names | 2
+02 | hay-fork | material_culture | 3
+02 | joiner's shop | material_culture | 3
+02 | twelvemonths and a day | social_culture | 3
+02 | carpenter | social_culture | 2
+03 | publican | names | 3
+03 | attic | material_culture | 3
+03 | warming-pan | material_culture | 3
+04 | club | material_culture | 2
+04 | cudgel | material_culture | 3
+04 | publican | names | 3
+05 | aprons | material_culture | 2
+05 | copper pennies | currency_units | 3
+
+== PLAN ==
+- Jack (Jack) -> Gopal [localization] (job: name of the young male protagonist)
+- twelvemonths and a day (twelvemonths and a day) -> one year and a day [localization] (job: fixed term of service)
+- Neddy (Neddy) -> Gadha [localization] (job: name of the magical ass)
+- ee--aw (ee--aw) -> haan-kaar [transformation] (job: sound the ass makes when producing coins)
+- sixpence (silver sixpences) -> pice [localization] (job: small coin produced by the ass)
+- half crown (half crowns) -> anna [localization] (job: medium coin produced by the ass)
+- guinea (golden guineas) -> mohur [localization] (job: large gold coin produced by the ass)
+- inn (inn) -> sarai [localization] (job: place where the ass is stolen)
+- host (host) -> sarai keeper [localization] (job: innkeeper who steals the ass)
+- hay-fork (hay-fork) -> kunti [localization] (job: tool used by father to beat the son)
+- joiner's shop (joiner's shop) -> suthar ka kamra [localization] (job: workplace where the lad learns carpentry)
+- carpenter (carpenter) -> suthar [localization] (job: employer who gives the magical table)
+- publican: keep
+- attic (attic) -> chhat [localization] (job: place where stolen table is hidden)
+- warming-pan (warming-pan) -> lota [transformation] (job: tool used by father to beat the son)
+- club (club) -> lathi [localization] (job: weapon made from a tree branch)
+- cudgel (cudgel) -> jaadu wali lathi [localization] (job: magical stick that attacks on command)
+- apron (aprons) -> anchal [localization] (job: cloth used to carry money in public display)
+- penny (copper pennies) -> dou [localization] (job: small coin the maiden brings)

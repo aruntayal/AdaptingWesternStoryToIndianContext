@@ -1,0 +1,90 @@
+STORY: saki_beasts_the_boar_pig
+
+== SKELETON ==
+CHARACTERS:
+- Matilda (C1): a thirteen-year-old girl; cousin of Claude; niece of the aunt. Arc: gains control and power through cleverness, remains defiantly herself
+- Claude (C2): a young cousin; cousin of Matilda
+- the aunt (C3): the guardian; aunt of Matilda
+- Mrs. Stossen (C4): a mother; mother of Miss Stossen. Arc: loses dignity and control under pressure
+- Miss Stossen (C5): a daughter; daughter of Mrs. Stossen. Arc: becomes increasingly anxious and helpless
+- Tarquin Superbus (C6): a large boar-pig
+EVENTS:
+- E1 [saki_beasts_the_boar_pig_01] the mother and daughter plan to enter a garden party through a back route to avoid being noticed as uninvited guests
+- E2 [saki_beasts_the_boar_pig_01] the child sees the intruders from a tree and anticipates their difficulty (because of E1)
+- E3 [saki_beasts_the_boar_pig_02] the child releases the boar-pig into the paddock after seeing the intruders enter (because of E2)
+- E4 [saki_beasts_the_boar_pig_02] the intruders attempt to retreat but find the door locked and are blocked by the boar-pig (because of E3)
+- E5 [saki_beasts_the_boar_pig_03] the child explains in English that she is being punished for tying up her cousin and force-feeding him a dessert (because of E4)
+- E6 [saki_beasts_the_boar_pig_03] the child states she must speak only French as part of her punishment (because of E5)
+- E7 [saki_beasts_the_boar_pig_04] the intruders ask the child to find someone to remove the boar-pig (because of E4)
+- E8 [saki_beasts_the_boar_pig_04] the child refuses, citing a promise to stay until five o'clock (because of E7)
+- E9 [saki_beasts_the_boar_pig_05] the mother offers a small coin to the child to fetch help (because of E8)
+- E10 [saki_beasts_the_boar_pig_05] the child reveals she is collecting money for a charity and that her cousin is ahead due to his appearance (because of E9)
+- E11 [saki_beasts_the_boar_pig_05] the intruders offer a combined amount less than the demanded sum (because of E10)
+- E12 [saki_beasts_the_boar_pig_06] the child refuses to act unless given ten shillings (because of E11)
+- E13 [saki_beasts_the_boar_pig_06] the mother adds another coin to meet the ten-shilling demand (because of E12)
+- E14 [saki_beasts_the_boar_pig_06] the child accepts the money and lures the boar-pig away with overripe fruit (because of E13)
+- E15 [saki_beasts_the_boar_pig_06] the intruders escape and accuse the child of deception (because of E14)
+- E16 [saki_beasts_the_boar_pig_06] the child donates a small portion of the collected money to the charity (because of E13, E14)
+CONFLICT: a child withholds help from intruders unless they pay a high price, using her knowledge of their vulnerability to control the situation.
+RESOLUTION: the intruders pay the demanded sum and are freed, while the child keeps most of the money but donates a small part to charity.
+THEME: cleverness and moral ambiguity can triumph over social pretense and entitlement.
+TONE: witty, ironic, and subtly subversive
+
+== CSIs (19) ==
+scene | span | category | foreignness
+01 | Mrs. Philidore Stossen | names | 1
+01 | Mrs. Cuvering | names | 1
+01 | Almanack de Gotha | social_culture | 3
+01 | the Princess | institutions | 2
+01 | county | institutions | 3
+01 | gooseberry bushes | ecology | 3
+01 | medlar tree | ecology | 3
+02 | Tarquin Superbus | names | 3
+02 | Yorkshire boar-pig | material_culture | 3
+03 | raspberry trifle | material_culture | 2
+03 | sailor-suit | material_culture | 2
+04 | plum tree | ecology | 2
+05 | half a crown | currency_units | 3
+05 | ten shillings | currency_units | 3
+05 | Children’s Fresh Air Fund | institutions | 3
+05 | seven-and-sixpence | currency_units | 3
+06 | ten shillings | currency_units | 3
+06 | over-ripe medlars | ecology | 3
+06 | books of the fund | institutions | 3
+
+== PLAN ==
+- Mrs. Philidore Stossen (Mrs. Philidore Stossen) -> Mrs. Leela Jha [localization] (job: uninvited guest trying to enter a social event)
+- Mrs. Cuvering (Mrs. Cuvering) -> Aunt Sushma [localization] (job: guardian aunt with social standing)
+- Almanack de Gotha (Almanack de Gotha) -> list of IAS officers [transformation] (job: symbol of elite social pedigree)
+- the Princess (the Princess) -> retired Chief Justice [transformation] (job: dignitary drawing elite guests)
+- county (county) -> district [localization] (job: social unit defining who matters)
+- Tarquin Superbus (Tarquin Superbus) -> Raja [localization] (job: imposing name for a boar-pig)
+- Yorkshire boar-pig (Yorkshire boar-pig) -> wild boar [localization] (job: large, intimidating pig)
+- raspberry trifle (raspberry trifle) -> rabri [localization] (job: rich dessert used in punishment)
+- sailor-suit (sailor-suit) -> kurta [localization] (job: clothing stained during force-feeding)
+- half a crown (half a crown) -> ten-rupee coin [localization] (job: small coin offered as bribe)
+- shilling (ten shillings) -> rupee [localization] (job: unit of demanded money)
+- Children’s Fresh Air Fund (Children’s Fresh Air Fund) -> village school fund [localization] (job: charity for collecting money)
+- seven-and-sixpence (seven-and-sixpence) -> seventy-five rupees [localization] (job: amount intruders can offer)
+- charity books (books of the fund) -> donation register [localization] (job: record of donation, reveals small gift)
+- Belinda (Belinda) -> Chhoti [localization] (job: name of fictional child performer)
+- Breadwinner (Breadwinner) -> Kalakar [transformation] (job: title of child’s performance piece)
+- Claude (Claude) -> Arjun [localization] (job: cousin held up as moral model)
+- English: keep
+- French (French) -> Sanskrit [transformation] (job: language required by punishment)
+- Hish: keep
+- Isn: keep
+- Israel (Israel) -> names of Pandavas [transformation] (job: biblical list to scare animal)
+- Judah (Judah) -> names of Pandavas [transformation] (job: biblical list to scare animal)
+- Matilda (Matilda) -> Anjali [localization] (job: clever child protagonist)
+- Quatre (Quatre) -> Kautilya [transformation] (job: part of French king’s name)
+- Russian (Russian) -> foreign tourist [localization] (job: foreigner who gave large donation)
+- Russians (Russians) -> foreigners [localization] (job: example of generous givers)
+- Serves: keep
+- Shoo: keep
+- Stossens (Stossens) -> Jhas [localization] (job: intruders blocked by pig)
+- Henri: keep
+- medlar: keep
+- Suis: keep
+- gooseberry: keep
+- plum: keep

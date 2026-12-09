@@ -1,0 +1,113 @@
+STORY: lawson_billy_boils_baldy_thompson
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b0/v2
+SETTING: S7 · a village in Uttar Pradesh · present-day
+WORDS: source 1011, adapted 957   COST: $0.0008
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Adapt the story below for this cultural setting.
+
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: Baldy Thompson
+
+STORY:
+Rough, squarish face, curly auburn wig, bushy grey eyebrows and moustache, and grizzly stubble--eyes that reminded one of Dampier the actor. He was a squatter of the old order--new chum, swagman, drover, shearer, super, pioneer, cocky, squatter, and finally bank victim. He had been through it all, and knew all about it.
+
+He had been in parliament, and wanted too again; but the men mistrusted him as Thompson, M.P., though they swore by him as old Baldy Thompson the squatter. His hobby was politics, and his politics were badly boxed. When he wasn't cursing the banks and government he cursed the country. He cursed the Labour leaders at intervals, and seemed to think that he could run the unions better than they could. Also, he seemed to think that he could run parliament better than any premier. He was generally voted a hard case, which term is mostly used in a kindly sense out back.
+
+He was always grumbling about the country. If a shearer or rouseabout was good at argument, and a bit of a politician, he hadn't to slave much at Thompson's shed, for Baldy would argue with him all day and pay for it.
+
+“I can't put on any more men,” he'd say to travellers. “I can't put on a lot of men to make big cheques when there's no money in the bank to pay 'em--and I've got all I can do to get tucker for the family. I shore nothing but burrs and grass-seed last season, and it didn't pay carriage. I'm just sending away a flock of sheep now, and I won't make threepence a head on 'em. I had twenty thousand in the bank season before last, and now I can't count on one. I'll have to roll up my swag and go on the track myself next.”
+
+“All right, Baldy,” they'd say, “git out your blooming swag and come along with us, old man; we'll stick to you and see you through.”
+
+“I swear I'd show you round first,” he'd reply. “Go up to the store and get what rations you want. You can camp in the huts to-night, and I'll see you in the morning.”
+
+But most likely he'd find his way over after tea, and sit on his heels in the cool outside the hut, and argue with the swagmen about unionism and politics. And he'd argue all night if he met his match.
+
+The track by Baldy Thompson's was reckoned as a good tucker track, especially when a dissolution of parliament was threatened. Then the guileless traveller would casually let Baldy know that he'd got his name on the electoral list, and show some interest in Baldy's political opinions, and oppose them at first, and finally agree with them and see a lot in them--be led round to Baldy's way of thinking, in fact; and ultimately depart, rejoicing, with a full nose-bag, and a quiet grin for his mate.
+
+There are many camp-fire yarns about old Baldy Thompson.
+
+One New Year the shearers--shearing stragglers--roused him in the dead of night and told him that the shed was on fire. He came out in his shirt and without his wig. He sacked them all there and then, but of course they went to work as usual next morning. There is something sad and pathetic about that old practical joke--as indeed there is with all bush jokes. There seems a quiet sort of sadness always running through outback humour--whether alleged or otherwise.
+
+There's the usual yarn about a jackaroo mistaking Thompson for a brother rouser, and asking him whether old Baldy was about anywhere, and Baldy said:
+
+“Why, are you looking for a job?”
+
+“Yes, do you think I stand any show? What sort of a boss is Baldy?”
+
+“You'd tramp from here to Adelaide,” said Baldy, “and north to the Gulf country, and wouldn't find a worse. He's the meanest squatter in Australia. The damned old crawler! I grafted like a nigger for him for over fifty years”--Baldy was over sixty--“and now the old skunk won't even pay me the last two cheques he owes me--says the bank has got everything he had--that's an old cry of his, the damned old sneak; seems to expect me to go short to keep his wife and family and relations in comfort, and by God I've done it for the last thirty or forty years, and I might go on the track to-morrow worse off than the meanest old whaler that ever humped bluey. Don't you have anything to do with Scabby Thompson, or you'll be sorry for it. Better tramp to hell than take a job from him.”
+
+“Well, I think I'll move on. Would I stand any show for some tucker?”
+
+“Him! He wouldn't give a dog a crust, and like as not he'd get you run in for trespass if he caught you camping on the run. But come along to the store and I'll give you enough tucker to carry you on.”
+
+He patronized literature and arts, too, though in an awkward, furtive way. We remember how we once turned up at the station hard up and short of tucker, and how we entertained Baldy with some of his own ideas as ours--having been posted beforehand by our mate--and how he told us to get some rations and camp in the hut and see him in the morning.
+
+And we saw him in the morning, had another yarn with him, agreed and sympathized with him some more, were convinced on one or two questions which we had failed to see at first, cursed things in chorus with him, and casually mentioned that we expected soon to get some work on a political paper.
+
+And at last he went inside and brought out a sovereign. “Wrap this in a piece of paper and put it in your pocket, and don't lose it,” he said.
+
+But we learnt afterwards that the best way to get along with Baldy, and secure his good will, was to disagree with him on every possible point.
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+Baldy Verma
+
+======================================================================
+ADAPTED STORY
+======================================================================
+Rough, squarish face, curly auburn wig, bushy grey eyebrows and moustache, and grizzly stubble—eyes that reminded one of Dampier the actor. He was a farmer of the old order—mazdoor, cattle herder, tractor driver, kisan union leader, patwari, landowner, and finally victim of the sahukar. He had been through it all, and knew all about it.
+
+He had been in the panchayat, and wanted to go again; but the villagers mistrusted him as Verma, Panch, though they swore by him as old Baldy Verma the zamindar. His hobby was politics, and his politics were badly boxed. When he wasn't cursing the moneylenders and government officers, he cursed the country. He cursed the socialist leaders at intervals, and seemed to think that he could run the kisan sabhas better than they could. Also, he seemed to think that he could run the panchayat better than any pradhan. He was generally voted a hard case, which term is mostly used in a kindly sense in the village.
+
+He was always grumbling about the country. If a farmhand or labourer was good at argument, and a bit of a politician, he didn’t have to work much in Verma’s field, for Baldy would argue with him all day and pay for it.
+
+“I can’t hire any more men,” he’d say to travellers. “I can’t take on extra hands to write big cheques when there’s no money in the bank to pay them—and I’ve barely enough daal-chawal for my family. I got nothing but weeds last season, and it didn’t cover transport. I’m sending off a cartload of wheat now, and I won’t make two rupees a kilo on it. I had twenty thousand in the cooperative bank two years ago, and now I can’t count on five hundred. I’ll have to pick up my bundle and start walking myself next.”
+
+“All right, Baldy,” they’d say, “pull out your blooming bundle and come along with us, old man; we’ll stick by you and see you through.”
+
+“I swear I’d show you around first,” he’d reply. “Go to the kirana shop and get whatever rations you need. You can sleep in the mud hut tonight, and I’ll see you in the morning.”
+
+But most likely he’d find his way over after dinner, and squat on his haunches in the cool outside the hut, arguing with the labourers about unions and politics. And he’d argue all night if he met his match.
+
+The road near Baldy Verma’s was reckoned a good tucker track, especially when elections were coming. Then the crafty traveller would casually let Baldy know that he was registered to vote, show interest in Baldy’s political views, oppose them at first, then slowly agree, be led round to Baldy’s way of thinking, in fact; and eventually leave, delighted, with a full cloth bag of atta, rice, and onions, and a quiet smirk for his friend.
+
+There are many chulha ke kisse about old Baldy Verma.
+
+Once during Diwali, some stray harvest workers woke him at midnight claiming the barn was on fire. He came out in his kurta and without his wig. He fired them all on the spot, but of course they turned up for work as usual next morning. There is something sad and touching about that old practical joke—as indeed there is with all village jokes. There seems a quiet sort of sadness always running through rural humour—whether real or made up.
+
+There’s the usual story about a young city fellow mistaking Thompson for a fellow labourer, asking if old Baldy was around anywhere, and Baldy said:
+
+“Why? Looking for work?”
+
+“Yes, do you think I stand a chance? What kind of man is Baldy?”
+
+“You’d walk from here to Lucknow,” said Baldy, “and east to Gorakhpur, and wouldn’t find a worse. He’s the meanest landlord in Uttar Pradesh. The cursed old miser! I worked like a beast for him for over fifty years”—Baldy was over sixty—“and now the old fraud won’t even pay me the last two months’ wages he owes me—says the sahukar has taken everything he had—that’s his usual excuse, the lying cheat; expects me to starve so his wife and relatives can live in comfort, and by God I’ve done it for the last thirty or forty years, and I might hit the road tomorrow poorer than the hungriest beggar who ever carried a bundle. Don’t have anything to do with Scabby Verma, or you’ll regret it. Better walk to Varanasi barefoot than work for him.”
+
+“Well, I think I’ll move on. Any chance of getting some food?”
+
+“Him! He wouldn’t give a dog a roti, and would probably get you arrested for trespassing if he caught you sleeping on his land. But come to the shop and I’ll give you enough rations to keep you going.”
+
+He patronized literature and arts too, though in an awkward, furtive way. We remember how once we turned up at the farm broke and hungry, and how we entertained Baldy with some of his own ideas passed off as ours—having been tipped off by our friend—and how he told us to get some rations and sleep in the hut and see him in the morning.
+
+And we saw him in the morning, had another chat, nodded and sympathized some more, came around on one or two points we hadn’t seen before, cursed the system together, and casually mentioned we might soon get work writing for a political newsletter.
+
+At last he went inside and brought out a hundred-rupee note. “Wrap this in paper and put it in your pocket, and don’t lose it,” he said.
+
+But we learnt later that the best way to win Baldy’s favour and keep it was to disagree with him on every possible point.

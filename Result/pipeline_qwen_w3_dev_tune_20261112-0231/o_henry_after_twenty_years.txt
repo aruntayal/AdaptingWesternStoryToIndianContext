@@ -1,0 +1,69 @@
+STORY: o_henry_after_twenty_years
+
+== SKELETON ==
+CHARACTERS:
+- Bob (C1): the man who returns after twenty years to meet his old friend; childhood friend of Jimmy. Arc: learns that loyalty and success can lead to betrayal when past actions catch up
+- Jimmy (C2): the policeman and childhood friend; childhood friend of Bob. Arc: chooses duty over personal loyalty, showing internal conflict between friendship and justice
+EVENTS:
+- E1 [o_henry_after_twenty_years_01] A policeman walks his patrol route on a cold, nearly empty street.
+- E2 [o_henry_after_twenty_years_01] The policeman notices a man standing in a dark doorway. (because of E1)
+- E3 [o_henry_after_twenty_years_01] The man explains he is waiting for a friend he last saw twenty years ago. (because of E2)
+- E4 [o_henry_after_twenty_years_02] The man recalls how he and his friend promised to meet at the same place after twenty years. (because of E3)
+- E5 [o_henry_after_twenty_years_03] The man checks his watch, noting it is nearly the exact time of their original meeting. (because of E4)
+- E6 [o_henry_after_twenty_years_03] The policeman continues his patrol, leaving the man to wait. (because of E5)
+- E7 [o_henry_after_twenty_years_04] Twenty minutes later, a tall man approaches and greets the waiting man as an old friend. (because of E6)
+- E8 [o_henry_after_twenty_years_04] The two men begin walking together, talking about their lives over the past two decades. (because of E7)
+- E9 [o_henry_after_twenty_years_05] Under bright light, the man from the West realizes the other is not his friend. (because of E8)
+- E10 [o_henry_after_twenty_years_05] The impostor reveals he is a plainclothes officer and places the man under arrest. (because of E9)
+- E11 [o_henry_after_twenty_years_05] The arrested man reads a note from the real Jimmy Wells explaining why he did not confront him personally. (because of E10)
+CONFLICT: A man fulfills a promise to meet his oldest friend after twenty years, only to discover that his success has made him a wanted criminal and his friend is bound by duty to have him arrested.
+RESOLUTION: The childhood friend, now a policeman, arranges for another officer to make the arrest, preserving both justice and personal loyalty in an indirect way.
+THEME: Time changes people in different ways, and loyalty can conflict with duty when paths diverge.
+TONE: Somber and reflective, with a sense of inevitability and quiet irony.
+
+== CSIs (21) ==
+scene | span | category | foreignness
+01 | policeman | institutions | 2
+01 | avenue | material_culture | 2
+01 | twirling his club | gestures_habits | 3
+01 | cigar store | material_culture | 2
+01 | all-night lunch counter | material_culture | 3
+01 | hardware store | material_culture | 2
+01 | Big Joe’ Brady’s restaurant | names | 3
+01 | New York | names | 1
+01 | scarfpin | material_culture | 3
+02 | West | names | 2
+02 | chum | slang_idiom | 2
+03 | handsome watch, the lids of it set with small diamonds | material_culture | 3
+03 | drizzle | ecology | 2
+04 | long overcoat | material_culture | 2
+04 | drug store | material_culture | 3
+04 | electric lights | material_culture | 1
+05 | under arrest | institutions | 2
+05 | Chicago | names | 1
+05 | wires us she wants to have a chat with you | social_culture | 3
+05 | Patrolman Wells | names | 3
+05 | plain clothes man | institutions | 2
+
+== PLAN ==
+- policeman (policeman) -> police constable [localization]
+- avenue (avenue) -> ghat road [localization]
+- twirling police club (twirling his club) -> adjusting lathi on shoulder [transformation]
+- cigar store (cigar store) -> hookah stall [localization]
+- lunch counter (all-night lunch counter) -> chai dhaba [localization]
+- hardware store (hardware store) -> iron and tool shop [localization]
+- Big Joe’ Brady’s restaurant (Big Joe’ Brady’s restaurant) -> Kashi Chaat Bhandar [localization]
+- New York (New York) -> Mumbai [localization]
+- scarfpin (scarfpin) -> brooch with Thewa design [localization]
+- West (West) -> Mumbai [localization]
+- chum (chum) -> dost [localization]
+- diamond-set watch (handsome watch, the lids of it set with small diamonds) -> Meenakari gold watch [localization]
+- drizzle (drizzle) -> light winter rain [localization]
+- overcoat (long overcoat) -> woolen sherwani [localization]
+- drug store (drug store) -> medical store [localization]
+- electric lights (electric lights) -> streetlights [localization]
+- arrest procedure: keep
+- Chicago (Chicago) -> Delhi [localization]
+- police wire request (wires us she wants to have a chat with you) -> police radio alert [transformation]
+- Patrolman (Patrolman Wells) -> Head Constable [localization]
+- plain clothes man (plain clothes man) -> detective in civilian clothes [localization]

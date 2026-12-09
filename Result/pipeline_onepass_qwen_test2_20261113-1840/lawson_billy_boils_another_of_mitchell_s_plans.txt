@@ -1,0 +1,59 @@
+STORY: lawson_billy_boils_another_of_mitchell_s_plans
+
+== SKELETON ==
+CHARACTERS:
+- Mitchell (C1): a swagman. Arc: remains deluded, using imagination to escape hardship
+- the farmer (C2): an employer; father of the farmer's daughter
+- the farmer's daughter (C3): a young woman; daughter of the farmer
+- C4 (C4): a listener
+EVENTS:
+- E1 [lawson_billy_boils_another_of_mitchell_s_plans_01] the swagman says he will go to a farming area to find work and food
+- E2 [lawson_billy_boils_another_of_mitchell_s_plans_01] the swagman claims he was treated like family at a past farm job (because of E1)
+- E3 [lawson_billy_boils_another_of_mitchell_s_plans_01] the swagman says he can play the fiddle and sing, which helps him connect with young women (because of E2)
+- E4 [lawson_billy_boils_another_of_mitchell_s_plans_01] the swagman imagines arriving at a farm and being welcomed warmly (because of E3)
+- E5 [lawson_billy_boils_another_of_mitchell_s_plans_02] the swagman imagines the farmer asking him to find a shearer (because of E4)
+- E6 [lawson_billy_boils_another_of_mitchell_s_plans_02] the swagman confidently claims he has sheared sheep before (because of E5)
+- E7 [lawson_billy_boils_another_of_mitchell_s_plans_02] the swagman imagines shearing the sheep and earning money (because of E6)
+- E8 [lawson_billy_boils_another_of_mitchell_s_plans_02] the swagman imagines deciding to leave the farm despite good conditions (because of E7)
+- E9 [lawson_billy_boils_another_of_mitchell_s_plans_03] the farmer questions the swagman about his intentions toward the daughter (because of E8)
+- E10 [lawson_billy_boils_another_of_mitchell_s_plans_03] the swagman pretends he has not considered marriage (because of E9)
+- E11 [lawson_billy_boils_another_of_mitchell_s_plans_03] the swagman introduces the idea of marrying the daughter in his story (because of E10)
+- E12 [lawson_billy_boils_another_of_mitchell_s_plans_03] the farmer demands the swagman marry the daughter or leave (because of E11)
+- E13 [lawson_billy_boils_another_of_mitchell_s_plans_03] the swagman imagines agreeing to marry the daughter (because of E12)
+- E14 [lawson_billy_boils_another_of_mitchell_s_plans_03] the farmer promises the swagman a farm and money for marrying the daughter (because of E13)
+- E15 [lawson_billy_boils_another_of_mitchell_s_plans_03] the swagman imagines marrying the daughter and becoming a farmer (because of E14)
+- E16 [lawson_billy_boils_another_of_mitchell_s_plans_03] the swagman says he will help others if they come to his farm (because of E15)
+CONFLICT: the swagman struggles with poverty and uses elaborate fantasies to assert control and dignity
+RESOLUTION: the swagman never acts; his imagined success remains a verbal performance
+THEME: imagination as a refuge from hardship and failure
+TONE: ironic and melancholic, with a veneer of bravado
+
+== CSIs (12) ==
+scene | span | category | foreignness
+01 | Lachlan | names | 3
+01 | cockies | social_culture | 3
+01 | swag | material_culture | 3
+01 | tucker | material_culture | 3
+01 | fiddle | material_culture | 2
+01 | the old cocky | social_culture | 3
+01 | sliprails | material_culture | 3
+02 | shearer | social_culture | 3
+02 | shore | slang_idiom | 3
+02 | twenty-five bob | currency_units | 3
+02 | thirty | currency_units | 3
+03 | a couple of hundred | currency_units | 3
+
+== PLAN ==
+- Lachlan (Lachlan) -> Ghaghara River [localization] (job: geographic destination implying rural work)
+- cockies (cockies; the old cocky) -> kisan [localization] (job: rural employers, farmers)
+- swag (swag) -> basta [localization] (job: bundle of belongings carried by itinerant worker)
+- tucker (tucker) -> roti [localization] (job: food as basic need and reward)
+- fiddle (fiddle) -> harmonium [localization] (job: musical instrument to charm young women)
+- sliprails (sliprails) -> kuchcha gate with bamboo latch [transformation] (job: farm gate mechanism allowing quick access)
+- shearer (shearer) -> cotton harvester [localization] (job: skilled seasonal worker, source of income)
+- shore (shore) -> kali karna [transformation] (job: slang for shearing, implies familiarity)
+- thirty (thirty) -> fifteen hundred rupees [localization] (job: higher wage demand, negotiation point)
+- hundred (a couple of hundred) -> five lakh rupees [localization] (job: unit of currency in negotiation and gift)
+- Jack (Jack) -> Raju [localization] (job: name used to project familiarity and confidence)
+- Mitchell (Mitchell) -> Gopal [localization] (job: name of the swagman, establishes identity)
+- bob: keep

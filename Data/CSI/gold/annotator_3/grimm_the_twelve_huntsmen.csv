@@ -1,0 +1,25 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+grimm_the_twelve_huntsmen_01,a bride whom he loved very much,social_norms,2,Situation,Betrothal / Prince and bride,orig_foreignness=3
+grimm_the_twelve_huntsmen_01,I give you a ring as a remembrance of me,gestures_habits,2,Situation,Betrothal token / Ring as keepsake,ring later identifies her; same plot point as scene 04; orig_foreignness=2
+grimm_the_twelve_huntsmen_01,promise me to marry as I wish,social_norms,2,Situation,Dying father commands his son's marriage,dynastic marriage vow; orig_foreignness=3
+grimm_the_twelve_huntsmen_01,"proclaimed king, and the time of mourning was over",festivals_rituals,2,Situation,Royal accession and period of mourning,orig_foreignness=3
+grimm_the_twelve_huntsmen_01,caused the king’s daughter to be asked in marriage,social_norms,2,Situation,Royal marriage proposal through envoys,orig_foreignness=3
+grimm_the_twelve_huntsmen_01,betrothed,social_norms,2,Word,Betrothal / Engaged bride,orig_foreignness=3
+grimm_the_twelve_huntsmen_02,twelve suits of huntsmen’s clothes,material_culture,2,Word,Clothing / Hunting dress,girls disguise themselves as men; orig_foreignness=3
+grimm_the_twelve_huntsmen_02,huntsmen,social_culture,2,Word,Occupation / Royal hunter,orig_foreignness=3
+grimm_the_twelve_huntsmen_02,court,institutions,2,Word,Royal court,orig_foreignness=3
+grimm_the_twelve_huntsmen_02,"The king, however, had a lion",social_culture,2,Situation,Royal household / Pet lion that knows secrets,talking lion exposes the disguise; orig_foreignness=3
+grimm_the_twelve_huntsmen_02,ante-chamber,material_culture,3,Word,Architecture / Palace waiting room,orig_foreignness=4
+grimm_the_twelve_huntsmen_02,"Men have a firm step, and when they walk over peas none of them stir, but girls trip and skip",social_norms,2,Situation,Gender test / Walking on peas,men and women assumed to walk differently; orig_foreignness=3
+grimm_the_twelve_huntsmen_02,betrothed,social_norms,2,Word,Betrothal / Engaged bride,orig_foreignness=3
+grimm_the_twelve_huntsmen_03,ante-chamber,material_culture,3,Word,Architecture / Palace waiting room,orig_foreignness=4
+grimm_the_twelve_huntsmen_03,spinning-wheels,material_culture,2,Word,Tool / Spinning wheel,orig_foreignness=2
+grimm_the_twelve_huntsmen_03,"twelve spinning-wheels be brought into the ante-chamber, and they will go to them and be pleased with them, and that is what no man would do",social_norms,2,Situation,Gender test / Spinning as women's work,orig_foreignness=3
+grimm_the_twelve_huntsmen_03,huntsmen,social_culture,2,Word,Occupation / Royal hunter,orig_foreignness=3
+grimm_the_twelve_huntsmen_04,chase,social_culture,2,Word,Pastime / Royal hunting,orig_foreignness=3
+grimm_the_twelve_huntsmen_04,drew his glove off,gestures_habits,2,Situation,Gloves worn on hands,glove removal reveals the ring; orig_foreignness=3
+grimm_the_twelve_huntsmen_04,the ring which he had given to his first bride,social_norms,2,Situation,Betrothal token / Ring as proof of identity,same plot point as ring in scene 01; orig_foreignness=2
+grimm_the_twelve_huntsmen_04,he kissed her,gestures_habits,2,Word,Public kiss between lovers,orig_foreignness=3
+grimm_the_twelve_huntsmen_04,someone who had just found an old key did not require a new one,slang_idiom,3,Situation,Proverb / Old key and new key,used to reject the second bride; orig_foreignness=4
+grimm_the_twelve_huntsmen_04,the wedding was celebrated,festivals_rituals,2,Situation,Royal wedding,orig_foreignness=2
+grimm_the_twelve_huntsmen_04,huntsmen,social_culture,2,Word,Occupation / Royal hunter,orig_foreignness=3

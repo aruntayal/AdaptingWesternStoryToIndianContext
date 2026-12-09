@@ -1,0 +1,7 @@
+system,stories,kept,adapted,kept_or_adapted,plot_changed,missing
+hybrid,30,0.9,0.073,0.973,0.003,0.023
+hybrid_v2,20,0.955,0.04,0.995,0.0,0.005
+student_qwen3_8b_base,50,0.96,0.02,0.98,0.004,0.016
+student_qwen3_8b_combined,49,0.959,0.033,0.992,0.002,0.006
+student_qwen3_8b_fsr2,50,0.95,0.034,0.984,0.014,0.002
+student_qwen3_8b_hybrid2,50,0.89,0.07,0.96,0.028,0.012

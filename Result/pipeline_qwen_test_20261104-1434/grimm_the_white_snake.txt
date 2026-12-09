@@ -1,0 +1,118 @@
+STORY: grimm_the_white_snake
+
+== SKELETON ==
+CHARACTERS:
+- the servant (C1): a trusty servant. Arc: transforms from a curious servant into a wanderer who earns help through kindness, and becomes a beloved partner through perseverance and virtue
+- the king (C2): a wise ruler
+- the queen (C3): the queen; spouse of the king
+- the princess (C4): the king's daughter; parent of the king. Arc: changes from proud and dismissive to loving and accepting after being moved by the youth's perseverance and the magic of the apple
+- C5 (C5): ant-king
+- C6 (C6): group of fish
+- C7 (C7): group of young ravens
+EVENTS:
+- E1 [grimm_the_white_snake_01] The king has a secret dish brought to him daily, covered so no one knows its contents.
+- E2 [grimm_the_white_snake_01] The servant gives in to curiosity and eats part of the white snake from the covered dish. (because of E1)
+- E3 [grimm_the_white_snake_01] After eating the snake, the servant gains the ability to understand the language of animals. (because of E2)
+- E4 [grimm_the_white_snake_02] The queen's valuable ring goes missing, and suspicion falls on the servant. (because of E3)
+- E5 [grimm_the_white_snake_02] The king threatens to punish the servant unless the thief is found by the next day. (because of E4)
+- E6 [grimm_the_white_snake_02] The servant overhears ducks talking and learns one swallowed the queen's ring. (because of E3, E5)
+- E7 [grimm_the_white_snake_02] The servant retrieves the ring from the duck and proves his innocence. (because of E6)
+- E8 [grimm_the_white_snake_03] The king offers the servant a reward, but he asks only for a horse and money to travel. (because of E7)
+- E9 [grimm_the_white_snake_03] The servant rescues three fish trapped in reeds and returns them to the water. (because of E8)
+- E10 [grimm_the_white_snake_03] The servant hears ants complaining and steers his horse off their path to avoid harming them. (because of E9)
+- E11 [grimm_the_white_snake_03] The servant kills his horse to feed young ravens who cannot find food. (because of E10)
+- E12 [grimm_the_white_snake_04] The servant sees the king's daughter and decides to become a suitor despite the risks. (because of E11)
+- E13 [grimm_the_white_snake_04] The king throws a gold ring into the sea and demands the servant retrieve it or die. (because of E12)
+- E14 [grimm_the_white_snake_04] The three fish the servant saved return the ring in a mussel shell. (because of E9, E13)
+- E15 [grimm_the_white_snake_05] The princess gives the servant an impossible task to collect ten sacks of millet before sunrise. (because of E14)
+- E16 [grimm_the_white_snake_05] The ants, grateful for being spared, collect all the millet in the night and fill the sacks. (because of E10, E15)
+- E17 [grimm_the_white_snake_06] The princess demands a final task: bring an apple from the Tree of Life. (because of E16)
+- E18 [grimm_the_white_snake_06] The servant wanders far and rests in a wood, where a golden apple falls into his hand. (because of E17)
+- E19 [grimm_the_white_snake_06] The ravens, whom the servant once saved, reveal they brought the apple from the Tree of Life. (because of E11, E18)
+- E20 [grimm_the_white_snake_06] The servant and the princess eat the apple together and marry, living in happiness. (because of E19)
+CONFLICT: A humble servant must overcome false accusations and complete impossible tasks to win the hand of a proud princess.
+RESOLUTION: Through acts of kindness that are later repaid by animals, the servant succeeds in every task and wins the princess's love.
+THEME: Kindness and compassion are rewarded, and humility can triumph over pride.
+TONE: Fairy tale wonder with moral clarity and quiet justice
+
+== CSIs (39) ==
+scene | span | category | foreignness
+01 | king | institutions | 1
+01 | dinner | social_culture | 2
+01 | dish | material_culture | 2
+01 | covered | material_culture | 2
+01 | white snake | ecology | 3
+02 | queen | institutions | 1
+02 | ring | material_culture | 2
+02 | cook | social_culture | 1
+02 | kitchen | material_culture | 2
+02 | roasted | material_culture | 2
+03 | horse | material_culture | 2
+03 | money | currency_units | 1
+03 | travelling | social_culture | 2
+03 | pond | ecology | 2
+03 | reeds | ecology | 2
+03 | ant-king | ecology | 3
+03 | side path | material_culture | 2
+03 | wood | ecology | 2
+03 | ravens | ecology | 3
+03 | nest | ecology | 1
+03 | young ones | ecology | 1
+03 | sword | material_culture | 2
+04 | city | material_culture | 1
+04 | streets | material_culture | 1
+04 | horseback | material_culture | 2
+04 | king’s daughter | institutions | 1
+04 | suitor | social_norms | 2
+04 | sea | ecology | 1
+04 | gold ring | material_culture | 2
+04 | waves | ecology | 1
+05 | garden | material_culture | 2
+05 | millet-seed | ecology | 2
+05 | sacks | material_culture | 2
+05 | sunrise | ecology | 1
+05 | ants | ecology | 1
+06 | Tree of Life | festivals_rituals | 3
+06 | three kingdoms | institutions | 2
+06 | Golden Apple | festivals_rituals | 3
+06 | Apple of Life | festivals_rituals | 3
+
+== PLAN ==
+- king: keep
+- dinner (dinner) -> bhoj [localization]
+- dish (dish) -> thali [localization]
+- covered dish (covered) -> dumdaar deg [localization]
+- white snake (white snake) -> white lotus root [transformation]
+- queen: keep
+- ring (ring; gold ring) -> sona chandi ka mangal [localization]
+- cook (cook) -> bhojpati [localization]
+- kitchen (kitchen) -> bhojnalaya [localization]
+- roasted (roasted) -> bhunna [localization]
+- horse: keep
+- money (money) -> rupees [localization]
+- travelling (travelling) -> yatra [localization]
+- pond (pond) -> kund [localization]
+- reeds (reeds) -> nalkin [localization]
+- ant-king (ant-king) -> pipilika raja [transformation]
+- path (side path) -> marg [localization]
+- wood (wood) -> jaal [localization]
+- raven (ravens) -> kak [localization]
+- nest (nest) -> ghosli [localization]
+- young ones (young ones) -> bachche [localization]
+- sword (sword) -> talwar [localization]
+- city (city) -> nagar [localization]
+- streets (streets) -> galiyan [localization]
+- horseback: keep
+- king’s daughter (king’s daughter) -> rani kumari [localization]
+- suitor (suitor) -> var [localization]
+- sea (sea) -> Sarayu River [transformation]
+- waves (waves) -> lahar [localization]
+- garden (garden) -> bagh [localization]
+- millet (millet-seed) -> bajra [localization]
+- sacks (sacks) -> khali [localization]
+- sunrise: keep
+- ants (ants) -> chintiyan [localization]
+- Tree of Life (Tree of Life) -> Kalpavriksha [transformation]
+- kingdom (three kingdoms) -> rajya [localization]
+- Golden Apple (Golden Apple) -> swarna phal [transformation]
+- Apple of Life (Apple of Life) -> Amritphal [transformation]

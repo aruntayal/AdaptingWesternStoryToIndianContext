@@ -1,0 +1,61 @@
+STORY: grimm_clever_gretel
+
+== SKELETON ==
+CHARACTERS:
+- Gretel (C1): the cook; works for of the master. Arc: begins as a cheerful and self-indulgent worker; ends by using quick thinking to avoid blame and turn events to her advantage
+- the master (C2): the household owner; employs of Gretel; invites as guest of the guest. Arc: begins in control and expecting a guest; ends frustrated and deceived, losing both food and dignity
+- the guest (C3): an invited visitor; invited by of the master. Arc: arrives expecting a meal; leaves in fear, believing he is in danger
+EVENTS:
+- E1 [grimm_clever_gretel_01] Gretel enjoys wearing her red-heeled shoes and feels pleased with herself.
+- E2 [grimm_clever_gretel_01] Gretel drinks wine and tastes the food she cooks because she believes the cook must know the food's quality. (because of E1)
+- E3 [grimm_clever_gretel_01] The master tells Gretel to prepare two fowls for an evening guest.
+- E4 [grimm_clever_gretel_01] Gretel prepares the fowls and roasts them, but the guest does not arrive. (because of E3)
+- E5 [grimm_clever_gretel_01] The master leaves to fetch the guest, leaving Gretel alone with the roasting fowls. (because of E4)
+- E6 [grimm_clever_gretel_01] Gretel drinks wine from the cellar while the fowls roast. (because of E5)
+- E7 [grimm_clever_gretel_02] Gretel tastes the fowls and eats one wing, fearing it will burn. (because of E6)
+- E8 [grimm_clever_gretel_02] Gretel eats the rest of the first fowl to avoid suspicion. (because of E7)
+- E9 [grimm_clever_gretel_02] Gretel drinks more wine and eats the second fowl entirely. (because of E8)
+- E10 [grimm_clever_gretel_03] The master returns and announces the guest is arriving immediately. (because of E9)
+- E11 [grimm_clever_gretel_03] The master sharpens the carving knife while preparing the table. (because of E10)
+- E12 [grimm_clever_gretel_03] The guest arrives and knocks at the door. (because of E10)
+- E13 [grimm_clever_gretel_03] Gretel warns the guest that the master plans to harm him and shows the sharpening knife. (because of E12, E11)
+- E14 [grimm_clever_gretel_03] The guest flees, believing he is in danger. (because of E13)
+- E15 [grimm_clever_gretel_03] Gretel tells the master the guest stole the fowls and ran away. (because of E14)
+- E16 [grimm_clever_gretel_03] The master laments the loss of the fowls and chases the guest with a knife. (because of E15)
+- E17 [grimm_clever_gretel_03] The master shouts for the guest to leave one fowl, but the guest thinks he means one ear. (because of E16)
+- E18 [grimm_clever_gretel_03] The guest runs away faster, believing he must keep both ears. (because of E17)
+CONFLICT: Gretel eats the food meant for a guest and must avoid being caught and punished.
+RESOLUTION: Gretel deceives the guest into fleeing and convinces her master the guest stole the food, escaping blame.
+THEME: Cleverness can be used to escape consequences, even when one has acted selfishly.
+TONE: Humorous and ironic, with a light touch on deception and self-interest.
+
+== CSIs (13) ==
+scene | span | category | foreignness
+01 | Gretel | names | 2
+01 | shoes with red heels | material_culture | 3
+01 | wine | material_culture | 2
+01 | fowls | material_culture | 2
+01 | spit | material_culture | 3
+02 | cellar | material_culture | 3
+02 | jug | material_culture | 2
+02 | God bless it for you | slang_idiom | 3
+03 | sharpened it on the steps | social_culture | 3
+03 | knocked politely and courteously | gestures_habits | 2
+03 | put her finger to her lips | gestures_habits | 2
+03 | cut off your two ears | taboo | 3
+03 | ran as if fire were burning under him | slang_idiom | 2
+
+== PLAN ==
+- Gretel (Gretel) -> Gauri [localization]
+- red-heeled shoes (shoes with red heels) -> lacquered toe rings with red dye [localization]
+- wine (wine) -> sugarcane juice in clay jug [localization]
+- fowls (fowls) -> roasted country chickens [localization]
+- spit (spit) -> rotisserie rod over chulha [transformation]
+- cellar (cellar) -> cool underground store room [localization]
+- jug (jug) -> matka from Khurja pottery [localization]
+- God bless it (God bless it for you) -> Khuda hafiz [localization]
+- sharpening knife on steps (sharpened it on the steps) -> sharpening knife on courtyard grindstone [localization]
+- courteous knocking: keep
+- finger to lips: keep
+- cutting off ears (cut off your two ears) -> cut off your ears as punishment [localization]
+- fire under him (ran as if fire were burning under him) -> ran as if chulha fire chased him [localization]

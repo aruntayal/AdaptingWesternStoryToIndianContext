@@ -1,0 +1,105 @@
+STORY: jacobs_more_english_fairy_habetrot_and_scantlie_mab
+
+== SKELETON ==
+CHARACTERS:
+- the daughter (C1): the youngest daughter; daughter of the mother. Arc: learns to avoid work through magic help, then gains freedom from expected labor after marriage
+- the mother (C2): a peasant woman; mother of the daughter. Arc: shifts from anger and frustration to pride and confusion, then relief
+- Habetrot (C3): an old spinning woman. Arc: reveals her hidden world and secures protection for the bride
+- Scantlie Mab (C4): a disfigured spinner. Arc: questions a cryptic line, prompting a reveal
+- the laird (C5): a wealthy landowner; husband of the daughter. Arc: learns the cost of spinning and vows to protect his wife from it
+EVENTS:
+- E1 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_01] the mother gives the daughter seven heads of lint and demands they be spun into yarn within three days
+- E2 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_01] the daughter fails to spin the lint and goes to a knoll to weep (because of E1)
+- E3 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_01] the daughter meets an old woman with long lips sitting on a self-bored stone (because of E2)
+- E4 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_02] the old woman offers to spin the yarn for the daughter (because of E3)
+- E5 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_02] the daughter brings the lint to the old woman and falls asleep on the knoll (because of E4)
+- E6 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_02] the daughter hears a voice from under the self-bored stone summoning spinsters to finish the yarn (because of E5)
+- E7 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_03] the daughter sees the old woman and other spinsters in a hidden cave, all disfigured from spinning (because of E6)
+- E8 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_03] the old woman delivers the spun yarn to the daughter and warns her not to reveal who spun it (because of E7)
+- E9 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_03] the mother makes a family harvest feast and hangs the food in the chimney to dry before going to bed
+- E10 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_03] the daughter eats all the food her mother prepared (because of E9)
+- E11 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_03] the mother discovers both the missing food and the yarn the next morning and exclaims about seven eaten and seven spun (because of E8, E10)
+- E12 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_03] the laird hears the mother's exclamation and investigates (because of E11)
+- E13 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_03] the laird sees the yarn, demands to meet the spinner, and marries the daughter (because of E12)
+- E14 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_04] soon after her marriage, the old woman tells the bride to bring her husband to the hidden cave (because of E13)
+- E15 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_04] the bride leads her husband to the knoll and has him look through the self-bored stone (because of E14)
+- E16 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_04] the laird hears Habetrot sing a song while dancing over her rock (because of E15)
+- E17 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_05] Scantlie Mab questions the meaning of the song's line 'Unseen by all but me alone' (because of E16)
+- E18 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_05] Habetrot reveals a hidden door and invites the couple into the cave (because of E17)
+- E19 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_05] the laird sees the disfigured spinsters and learns their condition is caused by spinning (because of E18)
+- E20 [jacobs_more_english_fairy_habetrot_and_scantlie_mab_05] the laird vows his wife will never touch a spinning-wheel again (because of E19)
+CONFLICT: the daughter must complete an impossible spinning task to secure a marriage, but risks exposure and disfigurement through the magic that saves her
+RESOLUTION: the laird learns the truth of spinning's cost and frees his wife from the burden of the wheel
+THEME: the hidden costs of societal expectations, especially on women, and the power of knowledge to break oppressive traditions
+TONE: folkloric, eerie, and subtly subversive, with moments of wonder and dark humor
+
+== CSIs (36) ==
+scene | span | category | foreignness
+01 | meadows and lanes | ecology | 3
+01 | spinning-wheel | material_culture | 2
+01 | distaff | material_culture | 3
+01 | gudewife | names | 3
+01 | seven heads of lint | material_culture | 3
+01 | knoll | ecology | 3
+01 | burn | ecology | 3
+01 | woodbine | ecology | 3
+01 | self-bored stone | material_culture | 3
+01 | good dame | gestures_habits | 3
+01 | What makes you so long lipped? | social_norms | 3
+02 | my hinnie | slang_idiom | 3
+02 | Causleen | names | 3
+02 | Scantlie Mab | names | 3
+02 | Habetrot | names | 3
+02 | colludie stones | material_culture | 3
+03 | sausters | material_culture | 3
+03 | chimney | material_culture | 2
+03 | pudding | material_culture | 2
+03 | seven hanks | currency_units | 3
+03 | laird | institutions | 3
+03 | gudewife | names | 3
+04 | cottage | material_culture | 2
+04 | bonny bridegroom | slang_idiom | 3
+04 | cell | material_culture | 3
+04 | flowery knoll | ecology | 3
+04 | self-bored stone | material_culture | 3
+04 | dreary den | material_culture | 3
+04 | glorious sun, That teems the fair earth's canopie | slang_idiom | 3
+05 | Scantlie Mab | names | 3
+05 | Habetrot | names | 3
+05 | colludie stone | material_culture | 3
+05 | Nakasind | slang_idiom | 3
+05 | Owkasaänd | slang_idiom | 3
+05 | O-a-a-send | slang_idiom | 3
+05 | ugsome | slang_idiom | 3
+
+== PLAN ==
+- meadows (meadows and lanes) -> mustard fields [localization] (job: shows daughter's preference for leisure over work)
+- spinning-wheel (spinning-wheel) -> charkha [localization] (job: symbol of women's labor and expectation)
+- distaff (distaff) -> rola [localization] (job: represents traditional women's work)
+- gudewife (gudewife) -> maa [localization] (job: mother's role as disciplinarian)
+- lint (seven heads of lint) -> raw cotton [localization] (job: material to be spun, measure of task)
+- knoll (knoll; flowery knoll) -> khera [localization] (job: meeting place with supernatural)
+- burn (burn) -> nala [localization] (job: natural feature near meeting place)
+- woodbine (woodbine) -> bel [localization] (job: shades the weeping spot)
+- self-bored stone (self-bored stone) -> swayam-bhore patthar [localization] (job: allows sound between worlds)
+- good dame (good dame) -> dadi [localization] (job: polite address to old woman)
+- asking about lip size (What makes you so long lipped?) -> asking about swollen lips [transformation] (job: triggers explanation of spinning's cost)
+- my hinnie (my hinnie) -> meri jaan [localization] (job: affectionate term from old woman)
+- Causleen (Causleen) -> shukra taara [localization] (job: marks evening time)
+- Scantlie Mab (Scantlie Mab) -> Chhoti Maiya [localization] (job: named spinner, part of sisterhood)
+- Habetrot (Habetrot) -> Badi Maiya [localization] (job: leader of spinsters, magical helper)
+- colludie stones (colludie stones; colludie stone) -> chabutara [localization] (job: seats for spinsters in cave)
+- sausters (sausters) -> baati [localization] (job: food hung to dry, later eaten)
+- chimney (chimney) -> chulha [localization] (job: place to hang food to dry)
+- pudding (pudding) -> kheer [localization] (job: food eaten by daughter)
+- hank (seven hanks) -> gathri [localization] (job: unit of spun yarn)
+- laird (laird) -> zamindar [localization] (job: wealthy landowner, suitor)
+- cottage (cottage) -> kutia [localization] (job: home of mother and daughter)
+- bonny (bonny bridegroom) -> sajan [localization] (job: term of endearment for husband)
+- cell (cell) -> guha [localization] (job: hidden cave of spinsters)
+- den (dreary den) -> andhera ghar [localization] (job: describes spinsters' dwelling)
+- poetic nature imagery (glorious sun, That teems the fair earth's canopie) -> verses comparing sunlit fields to dark cave [transformation] (job: contrasts surface beauty with underground gloom)
+- Nakasind (Nakasind) -> Nakachhal [transformation] (job: mangled speech from lip disfigurement)
+- Owkasaänd (Owkasaänd) -> Othkasaan [transformation] (job: mangled speech from lip disfigurement)
+- O-a-a-send (O-a-a-send) -> Odhisaan [transformation] (job: mangled speech from lip disfigurement)
+- ugsome (ugsome) -> badiyaa [localization] (job: describes disfigured spinsters)

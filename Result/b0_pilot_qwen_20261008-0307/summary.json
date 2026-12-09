@@ -1,0 +1,9 @@
+{
+ "label": "pilot_qwen",
+ "model": "openrouter/qwen/qwen3-235b-a22b-2507",
+ "prompt": "b0/v2",
+ "items": 20,
+ "cost_usd": 0.0227,
+ "mean_length_ratio": 0.873,
+ "title_missing": 0
+}

@@ -1,0 +1,10 @@
+# Role -> model. Different families, so no model grades its own family.
+# provider: OpenRouter hosts to use, in order, with no fallback to others. Look the names up on the
+# model's OpenRouter page and set them before the run, so the same host answers every call.
+roles:
+  open_generator: {model: "openrouter/qwen/qwen3-235b-a22b-2507", provider: []}
+  frontier_a: {model: "gemini/gemini-3.1-pro-preview"}      # 2.5-pro is closed to new users; a preview model
+  open_judge: {model: "openrouter/openai/gpt-oss-120b", provider: []}
+limits:
+  per_run_token_cap: 10000000  # pipeline_critic_v2 and the student teacher runs need more than 2M
+  max_retries: 3

@@ -1,0 +1,79 @@
+STORY: saki_beasts_the_romancers
+
+== SKELETON ==
+CHARACTERS:
+- Morton Crosby (C1): a man in a park. Arc: maintains his playful deception throughout the encounter and remains in control of the interaction
+- C2 (C2): a man seeking money. Arc: shifts from cautious approach to frustrated anger after failing to obtain help
+EVENTS:
+- E1 [saki_beasts_the_romancers_01] A man sits on a park bench and notices another person repeatedly passing by.
+- E2 [saki_beasts_the_romancers_01] The second man sits down nearby, preparing to start a conversation. (because of E1)
+- E3 [saki_beasts_the_romancers_02] The second man begins speaking, trying to engage the first in conversation about the strangeness of life. (because of E2)
+- E4 [saki_beasts_the_romancers_02] The first man responds with indifference and dismisses stories of real-life marvels. (because of E3)
+- E5 [saki_beasts_the_romancers_02] The second man shifts the topic, asking if the first man is a Christian. (because of E4)
+- E6 [saki_beasts_the_romancers_03] The first man fabricates an identity, claiming to be from a distant region. (because of E5)
+- E7 [saki_beasts_the_romancers_03] The second man expresses surprise but continues the conversation, adjusting to the claimed background. (because of E6)
+- E8 [saki_beasts_the_romancers_03] The second man reveals he is in financial distress and implies he needs money. (because of E7)
+- E9 [saki_beasts_the_romancers_03] The first man responds by describing a fictional place where strangers help each other freely. (because of E8)
+- E10 [saki_beasts_the_romancers_04] The second man becomes interested and asks if such help would be given to someone in his situation. (because of E9)
+- E11 [saki_beasts_the_romancers_04] The first man describes a ceremonial way of giving aid in the fictional town. (because of E10)
+- E12 [saki_beasts_the_romancers_05] The second man prepares to ask for a loan, encouraged by the story. (because of E11)
+- E13 [saki_beasts_the_romancers_05] The first man says giving loans is forbidden during a certain time of year. (because of E12)
+- E14 [saki_beasts_the_romancers_05] The second man protests that the time restriction does not yet apply. (because of E13)
+- E15 [saki_beasts_the_romancers_05] The first man insists the restriction is already in effect and stands to leave. (because of E14)
+- E16 [saki_beasts_the_romancers_05] The first man walks away, ending the encounter. (because of E15)
+- E17 [saki_beasts_the_romancers_05] The second man mutters angrily, disbelieving the other's story and feeling deceived. (because of E16)
+CONFLICT: One man tries to obtain money by appealing to generosity, while the other resists by inventing cultural rules to avoid giving it.
+RESOLUTION: The man seeking money fails and is left frustrated, while the other successfully avoids giving anything and ends the interaction on his own terms.
+THEME: The power of storytelling and invention in deflecting demands and maintaining personal boundaries.
+TONE: Wry and ironic, with subtle humor in the exchange of deceptions.
+
+== CSIs (24) ==
+scene | span | category | foreignness
+01 | London | names | 2
+01 | autumn | ecology | 2
+01 | Hyde Park | names | 2
+01 | cigarette | material_culture | 2
+01 | snow-geese | ecology | 3
+01 | russet-hued | ecology | 3
+01 | cadger | social_culture | 3
+02 | Aberdeens | material_culture | 3
+02 | chows | material_culture | 2
+02 | borzois | material_culture | 3
+02 | The Hound of the Baskervilles | names | 2
+02 | Mussulman | institutions | 1
+02 | Eastern Persia | names | 2
+03 | Afghan | names | 1
+03 | Afghanistan | names | 1
+03 | farthing | currency_units | 3
+03 | Yom | names | 3
+04 | wine-shop | material_culture | 2
+04 | measure of wine | material_culture | 2
+04 | five shillings | currency_units | 3
+05 | November | festivals_rituals | 2
+05 | December | festivals_rituals | 2
+05 | loans or gifts | social_norms | 2
+05 | October | festivals_rituals | 2
+
+== PLAN ==
+- London: leave out
+- autumn: keep
+- Hyde Park (Hyde Park) -> Dashashwamedh Ghat park [localization]
+- cigarette (cigarette) -> hookah [localization]
+- snow-geese (snow-geese) -> migratory sarus cranes [transformation]
+- russet-hued (russet-hued) -> saffron-lighted ghats [transformation]
+- cadger (cadger) -> mangta hua vyakti [localization]
+- Aberdeen (Aberdeens) -> Zardozi craftsman [localization]
+- chow (chows) -> Chowk Poorana [localization]
+- borzoi (borzois) -> Zardozi embroidery [localization]
+- The Hound of the Baskervilles (The Hound of the Baskervilles) -> local ghost stories [localization]
+- Mussulman: keep
+- Persia (Eastern Persia) -> Central Asia [localization]
+- Afghan: keep
+- Afghanistan: keep
+- farthing (farthing) -> one-rupee coin [localization]
+- Yom: leave out
+- wine-shop (wine-shop) -> tea stall [localization]
+- wine (measure of wine) -> glass of tea [localization]
+- shilling (five shillings) -> ten-rupee note [localization]
+- Afghan November (November; December) -> Diwali season [localization]
+- taboo on loans (loans or gifts) -> no loans during Diwali period [localization]

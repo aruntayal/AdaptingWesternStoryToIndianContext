@@ -1,0 +1,50 @@
+STORY: lawson_billy_boils_another_of_mitchell_s_plans
+
+== SKELETON ==
+CHARACTERS:
+- Mitchell (C1): a traveling worker. Arc: He imagines a future where he settles down and gains stability, but remains stuck in fantasy rather than taking real action.
+EVENTS:
+- E1 [S1] Mitchell arrives at a resting place and drops his belongings under a tree.
+- E2 [S1] Mitchell decides to go to a farming area where he once worked, believing he will be welcomed and provided for. (because of E1)
+- E3 [S1] Mitchell recalls being treated well by a farmer and being liked by the farmer's daughters. (because of E2)
+- E4 [S2] Mitchell imagines the farmer asking him to find a shearer for a small flock of animals. (because of E2)
+- E5 [S2] Mitchell imagines offering to shear the animals himself, despite not having done so before. (because of E4)
+- E6 [S2] Mitchell imagines successfully completing the work and earning money, increasing the farmer's trust. (because of E5)
+- E7 [S2] Mitchell imagines deciding to leave the farm despite the good conditions. (because of E6)
+- E8 [S3] The farmer questions Mitchell about his intentions toward one of his daughters. (because of E7)
+- E9 [S3] Mitchell pretends he has not considered marriage, though he sees the situation is serious. (because of E8)
+- E10 [S3] The farmer threatens to force the marriage but offers land and money as an incentive. (because of E9)
+- E11 [S3] Mitchell imagines agreeing to marry the daughter and take over the farm. (because of E10)
+- E12 [S3] Mitchell imagines himself as a settled landowner, offering help to others in need. (because of E11)
+CONFLICT: Mitchell desires security and belonging but avoids real commitment, relying on fantasies instead of action.
+RESOLUTION: The story ends with Mitchell still alone under a tree, his plans unfulfilled and existing only in imagination.
+THEME: The gap between fantasy and reality, and the human tendency to imagine better futures without taking steps to achieve them.
+TONE: Wistful and ironic, with a touch of melancholy beneath a surface of confidence.
+
+== CSIs (12) ==
+scene | span | category | foreignness
+01 | Lachlan | names | 3
+01 | cockies | social_culture | 3
+01 | swag | material_culture | 3
+01 | tucker | material_culture | 3
+01 | fiddle | material_culture | 2
+01 | the old cocky | social_culture | 3
+01 | sliprails | material_culture | 3
+02 | shearer | social_culture | 3
+02 | shore | slang_idiom | 3
+02 | twenty-five bob | currency_units | 3
+02 | thirty | currency_units | 3
+03 | a couple of hundred | currency_units | 3
+
+== PLAN ==
+- Lachlan (Lachlan) -> Ramesh [localization]
+- cockies (cockies; the old cocky) -> kisan [localization]
+- swag (swag) -> bedroll and cloth bundle [localization]
+- tucker (tucker) -> roti-sabzi [localization]
+- fiddle: leave out
+- sliprails (sliprails) -> mud wall with removable bamboo slats [transformation]
+- shearer (shearer) -> sheep shearer [localization]
+- shore: leave out
+- bob (twenty-five bob) -> rupees [localization]
+- thirty (thirty) -> thirty rupees [localization]
+- hundred (a couple of hundred) -> a couple of hundred rupees [localization]

@@ -1,0 +1,82 @@
+STORY: lawson_billy_boils_the_story_of_malachi
+
+== SKELETON ==
+CHARACTERS:
+- Malachi (C1): a young worker on the station; mother of Mother; brother of Jim. Arc: transforms from a ridiculed, naive figure into a respected hero through self-sacrifice
+- Mother (C2): Malachi's mother; son of Malachi; son of Jim
+- Jim (C3): Malachi's blind younger brother; brother of Malachi; son of Mother
+- Bricky (C4): a visiting tradesman
+- Harry (C5): a fellow worker. Arc: experiences guilt and remorse for past cruelty
+- the squatter's daughter (C6): the employer's daughter
+- the Sydney exquisite (C7): the squatter's daughter's suitor; suitor of the squatter's daughter
+EVENTS:
+- E1 [lawson_billy_boils_the_story_of_malachi_01] The workers mock Malachi for his naivety and appearance.
+- E2 [lawson_billy_boils_the_story_of_malachi_01] Malachi returns from a trip to the city unable to describe it, calling it 'a caution'.
+- E3 [lawson_billy_boils_the_story_of_malachi_02] The workers exploit Malachi's fear of complex language and women by sending him fake letters. (because of E1)
+- E4 [lawson_billy_boils_the_story_of_malachi_03] A visiting tradesman performs a fake seance and reads Malachi's skull, unnerving him.
+- E5 [lawson_billy_boils_the_story_of_malachi_03] The workers lie to Malachi that the tradesman kills people for their skulls. (because of E4)
+- E6 [lawson_billy_boils_the_story_of_malachi_04] The tradesman pretends to come for Malachi's skull, using a pumpkin and fake blood. (because of E5)
+- E7 [lawson_billy_boils_the_story_of_malachi_05] Malachi flees in terror through the bush after believing he is about to be murdered. (because of E6)
+- E8 [lawson_billy_boils_the_story_of_malachi_05] The workers and Jimmy Nowlett laugh at Malachi's reaction from their hiding place. (because of E7)
+- E9 [lawson_billy_boils_the_story_of_malachi_06] A cow attacks the squatter's daughter and her suitor.
+- E10 [lawson_billy_boils_the_story_of_malachi_06] Malachi intervenes unarmed and is severely injured saving the squatter's daughter. (because of E9)
+- E11 [lawson_billy_boils_the_story_of_malachi_06] The workers ride for a doctor but fail to save Malachi. (because of E10)
+- E12 [lawson_billy_boils_the_story_of_malachi_07] Malachi reveals he has been supporting his blind brother and grieving mother.
+- E13 [lawson_billy_boils_the_story_of_malachi_07] Malachi dies, and the workers feel deep remorse for their past cruelty. (because of E12)
+- E14 [lawson_billy_boils_the_story_of_malachi_07] The workers collect money to support Malachi's blind brother. (because of E13)
+CONFLICT: Malachi is mocked and manipulated by his peers due to his simplicity, but ultimately proves his worth through a courageous act of self-sacrifice.
+RESOLUTION: After Malachi dies saving another, the workers learn of his hidden nobility and atone by supporting his blind brother.
+THEME: True worth is not measured by social cleverness but by quiet sacrifice and love.
+TONE: Initially mocking and ironic, shifting to solemn and remorseful
+
+== CSIs (23) ==
+scene | span | category | foreignness
+01 | Malachi | names | 3
+01 | Sydney | names | 2
+01 | pound a week | currency_units | 3
+02 | Bricky | names | 3
+02 | phrenologist | institutions | 3
+02 | spirit-rapping | institutions | 3
+02 | Donegal | names | 3
+03 | seance | festivals_rituals | 3
+03 | Look at that now! | slang_idiom | 3
+03 | Just fancy! | slang_idiom | 3
+04 | tomahawk | material_culture | 3
+04 | shingling-hammer | material_culture | 3
+04 | Jimmy Nowlett | names | 3
+05 | stringy-bark | ecology | 3
+05 | kangaroo | ecology | 2
+06 | squatter | institutions | 3
+06 | paddock | material_culture | 3
+06 | Sydney exquisite | social_culture | 3
+06 | struck a bee-line | slang_idiom | 3
+07 | Bathurst | names | 3
+07 | forty pounds | currency_units | 3
+07 | Harry | names | 3
+07 | the hat went round | social_culture | 3
+
+== PLAN ==
+- Malachi (Malachi) -> Gendan [localization] (job: name of the naive, kind-hearted worker)
+- Sydney (Sydney) -> Delhi [localization] (job: distant, overwhelming city that shocks Malachi)
+- pound (pound a week; forty pounds) -> rupees [localization] (job: unit of currency showing Malachi's wage)
+- Bricky (Bricky) -> Ladoo [localization] (job: nickname of the visiting tradesman)
+- phrenology (phrenologist) -> palm reading [transformation] (job: pseudoscience used to mock Malachi's mind)
+- spirit-rapping (spirit-rapping) -> bhoot vidya [transformation] (job: supernatural practice seen as devilish)
+- Donegal: leave out
+- seance (seance) -> bhoot jagran [transformation] (job: fake ritual to frighten Malachi)
+- Look at that now (Look at that now!) -> Arre wah [localization] (job: exclamation of fake wonder)
+- Just fancy (Just fancy!) -> Sach kya? [localization] (job: mocking expression of disbelief)
+- tomahawk (tomahawk) -> axe [localization] (job: tool used to threaten skull removal)
+- shingling-hammer (shingling-hammer) -> sledgehammer [localization] (job: heavy tool with fake blood to scare)
+- Jimmy Nowlett (Jimmy Nowlett) -> Bansi Lal [localization] (job: camp of a hidden accomplice)
+- stringy-bark (stringy-bark) -> mud wall [localization] (job: material torn during flight)
+- kangaroo (kangaroo) -> spotted deer [localization] (job: animal simile for panicked flight)
+- squatter (squatter) -> zamindar [localization] (job: landowner employing workers)
+- paddock (paddock) -> field [localization] (job: fenced field where attack occurs)
+- Sydney exquisite (Sydney exquisite) -> Delhi sahib [transformation] (job: foppish city suitor mocked by workers)
+- struck a bee-line (struck a bee-line) -> ran straight for the gate [localization] (job: phrase for cowardly, direct escape)
+- Bathurst (Bathurst) -> Prayagraj [localization] (job: city name in deathbed revelation)
+- Harry (Harry) -> Hari [localization] (job: fellow worker who speaks at the end)
+- hat collection (the hat went round) -> the dhoti was passed around [transformation] (job: group donation for Malachi's family)
+- Ello (Ello) -> Arre [localization] (job: stammered greeting in fear)
+- Gor (Gor) -> Bhagwan [localization] (job: exclamation of terror)

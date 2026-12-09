@@ -1,0 +1,48 @@
+STORY: jacobs_more_english_fairy_tattercoats
+
+== SKELETON ==
+CHARACTERS:
+- Tattercoats (C1): the neglected granddaughter; grandfather of the old lord. Arc: transforms from a mistreated outcast to a recognized royal bride
+- the old lord (C2): the wealthy grandfather; grandfather of Tattercoats. Arc: remains unchanged in bitterness and isolation
+- the gooseherd (C3): the herdboy and companion. Arc: revealed as a magical helper who disappears after fulfilling his role
+- the prince (C4): the king's son; son of the king. Arc: publicly claims his chosen bride despite her lowly appearance
+- the king (C5): the ruler holding the ball; father of the prince. Arc: accepts the transformed girl as his daughter and future queen
+- the old nurse (C6): the caretaker; nurse of Tattercoats. Arc: persistently advocates for the girl but is ultimately sidelined
+EVENTS:
+- E1 [jacobs_more_english_fairy_tattercoats_01] the old lord swears never to look upon his granddaughter's face after his daughter's death
+- E2 [jacobs_more_english_fairy_tattercoats_01] the old lord's hair grows so long that it binds him to his chair and he becomes immobile (because of E1)
+- E3 [jacobs_more_english_fairy_tattercoats_01] Tattercoats is raised in neglect and mocked by the servants (because of E1)
+- E4 [jacobs_more_english_fairy_tattercoats_01] the gooseherd plays his pipe to comfort Tattercoats when she is sad (because of E3)
+- E5 [jacobs_more_english_fairy_tattercoats_02] the king announces a ball where the prince will choose a wife
+- E6 [jacobs_more_english_fairy_tattercoats_02] the old lord has his hair cut with shears to free himself from the chair so he can attend the ball (because of E5)
+- E7 [jacobs_more_english_fairy_tattercoats_02] the old nurse asks the old lord to take Tattercoats to the ball (because of E5)
+- E8 [jacobs_more_english_fairy_tattercoats_02] the old lord refuses and the servants mock Tattercoats (because of E7)
+- E9 [jacobs_more_english_fairy_tattercoats_03] Tattercoats tells the gooseherd she cannot go to the ball and weeps (because of E8)
+- E10 [jacobs_more_english_fairy_tattercoats_03] the gooseherd plays his pipe and convinces Tattercoats to go to the town with him and the geese (because of E9)
+- E11 [jacobs_more_english_fairy_tattercoats_03] a young man on horseback asks the way to the king's castle and then walks with them (because of E10)
+- E12 [jacobs_more_english_fairy_tattercoats_03] the young man falls in love with Tattercoats and proposes marriage (because of E11)
+- E13 [jacobs_more_english_fairy_tattercoats_04] Tattercoats refuses, saying he would be shamed by a goosegirl wife (because of E12)
+- E14 [jacobs_more_english_fairy_tattercoats_04] the young man insists she come to the ball as she is, and promises to present her as his bride (because of E13)
+- E15 [jacobs_more_english_fairy_tattercoats_04] Tattercoats and the herdboy enter the ball with the geese at midnight (because of E14)
+- E16 [jacobs_more_english_fairy_tattercoats_04] the prince rises from beside the king and declares Tattercoats his bride (because of E15)
+- E17 [jacobs_more_english_fairy_tattercoats_05] the herdboy plays his pipe and Tattercoats and the geese are magically transformed (because of E16)
+- E18 [jacobs_more_english_fairy_tattercoats_05] the king rises to greet Tattercoats as his daughter and the new princess (because of E17)
+- E19 [jacobs_more_english_fairy_tattercoats_05] the people in the street affirm that the prince has chosen the loveliest girl in the land (because of E18)
+- E20 [jacobs_more_english_fairy_tattercoats_05] the gooseherd vanishes and the old lord returns to his palace in sorrow (because of E18)
+CONFLICT: A mistreated girl is denied recognition and love due to her appearance and status, while a prince must defy expectations to claim her as his bride.
+RESOLUTION: The girl's true worth is revealed through magic and royal acknowledgment, transforming her into a princess and validating her worth.
+THEME: True worth lies beneath outward appearance, and love can transcend social status.
+TONE: Melancholy and magical, with a redemptive and triumphant ending.
+
+== CSIs (1) ==
+scene | span | category | foreignness
+01 | Palace | material_culture | 2
+
+== PLAN ==
+- Palace (Palace) -> Kalinjar Fort [localization] (job: seat of power and residence for the old lord and granddaughter)
+- Court (Court) -> darbar at Kalinjar Fort [localization] (job: location of royal gathering and ball)
+- King (King) -> Raja Indravarma [localization] (job: ruler who hosts the ball for his son)
+- Lord (Lord) -> Raja Bhuvan Singh [localization] (job: title for the wealthy grandfather)
+- Prince (Prince) -> Yuvaraja Virendra [localization] (job: son of the king who chooses a bride at the ball)
+- Princess (Princess) -> Rajkumari [localization] (job: title bestowed upon Tattercoats after marriage)
+- Tattercoats (Tattercoats) -> Phoolbasi [transformation] (job: nickname reflecting neglect and ragged clothing)

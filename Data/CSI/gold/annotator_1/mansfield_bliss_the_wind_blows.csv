@@ -1,0 +1,35 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+mansfield_bliss_the_wind_blows_01,avenue,material_culture,1,word,avenue,paper
+mansfield_bliss_the_wind_blows_01,pine tree,ecology,2,word,pine tree,paper
+mansfield_bliss_the_wind_blows_01,autumn,ecology,2,word,autumn,paper
+mansfield_bliss_the_wind_blows_01,carts,material_culture,2,word,carts,paper
+mansfield_bliss_the_wind_blows_01,wooden yokes,material_culture,3,word,wooden yokes,paper
+mansfield_bliss_the_wind_blows_01,Teneriffe-work teacloth,material_culture,3,word,Teneriffe-work teacloth,paper
+mansfield_bliss_the_wind_blows_01,porridge,material_culture,2,word,porridge,paper
+mansfield_bliss_the_wind_blows_01,Marie Swainson,names,3,word,Marie Swainson,paper
+mansfield_bliss_the_wind_blows_01,Chrysanths,ecology,3,word,Chrysanths,paper
+mansfield_bliss_the_wind_blows_02,For heaven's sake,slang_idiom,3,word,For heaven's sake,paper
+mansfield_bliss_the_wind_blows_02,tam,material_culture,3,word,tam,paper
+mansfield_bliss_the_wind_blows_02,Matilda,names,3,word,Matilda,"paper; written ""Matida"""
+mansfield_bliss_the_wind_blows_02,chaff,material_culture,3,word,chaff,paper
+mansfield_bliss_the_wind_blows_02,Mr. Bullen,names,3,word,Mr. Bullen,"paper; written ""Mr Bullen"""
+mansfield_bliss_the_wind_blows_02,art serge,material_culture,3,word,art serge,paper
+mansfield_bliss_the_wind_blows_02,mantelpiece,material_culture,3,word,mantelpiece,paper
+mansfield_bliss_the_wind_blows_02,Robert Bullen,names,3,word,Robert Bullen,paper
+mansfield_bliss_the_wind_blows_03,Beethoven,names,3,word,Beethoven,paper
+mansfield_bliss_the_wind_blows_03,Mr. Bullen,names,3,word,Mr. Bullen,auto-repeat from scene 02
+mansfield_bliss_the_wind_blows_04,springy tweed,material_culture,3,word,springy tweed,paper
+mansfield_bliss_the_wind_blows_04,stockings,material_culture,2,word,stockings,paper
+mansfield_bliss_the_wind_blows_04,quilt,material_culture,2,word,quilt,paper
+mansfield_bliss_the_wind_blows_04,Marie Swainson,names,3,word,Marie Swainson,auto-repeat from scene 01
+mansfield_bliss_the_wind_blows_04,Mr. Bullen,names,3,word,Mr. Bullen,auto-repeat from scene 02
+mansfield_bliss_the_wind_blows_05,Bogey,names,3,word,Bogey,paper
+mansfield_bliss_the_wind_blows_05,ulster,material_culture,3,word,ulster,paper
+mansfield_bliss_the_wind_blows_05,Right-o,slang_idiom,3,word,Right-o,paper
+mansfield_bliss_the_wind_blows_05,Hook on,gestures_habits,3,word,Hook on,paper
+mansfield_bliss_the_wind_blows_05,fennel grows wild,ecology,3,situation,fennel grows wild,paper
+mansfield_bliss_the_wind_blows_05,pahutukawas,ecology,3,word,pahutukawas,paper
+mansfield_bliss_the_wind_blows_05,Matilda,names,3,word,Matilda,auto-repeat from scene 02
+mansfield_bliss_the_wind_blows_06,coal hulks,material_culture,3,word,coal hulks,paper; written as scene 05; it is in scene 06
+mansfield_bliss_the_wind_blows_06,steamer,material_culture,2,word,steamer,paper; written as scene 05; it is in scene 06
+mansfield_bliss_the_wind_blows_06,Bogey,names,3,word,Bogey,auto-repeat from scene 05

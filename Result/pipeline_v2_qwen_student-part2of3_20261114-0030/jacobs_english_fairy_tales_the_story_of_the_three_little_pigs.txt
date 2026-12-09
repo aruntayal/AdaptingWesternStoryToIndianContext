@@ -1,0 +1,77 @@
+STORY: jacobs_english_fairy_tales_the_story_of_the_three_little_pigs
+
+== SKELETON ==
+CHARACTERS:
+- the old sow (C1): the mother pig; mother of the first little pig; mother of the second little pig; mother of the third little pig
+- the first little pig (C2): the eldest son; son of the old sow. Arc: dies after building a weak house
+- the second little pig (C3): the middle son; son of the old sow. Arc: dies after building a weak house
+- the third little pig (C4): the youngest son; son of the old sow. Arc: grows in confidence and outwits the wolf
+- the wolf (C5): the predator. Arc: becomes increasingly frustrated and is ultimately defeated
+EVENTS:
+- E1 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_01] the mother pig sends her three sons out to seek their fortune
+- E2 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_01] the first little pig gets straw from a man and builds a house (because of E1)
+- E3 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_01] the wolf knocks on the first pig's door and demands entry (because of E2)
+- E4 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_01] the wolf huffs and puffs and blows down the straw house (because of E3)
+- E5 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_01] the wolf eats the first little pig (because of E4)
+- E6 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_01] the second little pig gets furze from a man and builds a house (because of E1)
+- E7 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_01] the wolf knocks on the second pig's door and demands entry (because of E6)
+- E8 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_01] the wolf huffs and puffs and blows down the furze house (because of E7)
+- E9 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_01] the wolf eats the second little pig (because of E8)
+- E10 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_02] the third little pig gets bricks from a man and builds a house (because of E1)
+- E11 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_02] the wolf knocks on the third pig's door and demands entry (because of E10)
+- E12 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_02] the wolf huffs and puffs but cannot blow down the brick house (because of E11)
+- E13 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_02] the wolf lies about a field of turnips to trick the third little pig (because of E12)
+- E14 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_02] the third little pig gets up early and steals the turnips before the wolf arrives (because of E13)
+- E15 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_03] the wolf lies about an apple tree to trick the third little pig (because of E14)
+- E16 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_03] the third little pig gets to the apple tree early and escapes by throwing an apple and running home (because of E15)
+- E17 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_03] the wolf lies about a fair to trick the third little pig (because of E16)
+- E18 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_03] the third little pig hides in a butter-churn and rolls down a hill, scaring the wolf (because of E17)
+- E19 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_04] the third little pig reveals how he scared the wolf with the butter-churn (because of E18)
+- E20 [jacobs_english_fairy_tales_the_story_of_the_three_little_pigs_04] the wolf tries to enter the house through the chimney and is boiled alive by the third little pig (because of E19)
+CONFLICT: the wolf repeatedly tries to eat the three little pigs, succeeding with the first two but failing with the third due to his strong house and cleverness.
+RESOLUTION: the third little pig outsmarts the wolf and kills him by boiling him in a pot after he tries to enter through the chimney.
+THEME: preparation, hard work, and intelligence overcome brute force and deception.
+TONE: playful and rhythmic, with escalating tension and a satisfying, darkly comic ending.
+
+== CSIs (19) ==
+scene | span | category | foreignness
+01 | straw | material_culture | 2
+01 | furze | ecology | 3
+01 | by the hair of my chiny chin chin | slang_idiom | 3
+01 | huff | slang_idiom | 3
+01 | puff | slang_idiom | 3
+02 | bricks | material_culture | 1
+02 | turnips | ecology | 2
+02 | Mr. Smith's Home-field | names | 3
+02 | Mr. Smith | names | 3
+03 | apple-tree | ecology | 1
+03 | Merry-garden | names | 3
+03 | fair | social_culture | 2
+03 | Shanklin | names | 3
+03 | butter-churn | material_culture | 3
+04 | pot | material_culture | 1
+04 | blazing fire | material_culture | 1
+04 | cover | material_culture | 1
+04 | boiled him up | taboo | 2
+04 | ate him for supper | taboo | 2
+
+== PLAN ==
+- straw (straw) -> khar [localization] (job: building flimsy house that blows down)
+- furze (furze) -> bhabbar reeds [localization] (job: building weak house that blows down)
+- chiny chin chin (by the hair of my chiny chin chin) -> by the tuft on my chinny chin chin [transformation] (job: rhyming defiance, comic refrain)
+- huff and puff: keep
+- bricks (bricks) -> sun-dried bricks [localization] (job: building strong house that withstands wind)
+- turnips (turnips) -> shalgam [localization] (job: vegetable in tricked field)
+- Mr. Smith's Home-field (Mr. Smith's Home-field) -> Lalaji ka khet [localization] (job: named field for turnip trick)
+- Mr. Smith (Mr. Smith) -> Lalaji [localization] (job: owner of field, implied authority)
+- apple-tree (apple-tree) -> ber tree [localization] (job: fruit tree used in trick)
+- Merry-garden (Merry-garden) -> Nandan van [localization] (job: pleasure place for apple tree lie)
+- fair (fair) -> mela [localization] (job: public event for trick and butter-churn purchase)
+- Shanklin (Shanklin) -> Bareilly [localization] (job: distant place name for fair)
+- butter-churn (butter-churn) -> mathni [localization] (job: object rolled to scare wolf)
+- pot (pot) -> handi [localization] (job: cooking vessel for boiling wolf)
+- blazing fire (blazing fire) -> chulha fire [localization] (job: heat source to boil pot)
+- cover (cover) -> sara [localization] (job: lid to trap wolf in pot)
+- boiling animal alive: keep
+- eating wolf: keep
+- Hah (Hah) -> Hah [transformation] (job: taunt revealing cleverness)

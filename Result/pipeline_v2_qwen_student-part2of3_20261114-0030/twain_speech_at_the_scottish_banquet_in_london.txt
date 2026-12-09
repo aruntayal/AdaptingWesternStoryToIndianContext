@@ -1,0 +1,108 @@
+STORY: twain_speech_at_the_scottish_banquet_in_london
+
+== SKELETON ==
+CHARACTERS:
+- Mark Twain (C1): the speaker
+EVENTS:
+- E1 [twain_speech_at_the_scottish_banquet_in_london_01] the speaker expresses pride at being chosen to respond to the toast to women
+- E2 [twain_speech_at_the_scottish_banquet_in_london_01] the speaker claims the toast to women should precede all others, including royalty (because of E1)
+- E3 [twain_speech_at_the_scottish_banquet_in_london_02] the speaker begins to quote a poem about woman but pretends to forget it (because of E2)
+- E4 [twain_speech_at_the_scottish_banquet_in_london_02] the speaker replaces the poem with nonsense lines ending in repeated 'alas' (because of E3)
+- E5 [twain_speech_at_the_scottish_banquet_in_london_03] the speaker praises women by citing famous historical and mythical figures with incorrect attributions (because of E4)
+- E6 [twain_speech_at_the_scottish_banquet_in_london_03] the speaker falsely claims Eve wore a modified Highland costume (because of E5)
+- E7 [twain_speech_at_the_scottish_banquet_in_london_03] the speaker falsely attributes a nursery rhyme to Cleopatra (because of E5)
+- E8 [twain_speech_at_the_scottish_banquet_in_london_04] the speaker falsely credits a famous political figure with being a son of St. Andrew (because of E5)
+- E9 [twain_speech_at_the_scottish_banquet_in_london_04] the speaker includes fictional or absurd figures among great women of history (because of E5)
+- E10 [twain_speech_at_the_scottish_banquet_in_london_04] the speaker sincerely praises the virtues and moral mission of women (because of E9)
+- E11 [twain_speech_at_the_scottish_banquet_in_london_04] the speaker ends with a heartfelt blessing on women, met with approval (because of E10)
+CONFLICT: The speaker navigates the expectations of a formal tribute while subverting them with irony and false claims.
+RESOLUTION: The speaker reconciles satire and sincerity by ending with genuine admiration for women.
+THEME: True respect can coexist with humor and critique when delivered with affection.
+TONE: Satirical, ironic, and ultimately warm, blending mockery with heartfelt tribute.
+
+== CSIs (36) ==
+scene | span | category | foreignness
+01 | Scottish Corporation of London | institutions | 3
+01 | Monday evening | festivals_rituals | 1
+01 | toast | social_culture | 2
+01 | The Ladies | social_norms | 2
+01 | MARK TWAIN | names | 1
+01 | London Observer | names | 2
+01 | Bible | institutions | 1
+01 | Queen of England | institutions | 2
+01 | Princess of Wales | names | 3
+02 | Woman!  O woman!--er-- Wom-- | slang_idiom | 3
+03 | Joan of Arc | names | 2
+03 | Waterloo | names | 3
+03 | Sappho | names | 3
+03 | sweet singer of Israel | slang_idiom | 3
+03 | Lucretia Borgia | names | 3
+03 | mother Eve | institutions | 2
+03 | Highland costume | material_culture | 3
+03 | Cleopatra | names | 1
+03 | George III | names | 3
+03 | Let dogs delight to bark and bite, For God hath made them so. | slang_idiom | 3
+04 | St. Andrew | institutions | 3
+04 | Scott | names | 2
+04 | Bruce | names | 3
+04 | Burns | names | 3
+04 | Wallace | names | 3
+04 | Ben Nevis | names | 3
+04 | Ben Lomond | names | 3
+04 | Ben Disraeli | names | 3
+04 | Queen of Sheba | names | 2
+04 | Josephine | names | 3
+04 | Semiramis | names | 3
+04 | Sairey Gamp | names | 3
+04 | Grace Darling | names | 3
+04 | Florence Nightingale | names | 2
+04 | God bless her | gestures_habits | 2
+04 | Amen | gestures_habits | 2
+
+== PLAN ==
+- Scottish Corporation of London (Scottish Corporation of London) -> Ganga Cultural Society [localization] (job: foreign-sounding elite institution hosting a formal event)
+- Monday: keep
+- toast (toast) -> samantran [transformation] (job: formal tribute during a banquet)
+- The Ladies (The Ladies) -> Mahilaon ka Samman [localization] (job: term for women being honored)
+- MARK TWAIN (MARK TWAIN) -> Amitabh Dwivedi [localization] (job: speaker delivering satirical speech)
+- London Observer (London Observer) -> Dainik Jagran [localization] (job: newspaper reporting the speech)
+- Bible (Bible) -> Ramcharitmanas [localization] (job: religious text referenced for authority)
+- Queen of England (Queen of England) -> President of India [localization] (job: symbol of royalty, used to contrast with women's honor)
+- Princess of Wales: leave out
+- Woman! O woman! (Woman!  O woman!--er-- Wom--) -> Nari!  O nari!--er-- Nar-- [transformation] (job: emotional exclamation beginning poetic quote)
+- Joan of Arc (Joan of Arc) -> Rani Lakshmibai [localization] (job: historical woman falsely credited with military feat)
+- Waterloo (Waterloo) -> Gwalior [localization] (job: battle where false defeat is claimed)
+- Sappho (Sappho) -> Mirabai [localization] (job: poet misattributed to biblical role)
+- sweet singer of Israel (sweet singer of Israel) -> sweet singer of Vrindavan [transformation] (job: false title causing humor via misattribution)
+- Lucretia Borgia (Lucretia Borgia) -> Razia Sultan [localization] (job: notorious woman falsely praised for piety)
+- mother Eve (mother Eve) -> mother Sati [localization] (job: first woman in creation story)
+- Highland costume (Highland costume) -> lehenga-choli with paranda [localization] (job: absurd dress attributed to first woman)
+- Cleopatra (Cleopatra) -> Noor Jahan [localization] (job: famous queen falsely credited with nursery rhyme)
+- Let dogs delight (Let dogs delight to bark and bite, For God hath made them so.) -> Lakdi ki kathi [localization] (job: nursery rhyme falsely attributed)
+- St. Andrew (St. Andrew) -> Sant Kabir [localization] (job: saint falsely linked to political figure)
+- Scott (Scott) -> Tulsidas [localization] (job: famous Scot in list of national heroes)
+- Bruce (Bruce) -> Ravidas [localization] (job: famous Scot in absurd list)
+- Burns (Burns) -> Bhartendu Harishchandra [localization] (job: famous Scot in absurd list)
+- Wallace (Wallace) -> Chhatrapati Shivaji [localization] (job: famous Scot in absurd list)
+- Ben Nevis (Ben Nevis) -> Vindhyachal [localization] (job: Scottish mountain in absurd list)
+- Ben Lomond (Ben Lomond) -> Govardhan [localization] (job: Scottish mountain in absurd list)
+- Ben Disraeli (Ben Disraeli) -> Banarasi Das [localization] (job: British PM with absurd name prefix)
+- Queen of Sheba (Queen of Sheba) -> Queen Didda [localization] (job: exotic queen in list of great women)
+- Josephine: leave out
+- Semiramis (Semiramis) -> Avantika Rani [localization] (job: ancient queen in list of great women)
+- Sairey Gamp (Sairey Gamp) -> Chandramukhi [localization] (job: fictional character in list of great women)
+- Grace Darling (Grace Darling) -> Arati Saha [localization] (job: famous woman rescuer)
+- Florence Nightingale (Florence Nightingale) -> Anandi Gopal Joshi [localization] (job: famous nurse)
+- God bless her (God bless her) -> Dhanya ho wo mahila [transformation] (job: emotional blessing ending speech)
+- Amen (Amen) -> Dhanya ho [transformation] (job: audience's silent agreement with blessing)
+- Benjamin: leave out
+- Cheers: keep
+- Glasgow (Glasgow) -> Banaras Hindu University [localization] (job: foreign university name)
+- Lord (Lord) -> Pandit [localization] (job: title in foreign academic role)
+- Prime (Prime) -> Mukhyamantri [localization] (job: part of political title)
+- Rector (Rector) -> Kulpati [localization] (job: academic title in foreign university)
+- Roars: keep
+- Scotchman (Scotchman) -> Kashiwala [localization] (job: national identifier in absurd list)
+- Scriptures (Scriptures) -> Puranas [localization] (job: religious texts invoked for authority)
+- University: keep
+- George III: keep

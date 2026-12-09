@@ -1,0 +1,25 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+grimm_the_turnip_01,soldiers,social_culture,1,Word,Military profession,orig_foreignness=1
+grimm_the_turnip_01,red coat,material_culture,3,Word,Military uniform / Soldier's attire,uniform marking soldier profession; orig_foreignness=3
+grimm_the_turnip_01,gardener,social_culture,1,Word,Horticultural occupation,orig_foreignness=1
+grimm_the_turnip_01,turnips,ecology,1,Word,Flora (Brassica rapa),orig_foreignness=2
+grimm_the_turnip_01,the best thing perhaps is to carry it and give it to the king as a mark of respect,social_norms,2,Situation,Feudal tribute / Gift of homage,offering extraordinary agricultural produce as homage to a monarch; orig_foreignness=3
+grimm_the_turnip_01,child of fortune,slang_idiom,3,Word,Idiom (German Glückskind),idiom for an exceptionally fortunate person; orig_foreignness=2
+grimm_the_turnip_01,your majesty,social_norms,1,Word,Royal honorific,orig_foreignness=1
+grimm_the_turnip_02,gold and lands and flocks,material_culture,2,Word,Feudal wealth / Estate endowments,traditional royal grant establishing noble estate; orig_foreignness=2
+grimm_the_turnip_02,fine horses,material_culture,1,Word,Equine livestock / Status gift,orig_foreignness=2
+grimm_the_turnip_02,"The king took the gift very graciously, and said he knew not what to give in return more valuable and wonderful than the great turnip; so the soldier was forced to put it into a cart, and drag it home with him.",humour,2,Situation,Ironic gift exchange / Poetic justice,ironic reward gifting back the giant turnip to the greedy brother; orig_foreignness=3
+grimm_the_turnip_02,hang him on a tree,institutions,2,Situation,Extrajudicial execution / Lynching,summary murder by hanging; orig_foreignness=2
+grimm_the_turnip_02,soldier,social_culture,1,Word,Military profession,auto-repeat from scene 01; orig_foreignness=1
+grimm_the_turnip_02,gardener,social_culture,1,Word,Horticultural occupation,auto-repeat from scene 01; orig_foreignness=1
+grimm_the_turnip_02,turnip,ecology,1,Word,Flora (Brassica rapa),auto-repeat from scene 01; orig_foreignness=2
+grimm_the_turnip_03,student,institutions,3,Word,Itinerant university scholar (fahrender Schüler),wandering scholar characteristic of historical German universities; orig_foreignness=3
+grimm_the_turnip_03,nag,material_culture,2,Word,Equine mount / Small horse,orig_foreignness=2
+grimm_the_turnip_03,sack of wisdom,humour,2,Word,Trickster fiction / Tall tale,comic fabrication of an enchanted wisdom sack; orig_foreignness=3
+grimm_the_turnip_03,learning of the schools,institutions,2,Word,Scholasticism / Formal university education,traditional scholastic education; orig_foreignness=3
+grimm_the_turnip_03,simples,material_culture,3,Word,Herbal medicine / Folk remedies,medicinal herbs used in traditional folk healing; orig_foreignness=3
+grimm_the_turnip_04,student,institutions,3,Word,Itinerant university scholar (fahrender Schüler),wandering scholar characteristic of historical German universities; orig_foreignness=3
+grimm_the_turnip_04,sack of wisdom,humour,2,Word,Trickster fiction / Tall tale,comic fabrication of an enchanted wisdom sack; orig_foreignness=3
+grimm_the_turnip_04,"Then he pushed him in head first, tied up the sack, and soon swung up the searcher after wisdom dangling in the air.",humour,2,Situation,Trickster substitution / Motif K842,comic trickster duping naive student into taking his place; orig_foreignness=3
+grimm_the_turnip_04,nag,material_culture,2,Word,Equine mount / Small horse,orig_foreignness=2
+grimm_the_turnip_04,gardener,social_culture,1,Word,Horticultural occupation,auto-repeat from scene 01; orig_foreignness=1

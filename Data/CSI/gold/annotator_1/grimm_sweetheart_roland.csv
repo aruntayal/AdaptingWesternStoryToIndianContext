@@ -1,0 +1,33 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+grimm_sweetheart_roland_01,stepdaughter,social_norms,2,word,stepdaughter,"paper; foreignness written as ""(2)"""
+grimm_sweetheart_roland_01,apron,material_culture,2,word,apron,paper
+grimm_sweetheart_roland_01,stepsister,social_norms,2,word,stepsister,paper
+grimm_sweetheart_roland_01,dared,social_culture,2,word,dared,paper
+grimm_sweetheart_roland_01,axe,material_culture,1,word,axe,paper
+grimm_sweetheart_roland_01,grasped,social_culture,2,word,grasped,paper
+grimm_sweetheart_roland_02,Roland,names,3,word,Roland,paper
+grimm_sweetheart_roland_02,struck,social_culture,3,word,struck,paper
+grimm_sweetheart_roland_02,magic wand,material_culture,2,word,magic wand,paper
+grimm_sweetheart_roland_03,briar hedge,ecology,3,word,briar hedge,paper; scene number overwritten on the sheet; span is in scene 03
+grimm_sweetheart_roland_03,many-league boots,material_culture,3,word,many-league boots,paper
+grimm_sweetheart_roland_03,stepdaughter,social_norms,2,word,stepdaughter,auto-repeat from scene 01
+grimm_sweetheart_roland_03,apron,material_culture,2,word,apron,auto-repeat from scene 01
+grimm_sweetheart_roland_03,Roland,names,3,word,Roland,auto-repeat from scene 02
+grimm_sweetheart_roland_03,magic wand,material_culture,2,word,magic wand,auto-repeat from scene 02
+grimm_sweetheart_roland_04,hedge,ecology,3,word,hedge,paper
+grimm_sweetheart_roland_04,magical dance,social_culture,2,word,magical dance,paper
+grimm_sweetheart_roland_04,violent springs,material_culture,3,word,violent springs,paper
+grimm_sweetheart_roland_04,thorns,ecology,2,word,thorns,paper
+grimm_sweetheart_roland_04,red stone landmark,ecology,2,word,red stone landmark,"paper; cat digit unclear, read as 1"
+grimm_sweetheart_roland_04,snares,material_culture,3,word,snares,paper
+grimm_sweetheart_roland_04,maiden,social_norms,2,word,maiden,paper
+grimm_sweetheart_roland_04,trample me down,slang_idiom,3,word,trample me down,paper
+grimm_sweetheart_roland_04,Roland,names,3,word,Roland,auto-repeat from scene 02
+grimm_sweetheart_roland_05,hearth,material_culture,3,word,hearth,paper
+grimm_sweetheart_roland_05,enchantment,social_culture,3,word,enchantment,paper
+grimm_sweetheart_roland_05,Roland,names,3,word,Roland,auto-repeat from scene 02
+grimm_sweetheart_roland_06,bridal pair,social_norms,2,word,bridal pair,paper
+grimm_sweetheart_roland_06,true bride,social_norms,2,word,true bride,paper
+grimm_sweetheart_roland_06,sweetheart,social_norms,2,word,sweetheart,paper
+grimm_sweetheart_roland_06,Roland,names,3,word,Roland,auto-repeat from scene 02
+grimm_sweetheart_roland_06,maiden,social_norms,2,word,maiden,auto-repeat from scene 04

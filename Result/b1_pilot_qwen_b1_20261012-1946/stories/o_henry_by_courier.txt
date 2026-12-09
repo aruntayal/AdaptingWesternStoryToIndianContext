@@ -1,0 +1,305 @@
+STORY: o_henry_by_courier
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b1
+SETTING: S5 · a Hindi-belt city (e.g. Lucknow, Kanpur, Varanasi) · present-day
+WORDS: source 1415, adapted 1220   COST: $0.0000
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Here are 4 worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+EXAMPLE 1
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: THE OLD MAN AND HIS GRANDSON
+
+ORIGINAL STORY:
+There was once a very old man, whose eyes had become dim, his ears dull of hearing, his knees trembled, and when he sat at table he could hardly hold the spoon, and spilt the broth upon the table-cloth or let it run out of his mouth. His son and his son’s wife were disgusted at this, so the old grandfather at last had to sit in the corner behind the stove, and they gave him his food in an earthenware bowl, and not even enough of it. And he used to look towards the table with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they brought him a wooden bowl for a few half-pence, out of which he had to eat.
+
+They were once sitting thus when the little grandson of four years old began to gather together some bits of wood upon the ground. ‘What are you doing there?’ asked the father. ‘I am making a little trough,’ answered the child, ‘for father and mother to eat out of when I am big.’
+
+The man and his wife looked at each other for a while, and presently began to cry. Then they took the old grandfather to the table, and henceforth always let him eat with them, and likewise said nothing if he did spill a little of anything.
+
+ADAPTATION:
+TITLE: Dadaji and His Grandson
+
+There was once a very old man in a village in Uttar Pradesh, and everyone called him Dadaji. His eyes had grown dim, his ears dull of hearing, and his knees trembled. When he sat down to eat he could hardly hold the spoon, and he spilt the dal on the mat or let it run out of his mouth. His son and his son's wife were disgusted at this, so at last Dadaji had to sit in a corner near the chulha, and they gave him his food in an old clay bowl, and not even enough of it. He used to look towards the others with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they bought him a battered tin bowl for a few rupees, and he had to eat out of that.
+
+They were sitting like this one day when their little grandson, four years old, began to gather bits of wood and a little mud together on the ground. ‘What are you doing there?’ asked his father. ‘I am making a little trough,’ answered the child, ‘like the one for our buffalo. Papa and Mummy can eat from it when I am big.’
+
+The man and his wife looked at each other for a while, and then they began to cry. They took Dadaji to the mat and seated him between them, and from that day he always ate with them, and nobody said a word if he spilt a little.
+
+EXAMPLE 2
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Real Princess
+
+ORIGINAL STORY:
+There was once a Prince who wished to marry a Princess; but then she must be a real Princess. He travelled all over the world in hopes of finding such a lady; but there was always something wrong. Princesses he found in plenty; but whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a real Princess for his wife.
+
+One evening a fearful tempest arose, it thundered and lightened, and the rain poured down from the sky in torrents: besides, it was as dark as pitch. All at once there was heard a violent knocking at the door, and the old King, the Prince's father, went out himself to open it.
+
+It was a Princess who was standing outside the door. What with the rain and the wind, she was in a sad condition; the water trickled down from her hair, and her clothes clung to her body. She said she was a real Princess.
+
+“Ah! we shall soon see that!” thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead. She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+Upon this bed the Princess was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!”
+
+Now it was plain that the lady must be a real Princess, since she had been able to feel the three little peas through the twenty mattresses and twenty feather beds. None but a real Princess could have had such a delicate sense of feeling.
+
+The Prince accordingly made her his wife; being now convinced that he had found a real Princess. The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+Wasn't this a lady of real delicacy?
+
+ADAPTATION:
+TITLE: The True Rajkumari
+
+There was once a Rajkumar who wished to marry a rajkumari, but she must be a true rajkumari. He travelled through all the kingdoms of the land in the hope of finding such a lady, but there was always something wrong. Rajkumaris he found in plenty, but whether they were true rajkumaris he could not decide, for now one thing and now another seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a true rajkumari for his wife.
+
+One evening a fearful storm broke over the kingdom. It thundered and lightened, the monsoon rain poured down in torrents, and it was as dark as pitch. All at once there was a violent knocking at the palace gate, and the old Raja, the Rajkumar’s father, went out himself to open it.
+
+A young woman was standing outside. What with the rain and the wind she was in a sad condition: the water trickled down from her hair, and her dupatta and her clothes clung to her body. She said she was a true rajkumari.
+
+“Ah! we shall soon see that!” thought the old Rajmata. But she said not a word of what she meant to do. She went quietly into the guest chamber, took all the bedding off the bed, and laid three little peas on the bedstead. Over the peas she piled twenty gaddas, one upon another, and over the gaddas she spread twenty soft razais.
+
+On this bed the young woman was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night. I do not know what was in my bed, but there was something hard under me, and I am black and blue all over. It has hurt me so much!”
+
+Now it was plain that she must be a true rajkumari, since she had felt the three little peas through twenty gaddas and twenty razais. None but a true rajkumari could have such delicate skin.
+
+The Rajkumar accordingly made her his wife, being now sure that he had found a true rajkumari. The three peas were put away in the palace toshakhana, where they can still be seen, unless somebody has lost them.
+
+Was she not a lady of truly delicate feeling?
+
+EXAMPLE 3
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Garage Sale
+
+ORIGINAL STORY:
+Ellie Brooks had been planning the garage sale for two weeks. On Saturday morning she dragged a folding table to the end of the driveway, covered it with a checked cloth, and laid out everything her mother had agreed she could sell: three stuffed bears, a box of paperbacks, a lamp with a crooked shade, and a jar of pencils. She wrote a price on each thing in her neatest handwriting and put a pitcher of lemonade at the end for anyone who stopped. She needed twenty dollars. Her grandfather’s birthday was on Tuesday, and she wanted to buy him the book of bird pictures he had been admiring in the window of the bookshop on Main Street.
+
+By ten o’clock the neighbours were wandering past. Mrs. Pratt bought a bear for a dollar and said the lemonade was a bit sour. A boy from down the street haggled over the paperbacks until Ellie gave in at two dollars. By noon she had fifteen dollars and the cloth was nearly bare.
+
+Then her mother came out of the garage carrying an old record player in a worn brown case. “This was in the wrong box,” she said. “Let’s get it out of the way. Put five dollars on it.”
+
+Ellie did not look at it closely. A man walked up, Mr. Hollis from the corner house, who never smiled and always complained about the leaves from her family’s tree landing on his lawn. He paid the five dollars without a word, tucked the case under his arm, and went home.
+
+That evening Ellie counted her money and found twenty dollars. She did a little dance in the kitchen. Then her mother went pale. “That record player was your grandfather’s,” she said. “He has been looking for it for years.”
+
+The next morning, before breakfast, there was a knock at the door. Mr. Hollis stood on the porch holding the brown case. “I saw a name scratched inside the lid,” he said gruffly. “Thought someone would want it back.” Ellie held out the five dollars, but he would not take them. He left before she could thank him.
+
+ADAPTATION:
+TITLE: Pinki and Nanaji’s Gramophone
+
+Pinki Gupta had been waiting two weeks for the Diwali safai. Every year the storeroom was emptied, and every year Mummy let the children keep the raddi money. This year Pinki needed one hundred and fifty rupees. Nanaji’s birthday fell on Tuesday, and his eyes had grown too weak for the small print of his old Ramcharitmanas. She wanted to buy him the big-print one from the Gita Press shop near the clock tower.
+
+On Saturday she tied the old newspapers into bundles, collected the empty bottles, a broken pressure-cooker lid and a bent table lamp, and stacked her outgrown comics on top. Then she sat on the step to wait.
+
+The kabadiwala came down the lane at eleven, calling “Raddi-wala! Purana saaman!” from his cycle. Rafiq chacha was a thin, unsmiling man who had bought the Guptas’ newspapers for twelve years and complained every time about the stairs. He hung his scale from the verandah hook. “Twelve rupees a kilo,” he said. “Fourteen,” said Pinki, watching the needle as Mummy had taught her. He grunted and wrote six kilos in his notebook. When the bottles and the iron were weighed too, she had seventy rupees.
+
+Then Mummy came out of the storeroom with an old gramophone in a cracked brown case. “This is only taking up space,” she said. “Put it with the iron.” Rafiq chacha turned it over once, weighed it with the rest, counted out eighty rupees without a word, tied the case onto his carrier and pedalled away.
+
+That evening Pinki counted her money twice: exactly one hundred and fifty rupees. She was dancing round the kitchen when Mummy stopped, the rolling pin still in her hand. “That gramophone was Nanaji’s,” she said. “From his wedding. He asked about it only last Holi.”
+
+Next morning, before anyone had had tea, there was a knock. Rafiq chacha stood at the door with the brown case. “There is a name written inside the lid,” he said. “This is not kabad.” Pinki held out his eighty rupees. He would not take them. Mummy would not let him leave empty-handed either, and pressed a box of Diwali mithai into his hands. He took it, grumbled that the stairs got worse every year, and was gone before Pinki could say thank you.
+
+EXAMPLE 4
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Carving Knife
+
+ORIGINAL STORY:
+Every November, Margaret Cole wrote her son the same short letter: dinner at four, the usual table, the usual pie. For three years Daniel had not answered. He had walked out of the family hardware store in Ohio the day his father called his music “a hobby for children,” and he had been playing in a bar band in Chicago ever since.
+
+This year the letter was different. “Your father fell off the ladder in September,” his mother wrote. “He is all right, but his hands shake now. He says he will carve the turkey anyway. He won’t let anyone else do it.”
+
+Daniel read it twice and put it in a drawer.
+
+On Thanksgiving morning the snow came early. The highway was slow, and by the time he turned into the gravel drive the windows were lit and the family was already sitting down. Through the glass he saw his father stand, pick up the carving knife, and set it down again because his hand would not keep still.
+
+His sister Amy saw Daniel first. She did not say anything; she just got up and opened the door. The room went quiet. His mother put her napkin to her mouth.
+
+His father looked at him for a long moment. Then he held out the knife, handle first.
+
+Daniel carved. He made a mess of the first slices, the way his father always said he would, and nobody mentioned it.
+
+When the pie came out they went round the table, as they always did, each saying what they were thankful for. Amy was thankful for her new job. His mother could not finish her sentence. Daniel said he was thankful for the drive.
+
+His father went last. He cleared his throat and looked at his plate.
+
+“I’m thankful the roads were clear,” he said.
+
+The roads had not been clear. Everyone at the table knew exactly what he meant.
+
+ADAPTATION:
+TITLE: Papa’s Daura
+
+Every year, a week before Chhath, Maa sent Manish the same short message: the ghat, the dates, the thekua she would make. For three years Manish had not answered. He had walked out of the family hardware shop in Ballia the day Papa called his singing “naach-gaana for idle boys,” and he had been singing at weddings and stage shows in Delhi ever since.
+
+This year the message was different. “Your Papa fell from the ladder in the shop in Bhado,” Maa said. “He is all right, but his back is weak now. He says he will carry the daura to the ghat anyway. He won’t let anyone else touch it.”
+
+Manish listened to it twice and put the phone face down.
+
+On the day of the evening arghya the Chhath trains were packed to the doors. He stood most of the way from Delhi, and by the time he reached the Ganga ghat the sun was low and the family was already at the water. Through the crowd he saw Papa bend to lift the bamboo daura, heavy with sugarcane, fruit and thekua, and set it down again because his back would not straighten.
+
+His sister Rinki saw Manish first. She did not say anything; she just took his bag. Maa stood in the river with her hands folded and the end of her sari to her mouth.
+
+Papa looked at him for a long moment. Then he stepped back from the daura and nodded at it.
+
+Manish lifted it onto his head. He held it crooked at first, the sugarcane tipping, the way Papa always said he would, and nobody mentioned it.
+
+Next morning, after the dawn arghya, the family sat on the ghat steps sharing thekua, and the relatives asked each of them their news. Rinki had a new job at the bank. Maa could not finish her sentence. Manish said the train had been very crowded.
+
+Papa was asked last. He broke a thekua in half and looked at the river.
+
+“Train was on time this year,” he said.
+
+No train is on time at Chhath. Everyone on the steps knew exactly what he meant.
+
+Now the story to adapt.
+
+Adapt the story below for this cultural setting.
+
+Setting: a Hindi-belt city (e.g. Lucknow, Kanpur, Varanasi). Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: BY COURIER
+
+STORY:
+It was neither the season nor the hour when the Park had frequenters; and it is likely that the young lady, who was seated on one of the benches at the side of the walk, had merely obeyed a sudden impulse to sit for a while and enjoy a foretaste of coming Spring.
+
+She rested there, pensive and still. A certain melancholy that touched her countenance must have been of recent birth, for it had not yet altered the fine and youthful contours of her cheek, nor subdued the arch though resolute curve of her lips.
+
+A tall young man came striding through the park along the path near which she sat. Behind him tagged a boy carrying a suit-case. At sight of the young lady, the man’s face changed to red and back to pale again. He watched her countenance as he drew nearer, with hope and anxiety mingled on his own. He passed within a few yards of her, but he saw no evidence that she was aware of his presence or existence.
+
+Some fifty yards further on he suddenly stopped and sat on a bench at one side. The boy dropped the suit-case and stared at him with wondering, shrewd eyes. The young man took out his handkerchief and wiped his brow. It was a good handkerchief, a good brow, and the young man was good to look at. He said to the boy:
+
+“I want you to take a message to that young lady on that bench. Tell her I am on my way to the station, to leave for San Francisco, where I shall join that Alaska moose-hunting expedition. Tell her that, since she has commanded me neither to speak nor to write to her, I take this means of making one last appeal to her sense of justice, for the sake of what has been. Tell her that to condemn and discard one who has not deserved such treatment, without giving him her reasons or a chance to explain is contrary to her nature as I believe it to be. Tell her that I have thus, to a certain degree, disobeyed her injunctions, in the hope that she may yet be inclined to see justice done. Go, and tell her that.”
+
+The young man dropped a half-dollar into the boy’s hand. The boy looked at him for a moment with bright, canny eyes out of a dirty, intelligent face, and then set off at a run. He approached the lady on the bench a little doubtfully, but unembarrassed. He touched the brim of the old plaid bicycle cap perched on the back of his head. The lady looked at him coolly, without prejudice or favour.
+
+“Lady,” he said, “dat gent on de oder bench sent yer a song and dance by me. If yer don’t know de guy, and he’s tryin’ to do de Johnny act, say de word, and I’ll call a cop in t’ree minutes. If yer does know him, and he’s on de square, w’y I’ll spiel yer de bunch of hot air he sent yer.”
+
+The young lady betrayed a faint interest.
+
+“A song and dance!” she said, in a deliberate sweet voice that seemed to clothe her words in a diaphanous garment of impalpable irony. “A new idea—in the troubadour line, I suppose. I—used to know the gentleman who sent you, so I think it will hardly be necessary to call the police. You may execute your song and dance, but do not sing too loudly. It is a little early yet for open-air vaudeville, and we might attract attention.”
+
+“Awe,” said the boy, with a shrug down the length of him, “yer know what I mean, lady. ’Tain’t a turn, it’s wind. He told me to tell yer he’s got his collars and cuffs in dat grip for a scoot clean out to ’Frisco. Den he’s goin’ to shoot snow-birds in de Klondike. He says yer told him not to send ’round no more pink notes nor come hangin’ over de garden gate, and he takes dis means of puttin’ yer wise. He says yer refereed him out like a has-been, and never give him no chance to kick at de decision. He says yer swiped him, and never said why.”
+
+The slightly awakened interest in the young lady’s eyes did not abate. Perhaps it was caused by either the originality or the audacity of the snow-bird hunter, in thus circumventing her express commands against the ordinary modes of communication. She fixed her eye on a statue standing disconsolate in the dishevelled park, and spoke into the transmitter:
+
+“Tell the gentleman that I need not repeat to him a description of my ideals. He knows what they have been and what they still are. So far as they touch on this case, absolute loyalty and truth are the ones paramount. Tell him that I have studied my own heart as well as one can, and I know its weakness as well as I do its needs. That is why I decline to hear his pleas, whatever they may be. I did not condemn him through hearsay or doubtful evidence, and that is why I made no charge. But, since he persists in hearing what he already well knows, you may convey the matter.
+
+“Tell him that I entered the conservatory that evening from the rear, to cut a rose for my mother. Tell him I saw him and Miss Ashburton beneath the pink oleander. The tableau was pretty, but the pose and juxtaposition were too eloquent and evident to require explanation. I left the conservatory, and, at the same time, the rose and my ideal. You may carry that song and dance to your impresario.”
+
+“I’m shy on one word, lady. Jux—jux—put me wise on dat, will yer?”
+
+“Juxtaposition—or you may call it propinquity—or, if you like, being rather too near for one maintaining the position of an ideal.”
+
+The gravel spun from beneath the boy’s feet. He stood by the other bench. The man’s eyes interrogated him, hungrily. The boy’s were shining with the impersonal zeal of the translator.
+
+“De lady says dat she’s on to de fact dat gals is dead easy when a feller comes spielin’ ghost stories and tryin’ to make up, and dat’s why she won’t listen to no soft-soap. She says she caught yer dead to rights, huggin’ a bunch o’ calico in de hot-house. She side-stepped in to pull some posies and yer was squeezin’ de oder gal to beat de band. She says it looked cute, all right all right, but it made her sick. She says yer better git busy, and make a sneak for de train.”
+
+The young man gave a low whistle and his eyes flashed with a sudden thought. His hand flew to the inside pocket of his coat, and drew out a handful of letters. Selecting one, he handed it to the boy, following it with a silver dollar from his vest-pocket.
+
+“Give that letter to the lady,” he said, “and ask her to read it. Tell her that it should explain the situation. Tell her that, if she had mingled a little trust with her conception of the ideal, much heartache might have been avoided. Tell her that the loyalty she prizes so much has never wavered. Tell her I am waiting for an answer.”
+
+The messenger stood before the lady.
+
+“De gent says he’s had de ski-bunk put on him widout no cause. He says he’s no bum guy; and, lady, yer read dat letter, and I’ll bet yer he’s a white sport, all right.”
+
+The young lady unfolded the letter; somewhat doubtfully, and read it.
+
+Dear Dr. Arnold:   I want to thank you for your most kind and opportune aid to my daughter last Friday evening, when she was overcome by an attack of her old heart-trouble in the conservatory at Mrs. Waldron’s reception. Had you not been near to catch her as she fell and to render proper attention, we might have lost her. I would be glad if you would call and undertake the treatment of her case.
+
+Gratefully yours,
+
+Robert Ashburton.
+
+The young lady refolded the letter, and handed it to the boy.
+
+“De gent wants an answer,” said the messenger. “Wot’s de word?”
+
+The lady’s eyes suddenly flashed on him, bright, smiling and wet.
+
+“Tell that guy on the other bench,” she said, with a happy, tremulous laugh, “that his girl wants him.”
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+BY COURIER
+
+======================================================================
+ADAPTED STORY
+======================================================================
+It was neither the season nor the hour when the riverside ghat had many visitors; and it is likely that the young woman, seated on one of the stone benches near the path, had merely obeyed a sudden impulse to rest a while and watch the pale light of early spring on the Ganga.
+
+She sat there, pensive and still. A certain quiet sorrow touched her face, but it had not yet softened the clear, youthful lines of her cheek, nor dimmed the steady, proud curve of her lips.
+
+A tall young man walked briskly along the path, coming from the direction of the old haveli. Behind him trailed a boy carrying a tattered suitcase. At the sight of the young woman, the man’s face flushed and then went pale. He watched her as he drew near, his own expression a mix of hope and dread. He passed within a few yards, but saw no sign that she had noticed him.
+
+Fifty paces on, he stopped suddenly and sat on a bench. The boy dropped the suitcase and stared at him with bright, knowing eyes. The young man took out a handkerchief and wiped his brow. It was a fine muslin handkerchief, a strong brow, and the man was good to look at. He said to the boy:
+
+“I want you to take a message to that girl on the bench. Tell her I’m on my way to the station, leaving for Delhi, where I’ll board the flight to Dubai. Tell her that since she forbade me to speak or write to her, I’m using this way to make one last appeal—for the sake of what we once meant to each other. Tell her that to cast aside someone who’s done nothing wrong, without giving him a reason or a chance to explain, isn’t like the person I believed her to be. Tell her that I’ve broken her order just a little, hoping she might still allow justice to be done. Go, and tell her that.”
+
+He dropped a hundred-rupee note into the boy’s hand. The boy looked at him a moment with sharp, clever eyes in a dusty, alert face, then set off at a run. He approached the woman on the bench with cautious confidence. He touched the brim of his faded blue cap. She looked at him calmly, without warmth or coldness.
+
+“Didi,” he said, “wah sahab doosri bench pe bhej rahe hain ek baat. Agar aapko wo aadmi yaad nahi, aur wo kuch dhokha kar raha hai, bas ek lafz bolo, main tees minute mein police bula leta hoon. Agar aap usse jaanti hain, aur wo sach mein pareshan hai, toh main wohi baat suna deta hoon jo usne bola.”
+
+The young woman showed a faint interest.
+
+“A message?” she said, in a slow, sweet voice that wrapped her words in a veil of delicate irony. “A novel idea—in the style of old poets, perhaps. I did know the gentleman who sent you. So I suppose we can skip the police. You may deliver your message, but keep it quiet. It’s a little early for street drama, and we might draw a crowd.”
+
+“Arre,” said the boy, shrugging, “aap samajh gayi na, didi. Koi natak nahi, bas baat hai. Usne kaha ki uska saamaan us bag mein hai, aur woh seedha Dubai jaa raha hai. Wahan se wo Dubai ke jungle mein shikar pe jaayega. Keh raha hai ki aapne use bola tha ki na to baat kare, na koi note bheje, toh usne yeh tareeka nikala. Keh raha hai ki aapne use be-vajah out kar diya, bina koi mauka diye. Keh raha hai ki aapne use toda, bina koi wajah bataye.”
+
+The woman’s interest did not fade. Perhaps it was the boldness of the message, or the odd way he’d found to reach her. She looked at the crumbling statue in the corner of the ghat and spoke into the still air:
+
+“Tell the gentleman I need not repeat my ideals to him. He knows what they were, and what they remain. Loyalty and truth—these are the only ones that matter. Tell him I have searched my heart as best I can, and I know its needs as well as its weaknesses. That is why I refuse to hear his excuses. I did not judge him on rumour or suspicion, and that is why I made no accusation. But since he insists on hearing what he already knows, you may deliver this.
+
+“Tell him that evening, I came into the garden from the back gate to pluck a rose for Maa. I saw him and Miss Ashburton beneath the bougainvillea. The scene was lovely, but the way they stood—so close, so entwined—left no room for doubt. I left the garden, and with it, the rose and my dream. You may carry that message to your employer.”
+
+“Ek lafz samajh nahi aaya, didi. Juxta… juxta… batao na?”
+
+“Juxtaposition—or you may say, too close for comfort. Or, if you prefer, standing so near that no explanation is needed.”
+
+The boy turned and ran back, his feet kicking up dust. He stood before the young man. The man’s eyes searched his face. The boy’s eyes sparkled with the joy of translation.
+
+“Didi keh rahi hain ki woh jaanti hain ki ladkiyan kamzor hoti hain jab koi aake kahaniyaan sunaye, isliye woh koi bahaana nahi sunna chahti. Keh rahi hain ki usne aapko pakda—boug mein Miss Ashburton ke saath. Woh phool toden aayi thi, aur aap doosri ladki ko gale lagaye hue the. Keh rahi hain ki darshani acchi thi, lekin usne dil toot gaya. Keh rahi hain ki ab aap jaldi karo, aur train pakad lo.”
+
+The young man let out a low whistle. A sudden thought lit his eyes. His hand went to his coat pocket and pulled out a bundle of letters. He selected one and handed it to the boy, adding another hundred-rupee note from his waistcoat.
+
+“Give this letter to the lady,” he said. “Ask her to read it. Tell her it will explain everything. Tell her that if she had mixed a little trust with her ideals, much pain could have been avoided. Tell her that the loyalty she values has never wavered. Tell her I am waiting for an answer.”
+
+The boy stood before the woman.
+
+“Sahab keh rahe hain ki unki be-wajah beizzati hui hai. Keh rahe hain ki woh koi nakara aadmi nahi hai. Aur didi, aap yeh patra padhiye, aur main hazaar lagata hoon ki woh ek saaf-suthra aadmi hai.”
+
+The woman unfolded the letter, hesitantly, and read it.
+
+Dear Dr. Arnold:  
+I wish to thank you for your kind and timely help to my daughter last Friday evening, when she was overcome by her old heart condition during Mrs. Waldron’s party in the garden. Had you not caught her as she fainted and given her immediate care, we might have lost her. I would be grateful if you could take charge of her treatment.
+
+Gratefully yours,  
+Robert Ashburton
+
+The woman refolded the letter slowly. She handed it back to the boy.
+
+“The gentleman wants an answer,” said the boy. “Kya kahoge?”
+
+The woman’s eyes suddenly shone—bright, wet, and smiling.
+
+“Tell the boy on the other bench,” she said, with a soft, trembling laugh, “that his girl wants him.”

@@ -1,0 +1,134 @@
+STORY: barrie_auld_licht_davit_lunan_s_political_reminiscences
+
+== SKELETON ==
+CHARACTERS:
+- Davit Lunan (C1): young boy and narrator; mother of Davit's mother; father of Davit's father. Arc: grows from an excited child observing adult events to someone marked by the chaos and excess, gaining a more reflective view of politics and society
+- Davit's mother (C2): mother; son of Davit Lunan; spouse of Davit's father
+- Davit's father (C3): father and voter; son of Davit Lunan; spouse of Davit's mother. Arc: maintains his principled stance on politics and moderation, but is drawn into celebration despite his judgment
+- James Strachan (C4): friend of Davit, orphan. Arc: participates in the day's events with growing independence, eventually joining in the violence
+- Mr. Scrimgour (C5): political candidate
+- the Captain (C6): political candidate and local figure
+- small active body (C7): representative of Mr. Scrimgour; agent of Mr. Scrimgour
+EVENTS:
+- E1 [S1] Davit is woken early by his mother preparing containers for alcohol, replacing usual household contents.
+- E2 [S1] Davit meets James, and they prepare to go to the hill to see the bonfire construction. (because of E1)
+- E3 [S2] The wind scatters the partially built bonfire, and people regroup at a quarry for shelter. (because of E2)
+- E4 [S2] A representative of Mr. Scrimgour tosses small coins to the crowd to gain favor. (because of E3)
+- E5 [S2] Davit receives a coin from the representative, who instructs him to report truthfully to his father. (because of E4)
+- E6 [S2] Davit's father criticizes giving money to non-voters as wasteful. (because of E5)
+- E7 [S3] The Captain arranges to provide alcohol in the town square for the celebration.
+- E8 [S3] Davit and James are assigned to carry alcohol from the square in containers. (because of E7)
+- E9 [S4] The Captain buys Davit's father's pigs at a high price and gives him a fighting cock as a gift.
+- E10 [S5] People recklessly break open barrels of alcohol in the square, causing waste. (because of E7)
+- E11 [S5] Women and children try to collect the spilled alcohol, leading to conflict over resources. (because of E10)
+- E12 [S6] Davit's father warns the boys to avoid drunk people and stay sober. (because of E8)
+- E13 [S6] Music incites the crowd, leading to widespread fighting between townspeople and country visitors. (because of E10)
+- E14 [S6] A large fight breaks out in a field, escalating from a personal dispute to group violence. (because of E13)
+- E15 [S6] An official tries to restore order by ringing a bell, but is ignored. (because of E14)
+- E16 [S7] Davit is sent to find his father and ends up dining with the voters celebrating the Captain's win. (because of E12)
+- E17 [S7] Davit becomes ill from overeating and drinking at the dinner. (because of E16)
+- E18 [S7] The bonfire built for one candidate is lit to celebrate the victory of the other. (because of E3, E6, E7)
+CONFLICT: Tension arises between political ideals, social class, and public behavior, as celebration descends into chaos and excess.
+RESOLUTION: The election concludes with one candidate winning, the bonfire is lit in his honor, and order gradually returns despite the day's violence and waste.
+THEME: Political events can bring communities together in celebration, but also expose underlying tensions, inequality, and human flaws.
+TONE: Reflective and nostalgic, with a critical eye on the irrationality and excess of collective behavior.
+
+== CSIs (48) ==
+scene | span | category | foreignness
+01 | election-day | institutions | 3
+01 | 1832 | institutions | 3
+01 | James Strachan | names | 3
+01 | Sabbath clothes | social_culture | 3
+01 | bonfire | festivals_rituals | 3
+01 | tossing pennies | social_culture | 3
+01 | marriage | festivals_rituals | 2
+01 | jelly-making | material_culture | 3
+01 | ale and porter | material_culture | 3
+01 | pitcher | material_culture | 2
+01 | flagon | material_culture | 3
+02 | blowy | slang_idiom | 3
+02 | folk | slang_idiom | 2
+02 | barrelful | material_culture | 2
+02 | William Geddes | names | 3
+02 | Chirsty Lamby | names | 3
+02 | toothache | taboo | 1
+02 | quarry | ecology | 2
+02 | masons | social_culture | 2
+02 | glengarry bonnets | material_culture | 3
+02 | weavers | social_culture | 2
+02 | Mr. Scrimgour | names | 3
+02 | ha'pence | currency_units | 3
+02 | pennies | currency_units | 1
+02 | shilling | currency_units | 3
+03 | Captain | names | 3
+03 | Bill | institutions | 3
+03 | square | material_culture | 2
+03 | Kitty Davie | names | 3
+03 | whisky | material_culture | 3
+03 | kirk | institutions | 3
+04 | gamecock | material_culture | 3
+04 | regiment | institutions | 2
+04 | wicker cage | material_culture | 2
+04 | cock fight | social_culture | 3
+04 | Deil | names | 3
+05 | Singer Davie | names | 3
+05 | sire | slang_idiom | 3
+05 | Susy M'Queen | names | 3
+06 | fiddlers | social_culture | 2
+06 | flute | material_culture | 2
+06 | ploughmen | social_culture | 2
+06 | Hobart | names | 3
+06 | bellman | social_culture | 3
+06 | Snecky | names | 3
+07 | town-house | material_culture | 3
+07 | dining with electors | social_culture | 3
+07 | Reform Bill | institutions | 3
+
+== PLAN ==
+- election (election-day) -> local panchayat election [localization]
+- Reform Bill 1832: leave out
+- James Strachan (James Strachan) -> Rahul Verma [localization]
+- Sabbath clothes (Sabbath clothes) -> new kurta-pajama [localization]
+- election bonfire (bonfire) -> Holi bonfire [localization]
+- tossing pennies at event (tossing pennies) -> distributing small change in children's hands [transformation]
+- marriage: keep
+- jelly-making: leave out
+- ale and porter (ale and porter) -> thandai [localization]
+- pitcher (pitcher) -> matka [localization]
+- flagon (flagon) -> brass lota [localization]
+- blowy: leave out
+- folk (folk) -> log [transformation]
+- barrel (barrelful) -> wooden cask [localization]
+- William Geddes (William Geddes) -> Ramesh Patel [localization]
+- Chirsty Lamby (Chirsty Lamby) -> Sunita Devi [localization]
+- toothache: keep
+- quarry (quarry) -> abandoned brick kiln [localization]
+- masons (masons) -> bricklayers [localization]
+- glengarry bonnet (glengarry bonnets) -> gamcha on head [localization]
+- weavers (weavers) -> khadi workers [localization]
+- Mr. Scrimgour (Mr. Scrimgour) -> Shivnath Yadav [localization]
+- ha'pence (ha'pence) -> one-rupee coins [localization]
+- pennies (pennies) -> coins [localization]
+- shilling (shilling) -> ten-rupee note [localization]
+- Captain (Captain) -> Thakur Sahab [localization]
+- Reform Bill: leave out
+- town square (square) -> chaupal [localization]
+- Kitty Davie (Kitty Davie) -> Kusum Singh [localization]
+- whisky (whisky) -> desi daru [localization]
+- kirk: leave out
+- gamecock (gamecock) -> rooster for cockfight [localization]
+- regiment (regiment) -> ex-serviceman [localization]
+- wicker cage (wicker cage) -> bamboo cage [localization]
+- cockfight (cock fight) -> informal cockfighting [transformation]
+- Deil (Deil) -> Bhut [localization]
+- Singer Davie (Singer Davie) -> Bholu Mian [localization]
+- sire (sire) -> bapuji [transformation]
+- Susy M'Queen (Susy M'Queen) -> Suman [localization]
+- fiddlers (fiddlers) -> dhol players [localization]
+- flute (flute) -> bansuri [localization]
+- ploughmen (ploughmen) -> kisan [localization]
+- Hobart (Hobart) -> Raju [localization]
+- bellman (bellman) -> messenger with handbell [localization]
+- Snecky (Snecky) -> Chotu [localization]
+- town house (town-house) -> mansion of Thakur Sahab [localization]
+- dining with electors (dining with electors) -> feast with voters [localization]

@@ -1,0 +1,64 @@
+STORY: chekhov_horse_stealers_a_story_without_a_title
+
+== SKELETON ==
+CHARACTERS:
+- Father Superior (C1): spiritual leader of the monks. Arc: moves from serene devotion to anguish and disillusionment, then becomes a vessel of horrified revelation; ultimately isolated by his truth
+- townsman (C2): a visitor from the town. Arc: triggers change in others but remains unchanged
+- monks (C3): followers of the Father Superior. Arc: shift from obedient devotion to rebellion and desertion after hearing the tale of temptation
+EVENTS:
+- E1 [chekhov_horse_stealers_a_story_without_a_title_01] The monks live in quiet routine, sustained by the Father Superior's music, poetry, and inspired speech.
+- E2 [chekhov_horse_stealers_a_story_without_a_title_02] A townsman arrives at the monastery after getting lost while hunting and drinking.
+- E3 [chekhov_horse_stealers_a_story_without_a_title_02] The townsman demands wine and food, showing no interest in monastic life. (because of E2)
+- E4 [chekhov_horse_stealers_a_story_without_a_title_03] The townsman criticizes the monks for doing nothing while people in the town suffer and perish in vice. (because of E3)
+- E5 [chekhov_horse_stealers_a_story_without_a_title_03] The Father Superior acknowledges the truth in the townsman's words and feels a duty to help the lost souls in the town. (because of E4)
+- E6 [chekhov_horse_stealers_a_story_without_a_title_03] The Father Superior decides to leave the monastery and go to the town to preach. (because of E5)
+- E7 [chekhov_horse_stealers_a_story_without_a_title_04] The Father Superior returns to the monastery after three months, weeping and silent. (because of E6)
+- E8 [chekhov_horse_stealers_a_story_without_a_title_04] The monks weep sympathetically when they see the Father Superior's sorrow. (because of E7)
+- E9 [chekhov_horse_stealers_a_story_without_a_title_04] The Father Superior locks himself in his cell for seven days without speaking or eating. (because of E7)
+- E10 [chekhov_horse_stealers_a_story_without_a_title_04] The Father Superior emerges and begins to recount his journey to the town with a calm voice and smiling eyes, expressing initial hope and joy. (because of E9)
+- E11 [chekhov_horse_stealers_a_story_without_a_title_05] The Father Superior describes the wine in the town as golden, sweet, and seductive, enhancing its allure. (because of E10)
+- E12 [chekhov_horse_stealers_a_story_without_a_title_05] The Father Superior describes a woman who embodies temptation as a reptile with demonic allure, not merely shameless. (because of E10)
+- E13 [chekhov_horse_stealers_a_story_without_a_title_05] The Father Superior vividly describes other forms of decadence: horse-races, bull-fights, theatres, and art studios with naked figures. (because of E10)
+- E14 [chekhov_horse_stealers_a_story_without_a_title_06] The Father Superior curses the devil and immediately locks himself in his cell after describing the decadence. (because of E13)
+- E15 [chekhov_horse_stealers_a_story_without_a_title_06] The monks, captivated by the description of temptation, flee to the town overnight. (because of E13)
+- E16 [chekhov_horse_stealers_a_story_without_a_title_06] The Father Superior finds the monastery empty when he comes out the next morning. (because of E15)
+CONFLICT: The spiritual leader confronts the seductive power of worldly decadence and fails to protect his followers from its allure.
+RESOLUTION: The monks abandon the monastery and flee to the town, leaving the Father Superior alone.
+THEME: The danger of exposing the pure to temptation, even in the act of warning against it.
+TONE: Tragic and ironic, with a growing sense of dread beneath a calm surface.
+
+== CSIs (16) ==
+scene | span | category | foreignness
+01 | Father Superior | institutions | 2
+01 | organ | material_culture | 2
+01 | Latin verses | institutions | 3
+02 | wine | material_culture | 2
+03 | beatific | slang_idiom | 3
+03 | Christ | institutions | 2
+04 | staff | material_culture | 2
+05 | wine | material_culture | 2
+05 | half-naked woman | taboo | 3
+05 | silk and brocade | material_culture | 2
+06 | horse-races | social_culture | 2
+06 | bull-fights | social_culture | 3
+06 | theatres | social_culture | 2
+06 | artists' studios | material_culture | 3
+06 | naked women | taboo | 3
+06 | moulded them of clay | social_culture | 3
+
+== PLAN ==
+- Father Superior (Father Superior) -> Mahant Vishwanath [localization] (job: spiritual leader of the monks)
+- organ (organ) -> harmonium [localization] (job: instrument of spiritual comfort and art)
+- Latin verses (Latin verses) -> Sanskrit stotras [localization] (job: sacred poetry that uplifts the community)
+- wine (wine) -> thandai with bhang [localization] (job: forbidden intoxicant symbolizing temptation)
+- beatific: leave out
+- Christ (Christ) -> Ram [localization] (job: forgotten divine figure the leader wishes to remind people of)
+- staff (staff) -> bamboo danda [localization] (job: symbol of journey and authority)
+- half-naked woman (half-naked woman) -> dancer with loose odhni and kohl-rimmed eyes [transformation] (job: embodiment of sexual temptation)
+- silk and brocade (silk and brocade) -> Banarasi silk and zari brocade [localization] (job: luxurious fabric showing decadence)
+- horse-races (horse-races) -> illegal gambling on horse fights [localization] (job: worldly spectacle of vice and excess)
+- bull-fights (bull-fights) -> bull-tethering gambling games [transformation] (job: brutal public entertainment)
+- theatres (theatres) -> nautanki performances [localization] (job: venue of moral decay and distraction)
+- artists' studios (artists' studios) -> murtikar workshops [localization] (job: places where sacred focus is lost to sensuality)
+- naked women (naked women) -> semi-clad apsara carvings [transformation] (job: object of lust in art)
+- moulded them of clay (moulded them of clay) -> moulding clay idols [localization] (job: act of creating sensual forms)

@@ -1,0 +1,72 @@
+STORY: lawson_billy_boils_shooting_the_moon
+
+== SKELETON ==
+CHARACTERS:
+- Jack Mitchell (C1): traveller and storyteller; travelling companion of the mate; former travel companion of Tom. Arc: recalls a past moment of dishonesty and learns the value of honesty and trust through another's kindness
+- the mate (C2): listener and companion; travelling companion of Jack Mitchell
+- Tom (C3): former travel companion of Jack; travel companion of Jack Mitchell. Arc: demonstrates loyalty and protective nature, remains a trusted friend for ten years
+- the landlord (C4): pub owner. Arc: responds with generosity when confronted with attempted deception
+EVENTS:
+- E1 [S1] Two travellers rest in camp at night and observe the rising moon.
+- E2 [S1] The sight of the moon prompts one traveller to recall a past event. (because of E1)
+- E3 [S2] Jack explains that he once planned to leave a pub without paying his bill. (because of E2)
+- E4 [S2] Jack intended to escape through the window using a rope to lower his belongings. (because of E3)
+- E5 [S2] Another man in the room reveals he also plans to leave without paying and requests to use the rope. (because of E4)
+- E6 [S2] The two men agree to escape together, with one going down first to check for danger. (because of E5)
+- E7 [S3] One man goes down and signals that it is safe, but the moon reveals it is actually the landlord. (because of E6)
+- E8 [S3] Jack confronts the landlord, expecting punishment. (because of E7)
+- E9 [S3] The landlord expresses disappointment but offers understanding, inviting them inside for a drink. (because of E8)
+- E10 [S3] Jack calls down to his companion, who joins them. (because of E9)
+- E11 [S4] The landlord hosts the two men for several days and provides supplies for their journey. (because of E10)
+- E12 [S4] Jack reflects that the landlord was a fair and generous man. (because of E11)
+- E13 [S4] Jack reveals that Tom defended the landlord's reputation when another man spoke against him. (because of E12)
+- E14 [S4] Jack confirms that Tom was a capable fighter and a loyal friend. (because of E13)
+- E15 [S4] Jack states that he travelled with Tom for ten years. (because of E13)
+- E16 [S4] Jack reveals that Tom has since died. (because of E15)
+CONFLICT: Two men attempt to secretly leave a pub without paying, but are discovered by the landlord, creating tension between deception and honesty.
+RESOLUTION: The landlord responds with compassion instead of anger, offering help and forgiveness, which changes the men's perspective.
+THEME: Kindness and trust can transform dishonest actions into meaningful human connections.
+TONE: Reflective and understated, with moments of dry humor and quiet emotion.
+
+== CSIs (19) ==
+scene | span | category | foreignness
+01 | mulga | ecology | 3
+01 | nail-rod | material_culture | 3
+01 | Jack Mitchell | names | 2
+01 | pub | material_culture | 2
+01 | swag | material_culture | 3
+01 | portmanteau | material_culture | 3
+01 | revolver | material_culture | 2
+02 | stoush yer | slang_idiom | 3
+02 | Tom | names | 2
+02 | galvanized iron | material_culture | 2
+02 | palings | material_culture | 3
+02 | scrub | ecology | 3
+03 | bushies | social_culture | 3
+03 | city swells | slang_idiom | 3
+04 | tucker | material_culture | 3
+04 | a drop of stuff | material_culture | 3
+04 | a few bob | currency_units | 3
+04 | white | slang_idiom | 3
+04 | publican | institutions | 3
+
+== PLAN ==
+- mulga (mulga) -> babul [localization]
+- nail-rod (nail-rod) -> sauji [localization]
+- Jack Mitchell (Jack Mitchell) -> Jagat Mal [localization]
+- pub (pub) -> dhaba [localization]
+- swag (swag) -> bedroll [localization]
+- portmanteau (portmanteau) -> cloth bundle [localization]
+- revolver (revolver) -> katta [localization]
+- stoush (stoush yer) -> jhagda [localization]
+- Tom (Tom) -> Moti Ram [localization]
+- galvanized iron (galvanized iron) -> corrugated metal sheets [localization]
+- palings (palings) -> bamboo fencing [localization]
+- scrub (scrub) -> khar [localization]
+- bushies (bushies) -> gaon ke log [localization]
+- city swells (city swells) -> sheher ke log [localization]
+- tucker (tucker) -> khana [localization]
+- alcohol provision (a drop of stuff) -> sweet bel sharbat [transformation]
+- bob (a few bob) -> kuch paise [localization]
+- white: leave out
+- publican: keep

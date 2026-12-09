@@ -1,0 +1,309 @@
+STORY: grimm_rumpelstiltskin
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b1
+SETTING: S1 · a raja's or maharaja's kingdom in the Hindi belt, with a palace · folk-tale
+WORDS: source 1138, adapted 877   COST: $0.0000
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Here are 4 worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+EXAMPLE 1
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: THE OLD MAN AND HIS GRANDSON
+
+ORIGINAL STORY:
+There was once a very old man, whose eyes had become dim, his ears dull of hearing, his knees trembled, and when he sat at table he could hardly hold the spoon, and spilt the broth upon the table-cloth or let it run out of his mouth. His son and his son’s wife were disgusted at this, so the old grandfather at last had to sit in the corner behind the stove, and they gave him his food in an earthenware bowl, and not even enough of it. And he used to look towards the table with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they brought him a wooden bowl for a few half-pence, out of which he had to eat.
+
+They were once sitting thus when the little grandson of four years old began to gather together some bits of wood upon the ground. ‘What are you doing there?’ asked the father. ‘I am making a little trough,’ answered the child, ‘for father and mother to eat out of when I am big.’
+
+The man and his wife looked at each other for a while, and presently began to cry. Then they took the old grandfather to the table, and henceforth always let him eat with them, and likewise said nothing if he did spill a little of anything.
+
+ADAPTATION:
+TITLE: Dadaji and His Grandson
+
+There was once a very old man in a village in Uttar Pradesh, and everyone called him Dadaji. His eyes had grown dim, his ears dull of hearing, and his knees trembled. When he sat down to eat he could hardly hold the spoon, and he spilt the dal on the mat or let it run out of his mouth. His son and his son's wife were disgusted at this, so at last Dadaji had to sit in a corner near the chulha, and they gave him his food in an old clay bowl, and not even enough of it. He used to look towards the others with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they bought him a battered tin bowl for a few rupees, and he had to eat out of that.
+
+They were sitting like this one day when their little grandson, four years old, began to gather bits of wood and a little mud together on the ground. ‘What are you doing there?’ asked his father. ‘I am making a little trough,’ answered the child, ‘like the one for our buffalo. Papa and Mummy can eat from it when I am big.’
+
+The man and his wife looked at each other for a while, and then they began to cry. They took Dadaji to the mat and seated him between them, and from that day he always ate with them, and nobody said a word if he spilt a little.
+
+EXAMPLE 2
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Real Princess
+
+ORIGINAL STORY:
+There was once a Prince who wished to marry a Princess; but then she must be a real Princess. He travelled all over the world in hopes of finding such a lady; but there was always something wrong. Princesses he found in plenty; but whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a real Princess for his wife.
+
+One evening a fearful tempest arose, it thundered and lightened, and the rain poured down from the sky in torrents: besides, it was as dark as pitch. All at once there was heard a violent knocking at the door, and the old King, the Prince's father, went out himself to open it.
+
+It was a Princess who was standing outside the door. What with the rain and the wind, she was in a sad condition; the water trickled down from her hair, and her clothes clung to her body. She said she was a real Princess.
+
+“Ah! we shall soon see that!” thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead. She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+Upon this bed the Princess was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!”
+
+Now it was plain that the lady must be a real Princess, since she had been able to feel the three little peas through the twenty mattresses and twenty feather beds. None but a real Princess could have had such a delicate sense of feeling.
+
+The Prince accordingly made her his wife; being now convinced that he had found a real Princess. The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+Wasn't this a lady of real delicacy?
+
+ADAPTATION:
+TITLE: The True Rajkumari
+
+There was once a Rajkumar who wished to marry a rajkumari, but she must be a true rajkumari. He travelled through all the kingdoms of the land in the hope of finding such a lady, but there was always something wrong. Rajkumaris he found in plenty, but whether they were true rajkumaris he could not decide, for now one thing and now another seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a true rajkumari for his wife.
+
+One evening a fearful storm broke over the kingdom. It thundered and lightened, the monsoon rain poured down in torrents, and it was as dark as pitch. All at once there was a violent knocking at the palace gate, and the old Raja, the Rajkumar’s father, went out himself to open it.
+
+A young woman was standing outside. What with the rain and the wind she was in a sad condition: the water trickled down from her hair, and her dupatta and her clothes clung to her body. She said she was a true rajkumari.
+
+“Ah! we shall soon see that!” thought the old Rajmata. But she said not a word of what she meant to do. She went quietly into the guest chamber, took all the bedding off the bed, and laid three little peas on the bedstead. Over the peas she piled twenty gaddas, one upon another, and over the gaddas she spread twenty soft razais.
+
+On this bed the young woman was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night. I do not know what was in my bed, but there was something hard under me, and I am black and blue all over. It has hurt me so much!”
+
+Now it was plain that she must be a true rajkumari, since she had felt the three little peas through twenty gaddas and twenty razais. None but a true rajkumari could have such delicate skin.
+
+The Rajkumar accordingly made her his wife, being now sure that he had found a true rajkumari. The three peas were put away in the palace toshakhana, where they can still be seen, unless somebody has lost them.
+
+Was she not a lady of truly delicate feeling?
+
+EXAMPLE 3
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Garage Sale
+
+ORIGINAL STORY:
+Ellie Brooks had been planning the garage sale for two weeks. On Saturday morning she dragged a folding table to the end of the driveway, covered it with a checked cloth, and laid out everything her mother had agreed she could sell: three stuffed bears, a box of paperbacks, a lamp with a crooked shade, and a jar of pencils. She wrote a price on each thing in her neatest handwriting and put a pitcher of lemonade at the end for anyone who stopped. She needed twenty dollars. Her grandfather’s birthday was on Tuesday, and she wanted to buy him the book of bird pictures he had been admiring in the window of the bookshop on Main Street.
+
+By ten o’clock the neighbours were wandering past. Mrs. Pratt bought a bear for a dollar and said the lemonade was a bit sour. A boy from down the street haggled over the paperbacks until Ellie gave in at two dollars. By noon she had fifteen dollars and the cloth was nearly bare.
+
+Then her mother came out of the garage carrying an old record player in a worn brown case. “This was in the wrong box,” she said. “Let’s get it out of the way. Put five dollars on it.”
+
+Ellie did not look at it closely. A man walked up, Mr. Hollis from the corner house, who never smiled and always complained about the leaves from her family’s tree landing on his lawn. He paid the five dollars without a word, tucked the case under his arm, and went home.
+
+That evening Ellie counted her money and found twenty dollars. She did a little dance in the kitchen. Then her mother went pale. “That record player was your grandfather’s,” she said. “He has been looking for it for years.”
+
+The next morning, before breakfast, there was a knock at the door. Mr. Hollis stood on the porch holding the brown case. “I saw a name scratched inside the lid,” he said gruffly. “Thought someone would want it back.” Ellie held out the five dollars, but he would not take them. He left before she could thank him.
+
+ADAPTATION:
+TITLE: Pinki and Nanaji’s Gramophone
+
+Pinki Gupta had been waiting two weeks for the Diwali safai. Every year the storeroom was emptied, and every year Mummy let the children keep the raddi money. This year Pinki needed one hundred and fifty rupees. Nanaji’s birthday fell on Tuesday, and his eyes had grown too weak for the small print of his old Ramcharitmanas. She wanted to buy him the big-print one from the Gita Press shop near the clock tower.
+
+On Saturday she tied the old newspapers into bundles, collected the empty bottles, a broken pressure-cooker lid and a bent table lamp, and stacked her outgrown comics on top. Then she sat on the step to wait.
+
+The kabadiwala came down the lane at eleven, calling “Raddi-wala! Purana saaman!” from his cycle. Rafiq chacha was a thin, unsmiling man who had bought the Guptas’ newspapers for twelve years and complained every time about the stairs. He hung his scale from the verandah hook. “Twelve rupees a kilo,” he said. “Fourteen,” said Pinki, watching the needle as Mummy had taught her. He grunted and wrote six kilos in his notebook. When the bottles and the iron were weighed too, she had seventy rupees.
+
+Then Mummy came out of the storeroom with an old gramophone in a cracked brown case. “This is only taking up space,” she said. “Put it with the iron.” Rafiq chacha turned it over once, weighed it with the rest, counted out eighty rupees without a word, tied the case onto his carrier and pedalled away.
+
+That evening Pinki counted her money twice: exactly one hundred and fifty rupees. She was dancing round the kitchen when Mummy stopped, the rolling pin still in her hand. “That gramophone was Nanaji’s,” she said. “From his wedding. He asked about it only last Holi.”
+
+Next morning, before anyone had had tea, there was a knock. Rafiq chacha stood at the door with the brown case. “There is a name written inside the lid,” he said. “This is not kabad.” Pinki held out his eighty rupees. He would not take them. Mummy would not let him leave empty-handed either, and pressed a box of Diwali mithai into his hands. He took it, grumbled that the stairs got worse every year, and was gone before Pinki could say thank you.
+
+EXAMPLE 4
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Carving Knife
+
+ORIGINAL STORY:
+Every November, Margaret Cole wrote her son the same short letter: dinner at four, the usual table, the usual pie. For three years Daniel had not answered. He had walked out of the family hardware store in Ohio the day his father called his music “a hobby for children,” and he had been playing in a bar band in Chicago ever since.
+
+This year the letter was different. “Your father fell off the ladder in September,” his mother wrote. “He is all right, but his hands shake now. He says he will carve the turkey anyway. He won’t let anyone else do it.”
+
+Daniel read it twice and put it in a drawer.
+
+On Thanksgiving morning the snow came early. The highway was slow, and by the time he turned into the gravel drive the windows were lit and the family was already sitting down. Through the glass he saw his father stand, pick up the carving knife, and set it down again because his hand would not keep still.
+
+His sister Amy saw Daniel first. She did not say anything; she just got up and opened the door. The room went quiet. His mother put her napkin to her mouth.
+
+His father looked at him for a long moment. Then he held out the knife, handle first.
+
+Daniel carved. He made a mess of the first slices, the way his father always said he would, and nobody mentioned it.
+
+When the pie came out they went round the table, as they always did, each saying what they were thankful for. Amy was thankful for her new job. His mother could not finish her sentence. Daniel said he was thankful for the drive.
+
+His father went last. He cleared his throat and looked at his plate.
+
+“I’m thankful the roads were clear,” he said.
+
+The roads had not been clear. Everyone at the table knew exactly what he meant.
+
+ADAPTATION:
+TITLE: Papa’s Daura
+
+Every year, a week before Chhath, Maa sent Manish the same short message: the ghat, the dates, the thekua she would make. For three years Manish had not answered. He had walked out of the family hardware shop in Ballia the day Papa called his singing “naach-gaana for idle boys,” and he had been singing at weddings and stage shows in Delhi ever since.
+
+This year the message was different. “Your Papa fell from the ladder in the shop in Bhado,” Maa said. “He is all right, but his back is weak now. He says he will carry the daura to the ghat anyway. He won’t let anyone else touch it.”
+
+Manish listened to it twice and put the phone face down.
+
+On the day of the evening arghya the Chhath trains were packed to the doors. He stood most of the way from Delhi, and by the time he reached the Ganga ghat the sun was low and the family was already at the water. Through the crowd he saw Papa bend to lift the bamboo daura, heavy with sugarcane, fruit and thekua, and set it down again because his back would not straighten.
+
+His sister Rinki saw Manish first. She did not say anything; she just took his bag. Maa stood in the river with her hands folded and the end of her sari to her mouth.
+
+Papa looked at him for a long moment. Then he stepped back from the daura and nodded at it.
+
+Manish lifted it onto his head. He held it crooked at first, the sugarcane tipping, the way Papa always said he would, and nobody mentioned it.
+
+Next morning, after the dawn arghya, the family sat on the ghat steps sharing thekua, and the relatives asked each of them their news. Rinki had a new job at the bank. Maa could not finish her sentence. Manish said the train had been very crowded.
+
+Papa was asked last. He broke a thekua in half and looked at the river.
+
+“Train was on time this year,” he said.
+
+No train is on time at Chhath. Everyone on the steps knew exactly what he meant.
+
+Now the story to adapt.
+
+Adapt the story below for this cultural setting.
+
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: RUMPELSTILTSKIN
+
+STORY:
+By the side of a wood, in a country a long way off, ran a fine stream of water; and upon the stream there stood a mill. The miller’s house was close by, and the miller, you must know, had a very beautiful daughter. She was, moreover, very shrewd and clever; and the miller was so proud of her, that he one day told the king of the land, who used to come and hunt in the wood, that his daughter could spin gold out of straw. Now this king was very fond of money; and when he heard the miller’s boast his greediness was raised, and he sent for the girl to be brought before him. Then he led her to a chamber in his palace where there was a great heap of straw, and gave her a spinning-wheel, and said, ‘All this must be spun into gold before morning, as you love your life.’ It was in vain that the poor maiden said that it was only a silly boast of her father, for that she could do no such thing as spin straw into gold: the chamber door was locked, and she was left alone.
+
+She sat down in one corner of the room, and began to bewail her hard fate; when on a sudden the door opened, and a droll-looking little man hobbled in, and said, ‘Good morrow to you, my good lass; what are you weeping for?’ ‘Alas!’ said she, ‘I must spin this straw into gold, and I know not how.’ ‘What will you give me,’ said the hobgoblin, ‘to do it for you?’ ‘My necklace,’ replied the maiden. He took her at her word, and sat himself down to the wheel, and whistled and sang:
+
+‘Round about, round about, Lo and behold! Reel away, reel away, Straw into gold!’
+
+And round about the wheel went merrily; the work was quickly done, and the straw was all spun into gold.
+
+When the king came and saw this, he was greatly astonished and pleased; but his heart grew still more greedy of gain, and he shut up the poor miller’s daughter again with a fresh task. Then she knew not what to do, and sat down once more to weep; but the dwarf soon opened the door, and said, ‘What will you give me to do your task?’ ‘The ring on my finger,’ said she. So her little friend took the ring, and began to work at the wheel again, and whistled and sang:
+
+‘Round about, round about, Lo and behold! Reel away, reel away, Straw into gold!’
+
+till, long before morning, all was done again.
+
+The king was greatly delighted to see all this glittering treasure; but still he had not enough: so he took the miller’s daughter to a yet larger heap, and said, ‘All this must be spun tonight; and if it is, you shall be my queen.’ As soon as she was alone that dwarf came in, and said, ‘What will you give me to spin gold for you this third time?’ ‘I have nothing left,’ said she. ‘Then say you will give me,’ said the little man, ‘the first little child that you may have when you are queen.’ ‘That may never be,’ thought the miller’s daughter: and as she knew no other way to get her task done, she said she would do what he asked. Round went the wheel again to the old song, and the manikin once more spun the heap into gold. The king came in the morning, and, finding all he wanted, was forced to keep his word; so he married the miller’s daughter, and she really became queen.
+
+At the birth of her first little child she was very glad, and forgot the dwarf, and what she had said. But one day he came into her room, where she was sitting playing with her baby, and put her in mind of it. Then she grieved sorely at her misfortune, and said she would give him all the wealth of the kingdom if he would let her off, but in vain; till at last her tears softened him, and he said, ‘I will give you three days’ grace, and if during that time you tell me my name, you shall keep your child.’
+
+Now the queen lay awake all night, thinking of all the odd names that she had ever heard; and she sent messengers all over the land to find out new ones. The next day the little man came, and she began with TIMOTHY, ICHABOD, BENJAMIN, JEREMIAH, and all the names she could remember; but to all and each of them he said, ‘Madam, that is not my name.’
+
+The second day she began with all the comical names she could hear of, BANDY-LEGS, HUNCHBACK, CROOK-SHANKS, and so on; but the little gentleman still said to every one of them, ‘Madam, that is not my name.’
+
+The third day one of the messengers came back, and said, ‘I have travelled two days without hearing of any other names; but yesterday, as I was climbing a high hill, among the trees of the forest where the fox and the hare bid each other good night, I saw a little hut; and before the hut burnt a fire; and round about the fire a funny little dwarf was dancing upon one leg, and singing:
+
+“Merrily the feast I’ll make. Today I’ll brew, tomorrow bake; Merrily I’ll dance and sing, For next day will a stranger bring. Little does my lady dream Rumpelstiltskin is my name!”
+
+When the queen heard this she jumped for joy, and as soon as her little friend came she sat down upon her throne, and called all her court round to enjoy the fun; and the nurse stood by her side with the baby in her arms, as if it was quite ready to be given up. Then the little man began to chuckle at the thought of having the poor child, to take home with him to his hut in the woods; and he cried out, ‘Now, lady, what is my name?’ ‘Is it JOHN?’ asked she. ‘No, madam!’ ‘Is it TOM?’ ‘No, madam!’ ‘Is it JEMMY?’ ‘It is not.’ ‘Can your name be RUMPELSTILTSKIN?’ said the lady slyly. ‘Some witch told you that!--some witch told you that!’ cried the little man, and dashed his right foot in a rage so deep into the floor, that he was forced to lay hold of it with both hands to pull it out.
+
+Then he made the best of his way off, while the nurse laughed and the baby crowed; and all the court jeered at him for having had so much trouble for nothing, and said, ‘We wish you a very good morning, and a merry feast, Mr RUMPLESTILTSKIN!’
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+Rumpelstiltskin
+
+======================================================================
+ADAPTED STORY
+======================================================================
+Once, on the edge of a great jungle in a faraway kingdom of the Hindi belt, there flowed a clear, sparkling river. By its banks stood a flour mill, and beside the mill lived the miller with his wife and daughter. The daughter, whose name was Lila, was not only beautiful but sharp-minded and quick with words. Her father, proud as a peacock, once boasted to the Raja, who often came to hunt deer in the jungle, that his daughter could spin straw into sona—pure gold.
+
+Now this Raja loved wealth above all things, and when he heard the miller’s claim, his heart burned with greed. He ordered the girl to be brought before him at once. Then he led her to a chamber in his palace where a great pile of dried straw lay heaped in the corner. He placed a charkha before her and said, ‘Spin all this into gold by morning, or you shall be cast into the dungeon.’
+
+The poor girl fell to her knees, weeping. ‘Maharaj,’ she pleaded, ‘my father only boasted. I cannot spin gold from straw!’ But the door was locked, and she was left alone.
+
+She sat trembling in a corner, when suddenly the door creaked open and a strange little man hobbled in. He wore a crooked turban, one leg was shorter than the other, and he leaned on a bamboo stick. ‘Good evening, lovely one,’ he said with a grin. ‘Why these tears?’
+
+‘Alas!’ she cried. ‘I must spin this straw into gold by dawn, or I will be punished!’
+
+‘And what will you give me,’ asked the little man, ‘if I spin it for you?’
+
+‘My gold bangle,’ she said at once.
+
+He clapped his hands, sat before the charkha, and began to spin, singing:
+
+‘Charkha ghoom, charkha phir,  
+Bhayi sona pali bhir!  
+Dhaga chala, dhaga gaya,  
+Bhayi sona pali bhar!’
+
+By morning, every straw had turned to glittering gold. The Raja was amazed and delighted. But his greed grew, and he locked Lila in a larger room with even more straw. ‘Spin this into gold,’ he commanded, ‘or you will never see the light of day.’
+
+Again, she wept—until the little man appeared.
+
+‘What will you give me this time?’ he asked.
+
+‘My nose ring,’ she said, removing the small kundan stud.
+
+He took it, sat to the charkha, and sang the same tune. Before the sun rose, the room shone with gold.
+
+The Raja, wild with joy, took her to the grandest hall of the palace, where a mountain of straw reached the ceiling. ‘Spin this tonight,’ he said, ‘and you shall be my Rani.’
+
+When she was alone, the dwarf came once more.
+
+‘What will you give me for this final task?’ he asked.
+
+‘I have nothing left,’ she whispered.
+
+‘Then promise me,’ said the little man, ‘the first child born to you when you are Rani.’
+
+‘That may never happen,’ she thought. Desperate, she agreed.
+
+Again, the charkha spun, the song rang out, and by dawn the hall blazed with gold. The Raja kept his word. Lila was crowned Rani, and soon after, she gave birth to a fair-skinned baby boy.
+
+One day, as she sat in the zenana cradling her child, the dwarf suddenly appeared.
+
+‘Now,’ he said, ‘you must give me what you promised.’
+
+The Rani wept and offered him jewels, silks, even half the treasury. But he shook his head.
+
+‘I will give you three days,’ he said. ‘If in that time you learn my name, you may keep your child.’
+
+That night, the Rani could not sleep. She sent swift horsemen across the kingdom to gather every strange name in the land. The next day, the dwarf came, and she began: ‘Is your name Gopal? Shankar? Lalji? Banwari?’
+
+‘No, Rani, that is not my name,’ he said, grinning.
+
+On the second day, she tried foolish names: ‘Are you Kambakht? Nakkal? Chotu? Lambu? Hoda?’
+
+Still, he laughed. ‘No, Rani, that is not my name.’
+
+On the third morning, a messenger returned, breathless. ‘Maharani,’ he said, ‘I climbed the hills beyond the jungle. In a clearing, I saw a tiny hut. Before it, a fire burned, and around it danced a crooked little man on one leg, singing:
+
+“Khush hoon main, kal banunga bap,  
+Aaj pakwaan, kal roti banaap!  
+Naachoon, gaaoon, hasoon duniya,  
+Rani ke bete ka naam loon main jahaan!  
+Pata nahin uss Rani ko,  
+Mera naam hai Rumpelstiltskin!”’
+
+When the Rani heard this, she clapped her hands in joy. That evening, when the dwarf came, she sat upon her throne, the court gathered round, and the child held before her.
+
+The little man rubbed his hands, cackling. ‘Well, Rani, what is my name?’
+
+‘Is it Moti?’ she asked.
+
+‘No, Rani!’
+
+‘Is it Bhola? Chirya? Tikdam?’
+
+‘No, no, no!’
+
+She leaned forward, eyes sparkling. ‘Could your name be… Rumpelstiltskin?’
+
+The dwarf shrieked, ‘Koi dayan ne bataya! Koi dayan ne bataya!’ He stamped his foot in rage so hard that it sank deep into the marble floor. He tugged and pulled, but could not free it, and finally hopped away, howling.
+
+The court burst into laughter. The child giggled, the nurse clapped, and the Rani smiled.
+
+‘Good day to you, little man!’ called a minister. ‘And happy feasting, Mr Rumpelstiltskin!’

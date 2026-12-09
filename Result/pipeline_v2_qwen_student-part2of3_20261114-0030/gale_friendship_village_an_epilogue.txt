@@ -1,0 +1,97 @@
+STORY: gale_friendship_village_an_epilogue
+
+== SKELETON ==
+CHARACTERS:
+- Calliope (C1): a village woman; employer of Peleg. Arc: comes to terms with a painful truth about a past relationship and the cost of inner light without worldly strength
+- Peleg (C2): a woodcutter; employer of Calliope. Arc: reveals a buried emotional history and chooses silence over reopening old wounds
+- Linda (C3): a woman of inner depth and feeling; husband of the clerk. Arc: lived with intensity but disappeared into hardship and obscurity
+- the clerk (C4): Linda's husband; wife of Linda. Arc: shared Linda's inner fire but was unable to secure a stable life
+- the narrator (C5): an observer and listener. Arc: gains insight into hidden lives and the weight of unspoken truths
+- Mrs. Proudfit (C6): a refined woman of status; mother of Linda
+- Clementina (C7): a lady of breeding; sister of Linda
+EVENTS:
+- E1 [gale_friendship_village_an_epilogue_01] The woodcutter returns to the woodshed and the village woman leaves the room.
+- E2 [gale_friendship_village_an_epilogue_01] The narrator reflects on the woodcutter's story and thinks of a woman named Linda. (because of E1)
+- E3 [gale_friendship_village_an_epilogue_01] The village woman gives the narrator a photograph and identifies the woman in it as the one the woodcutter loved. (because of E2)
+- E4 [gale_friendship_village_an_epilogue_01] The village woman confirms the identity through shared details from the woodcutter's story. (because of E3)
+- E5 [gale_friendship_village_an_epilogue_02] The village woman describes the woman called Linda as having an inner light that set her apart from her family. (because of E4)
+- E6 [gale_friendship_village_an_epilogue_03] The village woman recalls how Linda brought home a clerk who shared her inner fire. (because of E5)
+- E7 [gale_friendship_village_an_epilogue_03] Linda and the clerk elope with nothing, defying her family's expectations. (because of E6)
+- E8 [gale_friendship_village_an_epilogue_03] Linda's family cuts off contact, and all trace of her is lost. (because of E7)
+- E9 [gale_friendship_village_an_epilogue_04] The village woman goes to the woodshed to confirm the truth with the woodcutter. (because of E8)
+- E10 [gale_friendship_village_an_epilogue_04] The woodcutter stops working and agrees not to reveal the truth to Linda's mother. (because of E9)
+- E11 [gale_friendship_village_an_epilogue_04] The village woman and the narrator decide to wait before telling Linda's mother what they know. (because of E10)
+- E12 [gale_friendship_village_an_epilogue_04] The village woman reflects on how inner light is not enough without strength to endure hardship. (because of E11)
+- E13 [gale_friendship_village_an_epilogue_04] The village woman wonders if Linda's family had possessed inner light, the tragedy might have been avoided. (because of E12)
+CONFLICT: The discovery of a lost love and the moral dilemma of whether to reveal a painful truth that could reopen old wounds.
+RESOLUTION: The characters choose silence, recognizing that some truths may cause more harm than healing.
+THEME: Inner depth and emotional truth are fragile without the strength to sustain them in a harsh world.
+TONE: Reflective, melancholic, and quietly sorrowful.
+
+== CSIs (30) ==
+scene | span | category | foreignness
+01 | Peleg | names | 2
+01 | Calliope | names | 2
+01 | woodshed | material_culture | 3
+01 | axe | material_culture | 2
+01 | flute | material_culture | 2
+01 | brown earthen baking dishes | material_culture | 3
+01 | village bric-a-brac | material_culture | 3
+01 | Linda Loneway | names | 2
+01 | Linda Proudfit | names | 2
+01 | Aunt Nita | names | 2
+01 | Mis' Ordway | names | 2
+02 | silk | material_culture | 1
+02 | imported kinds | material_culture | 2
+02 | horses and carriages | material_culture | 3
+02 | ballroom | material_culture | 3
+02 | kid | material_culture | 3
+02 | handwork | material_culture | 2
+02 | Mis' Proudfit | names | 2
+02 | Clementina | names | 2
+02 | cooking-stove hearth | material_culture | 3
+03 | off to school | institutions | 2
+03 | young clerk | social_culture | 2
+03 | Jason Proudfit | names | 2
+03 | post-office | material_culture | 2
+03 | foreign postage stamps | material_culture | 3
+03 | stone rings | material_culture | 2
+03 | prison | institutions | 1
+04 | Mis' Marsh | names | 2
+04 | Peleg Bemus | names | 2
+04 | snow | ecology | 3
+
+== PLAN ==
+- Peleg (Peleg) -> Gopal [localization] (job: name of the woodcutter, employer of Calliope)
+- Calliope (Calliope) -> Sushila [localization] (job: name of the village woman, employer of Peleg)
+- woodshed (woodshed) -> woodshed [localization] (job: place where woodcutter works and returns to)
+- axe (axe) -> felling axe [localization] (job: tool used by woodcutter, symbol of labor)
+- flute (flute) -> bansuri [localization] (job: contrasted with axe as less vital music)
+- baking dishes (brown earthen baking dishes) -> khurja pottery [localization] (job: earthenware symbolizing purity and simplicity)
+- bric-a-brac (village bric-a-brac) -> plastic decorations [localization] (job: cheap decorative items, contrast to pure forms)
+- Linda Loneway (Linda Loneway) -> Lalita Mehra [localization] (job: original name of the woman the woodcutter loved)
+- Linda Proudfit (Linda Proudfit) -> Lalita Shukla [localization] (job: married name, linked to elite family)
+- Aunt Nita (Aunt Nita) -> Chachi Shukla [localization] (job: familiar name for Mrs. Proudfit, shows intimacy)
+- Mis' Ordway (Mis' Ordway) -> Mrs. Shukla [localization] (job: name of mother, called 'Aunt' by daughters)
+- silk (silk) -> banarasi silk [localization] (job: luxury fabric showing elite status)
+- imported kinds (imported kinds) -> imported fabrics [localization] (job: foreign goods showing elite taste)
+- horses and carriages (horses and carriages) -> private car [transformation] (job: symbol of aristocratic transport)
+- ballroom (ballroom) -> wedding hall [transformation] (job: site of elite dance and social display)
+- kid (kid) -> fine leather shoes [localization] (job: fine leather, mark of quality clothing)
+- handwork (handwork) -> zari embroidery [localization] (job: handmade detail in clothing, shows care)
+- Mis' Proudfit (Mis' Proudfit) -> Mrs. Shukla [localization] (job: mother, elite status, refined but unlit)
+- Clementina (Clementina) -> Komal [localization] (job: sister, part of elite family)
+- cooking-stove (cooking-stove hearth) -> chulha [localization] (job: domestic hearth, focus of inner reflection)
+- off to school: keep
+- clerk (young clerk) -> clerk [localization] (job: low-status man with inner fire, elopes)
+- Jason Proudfit (Jason Proudfit) -> Mr. Shukla [localization] (job: father, opposes match, represents authority)
+- post-office (post-office) -> post office [localization] (job: public place where family is seen together)
+- postage stamps (foreign postage stamps) -> commemorative stamps [localization] (job: symbol of foreign lands, elite interest)
+- stone rings (stone rings) -> glass bangles [localization] (job: jewelry left behind, symbol of renunciation)
+- prison: keep
+- Mis' Marsh (Mis' Marsh) -> Sushila [localization] (job: name used in dialogue, shows employer role)
+- Peleg Bemus (Peleg Bemus) -> Gopal [localization] (job: full name, marks return of woodcutter)
+- snow (snow) -> monsoon mud [transformation] (job: marks weather, explains shoes, rare in setting)
+- Europe (Europe) -> Dubai [localization] (job: symbol of elite travel and empty ritual)
+- French (French) -> English [localization] (job: foreign language, mark of elite pretense)
+- Proudfits (Proudfits) -> Shukla family [localization] (job: elite family name, repeated for emphasis)

@@ -1,0 +1,58 @@
+STORY: saki_beasts_dusk
+
+== SKELETON ==
+CHARACTERS:
+- Norman Gortsby (C1): observer and judge of others. Arc: moves from cynical detachment to self-doubt and humility after misjudging someone
+- young man (C2): supposedly distressed traveler. Arc: appears desperate, then benefits from a lucky break, but ultimately revealed as possibly deceptive
+- elderly gentleman (C3): earlier bench occupant. Arc: returns to reveal an unexpected truth, challenging assumptions
+EVENTS:
+- E1 [saki_beasts_dusk_01] Norman Gortsby sits on a bench in a public park at dusk, observing people and reflecting on failure.
+- E2 [saki_beasts_dusk_03] An elderly gentleman leaves the bench where Gortsby is sitting. (because of E1)
+- E3 [saki_beasts_dusk_03] A young man sits down beside Gortsby, appearing upset. (because of E2)
+- E4 [saki_beasts_dusk_04] The young man tells Gortsby a story about losing his hotel and all his money in an unfamiliar city. (because of E3)
+- E5 [saki_beasts_dusk_05] Gortsby expresses doubt because the young man cannot produce the soap he claimed to have bought. (because of E4)
+- E6 [saki_beasts_dusk_05] The young man searches his pockets, fails to find the soap, and leaves in frustration. (because of E5)
+- E7 [saki_beasts_dusk_06] Gortsby finds a sealed cake of soap on the ground near the bench. (because of E6)
+- E8 [saki_beasts_dusk_06] Gortsby interprets the soap as proof that the young man told the truth. (because of E7)
+- E9 [saki_beasts_dusk_06] Gortsby chases after the young man and returns the soap. (because of E8)
+- E10 [saki_beasts_dusk_06] Gortsby lends the young man money, believing his story is now confirmed. (because of E9)
+- E11 [saki_beasts_dusk_07] The young man accepts the money and thanks Gortsby before leaving quickly. (because of E10)
+- E12 [saki_beasts_dusk_07] Gortsby reflects on his earlier judgment and feels remorse for doubting the young man. (because of E11)
+- E13 [saki_beasts_dusk_07] Gortsby sees the elderly gentleman searching near the bench. (because of E12)
+- E14 [saki_beasts_dusk_07] Gortsby asks the elderly gentleman if he has lost something. (because of E13)
+- E15 [saki_beasts_dusk_07] The elderly gentleman says he lost a cake of soap. (because of E14)
+CONFLICT: Gortsby struggles to judge whether the young man's story is true, relying on evidence and his own assumptions about human behavior.
+RESOLUTION: Gortsby believes he has confirmed the young man's honesty by finding the soap, but then learns the elderly man also lost soap, casting doubt on the truth of what happened.
+THEME: Appearances and evidence can be misleading, and human judgment is often flawed by assumptions.
+TONE: Cynical at first, then reflective and uncertain, ending with irony and ambiguity.
+
+== CSIs (13) ==
+scene | span | category | foreignness
+01 | Norman Gortsby | names | 2
+01 | the Park | names | 3
+01 | the Row | names | 3
+01 | Hyde Park Corner | names | 3
+03 | half-crown | currency_units | 3
+03 | ninepence | currency_units | 3
+04 | Patagonian Hotel | names | 3
+04 | Berkshire Square | names | 3
+04 | a shilling | currency_units | 3
+04 | twopence | currency_units | 3
+06 | sovereign | currency_units | 3
+06 | Knightsbridge | names | 3
+07 | the Embankment | names | 3
+
+== PLAN ==
+- Norman Gortsby (Norman Gortsby) -> Amitabh Malhotra [localization]
+- the Park (the Park) -> Nawab Wajid Ali Shah Park [localization]
+- the Row (the Row) -> The Mall Road [localization]
+- Hyde Park Corner (Hyde Park Corner) -> Hazratganj Crossing [localization]
+- half-crown (half-crown) -> fifty-rupee note [localization]
+- ninepence: leave out
+- Patagonian Hotel (Patagonian Hotel) -> Gomti Nagar Residency [localization]
+- Berkshire Square (Berkshire Square) -> Vikas Khand [localization]
+- shilling (a shilling) -> twenty-rupee coin [localization]
+- twopence: leave out
+- sovereign (sovereign) -> five-hundred-rupee note [localization]
+- Knightsbridge (Knightsbridge) -> Hazratganj [localization]
+- the Embankment (the Embankment) -> Gomti River Promenade [localization]

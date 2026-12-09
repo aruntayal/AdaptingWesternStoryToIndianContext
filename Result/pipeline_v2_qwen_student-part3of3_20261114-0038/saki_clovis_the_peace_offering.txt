@@ -1,0 +1,76 @@
+STORY: saki_clovis_the_peace_offering
+
+== SKELETON ==
+CHARACTERS:
+- The Baroness (C1): a noblewoman hosting a dramatic entertainment. Arc: begins with social ambition, ends humiliated and socially isolated
+- Clovis (C2): a witty and manipulative advisor. Arc: begins as a collaborator, ends as a quiet avenger
+- Cassandra (C3): a nervous and dutiful actress. Arc: transforms from passive performer to unwitting agent of exposure
+EVENTS:
+- E1 [saki_clovis_the_peace_offering_01] the noblewoman asks the advisor to help organize a play to heal social divisions
+- E2 [saki_clovis_the_peace_offering_01] the advisor suggests a Greek tragedy with stylized violence and movement (because of E1)
+- E3 [saki_clovis_the_peace_offering_02] the noblewoman agrees to play a murderous queen but worries about propriety and casting (because of E2)
+- E4 [saki_clovis_the_peace_offering_02] the advisor assigns the nervous actress the role of a prophetess who foresees doom (because of E3)
+- E5 [saki_clovis_the_peace_offering_03] the advisor and the noblewoman compete for prominence in the production (because of E3, E4)
+- E6 [saki_clovis_the_peace_offering_03] the noblewoman steals complimentary lines meant for the advisor's character (because of E5)
+- E7 [saki_clovis_the_peace_offering_05] the advisor begins privately coaching the prophetess with renewed intensity (because of E6)
+- E8 [saki_clovis_the_peace_offering_04] the prophetess struggles to create appropriate prophecies (because of E4)
+- E9 [saki_clovis_the_peace_offering_04] the advisor rejects the prophetess's attempts as inappropriate or dangerous (because of E8)
+- E10 [saki_clovis_the_peace_offering_05] the advisor subtly alters the prophetess's lines to target the audience (because of E7, E9)
+- E11 [saki_clovis_the_peace_offering_06] the audience gathers, united in anticipation (because of E1, E10)
+- E12 [saki_clovis_the_peace_offering_06] the play proceeds smoothly until the prophetess delivers a political denunciation (because of E10)
+- E13 [saki_clovis_the_peace_offering_06] the audience reacts with outrage and confusion (because of E12)
+- E14 [saki_clovis_the_peace_offering_06] the noblewoman returns to the stage to find the performance collapsing (because of E13)
+- E15 [saki_clovis_the_peace_offering_07] both political factions unite against the noblewoman for her perceived insult (because of E13)
+- E16 [saki_clovis_the_peace_offering_07] the noblewoman loses social standing and sublets her home (because of E15)
+CONFLICT: a noblewoman attempts to use a play to unify a divided community, but her collaborator subverts it to expose her vanity and cause her downfall.
+RESOLUTION: the noblewoman is publicly humiliated when a staged prophecy becomes a real political attack, uniting the audience against her.
+THEME: attempts to manipulate social harmony for personal glory can backfire when hidden rivalries turn to sabotage.
+TONE: satirical and ironic, with a veneer of wit masking social cruelty
+
+== CSIs (19) ==
+scene | span | category | foreignness
+01 | Baroness | names | 2
+01 | Clovis | names | 3
+01 | Reel of Tullochgorum | festivals_rituals | 3
+01 | Agamemnon | names | 2
+01 | Charlotte Corday | names | 3
+01 | Clytemnestra | names | 2
+01 | Sumurun manner | social_culture | 3
+02 | Emily Dushford | names | 3
+02 | Cassandra | names | 2
+02 | seven years' lease | institutions | 2
+03 | panther-skin tunic | material_culture | 3
+03 | Sumurun manner | social_culture | 3
+04 | George the Fifth | names | 2
+04 | foxhounds | ecology | 3
+04 | M.F.H. | institutions | 3
+04 | Hunt Secretary | institutions | 3
+05 | Oh, lovely stripling, radiant as the dawn | slang_idiom | 2
+06 | Lady Thistledale | names | 3
+07 | seven years' lease | institutions | 2
+
+== PLAN ==
+- Baroness (Baroness) -> Savitri Devi [localization] (job: noblewoman hosting a play to heal divisions)
+- Clovis (Clovis) -> Vikram Singh [localization] (job: witty, manipulative advisor)
+- Cassandra (Cassandra) -> Lata [localization] (job: nervous, dutiful actress playing prophetess)
+- Reel of Tullochgorum (Reel of Tullochgorum) -> Bhagoria Festival [localization] (job: foreign cultural event symbolizing unity)
+- Agamemnon (Agamemnon) -> Mahabharata [localization] (job: Greek tragedy reference for the play)
+- Charlotte Corday (Charlotte Corday) -> Rani Lakshmibai [localization] (job: misplaced historical figure, shows Baroness's ignorance)
+- Clytemnestra (Clytemnestra) -> Draupadi [localization] (job: murderous queen role the noblewoman takes)
+- Sumurun manner (Sumurun manner) -> thandai [localization] (job: exotic performance style, adds pretension)
+- Emily Dushford (Emily Dushford) -> Meera [localization] (job: name of another woman suggested for acrobatic role)
+- seven years' lease: keep
+- panther-skin tunic (panther-skin tunic) -> saffron dhoti [localization] (job: costume causing controversy, marks advisor's prominence)
+- George V (George the Fifth) -> President of India [localization] (job: monarch to praise in prophecy, now inappropriate)
+- foxhounds (foxhounds) -> cricket team [localization] (job: local elite interest, prediction risks offending)
+- M.F.H. (M.F.H.) -> mela organizer [localization] (job: elite hunting role, shows superstition)
+- Hunt Secretary (Hunt Secretary) -> temple committee head [localization] (job: official role, present and superstitious)
+- radiant as the dawn: keep
+- Lady Thistledale (Lady Thistledale) -> Sushila Devi [localization] (job: audience member who leads outrage)
+- County (County) -> district [localization] (job: social unit divided by politics)
+- Greek (Greek) -> Western [localization] (job: foreign culture seen as too bold)
+- Hygiene (Hygiene) -> moral education [localization] (job: euphemism to justify controversial content)
+- Parliamentary (Parliamentary) -> local self-government [localization] (job: political system attacked in prophecy)
+- Providence (Providence) -> fate [transformation] (job: ironic reference to luck in amateur theatre)
+- Trojans (Trojans) -> village [localization] (job: generic doom cry, lacks specificity)
+- Troy (Troy) -> our town [localization] (job: symbol of doomed city)

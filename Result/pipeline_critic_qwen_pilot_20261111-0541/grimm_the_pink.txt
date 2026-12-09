@@ -1,0 +1,155 @@
+STORY: grimm_the_pink
+
+== SKELETON ==
+CHARACTERS:
+- queen (C1): the mother of the king's son; mother of king's son; wife of king. Arc: She suffers unjust imprisonment but remains faithful and is eventually vindicated before her death.
+- king's son (C2): the child with the power of wishing; son of queen; son of king; companion of maiden. Arc: He grows from a helpless child into a just ruler who restores truth and justice.
+- king (C3): the father and ruler; husband of queen; father of king's son. Arc: He moves from anger and injustice to recognition of the truth, but dies in grief.
+- maiden (C4): the companion created by the king's son; companion and later wife of king's son. Arc: She evolves from a created companion to a loyal partner who refuses to commit murder and is ultimately restored to human form.
+- cook (C5): the servant who betrays the royal family. Arc: He begins as a scheming servant and ends punished for his crimes, transformed and imprisoned.
+EVENTS:
+- E1 [grimm_the_pink_01] The queen, who has no children, prays daily in the garden for a child.
+- E2 [grimm_the_pink_01] An angel appears and tells the queen she will have a son with the power to make wishes come true. (because of E1)
+- E3 [grimm_the_pink_01] The queen gives birth to a son and the king is overjoyed. (because of E2)
+- E4 [grimm_the_pink_01] The cook steals the child while the queen sleeps and frames her by placing animal blood on her clothes. (because of E3)
+- E5 [grimm_the_pink_01] The king believes the queen lost the child to wild beasts and imprisons her in a sealed tower to die. (because of E4)
+- E6 [grimm_the_pink_01] Two angels in the form of doves bring food to the queen in the tower twice daily for seven years. (because of E5)
+- E7 [grimm_the_pink_02] The cook raises the boy and tells him to wish for a palace and garden. (because of E4)
+- E8 [grimm_the_pink_02] The cook tells the boy to wish for a companion, and a beautiful maiden appears. (because of E7)
+- E9 [grimm_the_pink_02] The cook orders the maiden to kill the boy and bring him the heart and tongue, threatening her life. (because of E8)
+- E10 [grimm_the_pink_02] The maiden refuses to kill the boy and instead kills a hind and gives the cook its heart and tongue. (because of E9)
+- E11 [grimm_the_pink_02] The boy discovers the cook's plot and uses his power to turn him into a poodle that eats burning coals. (because of E10)
+- E12 [grimm_the_pink_03] The boy wishes for the maiden to become a pink flower so he can take her with him on his journey. (because of E11)
+- E13 [grimm_the_pink_03] The boy, carrying the flower and followed by the poodle, returns to his homeland and visits the tower. (because of E12)
+- E14 [grimm_the_pink_03] The boy uses his power to summon a ladder and speaks to his mother in the tower, promising to free her. (because of E13)
+- E15 [grimm_the_pink_03] The boy disguises himself as a huntsman and enters the king's service. (because of E14)
+- E16 [grimm_the_pink_04] The boy uses his power to summon many deer, which the huntsmen kill and bring to the king. (because of E15)
+- E17 [grimm_the_pink_05] At a feast, the boy wishes for someone to ask about the queen in the tower, and the marshal speaks up. (because of E16)
+- E18 [grimm_the_pink_05] The boy reveals his identity, exposes the cook, and restores him to human form before he is imprisoned. (because of E17)
+- E19 [grimm_the_pink_06] The boy reveals the maiden in flower form and restores her to human shape. (because of E18)
+- E20 [grimm_the_pink_06] The queen is brought from the tower, dies peacefully, and the king dies in grief; the son marries the maiden. (because of E19)
+CONFLICT: A trusted servant betrays the royal family by stealing the king's son and framing the queen, leading to her imprisonment and the child's exile.
+RESOLUTION: The son returns as an adult, reveals the truth, punishes the traitor, frees his mother, and restores justice before she dies.
+THEME: Truth and justice will eventually prevail, even after long suffering and deception.
+TONE: Moralistic and solemn, with elements of wonder and retribution.
+
+== CSIs (61) ==
+scene | span | category | foreignness
+01 | queen | names | 1
+01 | God | institutions | 1
+01 | angel | institutions | 2
+01 | king | names | 1
+01 | son or a daughter | social_norms | 1
+01 | wild beasts | material_culture | 2
+01 | clear stream | ecology | 1
+01 | cook | social_culture | 1
+01 | apron | material_culture | 2
+01 | hen | ecology | 1
+01 | nurse | social_culture | 1
+01 | high tower | material_culture | 2
+01 | sun nor moon | ecology | 1
+01 | walled up | material_culture | 2
+01 | seven years | currency_units | 1
+01 | white doves | ecology | 2
+01 | heaven | institutions | 2
+02 | palace | material_culture | 2
+02 | garden | material_culture | 1
+02 | nobleman | social_culture | 3
+02 | pretty girl | social_norms | 1
+02 | king’s son | names | 1
+02 | knife | material_culture | 1
+02 | heart and tongue | taboo | 3
+02 | little hind | ecology | 3
+02 | plate | material_culture | 1
+02 | quilt | material_culture | 2
+02 | black poodle | ecology | 3
+02 | gold collar | material_culture | 2
+02 | burning coals | material_culture | 2
+03 | beautiful pink | ecology | 3
+03 | ladder | material_culture | 1
+03 | Beloved mother, Lady Queen | gestures_habits | 2
+03 | strange huntsman | names | 2
+03 | service | social_culture | 1
+03 | deer | ecology | 3
+04 | huntsmen | social_culture | 3
+04 | forest | ecology | 1
+04 | circle | social_culture | 2
+04 | two hundred deer | currency_units | 1
+04 | sixty country carts | material_culture | 2
+05 | entire household | social_norms | 1
+05 | great feast | festivals_rituals | 2
+05 | marshal | institutions | 3
+05 | gracious lord father | gestures_habits | 2
+05 | dog with the golden collar | material_culture | 2
+05 | cook | social_culture | 1
+05 | white apron | material_culture | 2
+05 | knife | material_culture | 1
+05 | deepest dungeon | material_culture | 3
+06 | waiting-maids | social_culture | 3
+06 | attendants | social_culture | 1
+06 | royal table | material_culture | 2
+06 | gracious and merciful God | institutions | 2
+06 | two white doves | ecology | 2
+06 | angels of heaven | institutions | 2
+06 | aged king | names | 1
+06 | torn in four pieces | taboo | 3
+06 | grief consumed the king’s heart | social_norms | 1
+06 | married the beautiful maiden | social_norms | 2
+06 | flower in his pocket | material_culture | 3
+
+== PLAN ==
+- queen: keep
+- God (God; gracious and merciful God) -> Bhagwan [localization]
+- angel (angel) -> devta [localization]
+- king: keep
+- son or daughter: keep
+- wild beasts in garden (wild beasts) -> javā, bhediya, sher [localization]
+- stream: keep
+- cook (cook) -> bhojnalaya sevak [localization]
+- apron (apron; white apron) -> dhoti tucked for work [transformation]
+- hen: keep
+- nurse (nurse) -> dai [localization]
+- high tower (high tower) -> granthi-stambh [localization]
+- sun: keep
+- walled up (walled up) -> sīlā bandhan [localization]
+- seven years: keep
+- doves (white doves; two white doves) -> kabootar [localization]
+- heaven (heaven) -> swarg [localization]
+- palace (palace) -> rāj mahal [localization]
+- garden: keep
+- nobleman (nobleman) -> sardār [localization]
+- girl: keep
+- king’s son: keep
+- knife (knife) -> chhurī [localization]
+- collecting heart and tongue (heart and tongue) -> collecting tilak ingredients [transformation]
+- hind (little hind) -> harn [localization]
+- plate (plate) -> thālī [localization]
+- quilt (quilt) -> razāī [localization]
+- poodle (black poodle) -> kutte ka rūp [transformation]
+- collar (gold collar) -> kānchī [localization]
+- eating burning coals (burning coals) -> agni-bhakṣhī [localization]
+- pink (beautiful pink) -> gulābī [localization]
+- ladder (ladder) -> sīḍhī [localization]
+- addressing mother as Lady Queen (Beloved mother, Lady Queen) -> Mātāji, Rāni Mā [localization]
+- huntsman (strange huntsman) -> shikārī [localization]
+- service (service) -> rāj sevā [localization]
+- deer (deer) -> harn [localization]
+- huntsmen (huntsmen) -> shikārī gaṇ [localization]
+- forest: keep
+- hunting circle (circle) -> shikār parikramā [transformation]
+- two hundred: keep
+- country carts (sixty country carts) -> bailgādī [localization]
+- household (entire household) -> kutumb [localization]
+- great feast (great feast) -> bhoj [localization]
+- marshal (marshal) -> senāpati [localization]
+- addressing father as lord (gracious lord father) -> Pitāji, Mahārāj [localization]
+- golden collar (dog with the golden collar) -> suvarṇ kānchī [localization]
+- dungeon (deepest dungeon) -> kārāgār [localization]
+- waiting-maids (waiting-maids) -> sakhīs [localization]
+- attendants (attendants) -> sevikās [localization]
+- royal table (royal table) -> rāj bhojpatra [localization]
+- angels (angels of heaven) -> devtā [localization]
+- dismemberment: leave out
+- grief causing death: keep
+- marriage (married the beautiful maiden) -> vivāh [localization]
+- pink flower (flower in his pocket) -> gulāb phūl [localization]

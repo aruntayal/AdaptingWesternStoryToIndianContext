@@ -1,0 +1,50 @@
+{
+  "story_id": "s001",
+  "profile": {
+    "country": "India",
+    "sub_region": "hindi-belt",
+    "setting": "rural",
+    "era": "contemporary",
+    "register": "indian_english_simple",
+    "state": "uttar-pradesh",
+    "community": null,
+    "setting_id": null,
+    "target": null
+  },
+  "system": "b1",
+  "adapted_text": "A monkey ...",
+  "plan": [
+    {
+      "entity_id": "ent_log",
+      "strategy": "substitute",
+      "target": "a charpai frame",
+      "rationale": "local carpentry",
+      "evidence_ids": [
+        "kb1"
+      ]
+    }
+  ],
+  "issues_by_round": [
+    [
+      {
+        "span": "charpai frame",
+        "scene_id": "s001_01",
+        "type": "preservation",
+        "severity": "major",
+        "suggestion": "keep the wedge mechanism"
+      }
+    ]
+  ],
+  "metrics": {
+    "event_f1": 0.9
+  },
+  "cost": 0.01,
+  "latency": 2.5,
+  "model_ids": {
+    "gen": "qwen"
+  },
+  "prompt_hashes": {
+    "gen": "abc"
+  },
+  "seed": 1
+}

@@ -1,0 +1,148 @@
+STORY: o_henry_sixes_sevens_the_pride_of_the_cities
+
+== SKELETON ==
+CHARACTERS:
+- New Yorker (C1): a city resident enjoying a summer evening. Arc: opens up to a stranger but remains committed to his city's superiority, ending with a reaffirmed but unchallenged belief in his home's greatness
+- Man from Topaz City (C2): a visitor from a small western town. Arc: seeks connection and shares pride in his hometown, remaining unchanged but expressing consistent loyalty to his origins
+EVENTS:
+- E1 [o_henry_sixes_sevens_the_pride_of_the_cities_01] Many residents of the city are away for the summer, leaving a quieter atmosphere behind.
+- E2 [o_henry_sixes_sevens_the_pride_of_the_cities_01] The New Yorker sits alone at a roof garden, content despite minor discomforts, because his family is away. (because of E1)
+- E3 [o_henry_sixes_sevens_the_pride_of_the_cities_01] The man from Topaz City arrives at the roof garden, feeling lonely and seeking company.
+- E4 [o_henry_sixes_sevens_the_pride_of_the_cities_01] The New Yorker, feeling unusually bold, nods to the stranger as a gesture of welcome. (because of E2, E3)
+- E5 [o_henry_sixes_sevens_the_pride_of_the_cities_02] The man from Topaz City joins the New Yorker at his table and begins sharing his life story. (because of E4)
+- E6 [o_henry_sixes_sevens_the_pride_of_the_cities_02] The New Yorker becomes slightly more engaged and orders drinks for both of them. (because of E5)
+- E7 [o_henry_sixes_sevens_the_pride_of_the_cities_03] The New Yorker begins praising the city's architecture, expecting admiration from the visitor. (because of E6)
+- E8 [o_henry_sixes_sevens_the_pride_of_the_cities_03] The man from Topaz City responds by praising his own town's features, ignoring the New Yorker's points. (because of E7)
+- E9 [o_henry_sixes_sevens_the_pride_of_the_cities_03] The New Yorker shifts the conversation to hotels, trying to highlight his city's superiority. (because of E8)
+- E10 [o_henry_sixes_sevens_the_pride_of_the_cities_03] The man from Topaz City counters with a story about law enforcement in his town. (because of E9)
+- E11 [o_henry_sixes_sevens_the_pride_of_the_cities_04] The New Yorker brings up the police department, again seeking validation of the city's greatness. (because of E10)
+- E12 [o_henry_sixes_sevens_the_pride_of_the_cities_04] The man from Topaz City responds with another anecdote about crime and justice in his town. (because of E11)
+- E13 [o_henry_sixes_sevens_the_pride_of_the_cities_04] The New Yorker shifts to praising Broadway at night as a marvel of urban life. (because of E12)
+- E14 [o_henry_sixes_sevens_the_pride_of_the_cities_04] The man from Topaz City tells a story about a local resident who slept for days without waking. (because of E13)
+- E15 [o_henry_sixes_sevens_the_pride_of_the_cities_05] The New Yorker praises the city's rapid construction and artistic achievements. (because of E14)
+- E16 [o_henry_sixes_sevens_the_pride_of_the_cities_05] The man from Topaz City responds with a claim about gambling and local events. (because of E15)
+- E17 [o_henry_sixes_sevens_the_pride_of_the_cities_06] The performance ends and the audience begins to leave. (because of E16)
+- E18 [o_henry_sixes_sevens_the_pride_of_the_cities_06] The two men shake hands on the sidewalk, maintaining their mutual but unshared pride. (because of E17)
+- E19 [o_henry_sixes_sevens_the_pride_of_the_cities_06] The New Yorker claims the city leads in noise, trying to make a final point. (because of E18)
+- E20 [o_henry_sixes_sevens_the_pride_of_the_cities_06] The man from Topaz City begins to counter with a story about noise in his town, but is drowned out by passing traffic. (because of E19)
+CONFLICT: Two men from different places each try to assert the superiority of their hometown, but neither listens to the other, creating a humorous competition of pride.
+RESOLUTION: The conversation ends without resolution, as both men part still believing in their city's greatness, with the final point lost in the noise of the city.
+THEME: Pride in one's home can lead to humorous miscommunication when people fail to listen to each other.
+TONE: Humorous and light-hearted, with irony and gentle satire of regional pride.
+
+== CSIs (56) ==
+scene | span | category | foreignness
+01 | Mr. Kipling | names | 2
+01 | New York | names | 1
+01 | panama | material_culture | 2
+01 | roof-garden table | material_culture | 2
+01 | July | festivals_rituals | 1
+01 | vaudeville | social_culture | 3
+01 | bay | ecology | 2
+01 | chamois | ecology | 3
+01 | ’phone | material_culture | 1
+01 | rimless eyeglasses | material_culture | 2
+01 | September | festivals_rituals | 1
+01 | Topaz City, Nevada | names | 3
+01 | Nevada | names | 2
+01 | widower’s face | gestures_habits | 2
+01 | metropolitan draught | ecology | 2
+02 | pard | slang_idiom | 3
+02 | broad-brimmed hat | material_culture | 2
+02 | Doctor Wiley experimental station | institutions | 3
+02 | ballet | social_culture | 2
+02 | Bolivian peasants | names | 3
+02 | Norwegian fisher maidens | names | 3
+02 | Marie Antoinette | names | 3
+02 | Central Park West | names | 3
+02 | fish fry | social_culture | 3
+02 | Eighth Avenue | names | 3
+02 | Ninth | names | 3
+02 | cortege | festivals_rituals | 2
+02 | hearse | material_culture | 2
+02 | undertaker | institutions | 2
+03 | Flatiron Building | names | 3
+03 | stage robbers | social_culture | 3
+03 | Pennsylvania stogie | material_culture | 3
+03 | saloon | material_culture | 3
+03 | Red Nose Thompson | names | 3
+03 | Rockies | ecology | 3
+04 | Rhine wine and seltzer | material_culture | 3
+04 | Fifth Avenue | names | 3
+04 | mil- | slang_idiom | 2
+04 | Reub Stegall | names | 3
+04 | forty-five | material_culture | 3
+04 | Langley flying machine | material_culture | 3
+04 | Broadway | names | 2
+04 | electrics | material_culture | 2
+05 | rapid transit system | material_culture | 2
+05 | Depew and Ford | names | 3
+05 | Asbestos | names | 2
+05 | elevator | material_culture | 1
+06 | alcoholic gravity | gestures_habits | 2
+06 | elevated | material_culture | 3
+06 | surface cars | material_culture | 3
+06 | cabmen | social_culture | 2
+06 | newsboys | social_culture | 3
+06 | everglades | ecology | 3
+06 | Sousa’s band | names | 3
+06 | repeating candidate | institutions | 3
+06 | express wagon | material_culture | 3
+
+== PLAN ==
+- Mr. Kipling (Mr. Kipling) -> Mr. Sharma [localization]
+- New York (New York) -> Varanasi [localization]
+- panama (panama) -> terai topi [localization]
+- roof garden (roof-garden table) -> chhat terrace [localization]
+- July: keep
+- vaudeville (vaudeville) -> nautanki [localization]
+- bay (bay) -> Ganga riverfront [localization]
+- chamois: leave out
+- telephone: keep
+- rimless eyeglasses (rimless eyeglasses) -> steel-rimmed spectacles [localization]
+- September: leave out
+- Topaz City (Topaz City, Nevada) -> Chandauli [localization]
+- Nevada (Nevada) -> eastern UP [localization]
+- widower’s face (widower’s face) -> solitary elder [transformation]
+- metropolitan draught (metropolitan draught) -> summer heat [localization]
+- pard (pard) -> bhaiya [localization]
+- broad-brimmed hat (broad-brimmed hat) -> gamchha on head [localization]
+- Doctor Wiley experimental station: leave out
+- ballet (ballet) -> classical Kathak [localization]
+- Bolivian: leave out
+- Norwegian: leave out
+- Marie Antoinette: leave out
+- Central Park West (Central Park West) -> Assi Ghat [localization]
+- fish fry (fish fry) -> teliya machhli [localization]
+- Eighth Avenue (Eighth Avenue) -> Kachori Gali [localization]
+- Ninth (Ninth) -> Durga Kund [localization]
+- cortege (cortege) -> antim sanskar procession [localization]
+- hearse (hearse) -> wooden bier [localization]
+- undertaker (undertaker) -> dom caste worker [localization]
+- Flatiron Building (Flatiron Building) -> Bharat Kala Bhavan [localization]
+- stage robbers (stage robbers) -> dacoits [localization]
+- stogie (Pennsylvania stogie) -> beedi [localization]
+- saloon (saloon) -> chai dhaba [localization]
+- Red Nose Thompson (Red Nose Thompson) -> Ghasi Ram [localization]
+- Rockies (Rockies) -> Vindhyas [localization]
+- Rhine wine and seltzer (Rhine wine and seltzer) -> nimbu pani [localization]
+- Fifth Avenue (Fifth Avenue) -> Godowlia [localization]
+- millionaires (mil-) -> zamindars [localization]
+- Reub Stegall (Reub Stegall) -> Ramu Chaudhary [localization]
+- forty-five (forty-five) -> revolver [localization]
+- Langley flying machine (Langley flying machine) -> patang [localization]
+- Broadway (Broadway) -> Dashashwamedh Ghat at night [localization]
+- electric lights (electrics) -> diyas and bulbs [localization]
+- rapid transit (rapid transit system) -> rickshaws [localization]
+- Depew and Ford: leave out
+- Asbestos (Asbestos) -> mica [localization]
+- elevator: leave out
+- alcoholic gravity (alcoholic gravity) -> heat-induced drowsiness [transformation]
+- elevated (elevated) -> raised platform [localization]
+- surface cars (surface cars) -> auto-rickshaws [localization]
+- cabmen (cabmen) -> rickshaw pullers [localization]
+- newsboys (newsboys) -> chai boys [localization]
+- everglades (everglades) -> flooded fields [localization]
+- Sousa’s band (Sousa’s band) -> bajan group [localization]
+- repeating candidate (repeating candidate) -> lifelong sarpanch [localization]
+- express wagon (express wagon) -> tonga [localization]

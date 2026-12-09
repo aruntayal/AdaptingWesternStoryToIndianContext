@@ -1,0 +1,97 @@
+STORY: scott_viger_the_desjardins
+
+== SKELETON ==
+CHARACTERS:
+- Adèle (C1): a daughter; sister of Charles; sister of Philippe. Arc: moves from hope to resignation as she witnesses her brother's recurring madness and accepts the family's isolation
+- Charles (C2): the elder brother; brother of Adèle; brother of Philippe. Arc: descends into recurring delusion tied to a historical military campaign, briefly regains awareness, then returns to madness
+- Philippe (C3): the younger brother; brother of Adèle; brother of Charles. Arc: gives up personal happiness to become caretaker of his siblings, embracing isolation as duty
+EVENTS:
+- E1 [scott_viger_the_desjardins_03] the younger brother begins courting someone and plans a future with them
+- E2 [scott_viger_the_desjardins_04] the elder brother declares 'I am the Great Napoleon!' during a meal, revealing the onset of madness
+- E3 [scott_viger_the_desjardins_05] the younger brother resolves to end the family lineage and live in isolation after the elder brother's breakdown (because of E2)
+- E4 [scott_viger_the_desjardins_05] the elder brother wakes from days of silence and asks what has happened (because of E2)
+- E5 [scott_viger_the_desjardins_06] the younger brother thrusts his fingers into the elder brother's hair as a gesture of comfort and loyalty after the elder brother kneels and breaks down (because of E4)
+- E6 [scott_viger_the_desjardins_07] the elder brother begins reenacting a military campaign each winter, preparing for the invasion of Russia (because of E2)
+- E7 [scott_viger_the_desjardins_07] the younger brother waits for the elder brother after his patrols and helps him dismount (because of E6)
+- E8 [scott_viger_the_desjardins_08] the daughter brings the elder brother a bowl of gruel during an illness
+- E9 [scott_viger_the_desjardins_08] the elder brother momentarily recognizes the daughter and kisses her, showing a brief return to sanity (because of E8)
+- E10 [scott_viger_the_desjardins_08] the elder brother relapses into madness when winter returns and resumes preparations for the invasion of Russia (because of E9)
+- E11 [scott_viger_the_desjardins_07] the elder brother experiences days of deep despair each summer, which the daughter calls the Waterloo days (because of E6)
+- E12 [scott_viger_the_desjardins_08] the elder brother has two Waterloo days in one year, leading to a severe episode and bed rest (because of E11)
+- E13 [scott_viger_the_desjardins_03] the younger brother stops courting and gives up his romantic future to care for his siblings (because of E2)
+CONFLICT: a family grapples with inherited madness as one brother descends into delusion, forcing the others to sacrifice their futures to care for him and preserve their isolation.
+RESOLUTION: the siblings accept their roles—caretaking, delusion, and silence—and continue their isolated life without hope of return to normalcy or continuation of the family line.
+THEME: the burden of inherited trauma and the cost of loyalty within a family fractured by madness.
+TONE: melancholic and restrained, with moments of quiet heroism and deep sorrow.
+
+== CSIs (30) ==
+scene | span | category | foreignness
+01 | Blanche | names | 3
+01 | Viger | names | 3
+01 | Lombardy poplars | ecology | 3
+01 | marsh marigolds | ecology | 3
+01 | fire-flies | ecology | 2
+01 | musk-rats | ecology | 3
+02 | Adèle Desjardin | names | 3
+02 | Charles | names | 2
+02 | Philippe | names | 3
+02 | parish | institutions | 3
+02 | Convent of the Sacre Cœur | institutions | 3
+02 | Sacre Cœur | names | 3
+03 | candles | material_culture | 2
+03 | piano | material_culture | 2
+03 | Partant pour la Syrie | festival_rituals | 3
+03 | La Marseillaise | festival_rituals | 3
+03 | Aux armes, citoyens! | slang_idiom | 3
+04 | Life of Napoleon Buonaparte | material_culture | 2
+04 | Buonaparte | names | 3
+05 | church bells | institutions | 2
+05 | Sunday | festival_rituals | 1
+07 | snow | ecology | 3
+07 | sleet | ecology | 3
+07 | quarries | ecology | 2
+07 | beech-groves | ecology | 3
+07 | glass | material_culture | 2
+08 | gruel | material_culture | 2
+08 | Sire | gestures_habits | 3
+08 | King of Rome | institutions | 3
+08 | Empress | institutions | 3
+
+== PLAN ==
+- Blanche: leave out
+- Viger (Viger) -> Khirwa [localization] (job: village name establishing setting)
+- Lombardy poplar (Lombardy poplars) -> eucalyptus trees [localization] (job: visual marker of landscape)
+- marsh marigold (marsh marigolds) -> kachnar blossoms [localization] (job: seasonal plant indicating wetland)
+- fire-fly (fire-flies) -> fireflies [localization] (job: nocturnal natural phenomenon)
+- musk-rat (musk-rats) -> rat [localization] (job: animal indicating wetland habitat)
+- Adèle Desjardin (Adèle Desjardin) -> Lata Verma [localization] (job: daughter's full name)
+- Charles (Charles) -> Amit Verma [localization] (job: elder brother's name)
+- Philippe (Philippe) -> Rahul Verma [localization] (job: younger brother's name)
+- parish: leave out
+- Sacre Cœur (Convent of the Sacre Cœur; Sacre Cœur) -> city girls' college [transformation] (job: convent school indicating education)
+- candle (candles) -> diya [localization] (job: light source for evening gathering)
+- piano (piano) -> harmonium [localization] (job: musical instrument for family entertainment)
+- Partant pour la Syrie (Partant pour la Syrie) -> Alha song [localization] (job: song evoking military departure)
+- La Marseillaise (La Marseillaise) -> Vande Mataram [localization] (job: revolutionary song showing fervor)
+- Aux armes, citoyens (Aux armes, citoyens!) -> Bharat Mata ki jai [localization] (job: battle cry showing revolutionary zeal)
+- Life of Napoleon Buonaparte (Life of Napoleon Buonaparte) -> book on Ashoka [localization] (job: book inspiring delusion)
+- Buonaparte (Buonaparte) -> Ashoka [localization] (job: name variant reinforcing identity)
+- church bells ringing (church bells) -> temple bells ringing [localization] (job: auditory signal of time and ritual)
+- Sunday (Sunday) -> Sunday [localization] (job: day of rest and routine)
+- snow (snow) -> first winter frost [transformation] (job: seasonal trigger for delusion)
+- sleet (sleet) -> cold wind and dust [localization] (job: weather element enhancing delusion)
+- quarry (quarries) -> glass factory blasts [localization] (job: sound source mistaken for cannon)
+- beech-grove (beech-groves) -> sugarcane fields [localization] (job: distant landscape feature)
+- telescope (glass) -> glass lens from factory [localization] (job: device for distant observation)
+- gruel (gruel) -> khichdi [localization] (job: simple food offered during illness)
+- Sire (Sire) -> Maharaj [localization] (job: title showing delusional address)
+- King of Rome (King of Rome) -> Crown Prince [localization] (job: figure in delusional concern)
+- Empress (Empress) -> Queen [localization] (job: royal female figure in delusion)
+- Desjardins (Desjardins) -> Verma [localization] (job: family name indicating isolation)
+- Emperor (Emperor) -> Emperor [localization] (job: ruler to be overthrown in delusion)
+- French (French) -> Braj [localization] (job: language of songs indicating culture)
+- Isidore: leave out
+- Russia: keep
+- Russias: keep
+- Waterloo (Waterloo) -> Kalinga [localization] (job: name for days of despair)
+- Waterloos (Waterloos) -> Kalingas [localization] (job: plural of Waterloo, indicating recurrence)

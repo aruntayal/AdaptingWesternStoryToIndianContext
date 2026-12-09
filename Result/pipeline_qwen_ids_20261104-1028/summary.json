@@ -1,0 +1,12 @@
+{
+ "system": "pipeline",
+ "label": "qwen",
+ "model": "openrouter/qwen/qwen3-235b-a22b-2507",
+ "set": "o_henry_after_twenty_years,o_henry_the_romance_of_a_busy_broker,saki_beasts_fur,lawson_billy_boils_shooting_the_moon,grimm_the_golden_goose",
+ "items": 5,
+ "cost_usd": 0.0,
+ "mean_length_ratio": 0.942,
+ "mean_targets_present": 0.92,
+ "source_left": 4,
+ "major_problems_left": 0
+}

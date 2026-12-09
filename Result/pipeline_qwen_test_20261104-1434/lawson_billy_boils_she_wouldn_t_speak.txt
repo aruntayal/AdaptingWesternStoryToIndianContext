@@ -1,0 +1,68 @@
+STORY: lawson_billy_boils_she_wouldn_t_speak
+
+== SKELETON ==
+CHARACTERS:
+- Joe (C1): one of two traveling workers; traveling companion and mate of Dave. Arc: Becomes increasingly surprised and then resigned as his companion's challenge fails
+- Dave (C2): one of two traveling workers; traveling companion and mate of Joe. Arc: Shifts from casual observation to determined challenge, then to stubborn persistence in trying to make the girl speak
+- the servant girl (C3): a worker at the pub
+EVENTS:
+- E1 [S1] The two workers arrive at the pub during dinner and enter the dining room.
+- E2 [S1] The workers are served silently by the servant girl, who does not respond to greetings. (because of E1)
+- E3 [S1] The other guests finish eating and leave, leaving the workers and the servant girl alone. (because of E2)
+- E4 [S1] The workers continue eating while making loud comments to provoke a reaction from the girl. (because of E3)
+- E5 [S2] Dave decides to make the girl speak and challenges Joe to a bet. (because of E4)
+- E6 [S2] Dave repeatedly asks for more tea to keep the girl engaged and force her to speak. (because of E5)
+- E7 [S2] The girl serves tea without speaking, showing no irritation or emotion. (because of E6)
+- E8 [S2] Dave complains about weak tea, but the girl still does not speak. (because of E7)
+- E9 [S2] Joe expresses doubt that Dave will succeed in making the girl speak. (because of E8)
+- E10 [S2] Dave persists in demanding tea, determined to win the bet. (because of E9)
+- E11 [S2] The workers drink excessive amounts of tea, becoming physically uncomfortable. (because of E10)
+- E12 [S2] The girl continues to serve tea and clean without speaking. (because of E11)
+- E13 [S3] The workers give up and leave their tea unfinished. (because of E12)
+- E14 [S3] The workers sit outside to rest and let the tea settle in their stomachs. (because of E13)
+- E15 [S3] The workers resume their journey. (because of E14)
+CONFLICT: Two workers try to provoke a silent servant girl into speaking, but she remains completely silent despite their persistent efforts.
+RESOLUTION: The workers fail to make the girl speak and eventually give up, leaving without breaking her silence.
+THEME: Silence can be a form of resistance or personal boundary that others cannot easily overcome.
+TONE: Dryly humorous with an undercurrent of respect for quiet determination.
+
+== CSIs (18) ==
+scene | span | category | foreignness
+01 | pub | material_culture | 2
+01 | jackaroo swells | social_culture | 3
+01 | squatter | institutions | 3
+01 | swags | material_culture | 3
+01 | dinin'-room | material_culture | 2
+01 | shearers | social_culture | 3
+01 | swaggies | material_culture | 3
+01 | Good day | gestures_habits | 2
+02 | Darlin' | names | 3
+02 | New Englan' | names | 1
+02 | Stiffner's | names | 3
+02 | Bourke | names | 3
+02 | bank manager | institutions | 2
+02 | hoops | material_culture | 3
+02 | Lady Duff | names | 3
+03 | five-pound note | currency_units | 3
+03 | drownin' the miller | slang_idiom | 3
+04 | track | material_culture | 2
+
+== PLAN ==
+- pub (pub) -> Bel Sharbat [localization]
+- jackaroo (jackaroo swells) -> mazdoor [localization]
+- squatter: leave out
+- swag (swags) -> bamboo basket [localization]
+- dining room (dinin'-room) -> dhaba seating area [localization]
+- shearers (shearers) -> construction workers [localization]
+- swaggie (swaggies) -> migrant laborer [localization]
+- Good day (Good day) -> Namaste [localization]
+- Darling: leave out
+- New England: leave out
+- Stiffner's: leave out
+- bank manager: leave out
+- hoops: leave out
+- Lady Duff: leave out
+- five-pound note (five-pound note) -> hundred-rupee note [localization]
+- drown the miller (drownin' the miller) -> piilo piilo [transformation]
+- track (track) -> highway [localization]
+- Bourke: keep

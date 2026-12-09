@@ -1,0 +1,19 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+grimm_clever_hans_01,Hans,names,2,Word,Personal name / German male name,orig_foreignness=3
+grimm_clever_hans_01,Gretel,names,2,Word,Personal name / German female name,orig_foreignness=3
+grimm_clever_hans_01,"‘Whither away, Hans?’",slang_idiom,3,Situation,Archaic greeting formula,"archaic English for ""where are you going""; orig_foreignness=4"
+grimm_clever_hans_01,"‘Behave well, Hans.’",social_norms,2,Situation,Parental instruction before a visit,orig_foreignness=2
+grimm_clever_hans_01,What do you bring that is good?,social_norms,2,Situation,Visiting etiquette / Gift expectation,Gretel expects a gift from a visitor; orig_foreignness=3
+grimm_clever_hans_01,"‘I bring nothing, I want to have something given me.’",social_norms,2,Situation,Courting visit / Gift-giving,Hans visits his sweetheart and asks for a present; orig_foreignness=3
+grimm_clever_hans_01,hay-cart,material_culture,2,Word,Transport / Farm cart,orig_foreignness=3
+grimm_clever_hans_02,Hans,names,2,Word,Personal name / German male name,orig_foreignness=3
+grimm_clever_hans_02,Gretel,names,2,Word,Personal name / German female name,orig_foreignness=3
+grimm_clever_hans_02,"‘Whither away, Hans?’",slang_idiom,3,Situation,Archaic greeting formula,orig_foreignness=4
+grimm_clever_hans_02,a piece of bacon,taboo,2,Word,Food / Cured pork,pork; could be material_culture; orig_foreignness=3
+grimm_clever_hans_03,Hans,names,2,Word,Personal name / German male name,orig_foreignness=3
+grimm_clever_hans_03,Gretel,names,2,Word,Personal name / German female name,orig_foreignness=3
+grimm_clever_hans_03,"‘Whither away, Hans?’",slang_idiom,3,Situation,Archaic greeting formula,orig_foreignness=4
+grimm_clever_hans_03,rack,material_culture,2,Word,Farm equipment / Fodder rack,orig_foreignness=3
+grimm_clever_hans_03,you should have cast friendly eyes on her,slang_idiom,3,Situation,Idiom / Casting loving glances,sets up the literal joke in the final scene; orig_foreignness=4
+grimm_clever_hans_03,"cut out all the calves’ and sheep’s eyes, and threw them in Gretel’s face",humour,3,Situation,Literal misreading of an idiom,literal sheep's eyes; mother's advice taken literally; orig_foreignness=4
+grimm_clever_hans_03,was no longer the bride of Hans,social_norms,2,Situation,Betrothal / Broken engagement,orig_foreignness=3

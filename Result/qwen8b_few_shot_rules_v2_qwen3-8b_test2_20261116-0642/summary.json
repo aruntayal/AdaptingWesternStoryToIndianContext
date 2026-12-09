@@ -1,0 +1,8 @@
+{
+ "system": "qwen8b_few_shot_rules_v2",
+ "label": "qwen3-8b",
+ "set": "test2",
+ "items": 20,
+ "mean_length_ratio": 0.982,
+ "title_missing": 0
+}

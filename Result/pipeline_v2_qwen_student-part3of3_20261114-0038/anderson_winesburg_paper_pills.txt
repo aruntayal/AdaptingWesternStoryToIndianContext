@@ -1,0 +1,74 @@
+STORY: anderson_winesburg_paper_pills
+
+== SKELETON ==
+CHARACTERS:
+- Doctor Reefy (C1): an old doctor; husband of the tall dark girl. Arc: from isolated eccentric to a man who briefly connects deeply, then returns to solitude with a trace of remembered meaning
+- the tall dark girl (C2): a quiet, wealthy woman; wife of Doctor Reefy. Arc: from emotional isolation and confusion to finding unexpected connection, then death
+- John Spaniard (C3): an old nursery man; friend of Doctor Reefy
+- the bookstore keeper's wife (C4): a patient; wife of the bookstore keeper
+- the bookstore keeper (C5): a husband and patient's companion; husband of the bookstore keeper's wife
+EVENTS:
+- E1 [anderson_winesburg_paper_pills_01] The old doctor lives alone in his office, stuffing scraps of paper into his pockets until they form hard round balls.
+- E2 [anderson_winesburg_paper_pills_01] The doctor's wife dies one year after their marriage.
+- E3 [anderson_winesburg_paper_pills_02] The doctor occasionally throws paper balls at his friend the nursery man as a joke. (because of E1)
+- E4 [anderson_winesburg_paper_pills_03] The tall dark girl visits the doctor because she is pregnant and frightened.
+- E5 [anderson_winesburg_paper_pills_03] The tall dark girl had become pregnant by a silent suitor who bit her during a kiss.
+- E6 [anderson_winesburg_paper_pills_03] The tall dark girl rejects the jeweler's son because his obsession with virginity feels like a disguised lust.
+- E7 [anderson_winesburg_paper_pills_04] The doctor immediately understands the tall dark girl's condition without her speaking. (because of E4)
+- E8 [anderson_winesburg_paper_pills_04] A patient screams and bleeds while having a tooth pulled in the doctor's office.
+- E9 [anderson_winesburg_paper_pills_04] After the patient leaves, the doctor invites the tall dark girl to go driving with him. (because of E7)
+- E10 [anderson_winesburg_paper_pills_05] The tall dark girl and the doctor spend nearly every day together for several weeks. (because of E9)
+- E11 [anderson_winesburg_paper_pills_05] The pregnancy ends in an illness, but the tall dark girl chooses to stay with the doctor. (because of E10)
+- E12 [anderson_winesburg_paper_pills_05] The tall dark girl marries the doctor in the fall. (because of E11)
+- E13 [anderson_winesburg_paper_pills_05] The doctor reads his written thoughts to the tall dark girl during the winter. (because of E12)
+- E14 [anderson_winesburg_paper_pills_05] After reading his thoughts, the doctor laughs and stuffs the papers into his pockets to become hard balls. (because of E13)
+- E15 [anderson_winesburg_paper_pills_05] The tall dark girl dies the following spring. (because of E12)
+CONFLICT: A lonely, eccentric doctor and a quiet, isolated woman find rare understanding in each other, but are unable to overcome the brevity and fragility of connection in a world that values convention.
+RESOLUTION: The two marry and share a brief season of intimacy before the woman dies, leaving the doctor to return to his solitary rituals with a lingering sense of meaning.
+THEME: True connection is rare and fleeting, often found in the overlooked and imperfect, and its value lies not in duration but in depth.
+TONE: Melancholy and reflective, with moments of quiet warmth and subtle irony.
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | Winesburg | names | 3
+01 | doctor | institutions | 1
+01 | jaded white horse | material_culture | 2
+01 | cob pipe | material_culture | 3
+01 | Heffner Block | names | 3
+01 | Paris Dry Goods Company’s store | names | 3
+02 | linen duster | material_culture | 3
+02 | John Spaniard | names | 3
+02 | tree nursery | social_culture | 2
+02 | orchards of Winesburg | names | 3
+02 | frost | ecology | 3
+02 | apples | ecology | 2
+03 | buggy | material_culture | 3
+03 | country roads | material_culture | 2
+04 | bookstore | material_culture | 2
+04 | pulled teeth | institutions | 2
+04 | handkerchief | material_culture | 1
+04 | white dress | material_culture | 2
+04 | I will take you driving into the country with me | social_culture | 2
+05 | city apartments | material_culture | 2
+
+== PLAN ==
+- Winesburg (Winesburg; orchards of Winesburg) -> Varanasi [localization] (job: setting name that evokes small-town isolation)
+- doctor: keep
+- horse-drawn buggy (jaded white horse) -> rickshaw [transformation] (job: vehicle showing outdated, solitary travel)
+- cob pipe (cob pipe) -> brass chillum [localization] (job: habitual object tied to mourning and routine)
+- Heffner Block (Heffner Block) -> Ganga Vihar Complex [localization] (job: building name suggesting decay and obscurity)
+- Paris Dry Goods Company (Paris Dry Goods Company’s store) -> Saraswati Stationers [localization] (job: store beneath office, implies fading commerce)
+- linen duster (linen duster) -> long cotton kurta [localization] (job: coat with large pockets for paper scraps)
+- John Spaniard (John Spaniard) -> Nathu Lal [localization] (job: friend with nursery, represents rural connection)
+- tree nursery (tree nursery) -> mango sapling nursery [localization] (job: source of apples and friend's livelihood)
+- frost (frost) -> morning chill [transformation] (job: seasonal detail marking cold, brittle ground)
+- apples (apples) -> wild ber [localization] (job: symbol of twisted sweetness, rejected fruit)
+- buggy (buggy) -> rickshaw [transformation] (job: vehicle for slow country drives)
+- country roads (country roads) -> village lanes [localization] (job: setting for reflective, isolated travel)
+- bookstore (bookstore) -> bookstall [localization] (job: husband's workplace, implies quiet intellectual life)
+- doctor pulling teeth: keep
+- handkerchief (handkerchief) -> gamcha [localization] (job: item held to mouth during pain)
+- white dress (white dress) -> white sari [localization] (job: clothing stained by blood, shows shock)
+- unmarried couple driving (I will take you driving into the country with me) -> ride in rickshaw to riverbank [transformation] (job: socially bold act, implies intimacy)
+- city apartments (city apartments) -> flats near cantonment [localization] (job: symbol of conventional urban life)
+- Reefy (Reefy) -> Dr. Vajpayee [localization] (job: doctor's surname, slightly unusual)

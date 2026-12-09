@@ -1,0 +1,111 @@
+STORY: o_henry_from_the_cabbys_seat
+
+== SKELETON ==
+CHARACTERS:
+- Jerry (C1): the cab driver; husband of Norah. Arc: begins as a disoriented and irritable worker focused only on payment, but regains clarity and reconnects with joy and love, transforming his attitude from anger to warmth
+- Norah (C2): the young woman, newly married; wife of Jerry. Arc: moves from quiet contentment to brief wonder in a luxurious setting, then returns to reality with peaceful satisfaction in her simple happiness
+- C3 (C3): police sergeant; acquaintance of Jerry
+EVENTS:
+- E1 [S1] A celebration occurs at a family's home, indicating a recent marriage.
+- E2 [S2] Jerry, a cab driver, is present near the celebration, having consumed alcohol and joining in the merriment. (because of E1)
+- E3 [S2] Norah, a young woman from the celebration, approaches Jerry's cab. (because of E1)
+- E4 [S3] Jerry takes Norah into his cab and begins driving, assuming she wants a pleasure ride. (because of E2, E3)
+- E5 [S4] Jerry drives Norah to a public entertainment venue where guests enjoy music and refreshments. (because of E4)
+- E6 [S4] Norah enters the venue and experiences a brief moment of wonder and delight. (because of E5)
+- E7 [S5] After the venue closes, Norah returns to the cab using a numbered check and finds Jerry asleep. (because of E6)
+- E8 [S5] Jerry wakes and demands payment, not recognizing Norah. (because of E7)
+- E9 [S5] Norah reveals she has little money, which angers Jerry. (because of E8)
+- E10 [S5] Jerry becomes furious and decides to take Norah to the police station to report her as a fare dodger. (because of E9)
+- E11 [S6] Jerry brings Norah into the police station and begins to complain to the sergeant. (because of E10)
+- E12 [S6] Jerry suddenly remembers that Norah is his wife, whom he married earlier that evening. (because of E11)
+- E13 [S6] Jerry changes his tone and introduces Norah to the sergeant as his wife. (because of E12)
+- E14 [S6] Norah expresses that she had a nice time, showing quiet happiness. (because of E13)
+CONFLICT: Jerry, disoriented and focused on money, fails to recognize his own wife and treats her as a dishonest passenger, creating a moment of misunderstanding and tension.
+RESOLUTION: Jerry regains his memory, realizes Norah is his wife, and shifts from anger to affection, restoring their connection.
+THEME: True value lies not in wealth or status but in simple human connection and shared joy.
+TONE: Warmly humorous with a touch of irony, ultimately tender and redemptive.
+
+== CSIs (40) ==
+scene | span | category | foreignness
+01 | hansom | material_culture | 3
+01 | Jehu | slang_idiom | 3
+01 | Dante’s imagination | slang_idiom | 3
+01 | toy mandarin | slang_idiom | 2
+01 | peripatetic sarcophagus | slang_idiom | 3
+01 | cherub that sits up aloft | slang_idiom | 3
+01 | Davy Jones’s street and number | slang_idiom | 3
+01 | McGary’s Family Café | names | 2
+01 | Walsh family | names | 2
+01 | Norah Walsh | names | 2
+02 | Jerry O’Donovan | names | 2
+02 | night-hawk | names | 3
+02 | point lace | material_culture | 3
+02 | November violets | ecology | 3
+02 | expressmen | social_culture | 3
+02 | McGary’s oblations | material_culture | 3
+02 | hymeneal scene | festivals_rituals | 3
+02 | high hat | material_culture | 3
+02 | brass-buttoned green coat | material_culture | 3
+02 | bun | slang_idiom | 3
+03 | Fifth avenue | names | 1
+03 | Killisnook | names | 3
+03 | McGary’s liquids | material_culture | 3
+03 | mizzenmast | material_culture | 3
+03 | Steeple Jack | social_culture | 3
+03 | skyscraper | material_culture | 2
+04 | Casino | names | 3
+04 | refreshm’s | material_culture | 3
+04 | jessamine vine | ecology | 3
+04 | motor cars | material_culture | 2
+04 | beer | material_culture | 2
+04 | foulard | material_culture | 3
+05 | pennies | currency_units | 3
+05 | dime | currency_units | 3
+05 | profanity | taboo | 2
+05 | starred heavens | ecology | 2
+06 | green lights | material_culture | 3
+06 | police station | institutions | 2
+06 | sargeant | institutions | 2
+06 | ould man Walsh | names | 2
+
+== PLAN ==
+- hansom (hansom) -> cycle rickshaw [localization]
+- Jehu (Jehu) -> rickshawala [localization]
+- Dante’s imagination: leave out
+- toy mandarin: leave out
+- peripatetic sarcophagus (peripatetic sarcophagus) -> rickshaw with torn curtain [transformation]
+- cherub that sits up aloft: leave out
+- Davy Jones’s street and number (Davy Jones’s street and number) -> Gali number do ke paas [localization]
+- McGary’s Family Café (McGary’s Family Café) -> Chai Dhaba [localization]
+- Walsh family (Walsh family) -> Sharma family [localization]
+- Norah Walsh (Norah Walsh) -> Sunita Sharma [localization]
+- Jerry O’Donovan (Jerry O’Donovan) -> Jitendra Sharma [localization]
+- night-hawk (night-hawk) -> raat ke pankh [localization]
+- point lace (point lace) -> chikan embroidery [localization]
+- November violets (November violets) -> marigold garland [transformation]
+- expressmen: leave out
+- McGary’s oblations (McGary’s oblations) -> prasad from temple [localization]
+- hymeneal scene (hymeneal scene) -> baraat and pheras [localization]
+- high hat (high hat) -> safa (turban) [localization]
+- brass-buttoned green coat (brass-buttoned green coat) -> sehra and sherwani [localization]
+- bun (bun) -> nasha [localization]
+- Fifth avenue (Fifth avenue) -> Dashashwamedh Road [localization]
+- Killisnook: leave out
+- McGary’s liquids (McGary’s liquids) -> thandai [localization]
+- mizzenmast: leave out
+- Steeple Jack (Steeple Jack) -> ladder wala mistry [localization]
+- skyscraper (skyscraper) -> multi-storey temple dharamshala [localization]
+- Casino (Casino) -> melā (fair) at Assi Ghat [localization]
+- refreshments (refreshm’s) -> sweets and namkeen [localization]
+- jessamine vine (jessamine vine) -> bel patra and marigold strings [localization]
+- motor cars (motor cars) -> rickshaw with battery light [localization]
+- beer (beer) -> sugar cane juice with elaichi [localization]
+- foulard (foulard) -> cotton dupatta [localization]
+- pennies (pennies) -> coins (one and two rupee) [localization]
+- dime (dime) -> ten rupee note [localization]
+- profanity (profanity) -> mild oaths like 'Arre Bhagwan' [transformation]
+- starred heavens: keep
+- green lights (green lights) -> diyas on rickshaw [localization]
+- police station: keep
+- sargeant (sargeant) -> sub-inspector [localization]
+- Walsh (ould man Walsh) -> Sharma [localization]

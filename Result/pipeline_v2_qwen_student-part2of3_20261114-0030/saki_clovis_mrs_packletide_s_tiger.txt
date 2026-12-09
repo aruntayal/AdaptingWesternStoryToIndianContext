@@ -1,0 +1,117 @@
+STORY: saki_clovis_mrs_packletide_s_tiger
+
+== SKELETON ==
+CHARACTERS:
+- Mrs. Packletide (C1): a wealthy woman seeking social triumph; employer of Louisa Mebbin; rival of Loona Bimberton. Arc: learns the cost of vanity and deception
+- Louisa Mebbin (C2): the paid companion; employee of Mrs. Packletide. Arc: gains power through blackmail and achieves financial gain
+- Loona Bimberton (C3): a social rival; rival of Mrs. Packletide
+- Clovis (C4): a mocking observer
+EVENTS:
+- E1 [saki_clovis_mrs_packletide_s_tiger_01] the wealthy woman decides to shoot a wild animal to outshine her rival's recent achievement
+- E2 [saki_clovis_mrs_packletide_s_tiger_02] the wealthy woman offers a large sum to villagers for a safe opportunity to shoot an aging wild animal (because of E1)
+- E3 [saki_clovis_mrs_packletide_s_tiger_02] the villagers prepare a trap using a tethered animal and guard the wild animal to keep it nearby (because of E2)
+- E4 [saki_clovis_mrs_packletide_s_tiger_02] the wealthy woman and her paid companion wait on a platform for the wild animal to approach (because of E3)
+- E5 [saki_clovis_mrs_packletide_s_tiger_04] the wealthy woman fires the rifle, killing the tethered animal by mistake while the wild animal dies of fright (because of E4)
+- E6 [saki_clovis_mrs_packletide_s_tiger_04] the paid companion points out that the wild animal shows no bullet wound, revealing the truth (because of E5)
+- E7 [saki_clovis_mrs_packletide_s_tiger_04] the villagers accept the fiction that the wealthy woman killed the wild animal in order to receive the promised payment (because of E6)
+- E8 [saki_clovis_mrs_packletide_s_tiger_04] the wealthy woman enjoys public acclaim and humiliates her rival with gifts and a display of the animal's skin (because of E7)
+- E9 [saki_clovis_mrs_packletide_s_tiger_05] the animal's skin is displayed at a city residence and later at a country estate (because of E8)
+- E10 [saki_clovis_mrs_packletide_s_tiger_05] the wealthy woman wears the animal's skin to a costume ball as part of a proud display (because of E9)
+- E11 [saki_clovis_mrs_packletide_s_tiger_05] a mocking observer teases the wealthy woman with a suggestion that exposes the absurdity of her claimed feat (because of E10)
+- E12 [saki_clovis_mrs_packletide_s_tiger_05] the paid companion hints at the truth of the shooting to the wealthy woman (because of E10)
+- E13 [saki_clovis_mrs_packletide_s_tiger_05] the paid companion implies she will reveal the truth unless paid (because of E12)
+- E14 [saki_clovis_mrs_packletide_s_tiger_05] the wealthy woman agrees to pay the companion to keep silent (because of E13)
+- E15 [saki_clovis_mrs_packletide_s_tiger_06] the paid companion buys a cottage with the money extorted from the wealthy woman (because of E14)
+- E16 [saki_clovis_mrs_packletide_s_tiger_06] the paid companion names the cottage in a way that mocks the incident (because of E15)
+- E17 [saki_clovis_mrs_packletide_s_tiger_06] the wealthy woman abandons big-game hunting due to the high hidden costs (because of E14)
+CONFLICT: a wealthy woman's attempt to gain social prestige through a staged feat is threatened by her companion's knowledge of the truth
+RESOLUTION: the companion blackmails the woman into paying for a cottage, securing silence through financial gain
+THEME: the cost of vanity and the irony of deception
+TONE: satirical and ironic
+
+== CSIs (40) ==
+scene | span | category | foreignness
+01 | Mrs. Packletide | names | 1
+01 | Loona Bimberton | names | 1
+01 | Nimrod | names | 3
+01 | aeroplane | material_culture | 2
+01 | Algerian aviator | names | 2
+01 | Press photographs | social_culture | 2
+01 | lunch | social_culture | 2
+01 | her house in Curzon Street | names | 1
+01 | tiger-skin rug | material_culture | 3
+01 | tiger-claw brooch | material_culture | 3
+02 | thousand rupees | currency_units | 1
+02 | villagers | social_norms | 1
+02 | local jungle | ecology | 1
+02 | memsahib | names | 1
+02 | moonlit and cloudless | ecology | 1
+02 | platform | material_culture | 2
+02 | tree | ecology | 1
+02 | Miss Mebbin | names | 1
+02 | goat | ecology | 1
+02 | tethered | social_culture | 1
+02 | accurately sighted rifle | material_culture | 2
+02 | thumbnail pack of patience cards | material_culture | 3
+03 | Louisa Mebbin | names | 1
+03 | Hindustani | names | 1
+03 | village headman | institutions | 1
+04 | tom-toms | material_culture | 2
+04 | TEXAS WEEKLY SNAPSHOT | names | 2
+04 | NOVOE VREMYA | names | 3
+05 | Manor House | material_culture | 3
+05 | the county | institutions | 3
+05 | County Costume Ball | festivals_rituals | 3
+05 | Diana | names | 3
+05 | Clovis | names | 3
+05 | primeval dance party | social_culture | 3
+05 | Baby Bunting | slang_idiom | 3
+05 | Russian dancing boy | names | 3
+05 | week-end cottage | material_culture | 3
+05 | Dorking | names | 3
+06 | Les Fauves | names | 3
+06 | tiger-lilies | ecology | 3
+
+== PLAN ==
+- Mrs. Packletide (Mrs. Packletide) -> Savitri Malhotra [localization] (job: wealthy woman seeking social triumph)
+- Loona Bimberton (Loona Bimberton) -> Kavita Mehra [localization] (job: social rival with recent achievement)
+- Nimrod (Nimrod) -> Bhima [transformation] (job: symbol of legendary hunter)
+- aeroplane (aeroplane) -> helicopter ride [localization] (job: rival's modern, daring feat)
+- Algerian aviator (Algerian aviator) -> private pilot [localization] (job: exotic pilot enabling rival's feat)
+- Press photographs (Press photographs) -> social media posts [localization] (job: publicity from the feat)
+- lunch (lunch) -> lunch [localization] (job: social event to display triumph)
+- Curzon Street (her house in Curzon Street) -> Bhelupur Road [localization] (job: city residence for elite event)
+- tiger-skin rug (tiger-skin rug) -> tiger-skin rug [localization] (job: trophy of hunting feat)
+- tiger-claw brooch (tiger-claw brooch) -> tiger-tooth pendant [localization] (job: mocking gift to rival)
+- rupees: keep
+- villagers: keep
+- jungle (local jungle) -> forest near Chunar [localization] (job: wild habitat for tiger)
+- memsahib (memsahib) -> ma'am [localization] (job: colonial term for employer)
+- moonlit: keep
+- platform (platform) -> machan [localization] (job: elevated hunting stand)
+- tree (tree) -> peepal tree [localization] (job: support for hunting platform)
+- Miss Mebbin (Miss Mebbin) -> Louisa Mehta [localization] (job: paid companion, later blackmailer)
+- goat (goat) -> goat [localization] (job: bait for tiger)
+- tethered: keep
+- rifle (accurately sighted rifle) -> katta [localization] (job: weapon for shooting)
+- patience cards (thumbnail pack of patience cards) -> solitaire on phone [localization] (job: pastime during wait)
+- Louisa Mebbin (Louisa Mebbin) -> Louisa Mehta [localization] (job: companion who knows the truth)
+- Hindustani: keep
+- headman (village headman) -> pradhan [localization] (job: village authority figure)
+- tom-toms (tom-toms) -> dholak [localization] (job: drums for celebratory noise)
+- TEXAS WEEKLY SNAPSHOT (TEXAS WEEKLY SNAPSHOT) -> India Today [localization] (job: foreign magazine for fame)
+- NOVOE VREMYA (NOVOE VREMYA) -> The Hindu [localization] (job: exotic foreign press)
+- Manor House (Manor House) -> haveli [localization] (job: country estate for display)
+- county (the county) -> local gentry [localization] (job: local elite admirers)
+- Costume Ball (County Costume Ball) -> cultural evening [transformation] (job: fancy dress event for display)
+- Diana (Diana) -> Durga [transformation] (job: mythological huntress costume)
+- Clovis (Clovis) -> Arvind [localization] (job: mocking observer)
+- primeval dance party (primeval dance party) -> tribal costume party [transformation] (job: mock suggestion exposing absurdity)
+- Baby Bunting (Baby Bunting) -> ragged mendicant [transformation] (job: idiom for inadequate attire)
+- Russian dancing boy (Russian dancing boy) -> Kathak dancer [localization] (job: slender figure for comparison)
+- week-end cottage (week-end cottage) -> weekend cottage [localization] (job: cottage bought with blackmail money)
+- Dorking (Dorking) -> Prayagraj [localization] (job: distant place for cottage)
+- Les Fauves: keep
+- tiger-lilies (tiger-lilies) -> tiger-lilies [localization] (job: garden flowers punning on tiger)
+- India: keep
+- Moscow (Moscow) -> Dubai [localization] (job: exotic foreign city)

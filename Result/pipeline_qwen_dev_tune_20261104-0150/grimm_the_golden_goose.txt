@@ -1,0 +1,83 @@
+STORY: grimm_the_golden_goose
+
+== SKELETON ==
+CHARACTERS:
+- Dummling (C1): the youngest son; younger brother of Second Son; older brother of Eldest Son; father of Father; mother of Mother. Arc: goes from being mocked and underestimated to becoming respected and successful through kindness and perseverance
+- Second Son (C2): middle son; older brother of Dummling; younger brother of Eldest Son; father of Father; mother of Mother
+- Eldest Son (C3): oldest son; older brother of Dummling; older brother of Second Son; father of Father; mother of Mother
+- Father (C4): parent of the three sons; father of Dummling; father of Second Son; father of Eldest Son. Arc: changes from dismissive of the youngest son to allowing him to try
+- Mother (C5): parent of the three sons; mother of Dummling; mother of Second Son; mother of Eldest Son
+- Little Old Man (C6): mysterious helper. Arc: reveals himself as a giver of rewards after being treated kindly
+- King (C7): ruler of the kingdom; father of King's Daughter. Arc: changes from resistant and dismissive to accepting of the hero
+- King's Daughter (C8): princess who cannot laugh; daughter of King. Arc: changes from serious and unamused to joyful and willing to marry
+- Parson (C9): religious official; superior of Sexton
+- Sexton (C10): assistant to the parson; superior of Parson
+- First Daughter (C11): innkeeper's eldest daughter; sister of Second Daughter; sister of Third Daughter
+- Second Daughter (C12): innkeeper's middle daughter; sister of First Daughter; sister of Third Daughter
+- Third Daughter (C13): innkeep's youngest daughter; sister of First Daughter; sister of Second Daughter
+- Thirsty Man (C14): man who can drink great amounts
+- Hungry Man (C15): man who can eat great amounts
+EVENTS:
+- E1 [grimm_the_golden_goose_01] The eldest son goes into the forest with cake and wine from his mother.
+- E2 [grimm_the_golden_goose_01] The little old man asks the eldest son for food and drink, but is refused. (because of E1)
+- E3 [grimm_the_golden_goose_01] The eldest son is injured while cutting wood, due to the little old man's influence. (because of E2)
+- E4 [grimm_the_golden_goose_01] The second son goes into the forest with cake and wine and also refuses the little old man. (because of E3)
+- E5 [grimm_the_golden_goose_01] The second son is injured while cutting wood, due to the little old man's influence. (because of E4)
+- E6 [grimm_the_golden_goose_02] Dummling asks to go into the forest and is finally allowed by his father. (because of E5)
+- E7 [grimm_the_golden_goose_02] Dummling shares his simple food and drink with the little old man, who blesses him. (because of E6)
+- E8 [grimm_the_golden_goose_02] Dummling cuts down a tree and finds a golden-feathered goose at its roots. (because of E7)
+- E9 [grimm_the_golden_goose_03] The innkeeper's three daughters try to pluck feathers from the golden goose and become stuck to it. (because of E8)
+- E10 [grimm_the_golden_goose_03] Dummling leaves the inn with the goose, and the three stuck daughters are forced to follow. (because of E9)
+- E11 [grimm_the_golden_goose_03] The parson tries to pull the youngest daughter away and becomes stuck to her. (because of E10)
+- E12 [grimm_the_golden_goose_04] The sexton tries to help the parson and becomes stuck to him. (because of E11)
+- E13 [grimm_the_golden_goose_04] Two laborers try to help and become stuck one after the other. (because of E12)
+- E14 [grimm_the_golden_goose_04] Dummling arrives in a city where a king offers his daughter in marriage to anyone who can make her laugh. (because of E13)
+- E15 [grimm_the_golden_goose_04] The king's daughter laughs at the sight of the procession following Dummling. (because of E14)
+- E16 [grimm_the_golden_goose_05] Dummling asks for the princess's hand, but the king sets a new challenge involving drinking a cellar of wine. (because of E15)
+- E17 [grimm_the_golden_goose_05] Dummling finds a man who can drink all the wine and completes the first challenge. (because of E16)
+- E18 [grimm_the_golden_goose_05] The king sets a second challenge: find a man who can eat a mountain of bread. (because of E17)
+- E19 [grimm_the_golden_goose_05] Dummling finds a man who can eat all the bread and completes the second challenge. (because of E18)
+- E20 [grimm_the_golden_goose_06] The king sets a final challenge: produce a ship that can sail on land and water, which Dummling fulfills with the help of the little old man. (because of E19)
+- E21 [grimm_the_golden_goose_06] Dummling marries the king's daughter and later inherits the kingdom. (because of E20)
+CONFLICT: The hero is underestimated and must overcome obstacles set by others to prove his worth and win a prize.
+RESOLUTION: Through kindness and the help of magical allies, the hero fulfills all challenges and achieves success.
+THEME: Kindness and humility are rewarded, while selfishness and pride lead to failure.
+TONE: Fairy tale with a moral lesson, blending wonder, humor, and justice.
+
+== CSIs (17) ==
+scene | span | category | foreignness
+01 | Dummling | names | 3
+01 | cake | material_culture | 2
+01 | wine | material_culture | 2
+01 | bottle | material_culture | 1
+02 | cinder-cake | material_culture | 3
+02 | sour beer | material_culture | 3
+02 | inn | material_culture | 2
+03 | parson | institutions | 3
+03 | For shame | gestures_habits | 2
+03 | good-for-nothing girls | slang_idiom | 2
+04 | sexton | institutions | 3
+04 | your reverence | gestures_habits | 3
+04 | christening | festivals_rituals | 3
+04 | cellarful of wine | material_culture | 2
+05 | ovenful of rolls | material_culture | 3
+05 | mountain of bread | material_culture | 3
+06 | ship which could sail on land and on water | material_culture | 3
+
+== PLAN ==
+- Dummling (Dummling) -> Chhote [localization]
+- cake (cake; cinder-cake) -> petha [localization]
+- wine (wine) -> bel sharbat [localization]
+- bottle (bottle) -> suraahi [localization]
+- beer (sour beer) -> handia [localization]
+- inn (inn) -> dhaaba [localization]
+- parson (parson) -> pujari [localization]
+- For shame (For shame) -> Sharam karo [localization]
+- good-for-nothing (good-for-nothing girls) -> bekar ladkiyan [localization]
+- sexton (sexton) -> bhandari [localization]
+- your reverence (your reverence) -> aap jaisa maharaj [localization]
+- christening (christening) -> janam kundali [transformation]
+- cellarful of wine (cellarful of wine) -> gharha bel sharbat [localization]
+- ovenful of rolls (ovenful of rolls) -> tandoor ki litti [localization]
+- mountain of bread (mountain of bread) -> litti pahad [localization]
+- ship (ship which could sail on land and on water) -> rath [localization]

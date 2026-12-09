@@ -1,0 +1,146 @@
+STORY: grimm_the_adventures_of_chanticleer_and_partlet
+
+== SKELETON ==
+CHARACTERS:
+- Chanticleer (C1): a rooster; wife of Partlet. Arc: begins joyful and adventurous, ends in grief and death after losing his wife and companions
+- Partlet (C2): a hen; husband of Chanticleer. Arc: begins as a companion in joy, dies from choking, triggering the final tragedy
+- the duck (C3): a waterfowl. Arc: forced into servitude, escapes unharmed, survives all events
+- the needle (C4): a sewing tool; friend of the pin. Arc: joins journey, participates in trick, survives
+- the pin (C5): a sewing tool; friend of the needle. Arc: joins journey, used to harm landlord, later kills Mr Korbes
+- the egg (C6): a food item. Arc: used in trick at inn, later used to blind Mr Korbes
+- the millstone (C7): a heavy stone. Arc: joins journey, later kills Mr Korbes
+- the cat (C8): a feline. Arc: joins journey, ambushes Mr Korbes
+- the landlord (C9): an innkeeper. Arc: harbors travelers, is pricked and angered, survives but vows never to host such guests again
+- Mr Korbes (C10): a fox. Arc: unaware host, ambushed and killed
+- the bride (C11): a newly married woman. Arc: refuses help until her demand is met, indirectly causes delay leading to death
+- the straw (C12): a plant stalk. Arc: offers help, fails and drowns
+- the log (C13): a piece of wood. Arc: offers help, fails and is swept away
+- the stone (C14): a rock. Arc: succeeds in helping Chanticleer cross, mourners drown
+- the six mice (C15): small animals. Arc: build and pull hearse, drown in stream
+- the fox (C16): a forest animal. Arc: joins funeral, drowns in stream
+- the wolf (C17): a forest animal. Arc: joins funeral, drowns in stream
+- the bear (C18): a forest animal. Arc: joins funeral, drowns in stream
+- the goat (C19): a forest animal. Arc: joins funeral, drowns in stream
+EVENTS:
+- E1 [grimm_the_adventures_of_chanticleer_and_partlet_01] the rooster and the hen agree to go to the mountains to eat nuts and decide to share all nuts equally
+- E2 [grimm_the_adventures_of_chanticleer_and_partlet_01] the rooster builds a carriage from nutshells and the duck is forced to pull it after losing a fight (because of E1)
+- E3 [grimm_the_adventures_of_chanticleer_and_partlet_02] the needle and the pin hitch a ride in the carriage after promising not to cause damage (because of E2)
+- E4 [grimm_the_adventures_of_chanticleer_and_partlet_02] the travelers give the egg and promise the duck to the landlord in exchange for lodging (because of E3)
+- E5 [grimm_the_adventures_of_chanticleer_and_partlet_03] the rooster and the hen eat the egg and hide the needle and the pin in the landlord's chair and handkerchief (because of E4)
+- E6 [grimm_the_adventures_of_chanticleer_and_partlet_03] the duck escapes into the brook when the others leave (because of E5)
+- E7 [grimm_the_adventures_of_chanticleer_and_partlet_03] the landlord is pricked by the pin and blinded by eggshells, then discovers the travelers have fled (because of E5)
+- E8 [grimm_the_adventures_of_chanticleer_and_partlet_04] the rooster builds a new carriage with four red wheels and harnesses six mice to it
+- E9 [grimm_the_adventures_of_chanticleer_and_partlet_04] the cat asks to join the journey and is allowed to sit at the back (because of E8)
+- E10 [grimm_the_adventures_of_chanticleer_and_partlet_04] the millstone, the egg, the duck, and the pin join the journey in the carriage (because of E9)
+- E11 [grimm_the_adventures_of_chanticleer_and_partlet_04] the travelers arrive at the fox's house and take positions to ambush him (because of E10)
+- E12 [grimm_the_adventures_of_chanticleer_and_partlet_04] the fox returns home and is attacked by the cat, the duck, the egg, the pin, and the millstone, and is killed by the millstone falling on his head (because of E11)
+- E13 [grimm_the_adventures_of_chanticleer_and_partlet_05] the hen finds a large nut and keeps it, violating the agreement to share equally (because of E1)
+- E14 [grimm_the_adventures_of_chanticleer_and_partlet_05] the hen chokes on the nut and sends the rooster to fetch water (because of E13)
+- E15 [grimm_the_adventures_of_chanticleer_and_partlet_05] the bride demands her garland be retrieved before giving the silken cord (because of E14)
+- E16 [grimm_the_adventures_of_chanticleer_and_partlet_05] the rooster retrieves the garland and receives the silken cord, then gets water from the river (because of E15)
+- E17 [grimm_the_adventures_of_chanticleer_and_partlet_05] the hen dies from choking before the water arrives (because of E16)
+- E18 [grimm_the_adventures_of_chanticleer_and_partlet_06] six mice build a hearse and pull it, with the rooster driving, to bury the hen (because of E17)
+- E19 [grimm_the_adventures_of_chanticleer_and_partlet_06] the fox, the wolf, the bear, the goat, and other animals join the funeral procession and sit on the hearse (because of E18)
+- E20 [grimm_the_adventures_of_chanticleer_and_partlet_06] the straw and the log fail to help the hearse cross a stream, but the stone succeeds in supporting the hearse (because of E19)
+- E21 [grimm_the_adventures_of_chanticleer_and_partlet_06] the mourners fall into the stream and drown because they are too heavy for the stone bridge (because of E20)
+- E22 [grimm_the_adventures_of_chanticleer_and_partlet_06] the rooster buries the hen and dies of grief beside her grave (because of E21)
+CONFLICT: Chanticleer and Partlet face external challenges and moral failures that lead to escalating consequences, culminating in death and loss.
+RESOLUTION: All main characters die, either by accident, violence, or grief, leaving no survivors from the original group.
+THEME: Greed, broken promises, and the chain of unintended consequences lead to inevitable downfall.
+TONE: Darkly comic and fatalistic, with escalating absurdity ending in total tragedy.
+
+== CSIs (45) ==
+scene | span | category | foreignness
+01 | mountains | ecology | 2
+01 | nuts | material_culture | 2
+01 | squirrel | ecology | 2
+01 | nutshells | material_culture | 2
+01 | harness himself | social_culture | 2
+01 | coachman | social_culture | 2
+01 | duck | ecology | 1
+01 | quacking | gestures_habits | 1
+01 | thieving vagabonds | slang_idiom | 2
+01 | sharp spurs | material_culture | 2
+02 | needle | material_culture | 1
+02 | pin | material_culture | 1
+02 | public-house | institutions | 3
+02 | inn | institutions | 2
+02 | landlord | social_norms | 2
+02 | handkerchief | material_culture | 2
+02 | easy chair | material_culture | 2
+02 | supper | material_culture | 2
+02 | jollily | slang_idiom | 2
+03 | fireplace | material_culture | 3
+03 | pipe | material_culture | 2
+03 | light his pipe | social_culture | 2
+03 | reckoning | institutions | 2
+04 | Mr Korbes | names | 3
+04 | fox | ecology | 2
+04 | handsome carriage | material_culture | 2
+04 | four red wheels | material_culture | 2
+04 | six mice | material_culture | 2
+04 | coach-house | material_culture | 3
+04 | washing cistern | material_culture | 3
+04 | bed pillow | material_culture | 2
+04 | towel | material_culture | 1
+05 | river | ecology | 1
+05 | bride | social_norms | 2
+05 | silken cord | material_culture | 2
+05 | garland | material_culture | 1
+05 | willow | ecology | 2
+06 | hearse | material_culture | 3
+06 | six mice | material_culture | 2
+06 | rapid stream | ecology | 2
+06 | straw | material_culture | 1
+06 | log of wood | material_culture | 1
+06 | stone | ecology | 1
+06 | grave | festivals_rituals | 2
+06 | hillock | material_culture | 2
+
+== PLAN ==
+- mountains (mountains) -> the forested ravines near the Shivaliks [localization] (job: destination for gathering nuts; implies abundance and risk)
+- nuts (nuts) -> wild jamlu berries [localization] (job: shared food goal; symbol of promised equality)
+- squirrel (squirrel) -> langur monkey [localization] (job: competitor for nuts; motivates early journey)
+- nutshells (nutshells) -> dried gourd shells [localization] (job: material for building a tiny carriage)
+- animal harnessing: keep
+- coachman: keep
+- duck: keep
+- quacking: keep
+- thieving vagabonds (thieving vagabonds) -> you grain thieves [transformation] (job: insult that triggers conflict)
+- spurs: keep
+- needle: keep
+- pin: keep
+- public-house (public-house) -> dhaba [localization] (job: place of lodging and deception)
+- inn (inn) -> dhaba [localization] (job: place of lodging and deception)
+- landlord (landlord) -> dhaba owner [localization] (job: innkeeper who is tricked and injured)
+- handkerchief (handkerchief) -> gamcha [localization] (job: item pricked by pin, causes pain)
+- easy chair (easy chair) -> charpai [localization] (job: furniture where pin is hidden)
+- supper (supper) -> roti-sabzi [localization] (job: meal offered as partial payment)
+- jollily (jollily) -> quietly [transformation] (job: mood of eating and deception)
+- fireplace (fireplace) -> chulha [localization] (job: disposal site for eggshells)
+- pipe (pipe) -> hookah [localization] (job: object lit, stirs eggshells)
+- smoking pipe (light his pipe) -> lighting hookah [localization] (job: action that triggers blindness)
+- reckoning (reckoning) -> dhaba bill [localization] (job: unpaid bill, cause of anger)
+- Mr Korbes (Mr Korbes) -> Nakul Singh [localization] (job: fox antagonist; name signals danger)
+- fox (fox) -> fox [localization] (job: predator ambushed and killed)
+- carriage (handsome carriage) -> bullock cart [localization] (job: vehicle for journey)
+- wheels (four red wheels) -> wooden cart wheels [localization] (job: part of carriage, visual detail)
+- mice as horses: keep
+- coach-house (coach-house) -> cowshed [localization] (job: hiding place for carriage)
+- washing cistern (washing cistern) -> earthen water tank [localization] (job: hiding place for duck)
+- pillow (bed pillow) -> cotton bolster [localization] (job: hiding place for pin)
+- towel (towel) -> old gamcha [localization] (job: hiding place for egg)
+- river (river) -> small seasonal nala [localization] (job: source of water for choking hen)
+- bride (bride) -> bride [localization] (job: delays water with demand)
+- silken cord (silken cord) -> red wedding thread [localization] (job: item traded for water)
+- garland (garland) -> marigold garland [localization] (job: object retrieved from willow)
+- willow (willow) -> babul tree [localization] (job: tree overhanging water)
+- hearse (hearse) -> small bamboo bier [localization] (job: funeral vehicle built by mice)
+- rapid stream (rapid stream) -> rain-swollen nala [localization] (job: obstacle for funeral procession)
+- straw (straw) -> rice straw [localization] (job: fails to bridge stream)
+- log (log of wood) -> sal wood log [localization] (job: fails to bridge stream)
+- stone: keep
+- grave (grave) -> grave [localization] (job: burial site)
+- hillock (hillock) -> small earth mound [localization] (job: mound over grave)
+- Chanticleer (Chanticleer) -> Kukkar [localization] (job: rooster protagonist, husband)
+- Partlet (Partlet) -> Murga [localization] (job: hen protagonist, wife)

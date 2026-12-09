@@ -1,0 +1,67 @@
+STORY: twain_a_mysterious_visit
+
+== SKELETON ==
+CHARACTERS:
+- the narrator (C1): a new homeowner. Arc: begins eager to appear sociable and wealthy, becomes humiliated and cynical after being tricked, then adopts dishonesty as a necessary survival tactic
+- the assessor (C2): a government tax official. Arc: appears friendly and admiring, reveals himself as a manipulative enforcer of the system
+- the opulent man (C3): a wealthy man who exploits legal loopholes; father of Willie
+- Willie (C4): the opulent man's son; son of the opulent man
+EVENTS:
+- E1 [twain_a_mysterious_visit_01] the narrator welcomes the assessor into his home and tries to appear conversational and sociable
+- E2 [twain_a_mysterious_visit_01] the narrator asks the assessor if he is opening a business in the neighborhood (because of E1)
+- E3 [twain_a_mysterious_visit_02] the narrator attempts to trick the assessor into revealing his trade by pretending to confide his income (because of E2)
+- E4 [twain_a_mysterious_visit_02] the assessor expresses emotional admiration for the narrator's declared income (because of E3)
+- E5 [twain_a_mysterious_visit_03] the assessor gives the narrator a large envelope just before embracing him (because of E4)
+- E6 [twain_a_mysterious_visit_03] the assessor embraces the narrator, claiming it had been ages since he met a rich man (because of E5)
+- E7 [twain_a_mysterious_visit_04] the narrator reads the envelope and discovers it contains a tax return form with intrusive questions (because of E5)
+- E8 [twain_a_mysterious_visit_04] the narrator realizes he has been tricked into revealing false income (because of E7)
+- E9 [twain_a_mysterious_visit_04] the narrator hires artists to curse the assessor (because of E8)
+- E10 [twain_a_mysterious_visit_05] the narrator consults the opulent man about how to reduce his tax liability (because of E8)
+- E11 [twain_a_mysterious_visit_05] the opulent man explains that without deductions he would be beggared by the government (because of E10)
+- E12 [twain_a_mysterious_visit_05] the opulent man fabricates extensive false deductions to reduce the narrator's taxable income (because of E11)
+- E13 [twain_a_mysterious_visit_05] the narrator calculates the tax owed only after consulting the opulent man (because of E12)
+- E14 [twain_a_mysterious_visit_05] the narrator explicitly states that he did not actually pay the ten thousand six hundred and fifty dollars in taxes (because of E13)
+- E15 [twain_a_mysterious_visit_06] the opulent man's son steals a small coin from his father's pocket
+- E16 [twain_a_mysterious_visit_06] the narrator goes to the revenue office and swears to a false tax return (because of E12)
+- E17 [twain_a_mysterious_visit_06] the assessor is present when the narrator swears to the false return (because of E16)
+CONFLICT: the narrator is manipulated by a government official into revealing exaggerated income, forcing him to choose between financial ruin and moral compromise
+RESOLUTION: the narrator adopts widespread tax fraud with the help of a wealthy mentor and swears to a false return, accepting dishonesty as a societal norm
+THEME: systemic corruption normalizes moral compromise, especially when survival depends on exploiting legal loopholes
+TONE: satirical and cynical, using humor to expose hypocrisy and institutionalized dishonesty
+
+== CSIs (16) ==
+scene | span | category | foreignness
+01 | U. S. Internal Revenue Department | institutions | 3
+01 | assessor | institutions | 2
+02 | Daily Warwhoop | material_culture | 3
+02 | two thousand dollars | currency_units | 2
+02 | seventeen hundred | currency_units | 2
+03 | $3.50 | currency_units | 2
+03 | $5 | currency_units | 2
+03 | four hundred thousand dollars | currency_units | 2
+03 | two hundred and thirteen or fourteen thousand dollars | currency_units | 2
+03 | two hundred and fourteen thousand | currency_units | 2
+04 | rum-mill | material_culture | 3
+05 | five per cent. | currency_units | 2
+05 | ten thousand six hundred and fifty dollars | currency_units | 2
+05 | revenue returns | institutions | 3
+06 | two-dollar greenback | currency_units | 3
+06 | revenue office | institutions | 3
+
+== PLAN ==
+- Internal Revenue Department (U. S. Internal Revenue Department) -> Income Tax Department [localization] (job: government tax authority demanding compliance)
+- assessor (assessor) -> tax inspector [localization] (job: government official evaluating income for taxes)
+- Daily Warwhoop (Daily Warwhoop) -> Varanasi Times [localization] (job: fictional source of exaggerated income)
+- dollar (two thousand dollars; seventeen hundred) -> rupees [localization] (job: unit of currency for large sums)
+- rum-mill (rum-mill) -> paan shop [transformation] (job: place to hire someone for morally questionable service)
+- income tax rate (five per cent.) -> thirty percent [localization] (job: percentage used to calculate tax owed)
+- revenue returns (revenue returns) -> income tax returns [localization] (job: official tax filings showing income)
+- greenback (two-dollar greenback) -> five-hundred-rupee note [localization] (job: specific denomination of paper money stolen)
+- revenue office (revenue office) -> Income Tax Office [localization] (job: government office where tax returns are filed)
+- America (America) -> India [localization] (job: country representing normative wealthy behavior)
+- Innocents (Innocents) -> my travel memoir on the Ganga [localization] (job: title of book used to cite income source)
+- Marie (Marie) -> Laxmi [localization] (job: domestic figure given trivial command)
+- Moses (Moses) -> Hanuman! [transformation] (job: exclamation invoking religious figure for drama)
+- States (States) -> Republic of India [localization] (job: part of formal title in government service deduction)
+- United (United) -> Republic of India [localization] (job: part of formal title in government service deduction)
+- Willie (Willie) -> Gaurav [localization] (job: son of wealthy man who imitates father's dishonesty)

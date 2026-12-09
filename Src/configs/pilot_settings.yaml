@@ -1,0 +1,22 @@
+# Setting labels for the 20 pilot stories (frozen). See setting_map.yaml.
+# Labels marked "proposed" were added after the first review and checked by the team.
+chopin_bayou_madame_celestin_s_divorce: {setting: S6, note: "divorce opposed by church and family; pick one community for the whole story; the bishop becomes a Mahant or Maulana, the Pope becomes the head Mahant or chief Maulana; reader-approved, respectful"}
+grimm_little_red_cap_little_red_riding_hood: {setting: S3, note: "wolves live in UP; the wolf can stay"}
+saki_beasts_a_defensive_diamond: {setting: S8, note: "London club becomes a city club or gymkhana; the uncle, a Bishop, becomes a Mahant or Maulana by the family's community"}
+saki_beasts_down_pens: {setting: S5, note: "comfortable city household, not rich enough for S8; Christmas gifts and thank-you letters become Diwali gifts, hams become mithai boxes"}
+twain_riley_newspaper_correspondent: {setting: S5, note: "proposed: a newspaper correspondent in the capital; his paper is in another city; no real politicians or parties; the biblical epitaph needs a line from the family's community"}
+twain_the_story_of_the_bad_little_boy: {setting: S6, note: "Sunday-school books become moral storybooks of the family's community"}
+andersen_the_little_match_girl: {setting: S5, note: "proposed: a poor child selling matches on a cold winter night; New Year's Eve, Lohri or Makar Sankranti (not Diwali); the Christmas tree and roast goose vision become a feast or sweets"}
+grimm_rumpelstiltskin: {setting: S1, note: "proposed: the miller's daughter is taken to the king's palace; the king becomes a raja"}
+grimm_the_pink: {setting: S1, note: "proposed: queen, king, castle and a prince who can wish; the angel stays as a divine messenger"}
+grimm_the_wedding_of_mrs_fox: {setting: S3, note: "proposed: animal tale in a village and forest; Mr and Mrs Fox become a jackal couple, check"}
+o_henry_by_courier: {setting: S5, note: "proposed: a park bench in a city; the courier becomes a boy sent with a message; plot-preservation risk: a hand-delivered note is awkward in the present day"}
+saki_beasts_the_forbidden_buzzards: {setting: S9, note: "proposed: Clovis talks matchmaking; an estate where birds of prey nest and are shot; buzzards become kites or vultures"}
+twain_a_fine_old_man: {setting: S5, note: "proposed: a newspaper item about the oldest man in a city; the vote becomes a local election; use a fictional candidate, no real Indian leaders or parties"}
+grimm_doctor_knowall: {setting: S3, note: "proposed: a peasant who sells wood in town and ends in a nobleman's house"}
+o_henry_man_about_town: {setting: S5, note: "Bellevue Hospital becomes a city hospital"}
+barrie_auld_licht_davit_lunan_s_political_reminiscences: {setting: S7, note: "proposed: election day in a Scottish village remembered by an old man; no real parties; heavy Scots dialect will be lost in standard Indian English"}
+gale_friendship_village_covers_for_seven: {setting: S7, note: "proposed: Thanksgiving dinner for the lonely in a village; the festival becomes a local one, check"}
+lawson_billy_boils_baldy_thompson: {setting: S7, note: "proposed: a bush squatter and politician; squatter becomes a village landowner, check"}
+lawson_billy_boils_steelman_s_pupil: {setting: S6, note: "proposed: two swindlers in a country town"}
+saki_beasts_the_treasure_ship: {setting: S8, note: "proposed: scholars argue over a sunken galleon and a rich collector ends up with the prize; the sea needs a lake or river; hardest story in the pilot"}

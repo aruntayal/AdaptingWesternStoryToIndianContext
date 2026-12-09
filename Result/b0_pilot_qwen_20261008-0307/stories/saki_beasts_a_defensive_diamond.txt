@@ -1,0 +1,109 @@
+STORY: saki_beasts_a_defensive_diamond
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b0/v2
+SETTING: S8 · a Sethji's family in the city · present-day
+WORDS: source 1680, adapted 1226   COST: $0.0013
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Adapt the story below for this cultural setting.
+
+Setting: a Sethji's family in the city, in the Hindi-speaking belt of northern India. Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: A DEFENSIVE DIAMOND
+
+STORY:
+Treddleford sat in an easeful arm-chair in front of a slumberous fire, with a volume of verse in his hand and the comfortable consciousness that outside the club windows the rain was dripping and pattering with persistent purpose.  A chill, wet October afternoon was merging into a bleak, wet October evening, and the club smoking-room seemed warmer and cosier by contrast.  It was an afternoon on which to be wafted away from one’s climatic surroundings, and “The Golden Journey to Samarkand” promised to bear Treddleford well and bravely into other lands and under other skies.  He had already migrated from London the rain-swept to Bagdad the Beautiful, and stood by the Sun Gate “in the olden time” when an icy breath of imminent annoyance seemed to creep between the book and himself.  Amblecope, the man with the restless, prominent eyes and the mouth ready mobilised for conversational openings, had planted himself in a neighbouring arm-chair.  For a twelvemonth and some odd weeks Treddleford had skilfully avoided making the acquaintance of his voluble fellow-clubman; he had marvellously escaped from the infliction of his relentless record of tedious personal achievements, or alleged achievements, on golf links, turf, and gaming table, by flood and field and covert-side.  Now his season of immunity was coming to an end.  There was no escape; in another moment he would be numbered among those who knew Amblecope to speak to—or rather, to suffer being spoken to.
+
+The intruder was armed with a copy of _Country Life_, not for purposes of reading, but as an aid to conversational ice-breaking.
+
+“Rather a good portrait of Throstlewing,” he remarked explosively, turning his large challenging eyes on Treddleford; “somehow it reminds me very much of Yellowstep, who was supposed to be such a good thing for the Grand Prix in 1903.  Curious race that was; I suppose I’ve seen every race for the Grand Prix for the last—”
+
+“Be kind enough never to mention the Grand Prix in my hearing,” said Treddleford desperately; “it awakens acutely distressing memories.  I can’t explain why without going into a long and complicated story.”
+
+“Oh, certainly, certainly,” said Amblecope hastily; long and complicated stories that were not told by himself were abominable in his eyes.  He turned the pages of _Country Life_ and became spuriously interested in the picture of a Mongolian pheasant.
+
+“Not a bad representation of the Mongolian variety,” he exclaimed, holding it up for his neighbour’s inspection.  “They do very well in some covers.  Take some stopping too, once they’re fairly on the wing.  I suppose the biggest bag I ever made in two successive days—”
+
+“My aunt, who owns the greater part of Lincolnshire,” broke in Treddleford, with dramatic abruptness, “possesses perhaps the most remarkable record in the way of a pheasant bag that has ever been achieved.  She is seventy-five and can’t hit a thing, but she always goes out with the guns.  When I say she can’t hit a thing, I don’t mean to say that she doesn’t occasionally endanger the lives of her fellow-guns, because that wouldn’t be true.  In fact, the chief Government Whip won’t allow Ministerial M.P.’s to go out with her; ‘We don’t want to incur by-elections needlessly,’ he quite reasonably observed.  Well, the other day she winged a pheasant, and brought it to earth with a feather or two knocked out of it; it was a runner, and my aunt saw herself in danger of being done out of about the only bird she’d hit during the present reign. Of course she wasn’t going to stand that; she followed it through bracken and brushwood, and when it took to the open country and started across a ploughed field she jumped on to the shooting pony and went after it.  The chase was a long one, and when my aunt at last ran the bird to a standstill she was nearer home than she was to the shooting party; she had left that some five miles behind her.”
+
+“Rather a long run for a wounded pheasant,” snapped Amblecope.
+
+“The story rests on my aunt’s authority,” said Treddleford coldly, “and she is local vice-president of the Young Women’s Christian Association. She trotted three miles or so to her home, and it was not till the middle of the afternoon that it was discovered that the lunch for the entire shooting party was in a pannier attached to the pony’s saddle.  Anyway, she got her bird.”
+
+“Some birds, of course, take a lot of killing,” said Amblecope; “so do some fish.  I remember once I was fishing in the Exe, lovely trout stream, lots of fish, though they don’t run to any great size—”
+
+“One of them did,” announced Treddleford, with emphasis.  “My uncle, the Bishop of Southmolton, came across a giant trout in a pool just off the main stream of the Exe near Ugworthy; he tried it with every kind of fly and worm every day for three weeks without an atom of success, and then Fate intervened on his behalf.  There was a low stone bridge just over this pool, and on the last day of his fishing holiday a motor van ran violently into the parapet and turned completely over; no one was hurt, but part of the parapet was knocked away, and the entire load that the van was carrying was pitched over and fell a little way into the pool. In a couple of minutes the giant trout was flapping and twisting on bare mud at the bottom of a waterless pool, and my uncle was able to walk down to him and fold him to his breast.  The van-load consisted of blotting-paper, and every drop of water in that pool had been sucked up into the mass of spilt cargo.”
+
+There was silence for nearly half a minute in the smoking-room, and Treddleford began to let his mind steal back towards the golden road that led to Samarkand.  Amblecope, however, rallied, and remarked in a rather tired and dispirited voice:
+
+“Talking of motor accidents, the narrowest squeak I ever had was the other day, motoring with old Tommy Yarby in North Wales.  Awfully good sort, old Yarby, thorough good sportsman, and the best—”
+
+“It was in North Wales,” said Treddleford, “that my sister met with her sensational carriage accident last year.  She was on her way to a garden-party at Lady Nineveh’s, about the only garden-party that ever comes to pass in those parts in the course of the year, and therefore a thing that she would have been very sorry to miss.  She was driving a young horse that she’d only bought a week or two previously, warranted to be perfectly steady with motor traffic, bicycles, and other common objects of the roadside.  The animal lived up to its reputation, and passed the most explosive of motor-bikes with an indifference that almost amounted to apathy.  However, I suppose we all draw the line somewhere, and this particular cob drew it at travelling wild beast shows.  Of course my sister didn’t know that, but she knew it very distinctly when she turned a sharp corner and found herself in a mixed company of camels, piebald horses, and canary-coloured vans.  The dogcart was overturned in a ditch and kicked to splinters, and the cob went home across country. Neither my sister nor the groom was hurt, but the problem of how to get to the Nineveh garden-party, some three miles distant, seemed rather difficult to solve; once there, of course, my sister would easily find some one to drive her home.  ‘I suppose you wouldn’t care for the loan of a couple of my camels?’ the showman suggested, in humorous sympathy.  ‘I would,’ said my sister, who had ridden camel-back in Egypt, and she overruled the objections of the groom, who hadn’t.  She picked out two of the most presentable-looking of the beasts and had them dusted and made as tidy as was possible at short notice, and set out for the Nineveh mansion.  You may imagine the sensation that her small but imposing caravan created when she arrived at the hall door.  The entire garden-party flocked up to gape.  My sister was rather glad to slip down from her camel, and the groom was thankful to scramble down from his. Then young Billy Doulton, of the Dragoon Guards, who has been a lot at Aden and thinks he knows camel-language backwards, thought he would show off by making the beasts kneel down in orthodox fashion.  Unfortunately camel words-of-command are not the same all the world over; these were magnificent Turkestan camels, accustomed to stride up the stony terraces of mountain passes, and when Doulton shouted at them they went side by side up the front steps, into the entrance hall, and up the grand staircase.  The German governess met them just at the turn of the corridor.  The Ninevehs nursed her with devoted attention for weeks, and when I last heard from them she was well enough to go about her duties again, but the doctor says she will always suffer from Hagenbeck heart.”
+
+Amblecope got up from his chair and moved to another part of the room. Treddleford reopened his book and betook himself once more across
+
+The dragon-green, the luminous, the dark, the serpent-haunted sea.
+
+For a blessed half-hour he disported himself in imagination by the “gay Aleppo-Gate,” and listened to the bird-voiced singing-man.  Then the world of to-day called him back; a page summoned him to speak with a friend on the telephone.
+
+As Treddleford was about to pass out of the room he encountered Amblecope, also passing out, on his way to the billiard-room, where, perchance, some luckless wight might be secured and held fast to listen to the number of his attendances at the Grand Prix, with subsequent remarks on Newmarket and the Cambridgeshire.  Amblecope made as if to pass out first, but a new-born pride was surging in Treddleford’s breast and he waved him back.
+
+“I believe I take precedence,” he said coldly; “you are merely the club Bore; I am the club Liar.”
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+A DEFENSIVE DIAMOND
+
+======================================================================
+ADAPTED STORY
+======================================================================
+Sethji sat in a deep, cushioned armchair in front of a softly humming air conditioner, a copy of *The Rubaiyat of Omar Khayyam* in his hand and the quiet satisfaction that outside the club windows, the monsoon rain was drumming steadily against the glass. A damp, grey July afternoon was fading into a sodden evening, and the Delhi Gymkhana Club’s lounge felt all the cozier for it. It was an evening made for escaping one’s surroundings, and the verses promised to carry Sethji far from Delhi’s traffic-choked streets to the wine-stained tents of Persia. He had just reached the line about “a jug of wine, a loaf of bread—and thou” when a familiar chill of dread crept between him and the page.
+
+Bhandari had arrived—Bhandari with the restless eyes and the mouth always twitching with the need to speak. He had planted himself in the adjacent chair, holding not a book but a copy of *India Today*, clearly not for reading, but as a conversational prop.
+
+“Fine photo of that polo match at Panchkula,” he announced, swinging his gaze toward Sethji. “Reminds me of the tournament I played in Jaipur back in ’98—the year the Maharaja’s team lost by default. Remarkable game. I’ve been to every major polo event since—”
+
+“For heaven’s sake, never mention polo in my presence,” said Sethji sharply. “It brings back unbearable memories. I can’t explain why without going into a long and complicated story.”
+
+“Oh, absolutely, absolutely,” said Bhandari quickly—long stories told by others were anathema to him. He flipped through *India Today* and paused at a picture of a snow leopard in Ladakh.
+
+“Decent shot of the highland cat,” he declared, thrusting the magazine forward. “Elusive creatures. Hard to spot. Took me three expeditions before I finally got a clear view. I remember once, up near Hemis, I tracked one for two days—”
+
+“My aunt, who owns half of Himachal Pradesh,” interrupted Sethji with sudden force, “has perhaps the most astonishing wildlife encounter on record. She’s seventy-eight, nearly blind, and can’t aim to save her life, but insists on joining every safari. When I say she can’t shoot, I don’t mean she never fires—because that would be untrue. In fact, the Minister of Environment banned senior bureaucrats from accompanying her after she mistook a forest officer’s hat for a langur and nearly took his ear off. ‘We can’t afford accidental casualties during conservation drives,’ he said quite reasonably. Well, last winter, she actually wounded a snow leopard—just clipped its tail. The beast ran off, limping. My aunt couldn’t let go of the only big cat she’d ever hit. So off she went, hobbling through pine scrub and frozen undergrowth. When it bolted across a cleared ridge, she commandeered the guide’s mule and gave chase. The pursuit lasted hours. By the time she cornered it near a shepherd’s hut, she was miles from the group—had left them behind by nearly six kilometres.”
+
+“That’s a rather long distance for a hurt leopard,” snapped Bhandari.
+
+“The story comes straight from my aunt,” said Sethji coolly, “and she’s honorary president of the All-India Women’s Welfare Association. She rode the mule home, and it wasn’t till late afternoon that anyone realized the entire picnic lunch—tiffins, samosas, chutney boxes—was packed in saddlebags on the same animal. Anyway, she got her leopard.”
+
+“Some animals are tough to bring down,” said Bhandari, recovering slightly. “So are some fish. I once fished in the Beas—excellent trout waters, plenty of catch, though they’re generally small—”
+
+“One wasn’t,” said Sethji firmly. “My uncle, the Bishop of Shimla, found a monstrous trout in a side pool of the Beas near Manali. Tried every lure, every bait, for weeks. No luck. Then fate stepped in. There’s an old stone bridge over that pool, and one day a delivery truck skidded and crashed into the parapet. The vehicle overturned completely. No one hurt, but part of the bridge collapsed, and the entire cargo—a shipment of jute sacks—spilled into the pool. Within minutes, the trout was flopping helplessly in mud as the water vanished, sucked up by the dry burlap. My uncle simply walked down and lifted it out like a newborn.”
+
+Silence settled over the lounge. Sethji allowed his thoughts to drift back to Persian gardens and ruby-red wine. Bhandari, however, rallied.
+
+“Speaking of accidents, my narrowest escape was recently—driving with old Ramesh Oberoi in Mussoorie. Top fellow, Oberoi. Great host, best storyteller, and the—”
+
+“It was in Mussoorie,” said Sethji, “that my sister had her unforgettable accident last year. She was heading to a wedding reception at the Rawats’ estate—possibly the grandest social event of the season in those hills, so naturally she didn’t want to miss it. She was driving a new Maruti she’d bought just weeks earlier, certified to be completely unfazed by honking autos, street dogs, or loudspeakers. And indeed, it passed rickshaws and firecrackers with total calm. But, like all of us, it had its limits—and this car drew the line at touring circuses. My sister didn’t know that. She turned a sharp bend and suddenly found herself surrounded by elephants, painted horses, and garishly lit wagons. The car swerved, tipped into a ditch, and shattered into pieces. The car somehow made it home on three wheels. Neither my sister nor the driver was injured, but now how would they reach the Rawat house, nearly four kilometers away? Once there, she could easily find a lift back. ‘Would you care to borrow a couple of our elephants?’ the circus manager suggested, grinning. ‘I would,’ said my sister, who’d ridden elephants in Assam. She ignored the driver’s protests and picked two of the calmest beasts. They were dusted off, draped with spare cloths, and set off in solemn procession. You should have seen the look on people’s faces when they arrived at the gate. The entire wedding crowd rushed out to stare. My sister climbed down gracefully, the driver less so. Then young Karan Malhotra—back from Dubai, thinks he knows elephant commands—decided to show off. Shouted something in broken Hindi. But elephants from different regions don’t obey the same words. These were trained in Bundelkhand, used to royal processions. At his command, they marched side by side up the main steps, into the marble foyer, and halfway up the grand staircase. The bride’s German tutor fainted at the landing. The Rawats nursed her for weeks. Last I heard, she’s recovered enough to work, but the doctor says she’ll always suffer from what they call ‘circus-step trauma.’ ”
+
+Bhandari stood up abruptly and moved to another corner of the room. Sethji reopened his book and returned once more to
+
+the desert, the stars, the wine, the song beneath the cypress trees.
+
+For a blessed half-hour, he wandered among poets and princes in moonlit courtyards. Then the present called—he was summoned by a page to take a phone call.
+
+As Sethji stepped toward the door, he met Bhandari, also leaving, on his way to the billiards room, where some unfortunate soul might yet be trapped into hearing about his polo triumphs, followed by lengthy digressions on horse auctions in Haryana and stud farms in Saharanpur. Bhandari moved to go first, but a new pride swelled in Sethji’s chest. He gestured politely but firmly.
+
+“I believe I go first,” he said coldly. “You are merely the club bore. I am the club liar.”

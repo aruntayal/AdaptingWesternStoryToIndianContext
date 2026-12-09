@@ -1,0 +1,162 @@
+STORY: o_henry_voice_city_little_speck_in_garnered_fruit
+
+== SKELETON ==
+CHARACTERS:
+- Kid McGarry (C1): the groom; husband of the bride. Arc: from confident champion to devoted servant through love
+- the bride (C2): the bride; wife of Kid McGarry. Arc: from dreamy expectation to casual dismissal of her own desire
+- Justus O'Callahan (C3): the friend and admirer; friend of Kid McGarry
+- the fruiterer (C4): the fruit vendor
+- the captain (C5): the police captain
+- Denver Dick (C6): the gambling boss. Arc: from powerful operator to defeated criminal
+- the servant (C7): the waiter
+- the druggist (C8): the drug store clerk
+EVENTS:
+- E1 [o_henry_voice_city_little_speck_in_garnered_fruit_01] The bride expresses a desire for a peach.
+- E2 [o_henry_voice_city_little_speck_in_garnered_fruit_02] The groom sets out to find a peach despite the early season. (because of E1)
+- E3 [o_henry_voice_city_little_speck_in_garnered_fruit_02] The fruit vendor tells the groom that peaches are not in season. (because of E2)
+- E4 [o_henry_voice_city_little_speck_in_garnered_fruit_03] The friend offers oranges instead of peaches, but the groom refuses. (because of E2)
+- E5 [o_henry_voice_city_little_speck_in_garnered_fruit_03] The fruiterer confirms that peaches are unavailable and suggests expensive hotels. (because of E2)
+- E6 [o_henry_voice_city_little_speck_in_garnered_fruit_04] The groom goes to the police station and offers information about an illegal gambling operation. (because of E2)
+- E7 [o_henry_voice_city_little_speck_in_garnered_fruit_04] The police captain agrees to raid the gambling den based on the groom's tip. (because of E6)
+- E8 [o_henry_voice_city_little_speck_in_garnered_fruit_05] The groom leads the police in a raid on the gambling den. (because of E7)
+- E9 [o_henry_voice_city_little_speck_in_garnered_fruit_05] The groom fights and defeats the gambling boss during the raid. (because of E8)
+- E10 [o_henry_voice_city_little_speck_in_garnered_fruit_06] The groom questions the servant about the presence of peaches at the gambling den. (because of E8)
+- E11 [o_henry_voice_city_little_speck_in_garnered_fruit_06] The servant reveals there is one peach left, which the groom takes. (because of E10)
+- E12 [o_henry_voice_city_little_speck_in_garnered_fruit_06] The groom leaves the raid with the peach. (because of E11)
+- E13 [o_henry_voice_city_little_speck_in_garnered_fruit_07] The groom has his injury checked at a drug store but refuses treatment. (because of E9)
+- E14 [o_henry_voice_city_little_speck_in_garnered_fruit_07] The groom returns home and gives the peach to the bride. (because of E12)
+- E15 [o_henry_voice_city_little_speck_in_garnered_fruit_07] The bride says she would have preferred an orange instead of a peach. (because of E14)
+CONFLICT: The groom must fulfill his bride's seemingly simple request for a peach in the middle of winter, a task that requires great effort and risk.
+RESOLUTION: The groom succeeds in obtaining the last peach in the city by helping raid a gambling den, but the bride no longer wants it.
+THEME: The irony of devotion and the futility of grand gestures when desire is fleeting.
+TONE: Wry, ironic, and tender with a touch of melancholy humor.
+
+== CSIs (63) ==
+scene | span | category | foreignness
+01 | flat | material_culture | 2
+01 | portières | material_culture | 3
+01 | steins | material_culture | 2
+01 | pewter lids | material_culture | 3
+01 | wainscoting | material_culture | 3
+01 | yellow primrose | ecology | 3
+01 | rocker | material_culture | 2
+01 | kimono | material_culture | 2
+01 | Greenland | names | 3
+01 | Tasmania | names | 3
+01 | Beloochistan | names | 2
+01 | Kid McGarry | names | 2
+01 | welter-weight | social_culture | 2
+01 | Southern Cross | names | 3
+01 | Cleopatra | names | 1
+01 | Antony | names | 1
+01 | oxfords | material_culture | 2
+01 | distemper Cupids | material_culture | 3
+02 | Kid McGarry | names | 2
+02 | Italian's fruit-stand | material_culture | 2
+02 | Dante | names | 2
+02 | vender | social_culture | 2
+02 | chop-house | material_culture | 3
+02 | café | material_culture | 2
+02 | bowling-alley | social_culture | 2
+02 | Justus O'Callahan | names | 2
+02 | O'Callahan | names | 2
+02 | institution | institutions | 2
+02 | Cal | names | 2
+03 | Justus O'Callahan | names | 2
+03 | O'Callahan | names | 2
+03 | Cal | names | 2
+03 | West-Side avenue | names | 2
+03 | Broadway joints | names | 2
+03 | Amsden's June | material_culture | 3
+03 | Georgia cling | material_culture | 3
+04 | Kid McGarry | names | 2
+04 | police station | institutions | 2
+04 | desk sergeant | institutions | 2
+04 | captain | institutions | 2
+04 | pugilist | social_culture | 2
+04 | Denver Dick | names | 3
+04 | Forty-third | names | 3
+04 | precinct | institutions | 2
+05 | Denver Dick | names | 3
+05 | axemen | material_culture | 3
+05 | axes | material_culture | 1
+05 | plain-clothes men | institutions | 2
+05 | guns | material_culture | 2
+05 | club-swinging | social_culture | 2
+06 | Denver Dick | names | 3
+06 | No. 10 patent leather shoe | material_culture | 3
+06 | white tie | material_culture | 2
+06 | servitor | social_culture | 3
+06 | free lunch | social_culture | 3
+06 | patrol wagons | material_culture | 3
+07 | Flatiron | names | 3
+07 | drug store | material_culture | 2
+07 | sport | slang_idiom | 2
+07 | rib | slang_idiom | 2
+07 | druggist | social_culture | 2
+07 | clothesbrush | material_culture | 3
+07 | Camelot | names | 2
+
+== PLAN ==
+- flat (flat) -> haveli [localization] (job: domestic setting with new, showy decor)
+- portières (portières) -> tasselled door curtain [localization] (job: tasselled curtain as decor)
+- steins (steins) -> brass lotas [localization] (job: decorative drinking vessels)
+- pewter lids (pewter lids) -> brass covers [localization] (job: metal lids on display containers)
+- wainscoting (wainscoting) -> wooden dado panelling [localization] (job: interior wall paneling)
+- yellow primrose (yellow primrose) -> yellow marigold [localization] (job: exotic flower symbolizing romance)
+- rocker (rocker) -> wooden rocking chair [localization] (job: indoor chair for lounging)
+- kimono (kimono) -> silk nightgown [localization] (job: flowing robe suggesting indulgence)
+- Greenland (Greenland) -> Kanyakumari [localization] (job: distant place for whimsical thought)
+- Tasmania (Tasmania) -> Leh [localization] (job: distant place for whimsical thought)
+- Beloochistan (Beloochistan) -> Andamans [localization] (job: distant place for whimsical thought)
+- Kid McGarry (Kid McGarry) -> Raju Verma [localization] (job: groom's name, informal and bold)
+- welter-weight (welter-weight) -> kabaddi champion [localization] (job: symbol of masculine strength)
+- Southern Cross (Southern Cross) -> Polaris [localization] (job: distant celestial reference)
+- Cleopatra (Cleopatra) -> Rani Lakshmibai [localization] (job: icon of regal, dramatic desire)
+- Antony (Antony) -> Nana Sahib [localization] (job: lover receiving grand demand)
+- oxfords (oxfords) -> leather shoes [localization] (job: footwear showing modern style)
+- distemper Cupids (distemper Cupids) -> plaster floral motifs [localization] (job: tacky ceiling art)
+- Italian's fruit-stand (Italian's fruit-stand) -> fruit cart [localization] (job: corner fruit vendor)
+- Dante (Dante) -> Mirza Ghalib [localization] (job: poet symbolizing romantic speech)
+- vender (vender) -> fruit vendor [localization] (job: seller of fruit)
+- chop-house (chop-house) -> dhaba [localization] (job: casual all-night eatery)
+- café (café) -> dhaba [localization] (job: social dining place)
+- bowling-alley (bowling-alley) -> carrom board corner [transformation] (job: recreational space)
+- Justus O'Callahan (Justus O'Callahan; O'Callahan) -> Bunty Singh [localization] (job: friend's name, Irish-American)
+- institution (institution) -> dhaba [localization] (job: establishment owned by friend)
+- Cal (Cal) -> Bunty [localization] (job: nickname for friend)
+- West-Side avenue (West-Side avenue) -> Assi Ghat Road [localization] (job: urban street at night)
+- Broadway joints (Broadway joints) -> five-star hotel restaurants [localization] (job: upscale urban venues)
+- Amsden's June (Amsden's June) -> Alphonso mango [localization] (job: named peach variety)
+- Georgia cling (Georgia cling) -> Kesar mango [localization] (job: named peach variety)
+- police station: keep
+- desk sergeant: keep
+- captain (captain) -> inspector [localization] (job: senior police officer)
+- pugilist (pugilist) -> kabaddi player [localization] (job: boxer, symbol of toughness)
+- Denver Dick (Denver Dick) -> Bunty Bhai [localization] (job: gambling boss name)
+- Forty-third (Forty-third) -> Lal Bahadur Shastri Marg [localization] (job: precinct number)
+- precinct (precinct) -> police zone [localization] (job: police jurisdiction)
+- axemen (axemen) -> constables with crowbars [localization] (job: officers breaking door)
+- axes (axes) -> crowbars [localization] (job: tools for breaking door)
+- plain-clothes men: keep
+- guns (guns) -> kattas [localization] (job: firearms during raid)
+- club-swinging (club-swinging) -> lathi charge [localization] (job: police use of force)
+- patent leather shoe (No. 10 patent leather shoe) -> black leather shoe [localization] (job: formal footwear)
+- white tie (white tie) -> white kurta-pyjama [localization] (job: formal servant attire)
+- servitor (servitor) -> waiter [localization] (job: waiter at gambling den)
+- free lunch (free lunch) -> complimentary chai and snacks [localization] (job: complimentary food at gambling spot)
+- patrol wagons (patrol wagons) -> police vans [localization] (job: police vehicles for transport)
+- Flatiron (Flatiron) -> Assi Ghat steps [localization] (job: landmark for injury comparison)
+- drug store (drug store) -> chemist shop [localization] (job: place for medical check)
+- sport (sport) -> bhaiya [localization] (job: casual address to clerk)
+- rib: keep
+- druggist (druggist) -> chemist [localization] (job: pharmacist)
+- clothesbrush (clothesbrush) -> brush [localization] (job: grooming tool at home)
+- Camelot (Camelot) -> Ayodhya [localization] (job: mythic return after heroism)
+- England (England) -> Delhi [localization] (job: foreign place for boxing challenge)
+- Gotta (Gotta) -> Kya hai [localization] (job: slang for 'have you got')
+- Hello (Hello) -> Arre [localization] (job: casual greeting)
+- London (London) -> Mumbai [localization] (job: distant city for athletic comparison)
+- Persian (Persian) -> Afghani [localization] (job: exotic origin for fruit)
+- Rafferty (Rafferty) -> Sharma [localization] (job: police officer name)
+- Rome (Rome) -> Taj Mahal [localization] (job: symbol of grand gift)

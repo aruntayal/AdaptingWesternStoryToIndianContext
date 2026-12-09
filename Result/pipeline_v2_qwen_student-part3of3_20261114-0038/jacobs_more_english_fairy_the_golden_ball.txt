@@ -1,0 +1,97 @@
+STORY: jacobs_more_english_fairy_the_golden_ball
+
+== SKELETON ==
+CHARACTERS:
+- the youngest daughter (C1): the youngest daughter; sweetheart of the lad. Arc: saved from execution and restored to freedom
+- the other daughter (C2): the elder daughter
+- the lad (C3): the sweetheart; sweetheart of the youngest daughter. Arc: proves bravery and determination through trials
+- the old woman (C4): an old woman
+- the first giant (C5): a giant; master of the bogles. Arc: killed and dismembered
+- the bogles (C6): bogles; servants of the first giant; servants of the second giant. Arc: driven away after being maimed
+- the second giant (C7): a giant; master of the bogles. Arc: killed and dismembered
+- the hangman (C8): the hangman
+- the mother (C9): the mother; mother of the youngest daughter; mother of the other daughter
+- the father (C10): the father; father of the youngest daughter; father of the other daughter
+- the brother (C11): the brother; brother of the youngest daughter
+- the sister (C12): the sister; sister of the youngest daughter
+- the uncle (C13): the uncle; uncle of the youngest daughter
+- the aunt (C14): the aunt; aunt of the youngest daughter
+- the cousin (C15): the cousin; cousin of the youngest daughter
+EVENTS:
+- E1 [jacobs_more_english_fairy_the_golden_ball_01] a young man gives each of two sisters a golden ball and warns that losing it means execution
+- E2 [jacobs_more_english_fairy_the_golden_ball_01] the youngest daughter loses her golden ball over a park fence (because of E1)
+- E3 [jacobs_more_english_fairy_the_golden_ball_01] the youngest daughter is sentenced to execution for losing the ball (because of E2)
+- E4 [jacobs_more_english_fairy_the_golden_ball_01] the sweetheart vows to retrieve the ball to save his beloved (because of E3)
+- E5 [jacobs_more_english_fairy_the_golden_ball_01] the park gate is found shut, so the lad climbs a hedge to enter (because of E4)
+- E6 [jacobs_more_english_fairy_the_golden_ball_01] an old woman appears and tells the lad he must sleep three nights in the house to succeed (because of E5)
+- E7 [jacobs_more_english_fairy_the_golden_ball_02] the lad enters the house and hides when he hears a giant approaching (because of E6)
+- E8 [jacobs_more_english_fairy_the_golden_ball_02] the lad cuts the first giant in two, the top half falls into the courtyard and the bottom half remains at the window (because of E7)
+- E9 [jacobs_more_english_fairy_the_golden_ball_02] the bogles cry out for the other half of their master (because of E8)
+- E10 [jacobs_more_english_fairy_the_golden_ball_02] the lad throws the bottom half of the first giant down to the bogles (because of E9)
+- E11 [jacobs_more_english_fairy_the_golden_ball_02] on the second night, the lad kills the second giant by cutting him in two (because of E6)
+- E12 [jacobs_more_english_fairy_the_golden_ball_02] the legs of the second giant walk into the chimney (because of E11)
+- E13 [jacobs_more_english_fairy_the_golden_ball_02] the lad throws the head of the second giant up the chimney after the legs (because of E12)
+- E14 [jacobs_more_english_fairy_the_golden_ball_03] on the third night, the lad lies in bed and hears the bogles under it playing with the golden ball (because of E6)
+- E15 [jacobs_more_english_fairy_the_golden_ball_03] the lad cuts off the limbs of the bogles one by one as they reach out from under the bed (because of E14)
+- E16 [jacobs_more_english_fairy_the_golden_ball_03] the bogles flee, leaving the golden ball behind (because of E15)
+- E17 [jacobs_more_english_fairy_the_golden_ball_03] the lad takes the golden ball and leaves to save his beloved (because of E16)
+- E18 [jacobs_more_english_fairy_the_golden_ball_03] the youngest daughter is taken to a distant city for execution (because of E3)
+- E19 [jacobs_more_english_fairy_the_golden_ball_04] the hangman prepares to execute the youngest daughter, who delays by calling out for family members (because of E18)
+- E20 [jacobs_more_english_fairy_the_golden_ball_04] the sweetheart arrives with the golden ball and saves the youngest daughter (because of E17, E19)
+CONFLICT: the youngest daughter faces execution for losing a magical object, and her sweetheart must recover it through dangerous trials.
+RESOLUTION: the sweetheart retrieves the golden ball by defeating supernatural guardians and arrives in time to save her.
+THEME: perseverance and love triumph over impossible odds and death.
+TONE: dark and suspenseful with moments of grim humor and a triumphant ending.
+
+== CSIs (24) ==
+scene | span | category | foreignness
+01 | two lasses | names | 2
+01 | the fair | social_culture | 2
+01 | house-door | material_culture | 2
+01 | gold on his cap | material_culture | 2
+01 | red gold watch-chain | material_culture | 2
+01 | brass | slang_idiom | 3
+01 | golden ball | material_culture | 3
+01 | park-paling | material_culture | 3
+01 | green grass | ecology | 2
+01 | hedge | material_culture | 2
+01 | dyke | material_culture | 3
+02 | bogles | slang_idiom | 3
+02 | courtyard | material_culture | 2
+02 | giant | names | 1
+02 | sword | material_culture | 2
+03 | bed | material_culture | 1
+03 | chimney | material_culture | 2
+03 | true-love | names | 2
+03 | gallows-tree | material_culture | 3
+03 | York | names | 2
+03 | scaffold | material_culture | 3
+03 | hangman | institutions | 3
+04 | noose | material_culture | 3
+04 | making game of me | slang_idiom | 3
+
+== PLAN ==
+- lasses (two lasses) -> betiyan [localization] (job: refers to the two daughters; must be natural for young village women)
+- fair (the fair) -> mela [localization] (job: where the sisters meet the lad; a public gathering place)
+- house-door (house-door) -> haveli gate [localization] (job: location where the lad stands; entry point to domestic space)
+- wearing gold on cap (gold on his cap) -> gold thread in safa [localization] (job: shows the lad's wealth and charm; visual marker of status)
+- watch-chain (red gold watch-chain) -> brass chain on angavastram [localization] (job: symbol of wealth; foreign luxury item on the lad)
+- brass (brass) -> paisa [localization] (job: slang for money; indicates the lad is wealthy)
+- golden ball (golden ball) -> golden diya [localization] (job: magical object whose loss causes death sentence)
+- park-paling (park-paling) -> bamboo khet-baadi [localization] (job: fence over which the ball is lost; boundary of forbidden space)
+- green grass: keep
+- hedge (hedge) -> kachcha bund [localization] (job: barrier the lad climbs when gate is shut)
+- dyke (dyke) -> nal ke kinare [localization] (job: place where old woman appears; hidden, liminal space)
+- bogles (bogles) -> chudail ke chela [localization] (job: supernatural servants; create fear and dark humor)
+- courtyard (courtyard) -> aangan [localization] (job: space where bogles gather; central to house's danger)
+- giant (giant) -> rakshas [localization] (job: supernatural guardian; must be cut in two for comic horror)
+- sword (sword) -> talwaar [localization] (job: weapon to kill giant; must be sharp and personal)
+- bed (bed) -> charpai [localization] (job: where lad lies; hiding place for final confrontation)
+- chimney (chimney) -> chulha [transformation] (job: where second giant's legs walk and head is thrown)
+- true-love (true-love) -> jaan [localization] (job: term of endearment; shows romantic bond)
+- gallows-tree (gallows-tree) -> talaab ke kinare ka peepal [localization] (job: site of execution; must be visible and fearsome)
+- York (York) -> Varanasi [localization] (job: distant city for execution; adds tension of travel)
+- scaffold (scaffold) -> raised platform near tree [transformation] (job: structure for hanging; public spectacle)
+- hangman (hangman) -> kanoon ke sevak [localization] (job: official executioner; enforces sentence)
+- noose (noose) -> rope noose [localization] (job: instrument of hanging; must be placed on neck)
+- making game of me (making game of me) -> mazak uda rahi ho [localization] (job: accusation of mockery; hangman feels deceived)

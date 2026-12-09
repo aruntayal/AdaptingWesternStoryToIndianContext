@@ -1,0 +1,104 @@
+STORY: saki_beasts_the_dreamer
+
+== SKELETON ==
+CHARACTERS:
+- Adela (C1): the aunt; aunt of Cyprian. Arc: She begins as a practical, image-conscious shopper focused on bargains and social norms, but ends up disoriented and humbled after witnessing her nephew's unexpected role in the store.
+- Cyprian (C2): the youngest nephew; nephew of Adela. Arc: He starts as a quiet, dreamy boy indifferent to social expectations, and gradually reveals an unexpected competence and confidence by impersonating a shop assistant, embracing the role without hesitation.
+EVENTS:
+- E1 [saki_beasts_the_dreamer_01] Adela decides to attend a store's reduction week sale, believing she is above bargain hunting but still drawn to it.
+- E2 [saki_beasts_the_dreamer_01] Adela invites her nephew Cyprian to accompany her, offering entertainment and refreshment as incentives. (because of E1)
+- E3 [saki_beasts_the_dreamer_02] Cyprian meets Adela without a hat, explaining that it is inconvenient during shopping when one's hands are full. (because of E2)
+- E4 [saki_beasts_the_dreamer_02] Adela expresses concern that Cyprian might be becoming unconventional, but is reassured by his practical reasoning. (because of E3)
+- E5 [saki_beasts_the_dreamer_03] Adela shops for various items, buying things not originally intended, including vases, sunshades, and writing paper. (because of E4)
+- E6 [saki_beasts_the_dreamer_03] Adela asks Cyprian for an opinion on stationery color, and he gives a simple answer despite not knowing the recipient. (because of E5)
+- E7 [saki_beasts_the_dreamer_04] Cyprian eats lunch quietly and refuses to buy a hat, saying he has enough and dislikes how it affects his hair. (because of E6)
+- E8 [saki_beasts_the_dreamer_04] Cyprian leaves the parcels in the cloakroom, saying they will collect them later after more shopping. (because of E7)
+- E9 [saki_beasts_the_dreamer_04] Adela decides to revisit the napkins and sends Cyprian to meet her later in the cutlery department. (because of E8)
+- E10 [saki_beasts_the_dreamer_04] Cyprian does not appear in the cutlery department when Adela arrives. (because of E9)
+- E11 [saki_beasts_the_dreamer_05] Adela sees Cyprian in the leather goods department, surrounded by shoppers and mistaken for a store employee by a customer. (because of E10)
+- E12 [saki_beasts_the_dreamer_05] Cyprian calmly provides pricing information and sells a handbag to the customer, accepting payment. (because of E11)
+- E13 [saki_beasts_the_dreamer_05] Adela faints from shock and is helped out of the store by bystanders. (because of E12)
+- E14 [saki_beasts_the_dreamer_05] Cyprian is later seen in the book department, where he sells devotional books to a customer. (because of E12)
+CONFLICT: A practical, socially aware aunt brings her dreamy nephew shopping, only to discover he is mistaken for a shop assistant and begins selling items, challenging her expectations of behavior and control.
+RESOLUTION: The nephew continues his impersonation unperturbed, while the aunt is overwhelmed and removed from the situation, leaving the disruption unresolved and her authority undermined.
+THEME: The contrast between practical conformity and imaginative freedom reveals how rigid social roles can be upended by quiet, unexpected individuality.
+TONE: Wry and subtly humorous, with a detached observation of social norms and human behavior.
+
+== CSIs (38) ==
+scene | span | category | foreignness
+01 | season of sales | social_culture | 2
+01 | Walpurgis and Nettlepink | names | 3
+01 | Arch-duchess | institutions | 3
+01 | bargain hunter | slang_idiom | 2
+01 | cinematograph theatre | material_culture | 2
+01 | light refreshment | material_culture | 2
+01 | Cyprian | names | 3
+01 | floral department | material_culture | 2
+02 | hat | material_culture | 2
+02 | Nut | slang_idiom | 3
+02 | take one’s hat off | gestures_habits | 2
+02 | table-linen counter | material_culture | 2
+02 | napkins | material_culture | 2
+03 | decanters | material_culture | 3
+03 | salad bowl | material_culture | 2
+03 | chrysanthemum vases | material_culture | 3
+03 | Christmas | festivals_rituals | 2
+03 | sunshades | material_culture | 2
+03 | Malay States | names | 3
+03 | writing paper | material_culture | 2
+03 | envelopes | material_culture | 1
+03 | lunch | material_culture | 2
+04 | refreshment department | material_culture | 2
+04 | fish cake | material_culture | 3
+04 | mince pie | material_culture | 3
+04 | coffee | material_culture | 1
+04 | men’s headwear | material_culture | 2
+04 | cloak-room attendant | material_culture | 2
+04 | cutlery department | material_culture | 2
+04 | corkscrew | material_culture | 3
+04 | suit-cases | material_culture | 2
+04 | portmanteaux | material_culture | 3
+05 | thirty-four shillings | currency_units | 3
+05 | twenty-eight | currency_units | 3
+05 | twenty-six shillings | currency_units | 3
+05 | coins | currency_units | 2
+05 | book of devotion | material_culture | 2
+05 | Canon | institutions | 3
+
+== PLAN ==
+- sales season (season of sales) -> Diwali shopping season [localization]
+- Walpurgis and Nettlepink: leave out
+- Arch-duchess: leave out
+- bargain hunter (bargain hunter) -> discount dhoondhne wala [transformation]
+- cinematograph theatre (cinematograph theatre) -> nautanki theatre [localization]
+- light refreshment (light refreshment) -> chai and samosa [localization]
+- Cyprian (Cyprian) -> Chintu [localization]
+- floral department (floral department) -> phoolon ki mandi section [localization]
+- hat (hat) -> topi [localization]
+- Nut: leave out
+- hat tipping (take one’s hat off) -> topi utarna [transformation]
+- table-linen counter (table-linen counter) -> kapde ke kapde ka hissa [localization]
+- napkins (napkins) -> katora ke kapde [localization]
+- decanter (decanters) -> brass surahi [localization]
+- salad bowl (salad bowl) -> katori [localization]
+- chrysanthemum vase (chrysanthemum vases) -> phoolon ke liye matki [localization]
+- Christmas (Christmas) -> Diwali [localization]
+- sunshade (sunshades) -> chhatri [localization]
+- Malay States: leave out
+- writing paper (writing paper) -> akhbari kagaz [localization]
+- envelope (envelopes) -> leheriya envelope [localization]
+- lunch (lunch) -> dopahar ka khana [localization]
+- refreshment department (refreshment department) -> chai-pakodi counter [localization]
+- fish cake (fish cake) -> fish pakora [localization]
+- mince pie (mince pie) -> keema samosa [localization]
+- coffee (coffee) -> cutting chai [localization]
+- men's hat counter (men’s headwear) -> topi counter [localization]
+- cloakroom (cloak-room attendant) -> samān rakhne ki jagah [localization]
+- cutlery department (cutlery department) -> batti aur chammach ki dukaan [localization]
+- corkscrew: leave out
+- suitcase (suit-cases) -> bahi [localization]
+- portmanteau (portmanteaux) -> chamda ka batua [localization]
+- shilling (thirty-four shillings; twenty-eight) -> rupees [localization]
+- coin: keep
+- book of devotion (book of devotion) -> bhakti pustak [localization]
+- Canon: leave out

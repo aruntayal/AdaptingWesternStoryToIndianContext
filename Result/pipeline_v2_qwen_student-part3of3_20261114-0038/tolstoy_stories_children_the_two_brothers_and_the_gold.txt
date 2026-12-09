@@ -1,0 +1,55 @@
+STORY: tolstoy_stories_children_the_two_brothers_and_the_gold
+
+== SKELETON ==
+CHARACTERS:
+- Athanasius (C1): the elder brother; brother of John. Arc: He begins proud of his good deeds done with wealth, then repents when shown they were not done for God, and returns to humble service.
+- John (C2): the younger brother; brother of Athanasius
+- C3 (C3): an angel
+EVENTS:
+- E1 [tolstoy_stories_children_the_two_brothers_and_the_gold_01] The two brothers work separately during the week and meet on Saturday evening and Sunday to pray and talk.
+- E2 [tolstoy_stories_children_the_two_brothers_and_the_gold_01] An angel comes every week to bless the brothers during their time together.
+- E3 [tolstoy_stories_children_the_two_brothers_and_the_gold_01] The elder brother looks back and sees the younger brother react with fear to something on the ground and run away from it. (because of E1)
+- E4 [tolstoy_stories_children_the_two_brothers_and_the_gold_01] The elder brother goes to the spot and discovers a heap of gold lying on the ground. (because of E3)
+- E5 [tolstoy_stories_children_the_two_brothers_and_the_gold_02] The elder brother decides the gold can be used to help many poor people and wants to tell his brother, but cannot because the brother is too far away. (because of E4)
+- E6 [tolstoy_stories_children_the_two_brothers_and_the_gold_02] The elder brother carries the gold to the city in multiple trips and stores it with a keeper. (because of E5)
+- E7 [tolstoy_stories_children_the_two_brothers_and_the_gold_02] The elder brother buys land, materials, and hires workers to build three houses for the poor. (because of E6)
+- E8 [tolstoy_stories_children_the_two_brothers_and_the_gold_02] The elder brother lives in the city for three months while the houses are built. (because of E7)
+- E9 [tolstoy_stories_children_the_two_brothers_and_the_gold_02] The elder brother completes three buildings: one for orphans and widows, one for the sick, and one for pilgrims and the needy. (because of E8)
+- E10 [tolstoy_stories_children_the_two_brothers_and_the_gold_02] The elder brother appoints three old men to manage the buildings and gives each a sum of money to distribute to the poor. (because of E9)
+- E11 [tolstoy_stories_children_the_two_brothers_and_the_gold_03] People begin to praise the elder brother for his works, and he feels proud. (because of E10)
+- E12 [tolstoy_stories_children_the_two_brothers_and_the_gold_03] The elder brother leaves the city and returns to his mountain home, wearing the same old garment. (because of E11)
+- E13 [tolstoy_stories_children_the_two_brothers_and_the_gold_03] As the elder brother approaches the mountain, he thinks his deeds were better than his brother's fear and flight. (because of E12)
+- E14 [tolstoy_stories_children_the_two_brothers_and_the_gold_03] The angel appears on the road, blocks the elder brother's path, and declares him unworthy to live with his brother. (because of E13)
+- E15 [tolstoy_stories_children_the_two_brothers_and_the_gold_03] The elder brother tries to justify his deeds, but the angel says the devil taught him those words. (because of E14)
+- E16 [tolstoy_stories_children_the_two_brothers_and_the_gold_03] The elder brother repents, realizing his deeds were not done for God. (because of E15)
+- E17 [tolstoy_stories_children_the_two_brothers_and_the_gold_03] The angel steps aside and reveals the younger brother waiting on the path. (because of E16)
+- E18 [tolstoy_stories_children_the_two_brothers_and_the_gold_03] The elder brother rejects the temptation of wealth and understands that service to God must come from the heart, not through material means. (because of E17)
+- E19 [tolstoy_stories_children_the_two_brothers_and_the_gold_03] The brothers resume their former way of life together. (because of E18)
+CONFLICT: The elder brother believes he can serve God better through good deeds funded by gold, but his pride and motivation are challenged by divine judgment.
+RESOLUTION: The elder brother repents when the angel reveals his deeds were not for God, and he returns to humble service alongside his brother.
+THEME: True service to God comes from pure intention and humility, not from material wealth or public recognition.
+TONE: Moral and reflective, with a tone of spiritual warning and redemption.
+
+== CSIs (10) ==
+scene | span | category | foreignness
+01 | Jerusalem | names | 2
+01 | Athanasius | names | 3
+01 | John | names | 1
+01 | Saturday evening | festivals_rituals | 2
+01 | Sunday | festivals_rituals | 2
+01 | an angel of the Lord | institutions | 2
+02 | hostelry | material_culture | 3
+02 | gold coins | currency_units | 2
+02 | three thousand | currency_units | 2
+03 | the devil | institutions | 2
+
+== PLAN ==
+- Jerusalem (Jerusalem) -> Varanasi [localization] (job: names a holy city near which the brothers live)
+- Athanasius (Athanasius) -> Anand [localization] (job: name of elder brother)
+- John (John) -> Jai [localization] (job: name of younger brother)
+- Saturday (Saturday evening) -> Saturday evening [transformation] (job: day of weekly reunion and prayer)
+- Sunday (Sunday) -> Sunday [transformation] (job: day of rest and shared spiritual practice)
+- angel of the Lord (an angel of the Lord) -> a sadhu with radiant presence [transformation] (job: divine being that blesses brothers weekly)
+- hostelry (hostelry) -> a haveli caretaker in Godowlia [localization] (job: place to store gold securely in city)
+- gold coins (gold coins; three thousand) -> a bundle of old gold coins and jewellery [localization] (job: sudden wealth used for good works)
+- devil (the devil) -> a cunning spirit (pret) [transformation] (job: source of pride and false justification)

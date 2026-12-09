@@ -1,0 +1,68 @@
+STORY: lawson_billy_boils_she_wouldn_t_speak
+
+== SKELETON ==
+CHARACTERS:
+- Joe (C1): one of two traveling workers; traveling companion and friend of Dave. Arc: learns about unspoken social barriers and the limits of persistence
+- Dave (C2): one of two traveling workers; traveling companion and friend of Joe. Arc: shifts from playful confidence to frustrated determination, then to defeated persistence
+- servant girl (C3): young woman working as a server. Arc: remains resolute in silence despite pressure, showing quiet strength
+EVENTS:
+- E1 [S1] Two travelers arrive at a pub during dinner time and enter the dining room.
+- E2 [S1] Well-dressed guests are dining and are served by a servant girl who interacts cheerfully with them.
+- E3 [S1] The travelers sit down to eat, and the servant girl serves them without speaking. (because of E1)
+- E4 [S1] One traveler greets the servant girl, but she does not respond. (because of E3)
+- E5 [S1] The well-dressed guests finish eating and leave the room. (because of E2)
+- E6 [S1] The travelers continue eating, and one comments on the servant girl's appearance, trying to provoke a reaction. (because of E5)
+- E7 [S1] The travelers make conversation about distant people and events, hoping the servant girl will respond. (because of E6)
+- E8 [S1] The servant girl remains silent and avoids all engagement despite ongoing attempts. (because of E7)
+- E9 [S2] One traveler declares he will make the servant girl speak and proposes a bet with the other. (because of E8)
+- E10 [S2] The travelers repeatedly request tea, using it as a tactic to force the servant girl to speak. (because of E9)
+- E11 [S2] The servant girl complies with tea requests without speaking or showing emotion. (because of E10)
+- E12 [S2] The travelers complain about weak tea, hoping to provoke a response. (because of E11)
+- E13 [S2] The servant girl prepares fresh tea without speaking or showing anger. (because of E12)
+- E14 [S2] The travelers drink excessive amounts of tea but fail to make the servant girl speak. (because of E13)
+- E15 [S2] The travelers become physically full and unable to drink more tea. (because of E14)
+- E16 [S2] The servant girl begins clearing the table, still without speaking. (because of E15)
+- E17 [S2] The travelers give up and leave their tea unfinished. (because of E16)
+- E18 [S3] The travelers sit outside to rest and let the tea settle in their stomachs. (because of E17)
+- E19 [S3] The travelers resume their journey. (because of E18)
+CONFLICT: Two travelers try to break a servant girl's silence, but she refuses to speak to them despite repeated attempts.
+RESOLUTION: The travelers accept their failure and leave without making her speak.
+THEME: Silence can be an act of resistance or dignity in the face of social pressure.
+TONE: Observational and understated, with growing tension and dry humor.
+
+== CSIs (16) ==
+scene | span | category | foreignness
+01 | pub | material_culture | 2
+01 | swags | material_culture | 3
+01 | jackaroo | social_culture | 3
+01 | squatter | institutions | 3
+01 | dinin'-room | material_culture | 2
+01 | chyackin' | slang_idiom | 3
+01 | barrickin' | slang_idiom | 3
+01 | swaggies | material_culture | 3
+02 | Darlin' | names | 3
+02 | New Englan' | names | 3
+02 | Stiffner's | names | 3
+02 | Bourke | names | 3
+03 | five-pound note | currency_units | 3
+03 | drownin' the miller | slang_idiom | 3
+03 | teapot | material_culture | 2
+04 | track | material_culture | 2
+
+== PLAN ==
+- pub (pub) -> Bel Sharbat [localization]
+- swag (swags) -> bamboo bedding roll [localization]
+- jackaroo (jackaroo) -> migrant laborer [transformation]
+- squatter: leave out
+- dining room (dinin'-room) -> dinin'-room [localization]
+- chyackin' (chyackin') -> talking loudly [transformation]
+- barrackin' (barrickin') -> shouting jokes [transformation]
+- swaggie (swaggies) -> bamboo bedding roll [localization]
+- Darling (Darlin') -> Bhaiya [localization]
+- New England (New Englan') -> Purvanchal [localization]
+- Stiffner's (Stiffner's) -> Chaudhary's Dhaba [localization]
+- Bourke (Bourke) -> Basti [localization]
+- pound (five-pound note) -> fifty-rupee note [localization]
+- drownin' the miller (drownin' the miller) -> drinking too much chai [transformation]
+- teapot (teapot) -> brass kettle [localization]
+- track (track) -> dusty road [localization]

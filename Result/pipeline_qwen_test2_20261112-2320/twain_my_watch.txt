@@ -1,0 +1,63 @@
+STORY: twain_my_watch
+
+== SKELETON ==
+CHARACTERS:
+- the owner (C1): the person who owns the watch; nephew of William. Arc: starts with trust in the reliability of his watch and in expert repair, but becomes disillusioned and angry after repeated failed repairs
+- William (C2): the owner's uncle, now deceased; uncle of the owner
+EVENTS:
+- E1 [twain_my_watch_01] The owner's watch runs perfectly for eighteen months without any issues.
+- E2 [twain_my_watch_01] The owner accidentally lets the watch run down one night. (because of E1)
+- E3 [twain_my_watch_01] The owner sets the watch by guess and decides to have it properly set the next day. (because of E2)
+- E4 [twain_my_watch_01] A jeweler adjusts the regulator because the watch is four minutes slow. (because of E3)
+- E5 [twain_my_watch_01] After the adjustment, the watch begins to gain time rapidly and soon runs many days ahead. (because of E4)
+- E6 [twain_my_watch_01] The owner takes the watch to a watchmaker who says it needs cleaning, oiling, and regulating. (because of E5)
+- E7 [twain_my_watch_02] After cleaning and regulating, the watch runs too slowly and falls behind real time. (because of E6)
+- E8 [twain_my_watch_02] The owner takes the watch back, and the watchmaker says the barrel is swollen and needs repair. (because of E7)
+- E9 [twain_my_watch_02] After repair, the watch alternates between running too fast and slowing down, averaging correct time. (because of E8)
+- E10 [twain_my_watch_02] The owner takes the watch to another watchmaker who says the king-bolt is broken and repairs it. (because of E9)
+- E11 [twain_my_watch_03] The watch starts stopping and starting at irregular intervals and kicks when it stops. (because of E10)
+- E12 [twain_my_watch_03] A watchmaker fixes what he says is a faulty hair-trigger. (because of E11)
+- E13 [twain_my_watch_03] The watch now has the hands stick together at ten minutes to ten and move as one. (because of E12)
+- E14 [twain_my_watch_03] Another watchmaker fixes the bent crystal and mainspring, and adds half-soling to some parts. (because of E13)
+- E15 [twain_my_watch_03] The watch now works quietly for hours, then suddenly spins the hands rapidly and stops. (because of E14)
+- E16 [twain_my_watch_03] The owner takes the watch to a final watchmaker, whom he recognizes as a former steamboat engineer. (because of E15)
+- E17 [twain_my_watch_03] The watchmaker gives a nonsensical diagnosis using mechanical metaphors unrelated to watches. (because of E16)
+- E18 [twain_my_watch_03] The owner kills the watchmaker in response to the absurd advice and pays for his burial. (because of E17)
+CONFLICT: The owner's watch, once reliable, becomes increasingly malfunctioning after each attempt to repair it, leading to frustration and a loss of trust in repair experts.
+RESOLUTION: The owner, driven to despair by endless failed repairs and absurd advice, kills the last watchmaker and ends the cycle of ineffective fixes.
+THEME: Repeated attempts to fix something can cause more harm than good, especially when the fixers lack true understanding.
+TONE: Satirical and darkly humorous, using exaggeration to critique incompetence and misplaced confidence in experts.
+
+== CSIs (15) ==
+scene | span | category | foreignness
+01 | jeweler's | material_culture | 2
+01 | almanac | material_culture | 2
+01 | house rent | social_norms | 2
+02 | mummy | material_culture | 2
+02 | barrel was “swelled” | slang_idiom | 3
+02 | king-bolt | slang_idiom | 3
+03 | hair-trigger | slang_idiom | 3
+03 | crystal | material_culture | 2
+03 | mainspring | slang_idiom | 3
+03 | half-soling | slang_idiom | 3
+03 | monkey-wrench | material_culture | 2
+03 | safety-valve | material_culture | 2
+03 | two hundred dollars | currency_units | 2
+03 | two or three thousand | currency_units | 2
+03 | uncle William | names | 1
+
+== PLAN ==
+- jeweler's (jeweler's) -> Brassware Craft shop (khanau wala) [localization]
+- almanac (almanac) -> panchang (Hindu calendar almanac) [localization]
+- house rent: keep
+- mummy: leave out
+- barrel was swelled (barrel was “swelled”) -> spring was rusted and expanded [transformation]
+- king-bolt (king-bolt) -> balance staff (ghooman shaft) [transformation]
+- hair-trigger (hair-trigger) -> loose lever (chhutka) [transformation]
+- crystal (crystal) -> glass cover (shisha) [localization]
+- mainspring (mainspring) -> coiled spring (kunthi spring) [transformation]
+- half-soling (half-soling) -> reinforced gear teeth (dhalai hui danta) [transformation]
+- monkey-wrench: leave out
+- safety-valve (safety-valve) -> pressure release pin (dabavu kala) [transformation]
+- dollar (two hundred dollars; two or three thousand) -> rupees (two thousand rupees) [localization]
+- William (uncle William) -> Vikram [localization]

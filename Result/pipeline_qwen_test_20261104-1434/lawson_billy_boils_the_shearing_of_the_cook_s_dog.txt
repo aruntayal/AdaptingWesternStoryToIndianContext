@@ -1,0 +1,80 @@
+STORY: lawson_billy_boils_the_shearing_of_the_cook_s_dog
+
+== SKELETON ==
+CHARACTERS:
+- Curry (C1): the cook. Arc: He starts as a good-humored, patient worker but becomes deeply upset by a prank on his dog, then later reveals his real concern was embarrassment, returning to good spirits.
+- Geordie (C2): a shearer. Arc: He initiates the prank but later pretends moral outrage, then feels genuine shame when confronted with the cook's pain.
+- the dog (C3): the cook's dog; owned by of Curry
+- C4 (C4): the men. Arc: They begin as amused pranksters, feel guilt after the cook's reaction, then are confused and defensive, before finally understanding the cook's true concern.
+EVENTS:
+- E1 [S1] The dog, a scruffy white-haired animal, regularly follows the workers to the work shed but does not interact warmly with anyone.
+- E2 [S1] The cook, a short, bald man in an apron, prepares meals for the workers and is occasionally mocked by them.
+- E3 [S2] During a break, a worker named Geordie gets the idea to shear the cook's dog using a shearing machine. (because of E1)
+- E4 [S2] Geordie shares the idea with the other workers, who agree and carry out the shearing of the dog. (because of E3)
+- E5 [S2] The dog is shorn nearly completely, except for a moustache and tail tuft, and runs home humiliated. (because of E4)
+- E6 [S3] The cook sees the dog and becomes angry, expressing his outrage at the workers during the evening meal. (because of E5)
+- E7 [S3] The workers pretend not to know what happened, and one of them feigns moral indignation at the prank. (because of E6)
+- E8 [S3] The cook delivers an emotional speech about his hard work and how the prank on his dog was unfair. (because of E6)
+- E9 [S4] The workers feel guilty and avoid eye contact, showing signs of shame. (because of E8)
+- E10 [S4] Geordie sees the dog again and suddenly laughs, breaking the tension. (because of E9)
+- E11 [S4] The cook remains upset for several days, and the workers treat him with unusual respect. (because of E6)
+- E12 [S4] The workers grow confused and slightly resentful, preparing to turn against the cook for overreacting. (because of E11)
+- E13 [S4] The cook finally reveals that his real concern was not cruelty to the dog, but fear of being mocked in town for the dog's odd appearance. (because of E12)
+- E14 [S4] The cook laughs, showing he is no longer angry, and the tension dissolves. (because of E13)
+CONFLICT: The workers humiliate the cook by shearing his dog as a prank, leading to emotional tension and guilt when he reacts more seriously than expected.
+RESOLUTION: The cook reveals his true concern was social embarrassment, not the dog's treatment, and laughter restores harmony.
+THEME: People often react strongly not to the harm done, but to how it affects their dignity or reputation.
+TONE: Humorous and ironic, with moments of pathos and social observation.
+
+== CSIs (24) ==
+scene | span | category | foreignness
+01 | poodle | ecology | 3
+01 | Sheep-Ho | slang_idiom | 3
+01 | Curry and Rice | slang_idiom | 2
+01 | ship's cook | social_culture | 2
+01 | cuddy | material_culture | 3
+01 | galley | material_culture | 3
+01 | rouseabouts | social_culture | 3
+01 | scrub | ecology | 3
+02 | chyacked | slang_idiom | 3
+02 | tucker | material_culture | 3
+02 | smoke-ho | social_culture | 3
+02 | Geordie | names | 3
+02 | lamb comb | material_culture | 3
+02 | Tar! | slang_idiom | 3
+02 | Wool away! | slang_idiom | 3
+02 | picker-up | social_culture | 3
+02 | wool-roller | social_culture | 3
+02 | five-pound note | currency_units | 3
+03 | darg | slang_idiom | 3
+03 | board | material_culture | 3
+03 | wool-wash | material_culture | 3
+04 | dipper | material_culture | 2
+04 | Bourke | names | 3
+04 | flash man | slang_idiom | 3
+
+== PLAN ==
+- poodle (poodle) -> pariah dog [localization]
+- Sheep-Ho: leave out
+- Curry and Rice: leave out
+- ship's cook (ship's cook) -> chulha cook [transformation]
+- cuddy (cuddy) -> chulha [transformation]
+- galley (galley) -> chulha area [transformation]
+- rouseabouts (rouseabouts) -> laborers [localization]
+- scrub (scrub) -> thorny bushes [localization]
+- chyacked: leave out
+- tucker (tucker) -> roti-sabzi [localization]
+- smoke-ho (smoke-ho) -> hookah break [localization]
+- Geordie (Geordie) -> Ramesh [localization]
+- lamb comb (lamb comb) -> plucker's tool [localization]
+- Tar!: leave out
+- Wool away!: leave out
+- picker-up (picker-up) -> laborer [transformation]
+- wool-roller (wool-roller) -> cotton picker [transformation]
+- pound (five-pound note) -> rupee [localization]
+- darg: leave out
+- board (board) -> wooden plank [localization]
+- wool-wash (wool-wash) -> cotton wash [transformation]
+- dipper (dipper) -> steel glass [localization]
+- Bourke (Bourke) -> Bachchan [localization]
+- flash man: leave out

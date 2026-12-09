@@ -1,0 +1,60 @@
+STORY: jacobs_more_english_fairy_my_own_self
+
+== SKELETON ==
+CHARACTERS:
+- the widow (C1): a poor mother; mother of the little boy. Arc: moves from helplessness to quiet hope
+- the little boy (C2): a disobedient child; son of the widow. Arc: learns fear and caution after a supernatural encounter
+- the fairy-child (C3): a tiny magical being; child of the elf-mother. Arc: revealed as vulnerable and punished for self-harm
+- the elf-mother (C4): a supernatural parent; mother of the fairy-child
+EVENTS:
+- E1 [jacobs_more_english_fairy_my_own_self_01] the mother lives alone with her son in a remote house and avoids staying up late.
+- E2 [jacobs_more_english_fairy_my_own_self_01] the boy refuses to go to bed when told, as he often does. (because of E1)
+- E3 [jacobs_more_english_fairy_my_own_self_02] the mother fears for her son's safety on a stormy night and tries to make him go to bed. (because of E2)
+- E4 [jacobs_more_english_fairy_my_own_self_02] the boy defies his mother and says he wishes the fairies would come for him. (because of E3)
+- E5 [jacobs_more_english_fairy_my_own_self_02] the mother gives up and goes to bed in tears. (because of E4)
+- E6 [jacobs_more_english_fairy_my_own_self_03] a tiny fairy-child appears down the chimney and lands beside the boy. (because of E4)
+- E7 [jacobs_more_english_fairy_my_own_self_03] the boy and the fairy-child exchange names and begin to play. (because of E6)
+- E8 [jacobs_more_english_fairy_my_own_self_03] the fairy-child creates lifelike illusions from ashes and breathes life into tiny figures. (because of E7)
+- E9 [jacobs_more_english_fairy_my_own_self_03] the boy stirs the fire and a burning cinder falls on the fairy-child's foot. (because of E8)
+- E10 [jacobs_more_english_fairy_my_own_self_03] the fairy-child screams in pain from the burn. (because of E9)
+- E11 [jacobs_more_english_fairy_my_own_self_03] the boy runs to bed and hides under the blankets in fear. (because of E10)
+- E12 [jacobs_more_english_fairy_my_own_self_03] a voice from the chimney demands to know what has happened. (because of E10)
+- E13 [jacobs_more_english_fairy_my_own_self_03] the fairy-child says her foot is burnt and cries for help. (because of E12)
+- E14 [jacobs_more_english_fairy_my_own_self_03] the voice asks who caused the injury. (because of E13)
+- E15 [jacobs_more_english_fairy_my_own_self_03] the fairy-child says the injury was caused by her own self. (because of E14)
+- E16 [jacobs_more_english_fairy_my_own_self_03] the elf-mother scolds the fairy-child for causing her own harm and drags her up the chimney. (because of E15)
+- E17 [jacobs_more_english_fairy_my_own_self_03] the boy stays awake, afraid the elf-mother might return for him. (because of E16)
+- E18 [jacobs_more_english_fairy_my_own_self_04] the next evening, the boy willingly goes to bed early. (because of E17)
+- E19 [jacobs_more_english_fairy_my_own_self_04] the mother believes her son is improving in behavior. (because of E18)
+- E20 [jacobs_more_english_fairy_my_own_self_04] the boy thinks that next time a fairy comes, he may not escape unharmed. (because of E18)
+CONFLICT: a disobedient child's defiance invites a supernatural encounter that reveals the consequences of his actions through a magical being who shares his identity.
+RESOLUTION: the child learns fear and obedience after witnessing a fairy punished for self-harm under the same name he claimed for himself.
+THEME: actions have consequences, and identity can reflect responsibility.
+TONE: eerie and cautionary, with a touch of folkloric irony
+
+== CSIs (11) ==
+scene | span | category | foreignness
+01 | North Countrie | names | 3
+01 | moorlands | ecology | 3
+01 | ferlies | names | 3
+01 | will-o'-the-wisps | names | 3
+01 | good folk | names | 3
+02 | fore-end of winter | ecology | 3
+02 | give him the stick | slang_idiom | 2
+02 | fairies | names | 2
+03 | span high | currency_units | 3
+03 | June roses | ecology | 2
+04 | elf-mother | names | 3
+
+== PLAN ==
+- North Countrie (North Countrie) -> the backwaters of Purvanchal [localization] (job: sets remote, isolated location)
+- moorlands (moorlands) -> flooded sugarcane fields [localization] (job: evokes wild, uninhabited landscape)
+- ferlies (ferlies) -> bhoots [localization] (job: supernatural local neighbours)
+- will-o'-the-wisps (will-o'-the-wisps) -> chir battis [localization] (job: mysterious lights in dark places)
+- good folk (good folk) -> pari log [localization] (job: euphemism for fairies)
+- fore-end of winter (fore-end of winter) -> the last chill of Phalgun [localization] (job: sets stormy, transitional season)
+- give him the stick (give him the stick) -> send him to Baba Kalindi [transformation] (job: threat of corporal punishment)
+- fairies (fairies) -> pari log [localization] (job: supernatural beings active on stormy nights)
+- span (span high) -> haath ki angul [localization] (job: unit of height for fairy-child)
+- June roses (June roses) -> kachnar blossoms [localization] (job: delicate natural beauty fairy mimics)
+- elf-mother (elf-mother) -> pari maa [localization] (job: supernatural mother enforcing moral logic)

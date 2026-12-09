@@ -1,0 +1,117 @@
+STORY: saki_beasts_the_philanthropist_and_the_happy_cat
+
+== SKELETON ==
+CHARACTERS:
+- Jocantha Bessbury (C1): a contented woman; wife of Gregory. Arc: from self-satisfied contentment to restless dissatisfaction
+- Gregory (C2): a husband; husband of Jocantha Bessbury
+- Attab (C3): a large tabby cat
+- the young girl (C4): a tired shop worker; acquaintance of Bertie
+- Bertie (C5): a good-looking young man; acquaintance of the young girl
+EVENTS:
+- E1 [saki_beasts_the_philanthropist_and_the_happy_cat_01] the woman feels deeply content with her life and surroundings
+- E2 [saki_beasts_the_philanthropist_and_the_happy_cat_01] the husband comments on the cat's dual nature and leaves
+- E3 [saki_beasts_the_philanthropist_and_the_happy_cat_01] the cat rests in comfort, then goes out to hunt
+- E4 [saki_beasts_the_philanthropist_and_the_happy_cat_02] the woman reflects on her comfort and feels generous toward those less fortunate (because of E1)
+- E5 [saki_beasts_the_philanthropist_and_the_happy_cat_03] the woman decides to give a theatre ticket to a poor worker to bring them joy (because of E4)
+- E6 [saki_beasts_the_philanthropist_and_the_happy_cat_04] the woman buys a theatre ticket and goes to a tea shop to find a recipient (because of E5)
+- E7 [saki_beasts_the_philanthropist_and_the_happy_cat_04] the woman selects a lonely-looking girl as a candidate for her gift (because of E6)
+- E8 [saki_beasts_the_philanthropist_and_the_happy_cat_05] a young man joins the girl, and the woman becomes interested in him instead (because of E7)
+- E9 [saki_beasts_the_philanthropist_and_the_happy_cat_05] the woman decides she would rather give the ticket to the young man (because of E8)
+- E10 [saki_beasts_the_philanthropist_and_the_happy_cat_06] the woman tries various ways to attract the young man's attention (because of E9)
+- E11 [saki_beasts_the_philanthropist_and_the_happy_cat_06] the young man ignores her, absorbed in reading a book (because of E10)
+- E12 [saki_beasts_the_philanthropist_and_the_happy_cat_06] the woman gives up and returns home (because of E11)
+- E13 [saki_beasts_the_philanthropist_and_the_happy_cat_06] the woman feels her home and plans are dull and unappealing (because of E12)
+- E14 [saki_beasts_the_philanthropist_and_the_happy_cat_06] the cat returns, satisfied from a successful hunt (because of E3)
+CONFLICT: the woman's desire to bestow kindness clashes with her growing personal dissatisfaction and inability to connect with others.
+RESOLUTION: the woman abandons her charitable plan and returns home feeling disillusioned, while the cat achieves quiet satisfaction through instinctual action.
+THEME: superficial benevolence cannot fulfill inner emptiness, and true contentment may lie in instinct rather than social performance.
+TONE: ironic and subtly critical, with a detached, observant wit
+
+== CSIs (41) ==
+scene | span | category | foreignness
+01 | Jocantha Bessbury | names | 3
+01 | Gregory | names | 3
+01 | Chelsea | names | 3
+01 | snuggery | material_culture | 3
+01 | cigarettes | material_culture | 2
+01 | Attab | names | 3
+01 | tabby-marked cat | ecology | 2
+01 | divan | material_culture | 2
+01 | sparrow | ecology | 1
+02 | porcelain | material_culture | 2
+02 | Chinese enamels | material_culture | 2
+02 | rugs and hangings | material_culture | 2
+02 | ambassador | institutions | 2
+02 | archbishop | institutions | 3
+02 | scrap-book | social_culture | 2
+02 | coffee and a sandwich | material_culture | 2
+02 | shilling | currency_units | 3
+03 | Haymarket | names | 3
+03 | upper circle tickets | material_culture | 2
+03 | Fairy Godmother | slang_idiom | 2
+04 | “Yellow Peacock” | names | 3
+04 | A.B.C. shop | names | 3
+04 | tea and scone | material_culture | 2
+05 | Hullo, Bertie | names | 3
+05 | wholesale warehouse | social_culture | 2
+05 | Anglo-Saxon | social_culture | 3
+05 | Latin or Semite | social_culture | 3
+05 | pounds, shillings, and pence | currency_units | 3
+06 | tea-shop etiquette | social_norms | 3
+06 | sugar basin | material_culture | 2
+06 | menu is generally nearly as large as the table | material_culture | 2
+06 | tube service | material_culture | 3
+06 | milk-jug | material_culture | 2
+06 | swore at it daintily | gestures_habits | 2
+06 | “Sepoy and Sahib, a tale of the great Mutiny” | names | 3
+06 | Hindostan | names | 2
+06 | bungalows | material_culture | 2
+06 | bazaars | material_culture | 1
+06 | barrack squares | material_culture | 2
+06 | tom-toms | material_culture | 1
+06 | musketry | material_culture | 2
+
+== PLAN ==
+- Jocantha Bessbury (Jocantha Bessbury) -> Lata Mehra [localization] (job: name of contented woman)
+- Gregory (Gregory) -> Amit Mehra [localization] (job: name of husband)
+- Chelsea (Chelsea) -> South Delhi [localization] (job: symbol of affluent British life)
+- snuggery (snuggery) -> drawing room [localization] (job: cozy private room for relaxation)
+- cigarettes (cigarettes) -> hookah [localization] (job: habitual post-lunch smoking)
+- Attab (Attab) -> Billu [localization] (job: cat's name with whimsical tone)
+- tabby cat: keep
+- divan (divan) -> sofa [localization] (job: furniture where cat rests)
+- sparrow: keep
+- porcelain (porcelain) -> Khurja pottery [localization] (job: luxury household item)
+- Chinese enamels (Chinese enamels) -> blue pottery [localization] (job: exotic decorative objects)
+- rugs and hangings (rugs and hangings) -> Bhadohi carpets [localization] (job: sumptuous interior decor)
+- archbishop (archbishop) -> district magistrate [localization] (job: high-status guest for irony)
+- scrap-book (scrap-book) -> cutting newspaper clippings [transformation] (job: casual domestic activity)
+- sandwich (coffee and a sandwich) -> samosa [localization] (job: inexpensive meal symbol)
+- shilling (shilling) -> fifty rupees [localization] (job: small currency unit for theatre)
+- Haymarket (Haymarket) -> Sapru Marg [localization] (job: famous theatre district)
+- upper circle (upper circle tickets) -> balcony seats [localization] (job: affordable theatre seating)
+- Fairy Godmother (Fairy Godmother) -> do-gooder auntie [transformation] (job: self-image of benevolent giver)
+- Yellow Peacock (“Yellow Peacock”) -> Rangila Nawab [localization] (job: popular play title)
+- A.B.C. shop (A.B.C. shop) -> chai stall [localization] (job: cheap public tea house)
+- scone (tea and scone) -> biscuit [localization] (job: modest tea-time food)
+- Bertie (Hullo, Bertie) -> Rahul [localization] (job: name of young man)
+- wholesale warehouse (wholesale warehouse) -> wholesale cloth market [localization] (job: low-paying urban job)
+- Anglo-Saxon: leave out
+- Latin or Semite: leave out
+- tea-shop etiquette (tea-shop etiquette) -> public decorum norms [transformation] (job: social rule preventing direct gift)
+- sugar basin (sugar basin) -> sugar bowl [localization] (job: prop for attention-seeking)
+- large menu (menu is generally nearly as large as the table) -> newspaper [transformation] (job: object to hide sugar bowl behind)
+- tube (tube service) -> bus route [localization] (job: absurd transit inquiry for attention)
+- milk-jug (milk-jug) -> milk kettle [localization] (job: item for fake request)
+- dainty swearing (swore at it daintily) -> mild exasperation [transformation] (job: ladylike outburst for attention)
+- great Mutiny (“Sepoy and Sahib, a tale of the great Mutiny”) -> 1857: The Uprising [localization] (job: historical novel title)
+- Hindostan: keep
+- bungalows (bungalows) -> colonial bungalows [localization] (job: colonial-era setting detail)
+- bazaars: keep
+- barrack squares (barrack squares) -> cantonment grounds [localization] (job: military setting in novel)
+- tom-toms (tom-toms) -> nagara drums [localization] (job: drum sound in colonial setting)
+- musketry: keep
+- Attabs (Attabs) -> cats like Billu [transformation] (job: pun on cat's name and violence)
+- London (London) -> Meerut [localization] (job: generic city reference)
+- ambassador: keep
+- shillings: keep

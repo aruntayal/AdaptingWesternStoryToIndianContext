@@ -1,0 +1,97 @@
+STORY: o_henry_trimmed_lamp_the_ferry_of_unfulfilment
+
+== SKELETON ==
+CHARACTERS:
+- Henry Blayden (C1): the man from the north. Arc: learns that wealth does not guarantee connection or affection
+- Claribel Colby (C2): the shopgirl. Arc: moves from weary skepticism to unconscious revelation of values, then back to unawareness
+EVENTS:
+- E1 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_01] the man from the north stands at a street corner after returning from a distant land
+- E2 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_01] the man from the north sees the shopgirl and decides he wants to know her (because of E1)
+- E3 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_02] the shopgirl walks to the ferry, tired from lack of sleep and a difficult day
+- E4 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_02] the man from the north follows the shopgirl onto the ferry (because of E2)
+- E5 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_03] the shopgirl warns the man from the north not to be forward before allowing him to sit (because of E4)
+- E6 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_04] the man from the north introduces himself and mentions bringing dust from a distant place (because of E5)
+- E7 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_04] the shopgirl misunderstands the man from the north's words and thinks he is part of a street cleaning crew (because of E6)
+- E8 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_04] the shopgirl falls asleep while the man from the north describes his wealth and his homeland (because of E6)
+- E9 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_05] the shopgirl's head rests on the man from the north's shoulder while she sleeps (because of E8)
+- E10 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_05] the man from the north continues speaking, interpreting the gesture as hopeful but taking no physical advantage (because of E9)
+- E11 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_05] the man from the north asks the shopgirl which a man should have—love or money (because of E10)
+- E12 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_05] the shopgirl answers 'cash' in her sleep, revealing her subconscious priority (because of E11)
+- E13 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_05] the shopgirl wakes up and realizes she has been asleep (because of E12)
+- E14 [o_henry_trimmed_lamp_the_ferry_of_unfulfilment_05] the man from the north leaves without being noticed after the shopgirl's answer (because of E12)
+CONFLICT: the man from the north seeks genuine connection, but the shopgirl's weariness and material priorities prevent mutual understanding
+RESOLUTION: the man from the north departs, having received an honest but disheartening answer from the sleeping shopgirl
+THEME: the gap between romantic idealism and material reality can render human connection unattainable
+TONE: wistful and ironic, with quiet humor and underlying sadness
+
+== CSIs (32) ==
+scene | span | category | foreignness
+01 | Nome | names | 3
+01 | Arctic | ecology | 3
+01 | aurora borealis | ecology | 3
+01 | Niagara | ecology | 3
+01 | elevated trains | material_culture | 2
+01 | Gotham | names | 2
+01 | Chilkoot | names | 3
+01 | Dead Sea apple pies | slang_idiom | 3
+01 | Siwash | names | 3
+01 | Chilkat | names | 3
+02 | Miss Claribel Colby | names | 1
+02 | Sieber-Mason’s | names | 3
+02 | Jersey commuters | social_culture | 3
+02 | ferry | material_culture | 2
+02 | West Side Wholesale Fish Dealers’ Assistants’ Social Club No. 2 | institutions | 3
+02 | oyster fry | material_culture | 3
+02 | Mamie Tuthill | names | 1
+02 | Dockery girl | names | 1
+03 | Oh, gee! | slang_idiom | 2
+03 | mashers | slang_idiom | 2
+03 | hatpins | material_culture | 3
+03 | Freddie | names | 1
+03 | steward | social_culture | 2
+04 | Blayden | names | 1
+04 | Henry Blayden | names | 1
+04 | White Wings | institutions | 3
+04 | dust | slang_idiom | 3
+04 | 5,000 ounces | currency_units | 3
+04 | Klondike | names | 3
+04 | Juneau | names | 3
+04 | Circle City | names | 3
+04 | Yukon | names | 3
+
+== PLAN ==
+- Nome (Nome) -> Drass [localization] (job: exotic northern origin, implies remoteness and cold)
+- Arctic (Arctic) -> Himalayas [localization] (job: evokes extreme cold and northern wilderness)
+- aurora borealis (aurora borealis) -> Ganga aarti at Dashashwamedh Ghat [localization] (job: symbol of vast, awe-inspiring natural wonder)
+- Niagara (Niagara) -> Varanasi railway station at rush hour [transformation] (job: conveys overwhelming sensory assault of city)
+- elevated trains (elevated trains) -> overcrowded auto-rickshaws on narrow lanes [localization] (job: urban noise and mechanical chaos)
+- Gotham (Gotham) -> Delhi [localization] (job: symbol of impersonal, exhausting city life)
+- Chilkoot (Chilkoot) -> Sarnath [localization] (job: exit from urban chaos to simpler life)
+- Dead Sea apple pies (Dead Sea apple pies) -> sweetmeats that taste stale [transformation] (job: bitterness of false promises or hollow pleasures)
+- Siwash (Siwash) -> Ladakhi [localization] (job: exotic indigenous names from distant land)
+- Chilkat (Chilkat) -> Monpa [localization] (job: exotic indigenous names from distant land)
+- Miss Claribel Colby (Miss Claribel Colby) -> Sunita Devi [localization] (job: identifies shopgirl with formal Western name)
+- Sieber-Mason’s (Sieber-Mason’s) -> Bharat Electronics Store [localization] (job: large department store, source of employment)
+- Jersey commuters (Jersey commuters) -> daily rail commuters from Jaunpur [localization] (job: tired daily travelers, urban fatigue)
+- ferry (ferry) -> Ganga boat to Rajghat [localization] (job: shared public transport across water, intimacy in transit)
+- West Side Wholesale Fish Dealers’ Assistants’ Social Club No. 2 (West Side Wholesale Fish Dealers’ Assistants’ Social Club No. 2) -> Varanasi Electricians’ Union Picnic [localization] (job: absurdly specific working-class social club)
+- oyster fry (oyster fry) -> fried fish from Assi Ghat [localization] (job: working-class social meal, slightly odd cuisine)
+- Mamie Tuthill (Mamie Tuthill) -> Rama [localization] (job: name of friend who snubs, Western sound)
+- Dockery girl (Dockery girl) -> Meena from the cash counter [localization] (job: rival coworker, name implies outsider)
+- Oh, gee! (Oh, gee!) -> Arre yaar! [transformation] (job: mild exclamation of surprise)
+- mashers (mashers) -> timepass boys [localization] (job: unwanted male attention, slang for harassers)
+- hatpins (hatpins) -> safety pin [localization] (job: means of self-defense against harassment)
+- Freddie (Freddie) -> Bhaiya [localization] (job: dismissive name for unwanted man)
+- steward (steward) -> boat operator [localization] (job: authority figure to call in harassment)
+- Blayden (Blayden) -> Sharma [localization] (job: surname, marks foreignness and formality)
+- Henry Blayden (Henry Blayden) -> Hari Sharma [localization] (job: full name of man from north, formal and foreign)
+- White Wings (White Wings) -> Nagar Nigam safai karamchari [localization] (job: municipal cleaning crew, mistaken identity)
+- dust: keep
+- Klondike (Klondike) -> Kolar Gold Fields [localization] (job: gold rush location, symbol of wealth and hardship)
+- Juneau (Juneau) -> Leh [localization] (job: remote northern capital, exotic location)
+- Circle City (Circle City) -> Kibithu [localization] (job: remote, obscure gold rush town)
+- Yukon (Yukon) -> Indus [localization] (job: northern river, symbol of frontier)
+- Diana (Diana) -> Durga idol in Durga Kund [localization] (job: statue symbolizing grace and aloofness)
+- Jones (Jones) -> Sharma [localization] (job: common Western name, used to doubt identity)
+- Sixth (Sixth) -> Cantt Road [localization] (job: urban avenue, busy street)
+- ounces: keep

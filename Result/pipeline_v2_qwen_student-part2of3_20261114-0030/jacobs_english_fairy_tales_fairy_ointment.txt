@@ -1,0 +1,73 @@
+STORY: jacobs_english_fairy_tales_fairy_ointment
+
+== SKELETON ==
+CHARACTERS:
+- Dame Goody (C1): a nurse. Arc: goes from an ordinary caregiver to someone who gains and then loses magical sight, becoming marked by her encounter
+- the squinny-eyed man (C2): a fairy being; husband of the sick woman; father of the baby
+- the sick woman (C3): a fairy lady in disguise; wife of the squinny-eyed man; mother of the baby
+- the baby (C4): a fairy child; son of the squinny-eyed man; child of the sick woman
+EVENTS:
+- E1 [jacobs_english_fairy_tales_fairy_ointment_01] the nurse is woken at midnight and approached by a strange squinny-eyed man who asks her to care for his ill wife and newborn child
+- E2 [jacobs_english_fairy_tales_fairy_ointment_01] the nurse agrees and is carried away on a black horse with fiery eyes by the squinny-eyed man (because of E1)
+- E3 [jacobs_english_fairy_tales_fairy_ointment_01] they arrive at a cottage where the wife lies in bed and children play around her, and the baby is handed to the nurse (because of E2)
+- E4 [jacobs_english_fairy_tales_fairy_ointment_01] the mother gives the nurse a box of ointment and instructs her to apply it to the baby's eyes when they open (because of E3)
+- E5 [jacobs_english_fairy_tales_fairy_ointment_01] the baby begins to open its eyes and the nurse notices they are squinny like the father's (because of E4)
+- E6 [jacobs_english_fairy_tales_fairy_ointment_01] the nurse applies the ointment to the baby's eyelids as instructed (because of E5)
+- E7 [jacobs_english_fairy_tales_fairy_ointment_01] the nurse secretly applies the ointment to her own right eyelid out of curiosity (because of E6)
+- E8 [jacobs_english_fairy_tales_fairy_ointment_02] the nurse sees the true fairy nature of the cottage, the beautiful lady, the silvery baby, and the imp-like children (because of E7)
+- E9 [jacobs_english_fairy_tales_fairy_ointment_02] the nurse remains silent and waits until the lady recovers (because of E8)
+- E10 [jacobs_english_fairy_tales_fairy_ointment_02] the nurse asks the squinny-eyed man to take her home after the lady is well (because of E9)
+- E11 [jacobs_english_fairy_tales_fairy_ointment_02] the squinny-eyed man returns her on the black horse and pays her generously (because of E10)
+- E12 [jacobs_english_fairy_tales_fairy_ointment_03] the next day the nurse goes to market to buy supplies (because of E11)
+- E13 [jacobs_english_fairy_tales_fairy_ointment_03] the nurse sees the squinny-eyed man at the market stealing goods unnoticed (because of E12)
+- E14 [jacobs_english_fairy_tales_fairy_ointment_03] the nurse greets the squinny-eyed man and comments on seeing him clearly (because of E13)
+- E15 [jacobs_english_fairy_tales_fairy_ointment_03] the squinny-eyed man reacts with shock and demands to know with which eye she sees him (because of E14)
+- E16 [jacobs_english_fairy_tales_fairy_ointment_03] the nurse proudly reveals she sees him with her right eye (because of E15)
+- E17 [jacobs_english_fairy_tales_fairy_ointment_03] the squinny-eyed man realises she used the ointment and accuses her of meddling (because of E16)
+- E18 [jacobs_english_fairy_tales_fairy_ointment_03] the squinny-eyed man strikes the nurse's right eye, blinding her on that side (because of E17)
+CONFLICT: the nurse gains forbidden magical sight and reveals knowledge of the fairy world, violating their secrecy
+RESOLUTION: the fairy man punishes the nurse by blinding her right eye, removing her ability to see the fairy world
+THEME: curiosity and the crossing of boundaries between the human and supernatural worlds carry consequences
+TONE: mysterious and cautionary, with a touch of wonder and sudden retribution
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | Dame Goody | names | 2
+01 | midnight | social_culture | 2
+01 | coal-black horse with fiery eyes | material_culture | 3
+01 | popped on her things | gestures_habits | 2
+01 | like grim death | slang_idiom | 3
+01 | bouncing boy | slang_idiom | 3
+01 | box of ointment | material_culture | 2
+02 | Dame Goody | names | 2
+02 | coal-black horse with eyes of fire | material_culture | 3
+02 | pixies | institutions | 3
+02 | paying her more than she had ever been paid before | currency_units | 2
+03 | Dame Goody | names | 2
+03 | market-day | social_culture | 2
+03 | trudged off | gestures_habits | 2
+03 | stall | material_culture | 2
+03 | bobs a curtsey | gestures_habits | 3
+03 | Gooden | slang_idiom | 3
+03 | sir | gestures_habits | 2
+03 | as how | slang_idiom | 3
+03 | you shall see me no more | slang_idiom | 2
+
+== PLAN ==
+- Dame Goody (Dame Goody) -> Bua Malti [localization] (job: nurse who is called to help)
+- midnight: keep
+- magic horse (coal-black horse with fiery eyes; coal-black horse with eyes of fire) -> coal-black mare with eyes like diyas [localization] (job: supernatural transport)
+- popping on clothes (popped on her things) -> wrapped her odhni and grabbed her jhola [transformation] (job: quick dressing in urgency)
+- like grim death (like grim death) -> clung like a creeper on a tree [transformation] (job: idiom for tight clinging)
+- bouncing boy (bouncing boy) -> a strong lad, like a little bullock [transformation] (job: praise for healthy newborn)
+- ointment (box of ointment) -> kajal in a brass box [localization] (job: magical substance enabling sight)
+- pixies (pixies) -> the children were chudails [localization] (job: reveal of fairy nature)
+- payment (paying her more than she had ever been paid before) -> a small cloth bundle of silver rupees [localization] (job: reward beyond normal)
+- market-day (market-day) -> haat [localization] (job: public place where encounter occurs)
+- trudging: keep
+- stall (stall) -> thekana [localization] (job: place where goods are sold)
+- curtsey (bobs a curtsey) -> folded her hands and bowed slightly [transformation] (job: polite greeting gesture)
+- Gooden (Gooden) -> Namaste, baba [transformation] (job: greeting showing familiarity)
+- sir (sir) -> baba [transformation] (job: term of respect in address)
+- as how (as how) -> that [transformation] (job: dialect form of 'that')
+- see me no more (you shall see me no more) -> you’ll never see me again, not even with that eye [transformation] (job: threat of permanent invisibility)

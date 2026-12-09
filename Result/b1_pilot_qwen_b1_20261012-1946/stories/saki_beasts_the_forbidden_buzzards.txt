@@ -1,0 +1,309 @@
+STORY: saki_beasts_the_forbidden_buzzards
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b1
+SETTING: S9 · an old Thakur or zamindar family with land near a village · present-day
+WORDS: source 1598, adapted 1567   COST: $0.0000
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Here are 4 worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+EXAMPLE 1
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: THE OLD MAN AND HIS GRANDSON
+
+ORIGINAL STORY:
+There was once a very old man, whose eyes had become dim, his ears dull of hearing, his knees trembled, and when he sat at table he could hardly hold the spoon, and spilt the broth upon the table-cloth or let it run out of his mouth. His son and his son’s wife were disgusted at this, so the old grandfather at last had to sit in the corner behind the stove, and they gave him his food in an earthenware bowl, and not even enough of it. And he used to look towards the table with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they brought him a wooden bowl for a few half-pence, out of which he had to eat.
+
+They were once sitting thus when the little grandson of four years old began to gather together some bits of wood upon the ground. ‘What are you doing there?’ asked the father. ‘I am making a little trough,’ answered the child, ‘for father and mother to eat out of when I am big.’
+
+The man and his wife looked at each other for a while, and presently began to cry. Then they took the old grandfather to the table, and henceforth always let him eat with them, and likewise said nothing if he did spill a little of anything.
+
+ADAPTATION:
+TITLE: Dadaji and His Grandson
+
+There was once a very old man in a village in Uttar Pradesh, and everyone called him Dadaji. His eyes had grown dim, his ears dull of hearing, and his knees trembled. When he sat down to eat he could hardly hold the spoon, and he spilt the dal on the mat or let it run out of his mouth. His son and his son's wife were disgusted at this, so at last Dadaji had to sit in a corner near the chulha, and they gave him his food in an old clay bowl, and not even enough of it. He used to look towards the others with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they bought him a battered tin bowl for a few rupees, and he had to eat out of that.
+
+They were sitting like this one day when their little grandson, four years old, began to gather bits of wood and a little mud together on the ground. ‘What are you doing there?’ asked his father. ‘I am making a little trough,’ answered the child, ‘like the one for our buffalo. Papa and Mummy can eat from it when I am big.’
+
+The man and his wife looked at each other for a while, and then they began to cry. They took Dadaji to the mat and seated him between them, and from that day he always ate with them, and nobody said a word if he spilt a little.
+
+EXAMPLE 2
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Real Princess
+
+ORIGINAL STORY:
+There was once a Prince who wished to marry a Princess; but then she must be a real Princess. He travelled all over the world in hopes of finding such a lady; but there was always something wrong. Princesses he found in plenty; but whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a real Princess for his wife.
+
+One evening a fearful tempest arose, it thundered and lightened, and the rain poured down from the sky in torrents: besides, it was as dark as pitch. All at once there was heard a violent knocking at the door, and the old King, the Prince's father, went out himself to open it.
+
+It was a Princess who was standing outside the door. What with the rain and the wind, she was in a sad condition; the water trickled down from her hair, and her clothes clung to her body. She said she was a real Princess.
+
+“Ah! we shall soon see that!” thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead. She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+Upon this bed the Princess was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!”
+
+Now it was plain that the lady must be a real Princess, since she had been able to feel the three little peas through the twenty mattresses and twenty feather beds. None but a real Princess could have had such a delicate sense of feeling.
+
+The Prince accordingly made her his wife; being now convinced that he had found a real Princess. The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+Wasn't this a lady of real delicacy?
+
+ADAPTATION:
+TITLE: The True Rajkumari
+
+There was once a Rajkumar who wished to marry a rajkumari, but she must be a true rajkumari. He travelled through all the kingdoms of the land in the hope of finding such a lady, but there was always something wrong. Rajkumaris he found in plenty, but whether they were true rajkumaris he could not decide, for now one thing and now another seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a true rajkumari for his wife.
+
+One evening a fearful storm broke over the kingdom. It thundered and lightened, the monsoon rain poured down in torrents, and it was as dark as pitch. All at once there was a violent knocking at the palace gate, and the old Raja, the Rajkumar’s father, went out himself to open it.
+
+A young woman was standing outside. What with the rain and the wind she was in a sad condition: the water trickled down from her hair, and her dupatta and her clothes clung to her body. She said she was a true rajkumari.
+
+“Ah! we shall soon see that!” thought the old Rajmata. But she said not a word of what she meant to do. She went quietly into the guest chamber, took all the bedding off the bed, and laid three little peas on the bedstead. Over the peas she piled twenty gaddas, one upon another, and over the gaddas she spread twenty soft razais.
+
+On this bed the young woman was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night. I do not know what was in my bed, but there was something hard under me, and I am black and blue all over. It has hurt me so much!”
+
+Now it was plain that she must be a true rajkumari, since she had felt the three little peas through twenty gaddas and twenty razais. None but a true rajkumari could have such delicate skin.
+
+The Rajkumar accordingly made her his wife, being now sure that he had found a true rajkumari. The three peas were put away in the palace toshakhana, where they can still be seen, unless somebody has lost them.
+
+Was she not a lady of truly delicate feeling?
+
+EXAMPLE 3
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Garage Sale
+
+ORIGINAL STORY:
+Ellie Brooks had been planning the garage sale for two weeks. On Saturday morning she dragged a folding table to the end of the driveway, covered it with a checked cloth, and laid out everything her mother had agreed she could sell: three stuffed bears, a box of paperbacks, a lamp with a crooked shade, and a jar of pencils. She wrote a price on each thing in her neatest handwriting and put a pitcher of lemonade at the end for anyone who stopped. She needed twenty dollars. Her grandfather’s birthday was on Tuesday, and she wanted to buy him the book of bird pictures he had been admiring in the window of the bookshop on Main Street.
+
+By ten o’clock the neighbours were wandering past. Mrs. Pratt bought a bear for a dollar and said the lemonade was a bit sour. A boy from down the street haggled over the paperbacks until Ellie gave in at two dollars. By noon she had fifteen dollars and the cloth was nearly bare.
+
+Then her mother came out of the garage carrying an old record player in a worn brown case. “This was in the wrong box,” she said. “Let’s get it out of the way. Put five dollars on it.”
+
+Ellie did not look at it closely. A man walked up, Mr. Hollis from the corner house, who never smiled and always complained about the leaves from her family’s tree landing on his lawn. He paid the five dollars without a word, tucked the case under his arm, and went home.
+
+That evening Ellie counted her money and found twenty dollars. She did a little dance in the kitchen. Then her mother went pale. “That record player was your grandfather’s,” she said. “He has been looking for it for years.”
+
+The next morning, before breakfast, there was a knock at the door. Mr. Hollis stood on the porch holding the brown case. “I saw a name scratched inside the lid,” he said gruffly. “Thought someone would want it back.” Ellie held out the five dollars, but he would not take them. He left before she could thank him.
+
+ADAPTATION:
+TITLE: Pinki and Nanaji’s Gramophone
+
+Pinki Gupta had been waiting two weeks for the Diwali safai. Every year the storeroom was emptied, and every year Mummy let the children keep the raddi money. This year Pinki needed one hundred and fifty rupees. Nanaji’s birthday fell on Tuesday, and his eyes had grown too weak for the small print of his old Ramcharitmanas. She wanted to buy him the big-print one from the Gita Press shop near the clock tower.
+
+On Saturday she tied the old newspapers into bundles, collected the empty bottles, a broken pressure-cooker lid and a bent table lamp, and stacked her outgrown comics on top. Then she sat on the step to wait.
+
+The kabadiwala came down the lane at eleven, calling “Raddi-wala! Purana saaman!” from his cycle. Rafiq chacha was a thin, unsmiling man who had bought the Guptas’ newspapers for twelve years and complained every time about the stairs. He hung his scale from the verandah hook. “Twelve rupees a kilo,” he said. “Fourteen,” said Pinki, watching the needle as Mummy had taught her. He grunted and wrote six kilos in his notebook. When the bottles and the iron were weighed too, she had seventy rupees.
+
+Then Mummy came out of the storeroom with an old gramophone in a cracked brown case. “This is only taking up space,” she said. “Put it with the iron.” Rafiq chacha turned it over once, weighed it with the rest, counted out eighty rupees without a word, tied the case onto his carrier and pedalled away.
+
+That evening Pinki counted her money twice: exactly one hundred and fifty rupees. She was dancing round the kitchen when Mummy stopped, the rolling pin still in her hand. “That gramophone was Nanaji’s,” she said. “From his wedding. He asked about it only last Holi.”
+
+Next morning, before anyone had had tea, there was a knock. Rafiq chacha stood at the door with the brown case. “There is a name written inside the lid,” he said. “This is not kabad.” Pinki held out his eighty rupees. He would not take them. Mummy would not let him leave empty-handed either, and pressed a box of Diwali mithai into his hands. He took it, grumbled that the stairs got worse every year, and was gone before Pinki could say thank you.
+
+EXAMPLE 4
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Carving Knife
+
+ORIGINAL STORY:
+Every November, Margaret Cole wrote her son the same short letter: dinner at four, the usual table, the usual pie. For three years Daniel had not answered. He had walked out of the family hardware store in Ohio the day his father called his music “a hobby for children,” and he had been playing in a bar band in Chicago ever since.
+
+This year the letter was different. “Your father fell off the ladder in September,” his mother wrote. “He is all right, but his hands shake now. He says he will carve the turkey anyway. He won’t let anyone else do it.”
+
+Daniel read it twice and put it in a drawer.
+
+On Thanksgiving morning the snow came early. The highway was slow, and by the time he turned into the gravel drive the windows were lit and the family was already sitting down. Through the glass he saw his father stand, pick up the carving knife, and set it down again because his hand would not keep still.
+
+His sister Amy saw Daniel first. She did not say anything; she just got up and opened the door. The room went quiet. His mother put her napkin to her mouth.
+
+His father looked at him for a long moment. Then he held out the knife, handle first.
+
+Daniel carved. He made a mess of the first slices, the way his father always said he would, and nobody mentioned it.
+
+When the pie came out they went round the table, as they always did, each saying what they were thankful for. Amy was thankful for her new job. His mother could not finish her sentence. Daniel said he was thankful for the drive.
+
+His father went last. He cleared his throat and looked at his plate.
+
+“I’m thankful the roads were clear,” he said.
+
+The roads had not been clear. Everyone at the table knew exactly what he meant.
+
+ADAPTATION:
+TITLE: Papa’s Daura
+
+Every year, a week before Chhath, Maa sent Manish the same short message: the ghat, the dates, the thekua she would make. For three years Manish had not answered. He had walked out of the family hardware shop in Ballia the day Papa called his singing “naach-gaana for idle boys,” and he had been singing at weddings and stage shows in Delhi ever since.
+
+This year the message was different. “Your Papa fell from the ladder in the shop in Bhado,” Maa said. “He is all right, but his back is weak now. He says he will carry the daura to the ghat anyway. He won’t let anyone else touch it.”
+
+Manish listened to it twice and put the phone face down.
+
+On the day of the evening arghya the Chhath trains were packed to the doors. He stood most of the way from Delhi, and by the time he reached the Ganga ghat the sun was low and the family was already at the water. Through the crowd he saw Papa bend to lift the bamboo daura, heavy with sugarcane, fruit and thekua, and set it down again because his back would not straighten.
+
+His sister Rinki saw Manish first. She did not say anything; she just took his bag. Maa stood in the river with her hands folded and the end of her sari to her mouth.
+
+Papa looked at him for a long moment. Then he stepped back from the daura and nodded at it.
+
+Manish lifted it onto his head. He held it crooked at first, the sugarcane tipping, the way Papa always said he would, and nobody mentioned it.
+
+Next morning, after the dawn arghya, the family sat on the ghat steps sharing thekua, and the relatives asked each of them their news. Rinki had a new job at the bank. Maa could not finish her sentence. Manish said the train had been very crowded.
+
+Papa was asked last. He broke a thekua in half and looked at the river.
+
+“Train was on time this year,” he said.
+
+No train is on time at Chhath. Everyone on the steps knew exactly what he meant.
+
+Now the story to adapt.
+
+Adapt the story below for this cultural setting.
+
+Setting: an old Thakur or zamindar family with land near a village, in the Hindi-speaking belt of northern India. Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: THE FORBIDDEN BUZZARDS
+
+STORY:
+“Is matchmaking at all in your line?”
+
+Hugo Peterby asked the question with a certain amount of personal interest.
+
+“I don’t specialise in it,” said Clovis; “it’s all right while you’re doing it, but the after-effects are sometimes so disconcerting—the mute reproachful looks of the people you’ve aided and abetted in matrimonial experiments.  It’s as bad as selling a man a horse with half a dozen latent vices and watching him discover them piecemeal in the course of the hunting season.  I suppose you’re thinking of the Coulterneb girl. She’s certainly jolly, and quite all right as far as looks go, and I believe a certain amount of money adheres to her.  What I don’t see is how you will ever manage to propose to her.  In all the time I’ve known her I don’t remember her to have stopped talking for three consecutive minutes.  You’ll have to race her six times round the grass paddock for a bet, and then blurt your proposal out before she’s got her wind back. The paddock is laid up for hay, but if you’re really in love with her you won’t let a consideration of that sort stop you, especially as it’s not your hay.”
+
+“I think I could manage the proposing part right enough,” said Hugo, “if I could count on being left alone with her for four or five hours.  The trouble is that I’m not likely to get anything like that amount of grace. That fellow Lanner is showing signs of interesting himself in the same quarter.  He’s quite heartbreakingly rich and is rather a swell in his way; in fact, our hostess is obviously a bit flattered at having him here.  If she gets wind of the fact that he’s inclined to be attracted by Betty Coulterneb she’ll think it a splendid match and throw them into each other’s arms all day long, and then where will my opportunities come in?  My one anxiety is to keep him out of the girl’s way as much as possible, and if you could help me—”
+
+“If you want me to trot Lanner round the countryside, inspecting alleged Roman remains and studying local methods of bee culture and crop raising, I’m afraid I can’t oblige you,” said Clovis.  “You see, he’s taken something like an aversion to me since the other night in the smoking-room.”
+
+“What happened in the smoking-room?”
+
+“He trotted out some well-worn chestnut as the latest thing in good stories, and I remarked, quite innocently, that I never could remember whether it was George II. or James II. who was so fond of that particular story, and now he regards me with politely-draped dislike.  I’ll do my best for you, if the opportunity arises, but it will have to be in a roundabout, impersonal manner.”
+
+* * * * *
+
+“It’s so nice having Mr. Lanner here,” confided Mrs. Olston to Clovis the next afternoon; “he’s always been engaged when I’ve asked him before. Such a nice man; he really ought to be married to some nice girl. Between you and me, I have an idea that he came down here for a certain reason.”
+
+“I’ve had much the same idea,” said Clovis, lowering his voice; “in fact, I’m almost certain of it.”
+
+“You mean he’s attracted by—” began Mrs. Olston eagerly.
+
+“I mean he’s here for what he can get,” said Clovis.
+
+“For what he can _get_?” said the hostess with a touch of indignation in her voice; “what do you mean?  He’s a very rich man.  What should he want to get here?”
+
+“He has one ruling passion,” said Clovis, “and there’s something he can get here that is not to be had for love nor for money anywhere else in the country, as far as I know.”
+
+“But what?  Whatever do you mean?  What is his ruling passion?”
+
+“Egg-collecting,” said Clovis.  “He has agents all over the world getting rare eggs for him, and his collection is one of the finest in Europe; but his great ambition is to collect his treasures personally.  He stops at no expense nor trouble to achieve that end.”
+
+“Good heavens!  The buzzards, the rough-legged buzzards!” exclaimed Mrs. Olston; “you don’t think he’s going to raid their nest?”
+
+“What do you think yourself?” asked Clovis; “the only pair of rough-legged buzzards known to breed in this country are nesting in your woods.  Very few people know about them, but as a member of the league for protecting rare birds that information would be at his disposal.  I came down in the train with him, and I noticed that a bulky volume of Dresser’s ‘Birds of Europe’ was one of the requisites that he had packed in his travelling-kit.  It was the volume dealing with short-winged hawks and buzzards.”
+
+Clovis believed that if a lie was worth telling it was worth telling well.
+
+“This is appalling,” said Mrs. Olston; “my husband would never forgive me if anything happened to those birds.  They’ve been seen about the woods for the last year or two, but this is the first time they’ve nested.  As you say, they are almost the only pair known to be breeding in the whole of Great Britain; and now their nest is going to be harried by a guest staying under my roof.  I must do something to stop it.  Do you think if I appealed to him—”
+
+Clovis laughed.
+
+“There is a story going about, which I fancy is true in most of its details, of something that happened not long ago somewhere on the coast of the Sea of Marmora, in which our friend had a hand.  A Syrian nightjar, or some such bird, was known to be breeding in the olive gardens of a rich Armenian, who for some reason or other wouldn’t allow Lanner to go in and take the eggs, though he offered cash down for the permission.  The Armenian was found beaten nearly to death a day or two later, and his fences levelled.  It was assumed to be a case of Mussulman aggression, and noted as such in all the Consular reports, but the eggs are in the Lanner collection.  No, I don’t think I should appeal to his better feelings if I were you.”
+
+“I must do something,” said Mrs. Olston tearfully; “my husband’s parting words when he went off to Norway were an injunction to see that those birds were not disturbed, and he’s asked about them every time he’s written.  Do suggest something.”
+
+“I was going to suggest picketing,” said Clovis.
+
+“Picketing!  You mean setting guards round the birds?”
+
+“No; round Lanner.  He can’t find his way through those woods by night, and you could arrange that you or Evelyn or Jack or the German governess should be by his side in relays all day long.  A fellow guest he could get rid of, but he couldn’t very well shake off members of the household, and even the most determined collector would hardly go climbing after forbidden buzzards’ eggs with a German governess hanging round his neck, so to speak.”
+
+Lanner, who had been lazily watching for an opportunity for prosecuting his courtship of the Coulterneb girl, found presently that his chances of getting her to himself for ten minutes even were non-existent.  If the girl was ever alone he never was.  His hostess had changed suddenly, as far as he was concerned, from the desirable type that lets her guests do nothing in the way that best pleases them, to the sort that drags them over the ground like so many harrows.  She showed him the herb garden and the greenhouses, the village church, some water-colour sketches that her sister had done in Corsica, and the place where it was hoped that celery would grow later in the year.
+
+He was shown all the Aylesbury ducklings and the row of wooden hives where there would have been bees if there had not been bee disease.  He was also taken to the end of a long lane and shown a distant mound whereon local tradition reported that the Danes had once pitched a camp. And when his hostess had to desert him temporarily for other duties he would find Evelyn walking solemnly by his side.  Evelyn was fourteen and talked chiefly about good and evil, and of how much one might accomplish in the way of regenerating the world if one was thoroughly determined to do one’s utmost.  It was generally rather a relief when she was displaced by Jack, who was nine years old, and talked exclusively about the Balkan War without throwing any fresh light on its political or military history.  The German governess told Lanner more about Schiller than he had ever heard in his life about any one person; it was perhaps his own fault for having told her that he was not interested in Goethe.  When the governess went off picket duty the hostess was again on hand with a not-to-be-gainsaid invitation to visit the cottage of an old woman who remembered Charles James Fox; the woman had been dead for two or three years, but the cottage was still there.  Lanner was called back to town earlier than he had originally intended.
+
+Hugo did not bring off his affair with Betty Coulterneb.  Whether she refused him or whether, as was more generally supposed, he did not get a chance of saying three consecutive words, has never been exactly ascertained.  Anyhow, she is still the jolly Coulterneb girl.
+
+The buzzards successfully reared two young ones, which were shot by a local hairdresser.
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+The Forbidden Sarangas
+
+======================================================================
+ADAPTED STORY
+======================================================================
+“Kya rishtedaar banana tumhara kaam hai?”
+
+Hugo Peterby ne yeh sawal kuchh khaas shiddat ke saath poocha.
+
+“Main isme khaas taur par nahin padhta,” kaha Clovis ne; “jab tak karte raho, theek hai, lekin baad ke natije kabhi-kabhi itne pareshan karne wale hote hain—un logon ki chup-chap ilaajat bhari nazar, jinhe tumne vivah ke tajurbe mein madad ki. Ye ghode bechne ke barabar hai jisme chheh chhipey hue dosh hain, aur phir uske shikar ke mausam mein unhe dhir-dhir dhundhne ka intezaar karna. Main maan leta hoon, tumhe Coulterneb ladki ke baare mein soch raha hoon. Woh bilkul jhoomti hui hai, aur dekhne mein bhi kuchh galat nahin, aur suna hai uske saath thodi bahut jagah bhi juri hai. Jo baat main samajh nahin pa raha, woh yeh hai ki tum use kabhi propose karoge. Main jab se jaanta hoon, kabhi use teen minute tak bhi baat karte hue rukte nahin dekha. Tumhe usse ghas ke maidan mein daudne ke liye chunauti deni hogi, uske baad saans wapas aane se pehle apna proposal nikal dena hoga. Maidan mein ab ghas lag gayi hai, lekin agar tum sach mein usse pyaar karte ho, toh koi aisi baat tumhe rokne wali nahin, khaaskar jab ki ghas tumhari nahin hai.”
+
+“Main propose karne ka hissa theek se sambhaal sakta hoon,” kaha Hugo ne, “agar mujhe uske saath chhaar-paanch ghante tanha rehne mil jaayein. Dikkat yeh hai ki mujhe itni mohlat milne ke koi aas kaam nahin hai. Woh Lanner wala aadmi bhi usi disha mein dilchaspi dikhane lag gaya hai. Woh to itni ameer hai ki dil toot jaye, aur apne dair mein ek badi shakhsiyat hai; asal mein hamari sahiba, uski maujoodgi se khush hai. Agar usne jaan liya ki Lanner Betty Coulterneb ki taraf aakarshita hai, toh woh use ek badi achhi shaadi samjhegi aur un dono ko din bhar ek dusre ke saamne thokh degi, aur phir mere liye mauke kahan se aayenge? Mera ek hi fikr hai—ladki ke raaste se Lanner ko door rakhna; aur agar tum meri madad kar sako—”
+
+“Agar tum chahte ho ki main Lanner ko gaon-bhar ghumata hua phirun, khaali khaali Romi khando ka jaaizaa le, ya makhhiyon ke paalne aur fasal ke tareeke padhun, toh mujhe maaf karna,” kaha Clovis ne, “dekho, usne mujhse itni nafrat kar li hai ki ek raat jab hum dono smoking room mein the, uske baad se.”
+
+“Smoking room mein kya hua tha?”
+
+“Usne ek purani si kahani sunaayi, jise woh nayi baat samajh raha tha, maine bilkul bekhudi mein kaha, ‘Mujhe kabhi yaad nahin aata ki aisi kahaniyon ka shauk kis raja ko tha—George Doosre ko ya James Doosre ko?’ Ab woh mujhe badi shist se nafrat bhare nazar se dekhta hai. Main tumhare liye kuchh karne ki koshish karunga, agar mauka mila, lekin kisi chakkar se, bina seedhe hath lagaye.”
+
+* * * * *
+
+“Lanner sahab yahan hone se bahut achha lag raha hai,” agle dopahar Mrs. Olston ne Clovis se kaha; “jab bhi bulaya, pehle to kuchh nahin mila. Bahut achha aadmi hai; use kisi achhi ladki se shaadi kar leni chahiye. Tum aur main, baat karte hain, mujhe lagta hai is baar kuchh khaas vajah se aaye hain.”
+
+“Main bhi wahi soch raha hoon,” kaha Clovis ne, awaaz kam karke; “sach to yeh hai ki main is baat se kareeb-kareeb waqif hoon.”
+
+“Tumhare matlab—” shuru ki Mrs. Olston ne, josh mein.
+
+“Mera matlab hai ki woh yahan wohi le jaane aaye hain joh unhe mil sakta hai,” kaha Clovis ne.
+
+“Joh unhe _mil sakta hai_?” sahiba ne thodi aghaazat ke saath kaha; “kya matlab? Woh to itne ameer hain. Yahan aakar kya le jaayenge?”
+
+“Unki ek hi junnati chahat hai,” kaha Clovis ne, “aur yahan ek aisi cheez hai jo desh ke kisi aur hisse mein pyaar se bhi nahin, paiso se bhi nahin mil sakti, jitna ki mujhe pata hai.”
+
+“Lekin kya? Kya matlab hai? Unki junnati chahat kya hai?”
+
+“Ande jodna,” kaha Clovis ne. “Duniya bhar mein uske aadmi hain jo unke liye durre ande le aate hain, aur unki jamaat ek yuropan desh mein sabse behtareen mein gino jaati hai; lekin unka sabse badi sapne hai ki woh khud apne haathon se in jamaatiyon ko jod sake. Is maqsad ke liye woh kisi bhi kharch aur mushkil se darne wale nahin.”
+
+“Hariyali! Giddh! Kala giddh!” chillai Mrs. Olston; “kya tumhe lagta hai ki woh unki ghosli par dhang karega?”
+
+“Aap khud sochiye,” kaha Clovis ne; “is desh mein kala giddhon ke aise jode ka pata hai jo yahan udele lagate hain. Bahut kam logon ko iski khabar hai, lekin paropaksh samiti ke sadasya ke roop mein yeh jaankari uske paas bhi ho sakti hai. Main uske saath train mein aaya tha, aur dekha ki uske saman mein Dresser ki ‘Europe ke Pakshi’ ki ek moti kitab thi—woh bhi woh hissa jisme chhote paron wale hawk aur giddh hain.”
+
+Clovis ke khayal mein jhooth agar kahna hi hai, toh achhe se kaho.
+
+“Ye to badi buri baat hai,” kaha Mrs. Olston ne; “mera pati mujhe maaf nahin karega agar in panchhiyon ke saath kuchh ho gaya. Pichle ek-do saal se yahan ke janglon mein dekhe jaate hain, lekin aaj pehli baar udele lagaye hain. Jaisa ki tumne kaha, is poore Bharat mein inke jode udele lagane ke liye aise koi aur nahin hain; aur ab koi mehmaan mere ghar ke neeche unki ghosli ko kharab karne aaya hai. Mujhe kuchh karna hoga. Agar main use samjhaun—”
+
+Clovis hasa.
+
+“Ek kahani phaili hui hai, jiska sach hone ke kai askaar hain, kuchh dino pehle jo Saahil-e-Marmara ke kinare hui thi, jisme hamare dost ka haath tha. Ek Syrio chidiya, ya kuchh aisi hi, jiski udele lagne ki khabar thi ek ameer Armani ke zameen mein, jisne kisi wajah se Lanner ko uski ghosli ke ande le jaane ki ijazat nahin di, chahe usne uske badle naqdi peshkash di ho. Do din baad woh Armani laath-paad kar maara gaya, aur uske taaro ka khaaliyab kar diya gaya. Logon ne kaha ki koi Mussalmaanon ka haq jamaana hai, aur is tarah sab jagah konsulri reports mein darj bhi kiya gaya, lekin ande aaj bhi Lanner ki jamaati mein hain. Nahin, agar main tumhari jagah hoti, toh main uski behtar bhoopar ki taraf appeal nahin karta.”
+
+“Mujhe kuchh to karna hoga,” kaha Mrs. Olston aankhon mein aansoo bhar kar; “mera pati jab Norway gaya tha, toh keh gaya tha ki in panchhiyon ko koi pareshan na kare, aur har baar likhne par poochhta hai. Kuchh sujhaao.”
+
+“Main toh chauki lagaane ka soch raha hoon,” kaha Clovis ne.
+
+“Chauki? Matalab panchhiyon ke aas-paas rakshak?”
+
+“Nahin; Lanner ke aas-paas. Raat ko to woh janglon mein raasta nahin paata, aur tum kisi tarah yeh bhi bant kar sakti hain ki tum, ya Evelyn, ya Jack, ya jarmani governess din bhar uske saath rahein. Koi mehmaan to woh chhutkaar pa sakta hai, lekin ghar ke logon se kaise bhaag sakega? Aur sabse zyada junnati bhi ande le jaane ke liye kaise jayega jab koi jarmani governess uske gardan ke aas-paas latak rahi ho?”
+
+Lanner, jo Coulterneb ladki ke saath apni rishtedaari aage badhane ka mauka dhundh raha tha, jaldi hi samajh gaya ki uske liye uske saath das minute tanha rehne tak ke bhi mauke khatam ho gaye hain. Agar ladki kabhi akeli hoti, toh woh kabhi bhi nahi hota. Uski sahiba, joh mehmaanon ko aazad chhodne wali thi, ab achanak badal kar uske saath har jagah jhutki laga kar chalne lagi. Use jadibooti bagicha dikhaya gaya, nursery, gaon ki mandir, behen ke Corsica mein bane paad chitra, aur woh jagah jahan aage chal kar shalgram ugega.
+
+Use Aylesbury ke bachhe batakh dikhaye gaye aur laathi ke darre jahan shahad hone wale the agar makkhiyon ki bimari na hoti. Use ek lambe raste ke ant par ek door takhat dikhaya gaya jahan daanavon ne kabhi apna shivir lagaya tha. Jab sahiba ko kuchh der ke liye chalna pada, toh Evelyn use apni jaga le leti thi. Evelyn choudah saal ki thi aur zyadatar achhe aur bure ke baare mein baat karti thi, aur duniya ko kaisa badal sakte hain agar koi pakka irada kar le. Jack ke aane par thoda rahat milta tha, jo nau saal ka tha aur Balkan yuddh ke baare mein baat karta tha, bina uske itihaas par koi nayi roshni daale. Jarmani governess ne Lanner ko Schiller ke baare mein itni baat sunaayi ki usne shayad kisi ke baare mein itni kuchh kabhi suna hi nahin tha; shayad yeh uski apni galti thi ki usne kaha tha ki Goethe uske liye kuchh nahin hai. Jab governess chalti thi, toh sahiba phir se wapas aati thi aur ek anilaaji ke saath kisi aisi budhi aurat ki kothi dikhane ke liye le jaati thi jisne Charles James Fox ko dekha tha; aurat to do teen saal pehle mar chuki thi, lekin kothi abhi tak thi. Lanner ko shahar lautne ke liye bulaya gaya, jisme woh pehle soch raha tha.
+
+Hugo ko Betty Coulterneb ke saath rishta na ban paya. Ya to usne inkaar kar diya, ya jaise zyada log maante hain, use teen shabd bhi kehne ka mauka nahin mila—ye baat kabhi saaf nahin hui. Koi na koi, woh abhi bhi wahi jhoomti hui Coulterneb ladki hai.
+
+Giddhon ne do bachhon ko pal liya, jinhe gaon ke ek naye hairdresser ne goli maarkar maar daala.

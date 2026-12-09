@@ -1,0 +1,87 @@
+STORY: andersen_the_happy_family
+
+== SKELETON ==
+CHARACTERS:
+- Mother Snail (C1): an old female snail of distinction; wife of Father Snail; adoptive mother of the young snail. Arc: holds onto delusions of grandeur and passes them to the next generation
+- Father Snail (C2): an old male snail of distinction; husband of Mother Snail; adoptive father of the young snail. Arc: remains passive and emotionally overwhelmed, dies without speaking
+- the young snail (C3): the adopted son of the old snails; son of Mother Snail; son of Father Snail; husband of the young female snail. Arc: grows into leadership without questioning inherited beliefs
+- the young female snail (C4): a snail brought from afar to be the bride; wife of the young snail. Arc: arrives after a long journey and becomes part of a deluded royal lineage
+- the ants (C5): messengers who search for a bride
+- the white gnats (C6): messengers who find and fetch the bride
+- the earthworms (C7): creatures who provide light at the wedding
+EVENTS:
+- E1 [andersen_the_happy_family_01] The old snails believe the burdock forest was planted for their family's sake.
+- E2 [andersen_the_happy_family_01] The old snails adopt a young snail of common origin as their heir.
+- E3 [andersen_the_happy_family_02] The old snails express pride in their status and discuss the rain as if it exists for their comfort. (because of E1)
+- E4 [andersen_the_happy_family_03] Mother Snail desires to be boiled and placed on a silver dish, believing it to be a noble fate. (because of E1)
+- E5 [andersen_the_happy_family_03] The old snails decide to find a wife for their adopted son. (because of E2)
+- E6 [andersen_the_happy_family_03] The ants fail to find a suitable bride, so the snails send the white gnats instead. (because of E5)
+- E7 [andersen_the_happy_family_04] The white gnats locate a female snail on a gooseberry bush a great distance away. (because of E6)
+- E8 [andersen_the_happy_family_04] The female snail is fetched and takes a week to arrive, proving her worth by the length of the journey. (because of E7)
+- E9 [andersen_the_happy_family_05] The young snail and the female snail are married in a quiet ceremony. (because of E8)
+- E10 [andersen_the_happy_family_05] Six earthworms shine to provide light at the wedding. (because of E9)
+- E11 [andersen_the_happy_family_05] Mother Snail gives a speech repeating the belief that future generations will be boiled and honored. (because of E9)
+- E12 [andersen_the_happy_family_05] Father Snail is too moved to speak at the wedding. (because of E9)
+- E13 [andersen_the_happy_family_05] The old snails give the young couple the forest as both dowry and inheritance. (because of E11)
+- E14 [andersen_the_happy_family_05] The old snails retreat into their shells and die. (because of E13)
+- E15 [andersen_the_happy_family_05] The young couple rules the forest and produces a numerous progeny. (because of E14)
+- E16 [andersen_the_happy_family_05] The young snails conclude the manor-house has fallen because no one contradicts their belief. (because of E15)
+- E17 [andersen_the_happy_family_05] The rain and sun are described as existing solely for the snails' benefit. (because of E16)
+CONFLICT: The snails live in a delusion of grandeur, believing they are of noble importance and destined for honor, while the world beyond their forest is indifferent or gone.
+RESOLUTION: The young snails inherit the forest and continue the delusion, believing themselves the last and most important creatures because no one challenges their assumptions.
+THEME: Self-importance thrives in isolation when reality is never tested.
+TONE: Gently ironic, with a quiet, whimsical surface masking a deeper satire of inherited pride and ignorance.
+
+== CSIs (26) ==
+scene | span | category | foreignness
+01 | dock-leaf | ecology | 3
+01 | burdock | ecology | 3
+01 | snails' food | ecology | 3
+01 | great white snails | ecology | 3
+01 | fricassees | material_culture | 3
+01 | manor-house | material_culture | 3
+01 | apple | ecology | 2
+01 | plum-tree | ecology | 3
+01 | silver dish | material_culture | 2
+01 | chafers | ecology | 3
+02 | Dame Mother Snail | names | 2
+02 | Father Snail | names | 2
+02 | dock-leaves | ecology | 3
+03 | manorhouse | material_culture | 3
+03 | Black snails | ecology | 3
+03 | ants | ecology | 1
+03 | white gnats | ecology | 2
+04 | ant's palace | material_culture | 3
+04 | seven hundred passages | material_culture | 3
+04 | hundred human paces | currency_units | 3
+04 | gooseberry bush | ecology | 3
+04 | little Miss Snail | names | 2
+05 | earth-worms | ecology | 1
+05 | dowry | institutions | 2
+05 | inheritance | institutions | 2
+05 | silver dishes | material_culture | 2
+
+== PLAN ==
+- dock-leaf (dock-leaf; dock-leaves) -> banana leaf [localization] (job: ecological reference; large leaf used for shelter)
+- burdock (burdock) -> kachnar thicket [localization] (job: ecological reference; forest grown for snails' benefit)
+- snails' food: keep
+- great white snails (great white snails) -> great white snails [localization] (job: symbol of noble lineage and culinary tradition)
+- fricassees (fricassees) -> saffron rice offering [transformation] (job: noble dish implying honor through cooking)
+- manor-house (manor-house; manorhouse) -> haveli [localization] (job: symbol of vanished human grandeur)
+- apple (apple) -> guava tree [localization] (job: remnant of cultivated garden)
+- plum-tree (plum-tree) -> jamun tree [localization] (job: remnant of cultivated garden)
+- silver dish (silver dish; silver dishes) -> brass thali [localization] (job: symbol of noble fate after death)
+- chafers (chafers) -> beetles [localization] (job: failed source of knowledge about human world)
+- Dame Mother Snail (Dame Mother Snail) -> Matai Snail [localization] (job: named character of status and voice)
+- Father Snail (Father Snail) -> Pitaji Snail [localization] (job: named character of status and silence)
+- Black snails: keep
+- ants: keep
+- white gnats: keep
+- ant's palace (ant's palace) -> termite mound [transformation] (job: boastful structure with many passages)
+- seven hundred passages: keep
+- human paces (hundred human paces) -> hath [localization] (job: unit of distance, emphasizes journey length)
+- gooseberry bush (gooseberry bush) -> amla tree [localization] (job: location of distant bride)
+- little Miss Snail (little Miss Snail) -> Ladli Snail [localization] (job: named bride character)
+- earth-worms: keep
+- dowry: keep
+- inheritance: keep

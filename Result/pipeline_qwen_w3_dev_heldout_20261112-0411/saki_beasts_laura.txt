@@ -1,0 +1,99 @@
+STORY: saki_beasts_laura
+
+== SKELETON ==
+CHARACTERS:
+- Laura (C1): a woman who believes she will be reincarnated as an animal after death; friend of Amanda. Arc: She transitions from a defiantly unrepentant person to someone whose beliefs about reincarnation appear to manifest after death, influencing events beyond her life.
+- Amanda (C2): Laura's friend, concerned and conventional; friend of Laura; spouse of Egbert; relative by marriage of Sir Lulworth Quayne. Arc: She shifts from skepticism to fear and guilt upon suspecting that Laura's reincarnation may be real, then regains composure before facing a new unsettling possibility.
+- Egbert (C3): Amanda's husband, focused on order and possessions; spouse of Amanda. Arc: He remains rigid and reactive, increasingly angry and obsessed with eliminating a threat, but does not reflect or change.
+- Sir Lulworth Quayne (C4): Amanda's uncle-in-law, detached and dryly humorous; relative by marriage of Amanda
+- Aurora Burret (C5): Amanda's friend and neighbor
+EVENTS:
+- E1 [saki_beasts_laura_01] Laura tells Amanda she expects to die soon and believes she will be reincarnated as an animal due to her past behavior.
+- E2 [saki_beasts_laura_01] Laura admits to taking petty revenge on Egbert by letting his prized birds into his seedling shed. (because of E1)
+- E3 [saki_beasts_laura_02] Laura speculates she might become an otter in her next life, describing it as enjoyable and fitting her personality. (because of E1)
+- E4 [saki_beasts_laura_03] Amanda expresses concern about otters being hunted, but Laura dismisses the danger and continues imagining her afterlife. (because of E3)
+- E5 [saki_beasts_laura_03] Laura dies a day earlier than expected, on Monday. (because of E1)
+- E6 [saki_beasts_laura_03] Amanda complains about the inconvenience of Laura's death during a planned gathering, and discusses Laura's odd beliefs with Sir Lulworth. (because of E5)
+- E7 [saki_beasts_laura_04] Egbert reports that four of his prized birds have been killed, with signs pointing to an otter. (because of E5)
+- E8 [saki_beasts_laura_04] Amanda begins to suspect the otter might be Laura reincarnated, especially after noticing webbed footprints leading to the stream. (because of E7)
+- E9 [saki_beasts_laura_05] While the family is at Laura's funeral, the remaining birds are killed and flower and strawberry beds are damaged, with tracks again suggesting an otter. (because of E8)
+- E10 [saki_beasts_laura_05] Egbert decides to bring in otter hounds to kill the animal, despite Amanda's objections based on timing and fairness. (because of E9)
+- E11 [saki_beasts_laura_05] The otter breaks into the house, steals and destroys a salmon on a valuable rug, increasing Egbert's determination to destroy it. (because of E10)
+- E12 [saki_beasts_laura_06] On the eve of the hunt, Amanda walks by the stream making sounds that resemble hound calls, possibly trying to warn the otter. (because of E11)
+- E13 [saki_beasts_laura_06] Aurora reports that the otter was found and killed, and that it had a human-like expression that reminded her of someone. (because of E12)
+- E14 [saki_beasts_laura_06] Aurora says the dead otter's eyes reminded her of Laura, causing Amanda to collapse in distress. (because of E13)
+- E15 [saki_beasts_laura_06] Amanda is taken to the Nile Valley to recover, where her mental state stabilizes and she regains her calm demeanor. (because of E14)
+- E16 [saki_beasts_laura_06] Egbert becomes enraged when a naked brown Nubian boy throws his shirts into the bath, shouting curses. (because of E15)
+- E17 [saki_beasts_laura_06] Amanda learns the boy responsible is a naked brown Nubian boy, and though amused, shows no alarm. (because of E16)
+- E18 [saki_beasts_laura_06] The story ends with the implication that Amanda now fears a new reincarnation cycle, as she becomes seriously ill. (because of E17)
+CONFLICT: Amanda struggles to reconcile her rational worldview with mounting evidence that her late friend Laura may have been reincarnated as an otter that targeted her household, raising fears of further supernatural consequences.
+RESOLUTION: The immediate threat of the otter ends with its death, but the possibility of continued reincarnation resurfaces when a mysterious boy appears, leaving Amanda ill with dread.
+THEME: Actions and personalities may persist beyond death, and the consequences of one's behavior can return in unexpected forms.
+TONE: Darkly humorous with an undercurrent of unease and irony.
+
+== CSIs (31) ==
+scene | span | category | foreignness
+01 | Egbert | names | 2
+01 | collie puppies | ecology | 2
+01 | speckled Sussex | ecology | 3
+02 | seedling shed | material_culture | 2
+03 | golf | social_culture | 2
+03 | fishing | social_culture | 2
+03 | rhododendrons | ecology | 3
+03 | Sir Lulworth Quayne | names | 3
+03 | Goodwood week | festivals_rituals | 3
+03 | West Kensington | names | 3
+04 | breakfast-room | material_culture | 2
+04 | carnation bed | material_culture | 2
+04 | polecat | ecology | 3
+04 | webbed feet | ecology | 2
+04 | stream | ecology | 2
+05 | otter hounds | social_culture | 3
+05 | funeral ceremony | festivals_rituals | 2
+05 | church time | festivals_rituals | 2
+05 | salmon | material_culture | 2
+05 | larder | material_culture | 3
+05 | Persian rug | material_culture | 2
+05 | studio | material_culture | 2
+06 | village entertainment | social_culture | 2
+06 | Aurora Burret | names | 3
+06 | hound noises | social_culture | 3
+06 | tail it | slang_idiom | 3
+06 | Nile Valley | names | 2
+06 | Cairo hotel | names | 2
+06 | dressing-room | material_culture | 2
+06 | bath | material_culture | 2
+06 | naked brown Nubian boy | ecology | 3
+
+== PLAN ==
+- Egbert (Egbert) -> Rajiv [localization]
+- collie (collie puppies) -> Rajapal dog [localization]
+- speckled Sussex (speckled Sussex) -> Ghagus chicken [localization]
+- seedling shed (seedling shed) -> nursery hut (chhadi ghar) [localization]
+- golf: leave out
+- fishing (fishing) -> otter spotting [transformation]
+- rhododendron (rhododendrons) -> kachnar [localization]
+- Sir Lulworth Quayne (Sir Lulworth Quayne) -> Virendra Singh [localization]
+- Goodwood week: leave out
+- West Kensington: leave out
+- breakfast-room (breakfast-room) -> dining verandah [localization]
+- carnation bed (carnation bed) -> marigold bed [localization]
+- polecat (polecat) -> mongoose [localization]
+- webbed feet: keep
+- stream (stream) -> nallah (seasonal stream) [localization]
+- otter hounds (otter hounds) -> village trappers with nets [transformation]
+- funeral ceremony (funeral ceremony) -> Hindu shraddha rite [localization]
+- church time (church time) -> temple hour [localization]
+- salmon (salmon) -> rohu fish [localization]
+- larder (larder) -> stone pantry (bhandar) [localization]
+- Persian rug (Persian rug) -> Bhadohi hand-knotted carpet [localization]
+- studio (studio) -> art room (chitrashala) [localization]
+- village entertainment (village entertainment) -> nautanki performance [localization]
+- Aurora Burret (Aurora Burret) -> Anjali Mehrotra [localization]
+- hound noises (hound noises) -> nautanki drumming [transformation]
+- tail it (tail it) -> follow its trail [transformation]
+- Nile Valley (Nile Valley) -> Kashmir valley [localization]
+- Cairo (Cairo hotel) -> Srinagar hotel [localization]
+- dressing-room (dressing-room) -> wardrobe chamber [localization]
+- bath (bath) -> bathing tank (snaanghat) [localization]
+- Nubian (naked brown Nubian boy) -> young laborer from South India [transformation]

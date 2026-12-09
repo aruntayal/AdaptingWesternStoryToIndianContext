@@ -1,0 +1,153 @@
+STORY: chopin_bayou_madame_celestin_s_divorce
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b0/v2
+SETTING: S6 · a district town in Uttar Pradesh · present-day
+WORDS: source 1295, adapted 1174   COST: $0.0011
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Adapt the story below for this cultural setting.
+
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: MADAME CÉLESTIN'S DIVORCE
+
+STORY:
+Madame Célestin always wore a neat and snugly fitting calico wrapper when she went out in the morning to sweep her small gallery. Lawyer Paxton thought she looked very pretty in the gray one that was made with a graceful Watteau fold at the back: and with which she invariably wore a bow of pink ribbon at the throat. She was always sweeping her gallery when lawyer Paxton passed by in the morning on his way to his office in St. Denis Street.
+
+Sometimes he stopped and leaned over the fence to say good-morning at his ease; to criticise or admire her rosebushes; or, when he had time enough, to hear what she had to say. Madame Célestin usually had a good deal to say. She would gather up the train of her calico wrapper in one hand, and balancing the broom gracefully in the other, would go tripping down to where the lawyer leaned, as comfortably as he could, over her picket fence.
+
+Of course she had talked to him of her troubles. Every one knew Madame Célestin's troubles.
+
+"Really, madame," he told her once, in his deliberate, calculating, lawyer--tone, "it's more than human nature--woman's nature--should be called upon to endure. Here you are, working your fingers off"--she glanced down at two rosy finger-tips that showed through the rents in her baggy doe-skin gloves--"taking in sewing; giving music lessons; doing God knows what in the way of manual labor to support yourself and those two little ones"--Madame Célestin's pretty face beamed with satisfaction at this enumeration of her trials.
+
+"You right, Judge. Not a picayune, not one, not one, have I lay my eyes on in the pas' fo' months that I can say Célestin give it to me or sen' it to me."
+
+"The scoundrel!" muttered lawyer Paxton in his beard.
+
+"An' _pourtant_," she resumed, "they say he's making money down roun' Alexandria w'en he wants to work."
+
+"I dare say you have n't seen him for months?" suggested the lawyer.
+
+"It's good six month' since I see a sight of Célestin," she admitted.
+
+"That's it, that's what I say; he has practically deserted you; fails to support you. It wouldn't surprise me a bit to learn that he has ill treated you."
+
+"Well, you know, Judge," with an evasive cough, "a man that drinks--w'at can you expec'? An' if you would know the promises he has made me! Ah, if I had as many dolla' as I had promise from Célestin, I would n' have to work, _je vous garantis_."
+
+"And in my opinion, madame, you would be a foolish woman to endure it longer, when the divorce court is there to offer you redress."
+
+"You spoke about that befo', Judge; I'm goin' think about that divo'ce. I believe you right."
+
+Madame Célestin thought about the divorce and talked about it, too; and lawyer Paxton grew deeply interested in the theme.
+
+"You know, about that divo'ce, Judge," Madame Célestin was waiting for him that morning, "I been talking to my family an' my frien's, an' it's me that tells you, they all plumb agains' that divo'ce."
+
+"Certainly, to be sure; that's to be expected, madame, in this community of Creoles. I warned you that you would meet with opposition, and would have to face it and brave it."
+
+"Oh, don't fear, I'm going to face it! Maman says it's a disgrace like it's neva been in the family. But it's good for Maman to talk, her. W'at trouble she ever had? She says I mus' go by all means consult with Père Duchéron--it's my confessor, you undastan'--Well, I'll go, Judge, to please Maman. But all the confessor' in the worl' ent goin' make me put up with that conduc' of Célestin any longa."
+
+A day or two later, she was there waiting for him again. "You know, Judge, about that divo'ce."
+
+"Yes, yes," responded the lawyer, well pleased to trace a new determination in her brown eyes and in the curves of her pretty mouth. "I suppose you saw Père Duchéron and had to brave it out with him, too."
+
+"Oh, fo' that, a perfec' sermon, I assho you. A talk of giving scandal an' bad example that I thought would neva en'! He says, fo' him, he wash' his hands; I mus' go see the bishop."
+
+"You won't let the bishop dissuade you, I trust," stammered the lawyer more anxiously than he could well understand.
+
+"You don't know me yet, Judge," laughed Madame Célestin with a turn of the head and a flirt of the broom which indicated that the interview was at an end.
+
+"Well, Madame Célestin! And the bishop!" Lawyer Paxton was standing there holding to a couple of the shaky pickets. She had not seen him. "Oh, it's you, Judge?" and she hastened towards him with an _empressement_ that could not but have been flattering.
+
+"Yes, I saw Monseigneur," she began. The lawyer had already gathered from her expressive countenance that she had not wavered in her determination. "Ah, he's a eloquent man. It's not a mo' eloquent man in Natchitoches parish. I was fo'ced to cry, the way he talked to me about my troubles; how he undastan's them, an' feels for me. It would move even you, Judge, to hear how he talk' about that step I want to take; its danga, its temptation. How it is the duty of a Catholic to stan' everything till the las' extreme. An' that life of retirement an' self-denial I would have to lead,--he tole me all that."
+
+"But he has n't turned you from your resolve, I see," laughed the lawyer complacently.
+
+"For that, no," she returned emphatically. "The bishop don't know w'at it is to be married to a man like Célestin, an' have to endu' that conduc' like I have to endu' it. The Pope himse'f can't make me stan' that any longer, if you say I got the right in the law to sen' Célestin sailing."
+
+A noticeable change had come over lawyer Paxton. He discarded his work-day coat and began to wear his Sunday one to the office. He grew solicitous as to the shine of his boots, his collar, and the set of his tie. He brushed and trimmed his whiskers with a care that had not before been apparent. Then he fell into a stupid habit of dreaming as he walked the streets of the old town. It would be very good to take unto himself a wife, he dreamed. And he could dream of no other than pretty Madame Célestin filling that sweet and sacred office as she filled his thoughts, now. Old Natchitoches would not hold them comfortably, perhaps; but the world was surely wide enough to live in, outside of Natchitoches town.
+
+His heart beat in a strangely irregular manner as he neared Madame Célestin's house one morning, and discovered her behind the rosebushes, as usual plying her broom. She had finished the gallery and steps and was sweeping the little brick walk along the edge of the violet border.
+
+"Good-morning, Madame Célestin."
+
+"Ah, it's you, Judge? Good-morning." He waited. She seemed to be doing the same. Then she ventured, with some hesitancy, "You know, Judge, about that divo'ce. I been thinking,--I reckon you betta neva mine about that divo'ce." She was making deep rings in the palm of her gloved hand with the end of the broom-handle, and looking at them critically. Her face seemed to the lawyer to be unusually rosy; but maybe it was only the reflection of the pink bow at the throat. "Yes, I reckon you need n' mine. You see, Judge, Célestin came home las' night. An' he's promise me on his word an' honor he's going to turn ova a new leaf."
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+MADAME CÉLESTIN'S DIVORCE
+
+======================================================================
+ADAPTED STORY
+======================================================================
+Madame Célestin always wore a crisp cotton sari neatly tucked and drawn tight across her waist when she went out in the morning to sweep the verandah of her small house. Lawyer Saxena thought she looked very pretty in the gray one with a soft pleat falling at the back, which she always paired with a small pink ribbon pinned at the neck. She was always sweeping her verandah when Lawyer Saxena passed by each morning on his way to the district court in Chowk Bazaar.
+
+Sometimes he stopped and leaned against the iron railing, hands clasped over the top bar, to exchange good mornings at leisure; to comment on her marigolds or hibiscus; or, if he had time, to listen to what she had to say. Madame Célestin usually had a great deal to say. She would gather the end of her sari in one hand, balance the broom lightly in the other, and come tripping down the path, as graceful as a bride at a wedding reception.
+
+Of course she had spoken to him about her troubles. Everyone in town knew Madame Célestin’s troubles.
+
+“Really, madam,” he told her once, in his measured, thoughtful lawyer’s tone, “it’s more than any woman should be expected to bear. Here you are, working your fingers to the bone”—she glanced down at two chipped fingernails peeking through the holes in her worn cotton gloves—“taking in stitching; giving piano lessons to children; doing God knows what else just to feed yourself and those two little ones.” Madame Célestin’s face glowed faintly at this recitation of her hardships.
+
+“You’re right, sir. Not a single rupee—not even one—have I seen in the last four months that I can say came from Célestin.”
+
+“The rogue!” muttered Lawyer Saxena under his breath.
+
+“And yet,” she continued, “they say he’s earning well these days near Kanpur whenever he feels like working.”
+
+“I suppose you haven’t seen him in months?” the lawyer suggested.
+
+“It’s been nearly six months since I laid eyes on Célestin,” she admitted.
+
+“There it is. That’s exactly my point—he’s effectively abandoned you. Fails to provide. I wouldn’t be surprised if he’s mistreated you too.”
+
+“Well, you know, sir,” she said with a dry cough, “a man who drinks—what can you expect? And the promises he’s made me! Oh, if I had as many hundred-rupee notes as I’ve had promises from Célestin, I wouldn’t need to work, I assure you.”
+
+“In my opinion, madam, it would be foolish to endure this any longer, especially when the family court exists precisely for such justice.”
+
+“You’ve mentioned that before, sir. I’ve been thinking about that divorce. I believe you may be right.”
+
+Madame Célestin thought about the divorce and talked about it, and Lawyer Saxena found himself increasingly absorbed in the matter.
+
+“You know, about that divorce, sir,” Madame Célestin was waiting for him one morning, “I’ve spoken to my relatives and friends, and I must tell you—they’re all completely against it.”
+
+“Of course, naturally. That’s to be expected here, among our people. I warned you there’d be resistance. You’ll have to face it bravely.”
+
+“Oh, don’t worry—I will face it! My mother says it would bring shame, something never seen in our family. But it’s easy for her to talk—what has she ever suffered? She insists I must go see Panditji—my family priest, you understand. Well, I’ll go, sir, to please my mother. But no priest in India can make me tolerate Célestin’s behaviour any longer.”
+
+A day or two later, she was there again. “You know, sir, about that divorce.”
+
+“Yes, yes,” replied the lawyer, heartened by the new resolve in her dark eyes and the firm set of her lips. “Let me guess—you saw Panditji and had to weather a sermon?”
+
+“Oh, a full lecture, I assure you. Talk of scandal, bad example, family honour—it seemed it would never end! He says he washes his hands of the matter; I must go speak to the head priest at the temple.”
+
+“You won’t let the temple priest dissuade you, I hope,” stammered the lawyer, more anxious than he cared to admit.
+
+“You still don’t know me, sir,” laughed Madame Célestin, tossing her head slightly and flicking the broom as if closing the conversation.
+
+“Well, Madame Célestin! And the temple priest?” Lawyer Saxena stood gripping the rusted railing. She hadn’t noticed him at first. “Oh, it’s you, sir?” She hurried toward him with a warmth that could not help but flatter.
+
+“Yes, I met the chief priest,” she began. The lawyer could already see from her expression that she hadn’t wavered. “Ah, he speaks so beautifully. There’s no one more persuasive in the whole district. I nearly wept hearing him speak of my suffering—how deeply he understood it, how he felt for me. Even you, sir, would have been moved by how he described the step I’m considering—the risks, the temptations. How it’s a Hindu wife’s duty to endure all things until the very end. And the quiet life I’d have to lead after—alone, without respect—he laid it all out.”
+
+“But he hasn’t changed your mind, I see,” the lawyer said, smiling with satisfaction.
+
+“No, certainly not,” she declared firmly. “The priest doesn’t know what it means to live with a man like Célestin, to suffer what I’ve suffered. Not even the Shankaracharya himself could make me stay in this marriage if the law allows me to send Célestin packing.”
+
+A change had come over Lawyer Saxena. He stopped wearing his usual frayed coat and began putting on his best formal jacket each day. He paid attention to the polish of his shoes, the neatness of his collar, the knot of his tie. He combed his hair carefully, trimmed his moustache with new precision. Then he developed the habit of wandering the lanes of the old town lost in thought. It would be pleasant, he mused, to have a wife. And no one came to mind but lovely Madame Célestin—filling that role in his dreams, as she now filled every corner of his thoughts. Perhaps their town was too small for such happiness—but surely the world beyond was wide enough.
+
+His heart thumped unevenly as he approached Madame Célestin’s house one morning and saw her behind the flowering shrubs, as usual, sweeping the verandah. She had finished the steps and was now brushing the narrow brick path beside the patch of morning glories.
+
+“Good morning, Madame Célestin.”
+
+“Ah, it’s you, sir? Good morning.” He paused. She did too. Then, hesitating, she said, “You know, sir… about that divorce. I’ve been thinking—I think it’s better if you forget what I said about the divorce.” She was tracing circles in the palm of her gloved hand with the tip of the broomstick, studying them closely. Her face seemed unusually flushed; though perhaps it was just the glow of the pink ribbon at her throat. “Yes, I think you needn’t trouble yourself. You see, sir, Célestin came home last night. And he’s promised me, on his word as a man, that he’ll change completely.”

@@ -1,0 +1,23 @@
+Judge: gemini/gemini-3.1-pro-preview (judge/v1), run student_fsr_e5r32_qwen3-8b_test2_20261116-1501
+Story: grimm_rapunzel   fit 3/5   plot 5/5   errors 4
+
+1. cultural_inaccuracy (major)
+   Quote: "The woman made a simple salad and ate it with trembling hands."
+   Why: In traditional North Indian food culture, leafy greens like spinach are
+   always cooked (such as in a saag), never eaten raw as a salad.
+
+2. source_left (major)
+   Quote: "Lali had long, golden hair, finer than silk"
+   Why: Golden hair is a European physical trait retained from the original
+   fairy tale; a native North Indian village girl would have black hair.
+
+3. source_left (major)
+   Quote: "Dame, why do you grow heavier when I pull you up than the prince?"
+   Why: The European title 'Dame' (from the original Dame Gothel) was left in
+   the text and would never be used to address an Indian yakshini.
+
+4. logical_error (minor)
+   Quote: "The yakshini climbed up, one strand at a time."
+   Why: Hair consists of thousands of microscopic strands; climbing it 'one
+   strand at a time' is physically impossible and likely a confused attempt at
+   saying 'hand over hand'.

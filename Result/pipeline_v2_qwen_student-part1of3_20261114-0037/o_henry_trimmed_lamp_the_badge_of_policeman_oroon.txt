@@ -1,0 +1,125 @@
+STORY: o_henry_trimmed_lamp_the_badge_of_policeman_oroon
+
+== SKELETON ==
+CHARACTERS:
+- Ellsworth Remsen (C1): a wealthy man and former soldier; friend of O’Roon. Arc: learns that duty and loyalty outweigh personal gain and romantic opportunity
+- O’Roon (C2): a former soldier turned policeman; friend of Ellsworth Remsen; son of the old gentleman; brother of the young lady. Arc: regains his family and status after a period of estrangement
+- the old gentleman (C3): a nobleman and father; father of O’Roon; father of the young lady
+- the young lady (C4): a noblewoman and daughter; sister of O’Roon; daughter of the old gentleman
+EVENTS:
+- E1 [o_henry_trimmed_lamp_the_badge_of_policeman_oroon_01] the man sees the young lady in a motor car and falls in love at first sight
+- E2 [o_henry_trimmed_lamp_the_badge_of_policeman_oroon_01] the man and the policeman become friends during a war
+- E3 [o_henry_trimmed_lamp_the_badge_of_policeman_oroon_02] the policeman asks the man for help getting a job as a mounted officer
+- E4 [o_henry_trimmed_lamp_the_badge_of_policeman_oroon_02] the man secures a job as a mounted policeman for his friend (because of E3)
+- E5 [o_henry_trimmed_lamp_the_badge_of_policeman_oroon_03] the policeman becomes too drunk to perform his duties
+- E6 [o_henry_trimmed_lamp_the_badge_of_policeman_oroon_04] the man impersonates the policeman by wearing his uniform and badge (because of E5)
+- E7 [o_henry_trimmed_lamp_the_badge_of_policeman_oroon_04] the man on horseback sees the young lady and her father in a carriage in the park (because of E6)
+- E8 [o_henry_trimmed_lamp_the_badge_of_policeman_oroon_05] the horses pulling the carriage bolt and become a runaway (because of E7)
+- E9 [o_henry_trimmed_lamp_the_badge_of_policeman_oroon_05] the man chases and stops the runaway carriage (because of E8)
+- E10 [o_henry_trimmed_lamp_the_badge_of_policeman_oroon_05] the family thanks the man, who refuses to reveal his true identity (because of E9)
+- E11 [o_henry_trimmed_lamp_the_badge_of_policeman_oroon_06] the man returns the horse and uniform to the policeman (because of E10)
+- E12 [o_henry_trimmed_lamp_the_badge_of_policeman_oroon_06] the policeman reveals that his family has found him and he is of noble birth (because of E11)
+- E13 [o_henry_trimmed_lamp_the_badge_of_policeman_oroon_06] the policeman says his sister wishes to meet the man who saved them (because of E12)
+CONFLICT: a man must choose between revealing his true identity to win love and preserving his friend's honor by remaining anonymous.
+RESOLUTION: the man chooses loyalty over personal gain, and the truth is revealed through his friend's return to his family.
+THEME: true nobility lies in selfless duty and loyalty, not in status or recognition.
+TONE: wry, ironic, and gently romantic
+
+== CSIs (44) ==
+scene | span | category | foreignness
+01 | Bradstreet | institutions | 3
+01 | polo | social_culture | 2
+01 | planked shad | material_culture | 3
+01 | Gentle Riders | names | 3
+01 | Ellsworth Remsen | names | 1
+01 | Knickerbocker | names | 3
+01 | ten millions | currency_units | 2
+01 | O’Roon | names | 1
+01 | Spaniards | names | 2
+02 | club | social_culture | 2
+02 | shilling | currency_units | 3
+02 | Central Park | names | 1
+02 | bobbies on horseback | material_culture | 3
+02 | prancing chestnut steed | material_culture | 2
+03 | Fifth avenue | names | 1
+03 | motor car | material_culture | 1
+03 | chauffeur | social_culture | 2
+03 | snowy side whiskers | gestures_habits | 3
+03 | Scotch plaid cap | material_culture | 3
+03 | automobiling | social_culture | 2
+03 | pomegranate blossoms | ecology | 1
+03 | oleanders | ecology | 1
+03 | wassail | material_culture | 3
+03 | potent liquids | material_culture | 2
+04 | stewed | slang_idiom | 2
+04 | catherine wheels | material_culture | 3
+04 | shield | material_culture | 2
+04 | the jig is up | slang_idiom | 2
+04 | Mounted Policeman O’Roon | names | 1
+04 | table d’hôte | material_culture | 3
+04 | badge | material_culture | 2
+04 | uniform | material_culture | 1
+04 | ten-millionaires | currency_units | 2
+04 | single-footed | social_culture | 3
+04 | bridle paths | material_culture | 2
+04 | victoria | material_culture | 3
+04 | fiery bays | ecology | 2
+05 | runaway hoofs | ecology | 2
+05 | gibbous moon | ecology | 1
+05 | Saint Pyrites | institutions | 3
+06 | brut | material_culture | 3
+06 | Earl of Ardsley | names | 3
+06 | Lady Angela | names | 3
+06 | Headquarters | institutions | 2
+
+== PLAN ==
+- Bradstreet (Bradstreet) -> Sarnath Club [localization] (job: symbol of social visibility and reputation)
+- polo (polo) -> camel polo [localization] (job: luxury pastime of the wealthy)
+- planked shad (planked shad) -> sheermal [localization] (job: luxury food associated with wealth)
+- Gentle Riders (Gentle Riders) -> Riverfront Scouts [localization] (job: name of a military unit with ironic nobility)
+- Ellsworth Remsen (Ellsworth Remsen) -> Amitabh Varma [localization] (job: wealthy, noble protagonist with old family name)
+- Knickerbocker (Knickerbocker) -> Kanyakubja [localization] (job: denotes old aristocratic lineage)
+- ten millions (ten millions; ten-millionaires) -> hundred crores [localization] (job: measure of great wealth)
+- O’Roon (O’Roon) -> Arjun Mehrotra [localization] (job: friend of protagonist, nobleman in disguise)
+- Spaniards (Spaniards) -> British forces [transformation] (job: foreign enemy in war)
+- club (club) -> Sarnath Club [localization] (job: elite social space)
+- shilling (shilling) -> ten-rupee coin [localization] (job: small currency unit showing poverty)
+- Central Park (Central Park) -> Ramakrishna Mission Grounds [localization] (job: public park for leisure and chance meetings)
+- bobbies (bobbies on horseback) -> mounted constables [localization] (job: mounted police as romanticized figures)
+- chestnut steed (prancing chestnut steed) -> Marwari horse [localization] (job: noble horse, symbol of dignity)
+- Fifth avenue (Fifth avenue) -> Cantonment Road [localization] (job: prestigious urban street)
+- motor car: keep
+- chauffeur: keep
+- side whiskers (snowy side whiskers) -> full white beard [localization] (job: aristocratic facial hair)
+- Scotch plaid cap (Scotch plaid cap) -> Kullu cap [localization] (job: eccentric aristocratic headgear)
+- automobiling: keep
+- pomegranate blossoms: keep
+- oleanders: keep
+- wassail (wassail) -> thandai [localization] (job: festive drink at celebration)
+- potent liquids (potent liquids) -> desi daru [localization] (job: alcohol causing intoxication)
+- stewed (stewed) -> nashay mein hai [localization] (job: slang for drunk)
+- catherine wheels (catherine wheels) -> potter's wheel [localization] (job: metaphor for spinning, disoriented mind)
+- shield (shield) -> badge [localization] (job: symbol of police authority and job)
+- the jig is up (the jig is up) -> sacha pata chal gaya [localization] (job: slang for being caught)
+- Mounted Policeman O’Roon (Mounted Policeman O’Roon) -> Mounted Constable Arjun [localization] (job: official identity being impersonated)
+- table d’hôte (table d’hôte) -> thali meal [localization] (job: fancy meal format)
+- badge (badge) -> brass police badge [localization] (job: key item enabling impersonation)
+- uniform (uniform) -> khaki police uniform [localization] (job: allows impersonation of officer)
+- single-footed (single-footed) -> rode with smooth gait [transformation] (job: elegant gait on horseback)
+- bridle paths (bridle paths) -> riding tracks [localization] (job: paths for horse riding in park)
+- victoria (victoria) -> horse-drawn carriage [localization] (job: elegant carriage for elite)
+- bays (fiery bays) -> brown Marwari horses [localization] (job: color and type of horses)
+- runaway hoofs: keep
+- gibbous moon: keep
+- Saint Pyrites (Saint Pyrites) -> Baba Bankhandi [transformation] (job: absurd saint reference for comic effect)
+- brut (brut) -> whiskey [localization] (job: fancy drink causing drunkenness)
+- Earl of Ardsley (Earl of Ardsley) -> Raja of Ramnagar [localization] (job: noble title showing high birth)
+- Lady Angela (Lady Angela) -> Lady Meera [localization] (job: noble sister wanting to meet hero)
+- Headquarters (Headquarters) -> police chowki [localization] (job: police office for returning gear)
+- Democrats (Democrats) -> historians [transformation] (job: political group disputing war events)
+- French (French) -> Kashmiri [localization] (job: foreigners associated with fine dining)
+- Goo (Goo) -> Haan bhai [localization] (job: slurred speech from drunkenness)
+- Heaven: keep
+- Romeo: keep
+- Spain (Spain) -> British [transformation] (job: foreign nation defeated in war)
+- Trooper (Trooper) -> sowar [localization] (job: military rank)

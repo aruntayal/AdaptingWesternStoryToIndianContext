@@ -1,0 +1,74 @@
+STORY: saki_beasts_the_schartz_metterklume_method
+
+== SKELETON ==
+CHARACTERS:
+- Lady Carlotta (C1): a woman of independent spirit. Arc: asserts her autonomy through deliberate interference and impersonation
+- Mrs. Quabarl (C2): a mother hiring a governess; mother of Claude; mother of Wilfrid; mother of Irene; wife of Mr. Quabarl. Arc: loses control over her household and expectations
+- Claude (C3): a sensitive son; son of Mrs. Quabarl. Arc: forced into uncomfortable action, then released
+- Wilfrid (C4): a sensitive son; son of Mrs. Quabarl. Arc: forced into uncomfortable action, then released
+- Irene (C5): a daughter with artistic temperament; daughter of Mrs. Quabarl. Arc: participates in a disruptive lesson, then returns to normal
+- Mr. Quabarl (C6): a husband and father; husband of Mrs. Quabarl. Arc: fails to support his wife's authority
+- the real governess (C7): a late-arriving employee. Arc: arrives too late to prevent confusion
+- the lodge children (C8): children from the lodge. Arc: resisted abduction, then freed
+EVENTS:
+- E1 [saki_beasts_the_schartz_metterklume_method_01] the woman helps a struggling horse, defying social norms
+- E2 [saki_beasts_the_schartz_metterklume_method_01] the woman misses her train due to her interference (because of E1)
+- E3 [saki_beasts_the_schartz_metterklume_method_01] the woman recalls refusing to help a friend trapped by an animal, showing her selective interference
+- E4 [saki_beasts_the_schartz_metterklume_method_02] the employer mistakes the woman for the governess (because of E2)
+- E5 [saki_beasts_the_schartz_metterklume_method_02] the employer introduces the children's personalities during the car ride (because of E4)
+- E6 [saki_beasts_the_schartz_metterklume_method_03] the woman undermines the employer's pride by criticizing the new car (because of E4)
+- E7 [saki_beasts_the_schartz_metterklume_method_03] the woman displays wine expertise, unsettling the employers (because of E4)
+- E8 [saki_beasts_the_schartz_metterklume_method_04] the woman slanders a mutual acquaintance during dinner (because of E4)
+- E9 [saki_beasts_the_schartz_metterklume_method_04] the employers express admiration for a teaching method they do not know (because of E8)
+- E10 [saki_beasts_the_schartz_metterklume_method_05] the woman begins a history lesson using physical reenactment (because of E9)
+- E11 [saki_beasts_the_schartz_metterklume_method_05] the woman threatens the boys with physical punishment to force them to abduct the lodge children (because of E10)
+- E12 [saki_beasts_the_schartz_metterklume_method_06] the employer stops the abduction and fires the woman (because of E11)
+- E13 [saki_beasts_the_schartz_metterklume_method_06] the woman reveals she has a half-grown leopard as part of her luggage (because of E12)
+- E14 [saki_beasts_the_schartz_metterklume_method_06] the woman leaves on foot, rejecting assistance (because of E13)
+- E15 [saki_beasts_the_schartz_metterklume_method_07] the real governess arrives late due to a mistaken date
+- E16 [saki_beasts_the_schartz_metterklume_method_07] the hostess expresses sympathy for the woman's missed train after the real governess arrives (because of E15)
+CONFLICT: A woman impersonates a governess and disrupts a household with unorthodox methods, challenging social expectations and authority.
+RESOLUTION: The impersonator is dismissed and leaves, the real governess arrives, and the household realizes it was deceived.
+THEME: The clash between rigid social conventions and individual autonomy, and the absurdity of authority based on appearances.
+TONE: Satirical and ironic, with understated humor and social critique.
+
+== CSIs (35) ==
+scene | span | category | foreignness
+01 | Lady Carlotta | names | 2
+01 | wayside station | material_culture | 2
+01 | carter | social_culture | 3
+01 | may-tree | ecology | 3
+01 | boar-pig | ecology | 3
+01 | water-colour sketch | material_culture | 2
+01 | luggage arriving without her | social_norms | 2
+01 | wired | material_culture | 2
+02 | Mrs. Quabarl | names | 2
+02 | governess | institutions | 3
+02 | maid | social_culture | 2
+02 | car | material_culture | 1
+02 | Quabarl mansion | names | 2
+02 | meal-times | social_culture | 1
+03 | wine | material_culture | 2
+03 | vintage matters | material_culture | 3
+03 | wine firm | material_culture | 3
+04 | Canon Teep | names | 3
+04 | Canon | institutions | 3
+04 | bridge-player | social_culture | 2
+04 | soda-water syphon | material_culture | 3
+04 | Sunday afternoon | festivals_rituals | 2
+05 | fives-bat | material_culture | 3
+05 | number nine spanking | slang_idiom | 3
+05 | lodge-keeper | social_culture | 3
+05 | lodge-mother | names | 3
+05 | washtub | material_culture | 2
+05 | Sabine Women | festival_rituals | 3
+05 | Schartz-Metterklume method | slang_idiom | 3
+06 | Goddess of Battles | gestures_habits | 3
+06 | I’ll tell muvver | slang_idiom | 2
+06 | leopard cub | material_culture | 3
+06 | golf-clubs | material_culture | 2
+06 | Raw beef | taboo | 3
+07 | Miss Hope | names | 2
+
+== PLAN ==
+

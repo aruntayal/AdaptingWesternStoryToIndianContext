@@ -1,0 +1,186 @@
+STORY: grimm_the_wedding_of_mrs_fox
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b0/v2
+SETTING: S3 · a Hindi-belt village and its fields and forest · folk-tale
+WORDS: source 785, adapted 851   COST: $0.0008
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Adapt the story below for this cultural setting.
+
+Setting: a Hindi-belt village and its fields and forest. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: THE WEDDING OF MRS FOX
+
+STORY:
+FIRST STORY
+
+There was once upon a time an old fox with nine tails, who believed that his wife was not faithful to him, and wished to put her to the test. He stretched himself out under the bench, did not move a limb, and behaved as if he were stone dead. Mrs Fox went up to her room, shut herself in, and her maid, Miss Cat, sat by the fire, and did the cooking. When it became known that the old fox was dead, suitors presented themselves. The maid heard someone standing at the house-door, knocking. She went and opened it, and it was a young fox, who said:
+
+‘What may you be about, Miss Cat? Do you sleep or do you wake?’
+
+She answered:
+
+‘I am not sleeping, I am waking, Would you know what I am making? I am boiling warm beer with butter, Will you be my guest for supper?’
+
+‘No, thank you, miss,’ said the fox, ‘what is Mrs Fox doing?’ The maid replied:
+
+‘She is sitting in her room, Moaning in her gloom, Weeping her little eyes quite red, Because old Mr Fox is dead.’
+
+‘Do just tell her, miss, that a young fox is here, who would like to woo her.’ ‘Certainly, young sir.’
+
+The cat goes up the stairs trip, trap, The door she knocks at tap, tap, tap, ‘Mistress Fox, are you inside?’ ‘Oh, yes, my little cat,’ she cried. ‘A wooer he stands at the door out there.’ ‘What does he look like, my dear?’
+
+‘Has he nine as beautiful tails as the late Mr Fox?’ ‘Oh, no,’ answered the cat, ‘he has only one.’ ‘Then I will not have him.’
+
+Miss Cat went downstairs and sent the wooer away. Soon afterwards there was another knock, and another fox was at the door who wished to woo Mrs Fox. He had two tails, but he did not fare better than the first. After this still more came, each with one tail more than the other, but they were all turned away, until at last one came who had nine tails, like old Mr Fox. When the widow heard that, she said joyfully to the cat:
+
+‘Now open the gates and doors all wide, And carry old Mr Fox outside.’
+
+But just as the wedding was going to be solemnized, old Mr Fox stirred under the bench, and cudgelled all the rabble, and drove them and Mrs Fox out of the house.
+
+SECOND STORY
+
+When old Mr Fox was dead, the wolf came as a suitor, and knocked at the door, and the cat who was servant to Mrs Fox, opened it for him. The wolf greeted her, and said:
+
+‘Good day, Mrs Cat of Kehrewit, How comes it that alone you sit? What are you making good?’
+
+The cat replied:
+
+‘In milk I’m breaking bread so sweet, Will you be my guest, and eat?’
+
+‘No, thank you, Mrs Cat,’ answered the wolf. ‘Is Mrs Fox not at home?’
+
+The cat said:
+
+‘She sits upstairs in her room, Bewailing her sorrowful doom, Bewailing her trouble so sore, For old Mr Fox is no more.’
+
+The wolf answered:
+
+‘If she’s in want of a husband now, Then will it please her to step below?’ The cat runs quickly up the stair, And lets her tail fly here and there, Until she comes to the parlour door. With her five gold rings at the door she knocks: ‘Are you within, good Mistress Fox? If you’re in want of a husband now, Then will it please you to step below?
+
+Mrs Fox asked: ‘Has the gentleman red stockings on, and has he a pointed mouth?’ ‘No,’ answered the cat. ‘Then he won’t do for me.’
+
+When the wolf was gone, came a dog, a stag, a hare, a bear, a lion, and all the beasts of the forest, one after the other. But one of the good qualities which old Mr Fox had possessed, was always lacking, and the cat had continually to send the suitors away. At length came a young fox. Then Mrs Fox said: ‘Has the gentleman red stockings on, and has a little pointed mouth?’ ‘Yes,’ said the cat, ‘he has.’ ‘Then let him come upstairs,’ said Mrs Fox, and ordered the servant to prepare the wedding feast.
+
+‘Sweep me the room as clean as you can, Up with the window, fling out my old man! For many a fine fat mouse he brought, Yet of his wife he never thought, But ate up every one he caught.’
+
+Then the wedding was solemnized with young Mr Fox, and there was much rejoicing and dancing; and if they have not left off, they are dancing still.
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+THE WEDDING OF MRS FOX
+
+======================================================================
+ADAPTED STORY
+======================================================================
+Once upon a time, in a village nestled beside the thick Sal forest, there lived an old fox with nine long tails. He began to suspect that his wife, Mrs Fox, was not true to him, so he decided to test her faithfulness. He lay down stiffly beneath the charpoy in the courtyard, stretched out like a log, not moving a single paw, pretending to be dead.
+
+Mrs Fox went up to her room, shut the door tight, and wept into her red odhni. Below, her maid, Miss Cat, stirred the kadhai over the chulha, frying spiced gram flour with onions and green chilies. Word soon spread through the village and the jungle that old Mr Fox had passed away. Then suitors began to come.
+
+One evening, someone knocked at the wattle gate. Miss Cat wiped her hands on her sari and went to answer. It was a young fox, bright-eyed and sleek.
+
+“What are you doing, Miss Cat?” he asked. “Are you awake or dreaming?”
+
+“I am not dreaming,” she replied, “I am cooking. I’m frying besan with onions and chilies in mustard oil. Would you like to join me for dinner?”
+
+“No, thank you, miss,” said the fox. “And how is Mrs Fox?”
+
+Miss Cat said, “She sits in her room,  
+Weeping till her eyes are sore,  
+Mourning her husband gone so soon,  
+And the life she knew before.”
+
+“Then kindly tell her,” said the fox, “that a young suitor has come to ask for her paw.”
+
+“Of course, sir,” said Miss Cat.
+
+She climbed the steps—trip, trap—  
+Knocked on the door—tap, tap, tap—  
+“Mistress, are you within?”
+
+“Oh yes, my little one,” came the voice.
+
+“There’s a young fox at the gate,  
+Wishing to wed and share your fate.”
+
+Mrs Fox asked, “Does he have nine fine tails,  
+Like my dear late husband had?”
+
+“No, mistress,” said the cat. “Only one.”
+
+“Then I won’t have him,” she said firmly. “Send him away.”
+
+Miss Cat returned and politely turned the suitor out. Soon after, another knock came. Another fox stood there, this one with two tails. But he too was refused. One by one, foxes came—each with one more tail than the last—but none had nine, so all were sent packing.
+
+At last, a young fox arrived with nine full, flowing tails, just like the old one. When Miss Cat told Mrs Fox, she clapped her hands with joy.
+
+“Open the courtyard gates wide!  
+Drag the old fox out and cast him aside!  
+Sweep the floor with the mango broom,  
+I’ll marry again before the monsoon!”
+
+But just as the wedding songs began and the dhol started to beat, old Mr Fox stirred beneath the charpoy. He leapt up, grabbed a lathi, and chased the whole crowd—bride, groom, guests, and all—out of the house, shouting, “So this is how you mourn me, is it?”
+
+And that was the end of that wedding.
+
+  
+
+SECOND STORY
+
+After old Mr Fox truly passed away—this time for real—the wolf came knocking at the gate one evening. Miss Cat, now housekeeper to the widow, opened the door.
+
+“Good evening, Mrs Cat of the banyan grove,” said the wolf. “All alone tonight? What’s cooking?”
+
+“I’m frying poori in ghee,” she said, “and making aloo sabzi. Would you care to join me?”
+
+“No, thank you, Mrs Cat,” said the wolf. “Is Mrs Fox at home?”
+
+“She’s upstairs,” said the cat, “  
+Weeping in her room,  
+Wailing for her lost groom,  
+And the quiet life now gone.”
+
+“If she’s looking for a new husband,” said the wolf, “perhaps she’d care to come down?”
+
+Miss Cat dashed up the stairs, her tail swishing behind her, and knocked on the door with her five bangles.
+
+“Mistress, are you in?  
+There’s a suitor below,  
+Would you care to meet him now?”
+
+Mrs Fox asked, “Does he have red kumkum on his forehead,  
+And a sharp, clever face like my late one?”
+
+“No, mistress,” said the cat. “He has neither.”
+
+“Then he won’t do,” said Mrs Fox. “Send him away.”
+
+So the wolf left. Then came a dog, a deer, a hare, a bear, a lion, and every beast from the jungle, each hoping to win the widow’s hand. But each lacked one thing or another—either the sharp face, or the red mark, or the nine tails, or the clever talk—so each was turned away.
+
+At last, a young fox came, with bright eyes, a sharp nose, and red kumkum smeared on his brow like a groom at Diwali.
+
+Miss Cat ran up and knocked again.
+
+“Mistress, the fox is here—  
+With red mark and sharp face,  
+Just like your dear late one’s grace!”
+
+Mrs Fox smiled. “Let him come up. Prepare the haldi ceremony. Sweep the courtyard clean,  
+Toss out the old man’s dhoti and pipe!  
+He brought me mice, yes, fat and sweet,  
+But never cared how I’d eat or sleep!”
+
+So the wedding was held with great fanfare. The dholak beat, the shehnai played, and the women sang alha songs. The foxes danced under the banyan tree, and if they haven’t stopped dancing yet, they’re still dancing today.

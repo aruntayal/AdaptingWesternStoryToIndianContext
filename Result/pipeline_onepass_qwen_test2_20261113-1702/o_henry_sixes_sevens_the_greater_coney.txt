@@ -1,0 +1,138 @@
+STORY: o_henry_sixes_sevens_the_greater_coney
+
+== SKELETON ==
+CHARACTERS:
+- Dennis Carnahan (C1): a man; sweetheart of Norah Flynn. Arc: moves from sadness and nostalgia to reconciliation and openness to change
+- Norah Flynn (C2): a woman; sweetheart of Dennis Carnahan. Arc: moves from emotional isolation and pretense to honesty and emotional reconnection
+EVENTS:
+- E1 [o_henry_sixes_sevens_the_greater_coney_01] the man announces he will visit the reformed amusement site with his sweetheart.
+- E2 [o_henry_sixes_sevens_the_greater_coney_01] the man loses his job due to a labor strike.
+- E3 [o_henry_sixes_sevens_the_greater_coney_01] the man quarrels with his sweetheart over jealousy and a rival.
+- E4 [o_henry_sixes_sevens_the_greater_coney_02] the man visits the amusement site alone to distract himself from sorrow. (because of E2, E3)
+- E5 [o_henry_sixes_sevens_the_greater_coney_03] the man decides the amusement site's gaiety only deepens his sadness. (because of E4)
+- E6 [o_henry_sixes_sevens_the_greater_coney_03] the man retreats to the ruins of an old pavilion by the sea. (because of E5)
+- E7 [o_henry_sixes_sevens_the_greater_coney_04] the man remembers a joyful past visit to the site with his sweetheart. (because of E6)
+- E8 [o_henry_sixes_sevens_the_greater_coney_05] the man discovers his sweetheart sitting alone and crying at the same spot. (because of E6)
+- E9 [o_henry_sixes_sevens_the_greater_coney_05] the man pretends not to know his sweetheart is upset and asks if she enjoyed the new attractions. (because of E8)
+- E10 [o_henry_sixes_sevens_the_greater_coney_06] the sweetheart claims she enjoyed the new attractions, but gives vague and implausible answers. (because of E9)
+- E11 [o_henry_sixes_sevens_the_greater_coney_06] the man realizes his sweetheart is lying about having seen the attractions. (because of E10)
+- E12 [o_henry_sixes_sevens_the_greater_coney_06] the man embraces his sweetheart and accuses her of coming to the old pavilion to remember their past. (because of E11)
+- E13 [o_henry_sixes_sevens_the_greater_coney_06] the sweetheart admits she despises the new site and came to mourn their lost relationship. (because of E12)
+- E14 [o_henry_sixes_sevens_the_greater_coney_06] the man admits he came for the same reason and takes responsibility for their quarrel. (because of E13)
+- E15 [o_henry_sixes_sevens_the_greater_coney_06] the couple reconciles and decides to return together to experience the new site with a changed attitude. (because of E14)
+CONFLICT: The man and his sweetheart are emotionally estranged after a quarrel and both visit the reformed amusement site hoping to recapture the past, but initially hide their true feelings.
+RESOLUTION: They confess their shared nostalgia and sorrow, reconcile, and agree to face the new site together with renewed hope.
+THEME: Emotional healing and connection allow people to embrace change and find joy in new experiences.
+TONE: Wistful and humorous, with warmth and irony.
+
+== CSIs (48) ==
+scene | span | category | foreignness
+01 | Coney Island | names | 2
+01 | Dennis Carnahan | names | 2
+01 | Norah Flynn | names | 2
+01 | Mount Vesuvius | names | 2
+01 | Bricklayers’ Union | institutions | 3
+01 | Lady Salmon Canners’ Lodge No.2, of Tacoma, Washington | institutions | 3
+01 | Tacoma, Washington | names | 2
+01 | Dairymen and Street-Sprinkler Drivers’ semi-annual ball | social_culture | 3
+01 | Andy Coghlin | names | 2
+02 | Bowery | names | 3
+02 | Wall Street | names | 1
+02 | wienerwurst | material_culture | 2
+02 | doughnuts | material_culture | 2
+02 | nigger man’s head | offensive | 3
+02 | baseballs | material_culture | 2
+02 | automobile | material_culture | 1
+02 | Police Commissioner | institutions | 2
+02 | quarters | currency_units | 3
+02 | turnstiles | material_culture | 2
+02 | ‘L’ | material_culture | 3
+02 | Babylonian towers | material_culture | 2
+02 | Hindoo roof gardens | material_culture | 2
+02 | millionaires | social_culture | 1
+02 | popcorn | material_culture | 2
+02 | eight-dollar-a-week clothin’-store clerks | currency_units | 3
+03 | Paradise Roof Gardens | names | 3
+03 | Zozookum | names | 3
+03 | gipsy palmist | institutions | 2
+03 | Dreamland | names | 2
+03 | clam chowder | material_culture | 3
+03 | nickel | currency_units | 3
+03 | cully | slang_idiom | 3
+03 | vice was rampant | social_culture | 2
+03 | Welsh rabbits | material_culture | 3
+03 | Surf Avenue | names | 2
+04 | pennies | currency_units | 2
+04 | slot machines | material_culture | 2
+04 | ‘Interrupted Courtship’ | names | 3
+04 | movin’ pictures | material_culture | 2
+04 | Canals of Venice | material_culture | 2
+04 | sea battle by actual warships in a tank filled with real water | material_culture | 3
+05 | Durbar | material_culture | 2
+05 | shoot the chutes | material_culture | 3
+05 | cigars | material_culture | 2
+06 | incubators | material_culture | 3
+06 | helter-skelter | material_culture | 3
+06 | midgets | offensive | 3
+06 | Venice | names | 1
+
+== PLAN ==
+- Coney Island (Coney Island) -> Ramleela grounds redevelopment [localization] (job: reformed amusement site central to plot)
+- Dennis Carnahan (Dennis Carnahan) -> Rahul Mishra [localization] (job: male protagonist, Norah's sweetheart)
+- Norah Flynn (Norah Flynn) -> Anjali Tripathi [localization] (job: female protagonist, Dennis's sweetheart)
+- Mount Vesuvius (Mount Vesuvius) -> fake Himalayan avalanche [transformation] (job: fake attraction in amusement park)
+- Bricklayers’ Union (Bricklayers’ Union) -> mason contractors’ association [localization] (job: cause of job loss via strike)
+- Lady Salmon Canners’ Lodge (Lady Salmon Canners’ Lodge No.2, of Tacoma, Washington) -> contractors’ dispute in Agra [transformation] (job: foreign union causing sympathy strike)
+- Tacoma, Washington (Tacoma, Washington) -> Leh in Ladakh [localization] (job: distant foreign place emphasizing absurdity)
+- semi-annual ball (Dairymen and Street-Sprinkler Drivers’ semi-annual ball) -> marriage fair at Sankat Mochan Temple [localization] (job: site of quarrel due to jealousy)
+- Andy Coghlin (Andy Coghlin) -> Vikash Yadav [localization] (job: rival causing jealousy)
+- Bowery (Bowery) -> Godowlia Chowk [localization] (job: old entertainment street now commercialized)
+- Wall Street (Wall Street) -> Bank Street [localization] (job: symbol of financialization of old area)
+- wienerwurst (wienerwurst) -> chaat [localization] (job: amusement park food stand item)
+- doughnuts (doughnuts) -> jalebi [localization] (job: amusement park food item)
+- nigger man’s head: leave out
+- baseballs (baseballs) -> papier-mâché balls [localization] (job: projectile in carnival game)
+- automobile (automobile) -> auto-rickshaw [localization] (job: modern substitute for racist game)
+- Police Commissioner (Police Commissioner) -> City Commissioner [localization] (job: authority banning old game)
+- quarters (quarters) -> fifty-rupee notes [localization] (job: currency for entry)
+- turnstiles: keep
+- ‘L’ (‘L’) -> DTC bus [transformation] (job: public transport to site)
+- Babylonian towers (Babylonian towers) -> fake temple towers [localization] (job: exotic architecture of new site)
+- Hindoo roof gardens (Hindoo roof gardens) -> terrace gardens [localization] (job: exotic leisure space)
+- millionaires (millionaires) -> NRI families [localization] (job: social contrast in crowd)
+- popcorn (popcorn) -> phuchka [localization] (job: amusement park snack)
+- Paradise Roof Gardens (Paradise Roof Gardens) -> temple evening aarti [transformation] (job: ironic alternative to sorrow)
+- Zozookum (Zozookum) -> fortune teller with crystal ball [localization] (job: gipsy palmist giving false fortune)
+- gipsy palmist (gipsy palmist) -> palm reader [localization] (job: entertainer offering false comfort)
+- Dreamland (Dreamland) -> Sagar World [localization] (job: name of new amusement park)
+- clam chowder (clam chowder) -> dal chawal [localization] (job: nostalgic food from old pavilion)
+- nickel (nickel) -> ten-rupee coin [localization] (job: small coin of old economy)
+- cully (cully) -> yaar [localization] (job: affectionate slang from past)
+- vice was rampant (vice was rampant) -> unlicensed vendors everywhere [transformation] (job: describe old site's lawless charm)
+- Welsh rabbits (Welsh rabbits) -> cheese toast [localization] (job: modernized food offering)
+- Surf Avenue (Surf Avenue) -> Ganga Marg [localization] (job: main street of amusement site)
+- pennies (pennies) -> ten-rupee coins [localization] (job: coins for slot machines)
+- slot machines (slot machines) -> video games arcade [localization] (job: amusement devices)
+- ‘Interrupted Courtship’ (‘Interrupted Courtship’) -> “Love Marriage vs Arranged Marriage” [localization] (job: movie title in slot machine)
+- movin’ pictures (movin’ pictures) -> short films [localization] (job: early cinema attraction)
+- Canals of Venice (Canals of Venice) -> fake Ganga ghat [localization] (job: artificial attraction)
+- sea battle in tank (sea battle by actual warships in a tank filled with real water) -> model Ramayana war [transformation] (job: artificial spectacle)
+- Durbar (Durbar) -> royal carriage ride [localization] (job: amusement ride)
+- shoot the chutes (shoot the chutes) -> boat ride on artificial stream [localization] (job: water ride)
+- cigars (cigars) -> packets of supari [localization] (job: prize from game)
+- incubators (incubators) -> baby photo booth [transformation] (job: amusement attraction)
+- helter-skelter (helter-skelter) -> spiral slide [localization] (job: amusement ride)
+- midgets: leave out
+- Venice (Venice) -> Ayodhya [localization] (job: exotic place referenced)
+- Denny (Denny) -> Rahul [localization] (job: nickname for Dennis)
+- Egyptian (Egyptian) -> Nepali [localization] (job: exotic fortune teller)
+- Maudie (Maudie) -> Pooja [localization] (job: blonde ticket seller replacing old one)
+- Micky (Micky) -> Bunty [localization] (job: old ticket seller replaced)
+- New: keep
+- Nile (Nile) -> Ganga [localization] (job: exotic river reference)
+- Satan (Satan) -> Kali Yuga [transformation] (job: metaphor for old site's charm)
+- Sorceress (Sorceress) -> fortune teller [localization] (job: fortune teller character)
+- Tim (Tim) -> Chacha Ramesh [localization] (job: family member mentioned)
+- Uncle (Uncle) -> Chacha [localization] (job: family elder)
+- York (York) -> Delhi [localization] (job: origin point of visitors)
+- eight-dollar-a-week: keep

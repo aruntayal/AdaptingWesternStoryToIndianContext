@@ -1,0 +1,71 @@
+STORY: twain_my_watch
+
+== SKELETON ==
+CHARACTERS:
+- the narrator (C1): the watch owner. Arc: loses faith in the reliability of his prized possession and in the expertise of repairers
+- the jeweler (C2): the first watch repairer
+- the second watchmaker (C3): a watch repairer
+- the third watchmaker (C4): a watch repairer
+- the fourth watchmaker (C5): a watch repairer
+- the fifth watchmaker (C6): a watch repairer
+- the final watchmaker (C7): a former steamboat engineer and watch repairer
+- the uncle (C8): a wise relative
+EVENTS:
+- E1 [twain_my_watch_01] the watch owner lets his watch run down after it had kept perfect time for eighteen months
+- E2 [twain_my_watch_01] the watch owner sets the watch by guess and resolves to ignore superstitions (because of E1)
+- E3 [twain_my_watch_01] the jeweler adjusts the regulator, claiming the watch is four minutes slow (because of E1)
+- E4 [twain_my_watch_01] the watch begins to gain time rapidly after the adjustment (because of E3)
+- E5 [twain_my_watch_01] the watch becomes over thirteen days ahead of the calendar (because of E4)
+- E6 [twain_my_watch_01] the watch owner takes the watch to a watchmaker for regulation (because of E5)
+- E7 [twain_my_watch_02] the watchmaker cleans, oils, and regulates the watch, claiming the barrel is swelled (because of E6)
+- E8 [twain_my_watch_02] the watch slows down drastically after repair, causing the owner to miss events (because of E7)
+- E9 [twain_my_watch_02] the watch owner returns the watch for repair due to its erratic timing (because of E8)
+- E10 [twain_my_watch_02] the watchmaker repairs the king-bolt, but the watch's performance remains flawed (because of E9)
+- E11 [twain_my_watch_02] the watch runs and stops at irregular intervals, kicking back violently (because of E10)
+- E12 [twain_my_watch_02] the watch owner takes the watch to another watchmaker for repair (because of E11)
+- E13 [twain_my_watch_02] the watchmaker fixes the hair-trigger, but the hands now stick together at ten minutes to ten (because of E12)
+- E14 [twain_my_watch_03] the watchmaker repairs the crystal and mainspring, and half-sols part of the works (because of E13)
+- E15 [twain_my_watch_03] the watch suddenly spins its hands rapidly, consuming twenty-four hours in minutes, then stops (because of E14)
+- E16 [twain_my_watch_03] the watch owner takes the watch to a final watchmaker for repair (because of E15)
+- E17 [twain_my_watch_03] the watch owner recognizes the final watchmaker as a former steamboat engineer (because of E16)
+- E18 [twain_my_watch_03] the final watchmaker gives absurd advice comparing the watch to a steam engine (because of E17)
+- E19 [twain_my_watch_03] the watch owner kills the watchmaker in response to the insult (because of E18)
+- E20 [twain_my_watch_03] the watch owner buries the watchmaker at his own expense (because of E19)
+CONFLICT: The watch owner struggles to maintain the accurate function of his prized watch, but each attempt to repair it only leads to greater dysfunction and absurdity.
+RESOLUTION: The watch owner kills the final repairer after receiving ridiculous advice, ending his pursuit of a fix.
+THEME: Well-intentioned interventions by supposed experts can cause more harm than good, especially when they misunderstand the nature of the problem.
+TONE: satirical and ironic, with escalating absurdity
+
+== CSIs (15) ==
+scene | span | category | foreignness
+01 | jeweler's | material_culture | 2
+01 | almanac | material_culture | 2
+01 | house rent | social_norms | 2
+02 | mummy | material_culture | 2
+02 | barrel was “swelled” | slang_idiom | 3
+02 | king-bolt | slang_idiom | 3
+03 | hair-trigger | slang_idiom | 3
+03 | crystal | material_culture | 2
+03 | mainspring | slang_idiom | 3
+03 | half-soling | slang_idiom | 3
+03 | monkey-wrench | material_culture | 2
+03 | safety-valve | material_culture | 2
+03 | two hundred dollars | currency_units | 2
+03 | two or three thousand | currency_units | 2
+03 | uncle William | names | 1
+
+== PLAN ==
+- jeweler's (jeweler's) -> goldsmith's shop near Vishwanath Temple [localization] (job: place where watch is first adjusted, symbolizing trusted local expertise)
+- almanac (almanac) -> panchang [localization] (job: reference for correct calendar time, shows watch is absurdly ahead)
+- house rent: keep
+- mummy (mummy) -> preserved ancestor effigy in temple storeroom [transformation] (job: absurd comparison showing narrator's growing despair)
+- king-bolt (king-bolt) -> pivot pin misaligned [transformation] (job: fake mechanical flaw invented by repairer)
+- hair-trigger (hair-trigger) -> escapement too tight [transformation] (job: false diagnosis of a non-existent fault)
+- crystal: keep
+- mainspring: keep
+- half-soling (half-soling) -> half-stitching the balance wheel [localization] (job: absurd repair metaphor implying partial fix)
+- monkey-wrench (monkey-wrench) -> spanner [localization] (job: nonsensical tool in absurd advice, symbolizing incompetence)
+- safety-valve: keep
+- dollar (two hundred dollars; two or three thousand) -> two lakh rupees [localization] (job: unit of high cost, shows financial loss from repairs)
+- William (uncle William) -> Chacha Girdhar [localization] (job: wise deceased uncle, lends authority to final moral)
+- barrel was swelled: keep

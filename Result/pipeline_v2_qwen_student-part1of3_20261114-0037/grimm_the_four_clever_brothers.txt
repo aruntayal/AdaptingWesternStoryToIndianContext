@@ -1,0 +1,75 @@
+STORY: grimm_the_four_clever_brothers
+
+== SKELETON ==
+CHARACTERS:
+- C1 (C1): the father; father of C2; father of C3; father of C4; father of C5
+- C2 (C2): the eldest son; son of C1; brother of C3; brother of C4; brother of C5. Arc: becomes a skilled thief and learns the value of cooperation over competition
+- C3 (C3): the second son; son of C1; brother of C2; brother of C4; brother of C5. Arc: becomes a star-gazer and learns humility in the face of shared achievement
+- C4 (C4): the third son; son of C1; brother of C2; brother of C3; brother of C5. Arc: becomes a skilled huntsman and learns that skill must be tempered with caution
+- C5 (C5): the youngest son; son of C1; brother of C2; brother of C3; brother of C4. Arc: becomes a tailor with magical skill and proves his worth among his brothers
+- C6 (C6): the king; father of C7. Arc: learns to reward collective effort over individual claim
+- C7 (C7): the princess; daughter of C6. Arc: is rescued but reveals a preference outside the brothers, asserting her own choice
+EVENTS:
+- E1 [grimm_the_four_clever_brothers_01] the father tells his four sons to go into the world and learn a craft.
+- E2 [grimm_the_four_clever_brothers_01] the four brothers part at a crossroads, agreeing to meet again in four years. (because of E1)
+- E3 [grimm_the_four_clever_brothers_02] the eldest son learns to become a thief from a man who teaches him to steal without harm. (because of E2)
+- E4 [grimm_the_four_clever_brothers_02] the second son becomes a star-gazer and receives a glass that reveals all things on earth and sky. (because of E2)
+- E5 [grimm_the_four_clever_brothers_02] the third son learns hunting and receives a bow that never misses its target. (because of E2)
+- E6 [grimm_the_four_clever_brothers_02] the youngest son learns magical tailoring and receives a needle that can sew anything seamlessly. (because of E2)
+- E7 [grimm_the_four_clever_brothers_03] the four brothers reunite and return to their father. (because of E2)
+- E8 [grimm_the_four_clever_brothers_03] the father tests the second son's skill by asking how many eggs are in a nest at the top of a tree, and he uses his glass to see there are five. (because of E7)
+- E9 [grimm_the_four_clever_brothers_03] the eldest son steals the five eggs from under the sitting bird without disturbing it. (because of E8)
+- E10 [grimm_the_four_clever_brothers_03] the huntsman shoots all five eggs in half with one arrow. (because of E9)
+- E11 [grimm_the_four_clever_brothers_03] the tailor sews the eggs and the young birds inside back together so perfectly that no seam is visible. (because of E10)
+- E12 [grimm_the_four_clever_brothers_03] the father expresses uncertainty about which son deserves the prize after seeing their skills. (because of E11)
+- E13 [grimm_the_four_clever_brothers_04] the king announces that whoever brings back the princess will have her as a wife.
+- E14 [grimm_the_four_clever_brothers_04] the star-gazer uses his glass to locate the princess sitting on a rock in the sea with the dragon asleep with its head on her lap. (because of E13)
+- E15 [grimm_the_four_clever_brothers_04] the huntsman refrains from shooting the dragon because the princess is in danger. (because of E14)
+- E16 [grimm_the_four_clever_brothers_04] the thief steals the princess from under the sleeping dragon without waking it. (because of E15)
+- E17 [grimm_the_four_clever_brothers_05] the dragon wakes up and chases the brothers after they escape with the princess. (because of E16)
+- E18 [grimm_the_four_clever_brothers_05] the boat is destroyed when the dragon falls on it, and the brothers swim on planks. (because of E17)
+- E19 [grimm_the_four_clever_brothers_05] the youngest son gathers scattered pieces of the boat and stitches them together with large stitches using his magical needle. (because of E18)
+- E20 [grimm_the_four_clever_brothers_06] the brothers bring the princess home and each claims her as his due based on his contribution. (because of E19)
+- E21 [grimm_the_four_clever_brothers_06] the king declares the princess prefers someone else, revealed with humorous implication. (because of E20)
+- E22 [grimm_the_four_clever_brothers_06] the king rewards each brother with half a kingdom as a humorous exaggeration, not a literal division. (because of E21)
+CONFLICT: the brothers compete to prove whose skill is most valuable in rescuing the princess and winning her hand.
+RESOLUTION: the king reveals the princess has chosen someone else, and each brother is humorously awarded half a kingdom, resolving the rivalry through shared reward.
+THEME: true worth lies not in claiming glory but in using one's skill for the good of all.
+TONE: lighthearted and humorous, with a touch of irony in the resolution
+
+== CSIs (18) ==
+scene | span | category | foreignness
+01 | walking-sticks | material_culture | 2
+01 | gallows | institutions | 3
+02 | star-gazer | social_culture | 3
+02 | glass | material_culture | 2
+02 | bow | material_culture | 2
+02 | goose | ecology | 2
+03 | chaffinch’s nest | ecology | 3
+03 | glass | material_culture | 2
+03 | bow | material_culture | 2
+03 | needle | material_culture | 2
+04 | king’s daughter | institutions | 2
+04 | dragon | ecology | 3
+04 | ship | material_culture | 2
+05 | boat | material_culture | 2
+05 | planks | material_culture | 2
+05 | needle | material_culture | 2
+06 | king | institutions | 2
+06 | half a kingdom | institutions | 3
+
+== PLAN ==
+- walking-stick (walking-sticks) -> bamboo staff [localization] (job: symbol of departure and journey)
+- gallows (gallows) -> public shaming by village panchayat [transformation] (job: threat of punishment for thievery)
+- star-gazer (star-gazer) -> jyotishi [localization] (job: character who observes hidden things)
+- seeing glass (glass) -> divine mirror from temple treasury [localization] (job: reveals distant or hidden truths)
+- magic bow (bow) -> akhanda dhanush [localization] (job: never misses target)
+- goose (goose) -> iron pressing tool called bata [localization] (job: tool used in tailoring)
+- chaffinch (chaffinch’s nest) -> baya weaver bird [localization] (job: bird whose nest tests skills)
+- magic needle (needle) -> suyya needle from divine tailor [localization] (job: sews anything seamlessly)
+- king: keep
+- dragon (dragon) -> naga rakshasa [localization] (job: guardian monster, creates danger)
+- ship (ship) -> patil boat [localization] (job: vessel for sea journey)
+- boat (boat) -> doha boat [localization] (job: craft destroyed, then repaired)
+- planks (planks) -> wooden planks [localization] (job: floating debris after boat wreck)
+- half a kingdom: keep

@@ -1,0 +1,77 @@
+STORY: lawson_billy_boils_steelman
+
+== SKELETON ==
+CHARACTERS:
+- Steelman (C1): a persistent and uninvited guest; old acquaintance of Brown. Arc: remains unchanged, maintaining control through charm and dominance
+- Brown (C2): a settled man trying to live a quiet life; former peer of Steelman. Arc: moves from reluctant tolerance to desperate resistance, then back to defeated acceptance
+- Brown's wife (C3): the wife of Brown; spouse of Brown. Arc: remains skeptical and resentful throughout, unimpressed by her husband's efforts
+EVENTS:
+- E1 [S1] Steelman arrives uninvited at Brown's home and makes himself at home.
+- E2 [S1] Steelman stays for meals and expects to be housed without question. (because of E1)
+- E3 [S1] Brown attempts to hint that Steelman should leave, but Steelman ignores the cues. (because of E2)
+- E4 [S2] Brown lies about a relative visiting to justify asking Steelman to leave. (because of E3)
+- E5 [S2] Steelman offers to move to a worse room instead of leaving. (because of E4)
+- E6 [S2] Brown reluctantly agrees to let Steelman stay in the inferior room. (because of E5)
+- E7 [S2] Steelman asks Brown for money to buy beer, reinforcing his control. (because of E6)
+- E8 [S2] Brown regrets his attempt to get rid of Steelman and confides in his wife. (because of E7)
+- E9 [S3] Brown becomes increasingly frustrated and decides he can no longer tolerate Steelman. (because of E8)
+- E10 [S3] Brown drinks heavily and returns home determined to remove Steelman by force. (because of E9)
+- E11 [S3] Brown tries to expel Steelman, but Steelman physically overpowers him. (because of E10)
+- E12 [S3] Steelman tends to Brown's injuries the next morning while scolding him. (because of E11)
+- E13 [S3] Steelman lectures Brown on hospitality and personal responsibility. (because of E12)
+- E14 [S3] Steelman provides a drink and food to Brown, reinforcing his role as caretaker. (because of E13)
+CONFLICT: A man struggles to reclaim control of his home from a manipulative and uninvited guest who refuses to leave.
+RESOLUTION: The guest defeats the host's resistance and remains in control, reinforcing his dominance.
+THEME: The imbalance of power in personal relationships can allow one person to dominate another, even in the home.
+TONE: darkly humorous and ironic, with a sense of inevitability and helplessness
+
+== CSIs (24) ==
+scene | span | category | foreignness
+01 | Steelman | names | 2
+01 | tea | material_culture | 2
+01 | fix up a shake-down on the floor | slang_idiom | 3
+01 | old man | gestures_habits | 2
+01 | missus | slang_idiom | 2
+02 | Brown | names | 2
+02 | Steely | names | 2
+02 | a sister of the missus | social_norms | 2
+02 | the missus | slang_idiom | 2
+03 | the little room at the back | material_culture | 2
+03 | wash-house | material_culture | 3
+03 | lumber-room | material_culture | 3
+03 | a bob | currency_units | 3
+03 | beer | material_culture | 2
+03 | a drop'll do you good | slang_idiom | 2
+03 | sister | social_norms | 2
+04 | Dunedin beer | names | 3
+04 | Dunedin beer | material_culture | 3
+04 | kicking Steelman out | social_norms | 2
+04 | gave him a hiding | slang_idiom | 3
+04 | saucer of vinegar | material_culture | 3
+04 | brown paper | material_culture | 3
+04 | raw beef-steak | material_culture | 2
+04 | bottle of soda | material_culture | 2
+
+== PLAN ==
+- Steelman (Steelman) -> Chhote Lal [localization]
+- tea (tea) -> benaras tea [localization]
+- shake-down (fix up a shake-down on the floor) -> spread a charpoy [transformation]
+- old man (old man) -> baba [localization]
+- missus (missus; the missus) -> biwi [localization]
+- Brown (Brown) -> Nathu Ram [localization]
+- Steely (Steely) -> Chhote [localization]
+- sister-in-law visit (a sister of the missus; sister) -> bhabhi's sister visiting [localization]
+- back room (the little room at the back) -> kothri [localization]
+- wash-house: leave out
+- lumber-room (lumber-room) -> gobar ki tokri area [localization]
+- bob (a bob) -> fifty rupees [localization]
+- beer (beer) -> desi daru [localization]
+- a drop (a drop'll do you good) -> chuski [localization]
+- Dunedin (Dunedin beer) -> Kasauli [localization]
+- Dunedin beer (Dunedin beer) -> Lion Beer [localization]
+- evicting guest: keep
+- gave a hiding (gave him a hiding) -> dhamaka diya [localization]
+- vinegar remedy (saucer of vinegar) -> amla juice [localization]
+- brown paper remedy (brown paper) -> neem leaves poultice [transformation]
+- raw beef for injury (raw beef-steak) -> cold compress with cloth [transformation]
+- soda (bottle of soda) -> soda pop [localization]

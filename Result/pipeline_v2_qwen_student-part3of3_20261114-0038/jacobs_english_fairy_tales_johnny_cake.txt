@@ -1,0 +1,60 @@
+STORY: jacobs_english_fairy_tales_johnny_cake
+
+== SKELETON ==
+CHARACTERS:
+- old man (C1): an elderly man; husband of old woman; father of little boy
+- old woman (C2): an elderly woman; wife of old man; mother of little boy
+- little boy (C3): a young child; son of old man; son of old woman
+- Johnny-cake (C4): a sentient baked food. Arc: goes from being a passive object to an active runaway, then is destroyed
+- well-diggers (C5): two laborers digging a well
+- ditch-diggers (C6): two laborers digging a ditch
+- bear (C7): a wild animal
+- wolf (C8): a wild animal
+- fox (C9): a cunning animal. Arc: uses deception to achieve success where others failed
+EVENTS:
+- E1 [jacobs_english_fairy_tales_johnny_cake_01] the old woman bakes a Johnny-cake and tells the little boy to watch it while she and the old man go to work in the garden
+- E2 [jacobs_english_fairy_tales_johnny_cake_01] the Johnny-cake bursts from the oven and rolls out of the house, down the steps, and into the road (because of E1)
+- E3 [jacobs_english_fairy_tales_johnny_cake_01] the little boy runs after the Johnny-cake and calls for his parents (because of E2)
+- E4 [jacobs_english_fairy_tales_johnny_cake_01] the old man and the old woman hear the little boy's cries and join the chase (because of E3)
+- E5 [jacobs_english_fairy_tales_johnny_cake_01] the Johnny-cake outruns the old man, the old woman, and the little boy, who collapse from exhaustion (because of E4)
+- E6 [jacobs_english_fairy_tales_johnny_cake_02] the Johnny-cake meets two well-diggers and boasts that he has outrun the old man, the old woman, and the little boy (because of E5)
+- E7 [jacobs_english_fairy_tales_johnny_cake_02] the well-diggers chase the Johnny-cake but fail to catch him and rest by the roadside (because of E6)
+- E8 [jacobs_english_fairy_tales_johnny_cake_02] the Johnny-cake meets two ditch-diggers and boasts that he has outrun the old man, the old woman, the little boy, and the well-diggers (because of E7)
+- E9 [jacobs_english_fairy_tales_johny_cake_02] the ditch-diggers chase the Johnny-cake but fail to catch him and rest by the roadside (because of E8)
+- E10 [jacobs_english_fairy_tales_johnny_cake_02] the Johnny-cake meets a bear and boasts that he has outrun the old man, the old woman, the little boy, the well-diggers, and the ditch-diggers (because of E9)
+- E11 [jacobs_english_fairy_tales_johnny_cake_02] the bear chases the Johnny-cake but gives up and rests by the roadside (because of E10)
+- E12 [jacobs_english_fairy_tales_johnny_cake_03] the Johnny-cake meets a wolf and boasts that he has outrun the old man, the old woman, the little boy, the well-diggers, the ditch-diggers, and the bear (because of E11)
+- E13 [jacobs_english_fairy_tales_johnny_cake_03] the wolf chases the Johnny-cake but gives up and rests by the roadside (because of E12)
+- E14 [jacobs_english_fairy_tales_johnny_cake_03] the Johnny-cake meets a fox and boasts that he has outrun the old man, the old woman, the little boy, the well-diggers, the ditch-diggers, the bear, and the wolf (because of E13)
+- E15 [jacobs_english_fairy_tales_johnny_cake_03] the fox pretends not to hear and asks the Johnny-cake to come closer (because of E14)
+- E16 [jacobs_english_fairy_tales_johnny_cake_03] the Johnny-cake stops running and moves closer to the fox (because of E15)
+- E17 [jacobs_english_fairy_tales_johnny_cake_03] the fox asks the Johnny-cake to come even closer, feigning poor hearing (because of E16)
+- E18 [jacobs_english_fairy_tales_johnny_cake_03] the Johnny-cake leans in very close and shouts his boast again (because of E17)
+- E19 [jacobs_english_fairy_tales_johnny_cake_03] the fox suddenly snaps up the Johnny-cake and eats him (because of E18)
+CONFLICT: a runaway Johnny-cake evades capture through speed while taunting those who pursue him, until he is outwitted by a fox.
+RESOLUTION: the fox uses deception to lure the Johnny-cake close and eats him, ending the chase.
+THEME: overconfidence and boastfulness lead to downfall when faced with cunning rather than force.
+TONE: playful and rhythmic, with a cautionary undercurrent.
+
+== CSIs (9) ==
+scene | span | category | foreignness
+01 | Johnny-cake | material_culture | 3
+01 | hoed potatoes | social_culture | 2
+01 | hopes | material_culture | 3
+01 | steps | material_culture | 2
+02 | well-diggers | social_culture | 2
+02 | picks | material_culture | 3
+02 | ditch-diggers | social_culture | 2
+02 | spades | material_culture | 2
+03 | fence | material_culture | 2
+
+== PLAN ==
+- Johnny-cake (Johnny-cake) -> jalebi [localization] (job: sentient food that rolls away and boasts)
+- hoed potatoes (hoed potatoes) -> weeding wheat fields [localization] (job: garden work the old couple do)
+- hoe (hopes) -> khurpa [localization] (job: tool used in farming)
+- steps: keep
+- well-diggers (well-diggers) -> well-diggers [localization] (job: laborers who chase then rest)
+- pick (picks) -> pickaxe [localization] (job: tool dropped when chasing)
+- ditch-diggers (ditch-diggers) -> nala-diggers [localization] (job: laborers who chase then rest)
+- spade (spades) -> kudal [localization] (job: tool dropped when chasing)
+- fence (fence) -> thorn fence [localization] (job: structure near which fox lies)

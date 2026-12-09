@@ -1,0 +1,85 @@
+STORY: chekhov_horse_stealers_a_defenceless_creature
+
+== SKELETON ==
+CHARACTERS:
+- Kistunov (C1): a bank official. Arc: becomes increasingly distressed and overwhelmed, ultimately giving in to pressure despite knowing it is unjust
+- Madame Shtchukin (C2): a persistent petitioner. Arc: remains unyielding and insistent throughout, achieving her goal through emotional pressure
+- Alexey Nikolaitch (C3): a bank clerk. Arc: grows from patient to furious, then humiliated by the confrontation
+EVENTS:
+- E1 [chekhov_horse_stealers_a_defenceless_creature_01] the bank official receives a petitioner who claims her husband was wrongly dismissed and money was deducted from his salary
+- E2 [chekhov_horse_stealers_a_defenceless_creature_02] the bank official tells the petitioner she has come to the wrong place because her husband worked for a different department (because of E1)
+- E3 [chekhov_horse_stealers_a_defenceless_creature_03] the petitioner insists she is a weak, defenceless woman and pleads for help despite the explanation (because of E2)
+- E4 [chekhov_horse_stealers_a_defenceless_creature_04] the bank official, feeling unwell, asks a clerk to explain the matter to the petitioner (because of E3)
+- E5 [chekhov_horse_stealers_a_defenceless_creature_05] the clerk tries to explain the bureaucratic process but fails to make the petitioner understand (because of E4)
+- E6 [chekhov_horse_stealers_a_defenceless_creature_05] the clerk becomes frustrated and taps his forehead to imply the petitioner is foolish (because of E5)
+- E7 [chekhov_horse_stealers_a_defenceless_creature_06] the petitioner accuses the clerk of mocking her and demands justice from the bank official (because of E6)
+- E8 [chekhov_horse_stealers_a_defenceless_creature_07] the bank official, overwhelmed, asks how much money the petitioner wants (because of E7)
+- E9 [chekhov_horse_stealers_a_defenceless_creature_07] the bank official gives the petitioner more money than she asked for to make her leave (because of E8)
+- E10 [chekhov_horse_stealers_a_defenceless_creature_07] the petitioner immediately asks if her husband can get his job back (because of E9)
+- E11 [chekhov_horse_stealers_a_defenceless_creature_07] the bank official collapses in exhaustion after the petitioner leaves (because of E9)
+- E12 [chekhov_horse_stealers_a_defenceless_creature_07] the clerk takes medicine to recover from the stress of the encounter (because of E11)
+- E13 [chekhov_horse_stealers_a_defenceless_creature_07] the petitioner waits in the vestibule for the bank official to return (because of E9)
+- E14 [chekhov_horse_stealers_a_defenceless_creature_07] the petitioner returns the next day (because of E13)
+CONFLICT: a petitioner relentlessly demands financial compensation from an institution that has no authority over her case, overwhelming the officials through emotional persistence.
+RESOLUTION: the bank official gives in and pays the petitioner to end the distressing encounter, despite knowing it is unjust and outside his responsibility.
+THEME: the power of relentless emotional pressure over reason and institutional boundaries.
+TONE: satirical and oppressive, highlighting bureaucratic futility and human exhaustion
+
+== CSIs (26) ==
+scene | span | category | foreignness
+01 | Kistunov | names | 2
+01 | gout | social_culture | 2
+01 | your Excellency | social_norms | 3
+01 | antediluvian mantle | material_culture | 3
+01 | Shtchukin | names | 2
+01 | collegiate assessor | institutions | 3
+01 | twenty-four roubles thirty-six kopecks | currency_units | 3
+01 | club fund | institutions | 3
+02 | Boris Matveyitch | names | 2
+02 | Army Medical Department | institutions | 3
+02 | military uniform | material_culture | 2
+03 | chemist's | institutions | 2
+03 | Assaying Board | institutions | 3
+03 | going to church every day | social_culture | 2
+04 | Alexey Nikolaitch | names | 2
+04 | decanter of water | material_culture | 2
+05 | Pyotr Alexandritch | names | 2
+05 | porter | social_culture | 2
+06 | Dmitri Karlitch | names | 2
+06 | lawyer | institutions | 2
+06 | general | institutions | 3
+07 | pocket-book | material_culture | 2
+07 | twenty-five rouble note | currency_units | 3
+07 | Nikita | names | 2
+07 | laurel drops | material_culture | 3
+07 | vestibule | material_culture | 2
+
+== PLAN ==
+- Kistunov (Kistunov) -> Rajiv Mehra [localization] (job: bank official, overwhelmed by petitioner)
+- Alexey Nikolaitch (Alexey Nikolaitch) -> Amit Kumar [localization] (job: bank clerk caught in conflict)
+- gout (gout) -> gout [localization] (job: illness causing physical distress and exhaustion)
+- your Excellency (your Excellency) -> sirji [transformation] (job: formal address to show deference and power gap)
+- mantle (antediluvian mantle) -> faded sari with border worn over head [localization] (job: old-fashioned clothing marking petitioner as out of place)
+- Shtchukin (Shtchukin) -> Sushila Devi's husband [localization] (job: petitioner's husband, wrongfully dismissed)
+- collegiate assessor (collegiate assessor) -> junior engineer in PWD [localization] (job: bureaucratic rank indicating government job)
+- rouble kopeck (twenty-four roubles thirty-six kopecks; twenty-five rouble note) -> twenty-four hundred thirty-six rupees [localization] (job: specific monetary amount claimed)
+- club fund (club fund) -> staff chit fund [localization] (job: informal workplace loan system)
+- Boris Matveyitch (Boris Matveyitch) -> son-in-law in Kanpur [localization] (job: son-in-law giving advice, adds pressure)
+- Army Medical Department (Army Medical Department) -> Uttar Pradesh Public Works Department [localization] (job: correct department for husband's employment)
+- military uniform (military uniform) -> retired constable in faded khaki [localization] (job: marks another petitioner as official, contrasts with clerk)
+- chemist's (chemist's) -> chemist's shop [localization] (job: absurdly wrong place for petition, shows futility)
+- Assaying Board (Assaying Board) -> Weights and Measures Office [localization] (job: obscure institution, heightens absurdity)
+- going to church daily (going to church every day) -> visiting Kashi Vishwanath daily [transformation] (job: shows petitioner's stress and piety)
+- Alexey Nikolaitch (Alexey Nikolaitch) -> Amit Kumar [localization] (job: clerk asked to intervene)
+- decanter (decanter of water) -> brass water jug [localization] (job: object of nervous habit, shows stress)
+- Pyotr Alexandritch (Pyotr Alexandritch) -> Ramesh [localization] (job: clerk colleague, shows shared frustration)
+- porter (porter) -> chowkidar [localization] (job: enforcer figure, can remove petitioner)
+- Dmitri Karlitch (Dmitri Karlitch) -> lawyer in district court [localization] (job: lawyer threat, shows escalation)
+- lawyer (lawyer) -> lawyer [localization] (job: legal threat to intimidate official)
+- general (general) -> Chief Minister's office [transformation] (job: high authority figure, ultimate threat)
+- pocket-book (pocket-book) -> wallet [localization] (job: source of money given to petitioner)
+- Nikita (Nikita) -> office peon [localization] (job: servant sent for medicine)
+- laurel drops (laurel drops) -> Sukhda gutka [localization] (job: medicine for stress and palpitations)
+- vestibule (vestibule) -> lobby [localization] (job: waiting area where petitioner lingers)
+- Madame (Madame) -> Daiyyan [localization] (job: formal title showing petitioner's identity)
+- Ough: keep

@@ -1,0 +1,36 @@
+{
+ "all": {
+  "stories": 20,
+  "gold": 906,
+  "pred": 546,
+  "matched": 357,
+  "span": {
+   "precision": 0.654,
+   "recall": 0.394,
+   "f1": 0.492
+  },
+  "span_and_category": {
+   "precision": 0.509,
+   "recall": 0.307,
+   "f1": 0.383
+  },
+  "same_foreignness": 0.658
+ },
+ "levels_2_3": {
+  "stories": 20,
+  "gold": 903,
+  "pred": 505,
+  "matched": 338,
+  "span": {
+   "precision": 0.669,
+   "recall": 0.374,
+   "f1": 0.48
+  },
+  "span_and_category": {
+   "precision": 0.519,
+   "recall": 0.29,
+   "f1": 0.372
+  },
+  "same_foreignness": 0.698
+ }
+}

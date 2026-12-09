@@ -1,0 +1,73 @@
+STORY: scott_viger_the_bobolink
+
+== SKELETON ==
+CHARACTERS:
+- Etienne Garnaud (C1): an old shoemaker; close friend and mentor of Blanche. Arc: He begins as a cheerful, contented man who finds joy in small pleasures and helping others, but after releasing the bird, he confronts a deep sense of loneliness and loss, marking a shift from simple contentment to quiet sorrow.
+- Blanche (C2): a young blind girl; close friend and confidant of Etienne Garnaud. Arc: She starts as an innocent, curious child who finds wonder in the world through sound and touch, and grows emotionally through the experience of empathy and release, learning about freedom and loss.
+EVENTS:
+- E1 [scott_viger_the_bobolink_01] Etienne Garnaud lives alone in a small cabin where he works as a shoemaker and is well-liked by the community.
+- E2 [scott_viger_the_bobolink_01] The cabin has a large window facing a stream and natural landscape that Etienne observes with quiet appreciation.
+- E3 [scott_viger_the_bobolink_02] Etienne enjoys a special bond with the local children, often giving them candy and sharing moments of playful joy. (because of E1)
+- E4 [scott_viger_the_bobolink_02] Blanche, a blind girl, visits Etienne regularly, and they form a close friendship based on conversation and trust. (because of E3)
+- E5 [scott_viger_the_bobolink_03] Etienne buys a caged bird and places it outside his cabin, where it becomes a shared focus of attention for him and Blanche. (because of E4)
+- E6 [scott_viger_the_bobolink_03] Blanche asks to feel the bird, and Etienne lets her gently touch it to understand its form. (because of E5)
+- E7 [scott_viger_the_bobolink_03] Blanche learns how the bird was trapped and begins to question whether it wanted to be caught. (because of E6)
+- E8 [scott_viger_the_bobolink_04] Blanche asks about the bird's life before captivity and realizes it used to fly freely and sing without constraint. (because of E7)
+- E9 [scott_viger_the_bobolink_04] Blanche suggests the bird may be unhappy because it only sees the same people and surroundings now. (because of E8)
+- E10 [scott_viger_the_bobolink_04] Etienne considers the idea of releasing the bird, and Blanche agrees it might be the right thing to do. (because of E9)
+- E11 [scott_viger_the_bobolink_05] Blanche confirms that the bird could fly far away and never return if freed. (because of E10)
+- E12 [scott_viger_the_bobolink_05] Blanche becomes sad, realizing the bird is missing the wide world it once knew. (because of E11)
+- E13 [scott_viger_the_bobolink_05] Etienne decides to release the bird, moved by Blanche's empathy and sorrow. (because of E12)
+- E14 [scott_viger_the_bobolink_05] Etienne and Blanche walk to the bridge and place the cage on the railing. (because of E13)
+- E15 [scott_viger_the_bobolink_05] Blanche opens the cage door, and the bird flies away immediately without looking back. (because of E14)
+- E16 [scott_viger_the_bobolink_05] Blanche asks if the bird looked back, and Etienne says it did not. (because of E15)
+- E17 [scott_viger_the_bobolink_05] They return to the cabin together, both feeling a quiet sadness. (because of E16)
+- E18 [scott_viger_the_bobolink_05] Etienne reflects on his loneliness as he watches the sunset, affected by the day's events. (because of E17)
+CONFLICT: The central conflict is internal and emotional: the tension between holding onto something cherished and recognizing that its true well-being lies in freedom, which forces both characters to confront loss and change.
+RESOLUTION: The bird is released, fulfilling the moral choice of prioritizing freedom over companionship, but leaving both characters with a lingering sense of absence.
+THEME: True care sometimes means letting go, even when it brings sorrow to those who let go.
+TONE: Gentle, reflective, and quietly melancholic, with moments of warmth and innocence.
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | Viger | names | 3
+01 | Garnaud | names | 3
+01 | St. Valérie | names | 3
+01 | Etienne Garnaud | names | 3
+01 | Blanche | names | 3
+01 | perch | ecology | 2
+01 | birch | ecology | 3
+01 | willows that wore the yellow tassels | ecology | 3
+01 | burr-marigolds | ecology | 3
+01 | maple | ecology | 3
+02 | Moreau | names | 3
+02 | cedar wand | material_culture | 3
+03 | bobolink | ecology | 3
+03 | Jack | names | 1
+03 | oat-field | ecology | 2
+04 | awl | material_culture | 2
+04 | wheat-field | ecology | 2
+04 | thistledown | ecology | 2
+04 | Titania’s girdle | slang_idiom | 3
+05 | maple-tree | ecology | 3
+
+== PLAN ==
+- Viger: leave out
+- Garnaud: leave out
+- St. Valérie: leave out
+- Etienne Garnaud (Etienne Garnaud) -> Ramesh Prasad [localization]
+- Blanche (Blanche) -> Sita [localization]
+- perch (perch) -> neem tree branch [localization]
+- birch (birch) -> mango tree [localization]
+- willows with yellow tassels (willows that wore the yellow tassels) -> mustard field [localization]
+- burr-marigolds (burr-marigolds) -> lantana flowers [localization]
+- maple (maple; maple-tree) -> peepal tree [localization]
+- Moreau: leave out
+- cedar wand (cedar wand) -> bamboo twig flute [transformation]
+- bobolink (bobolink) -> baya weaver bird [localization]
+- Jack: leave out
+- oat-field (oat-field) -> wheat field [localization]
+- awl (awl) -> awl used in chappal-making [localization]
+- wheat-field: keep
+- thistledown (thistledown) -> cotton seeds floating in air [localization]
+- Titania’s girdle: leave out

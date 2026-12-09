@@ -1,0 +1,69 @@
+STORY: grimm_clever_hans
+
+== SKELETON ==
+CHARACTERS:
+- Hans (C1): the young man; mother of mother; romantic interest of Gretel. Arc: remains unchanged in behavior, repeatedly fails to understand appropriate actions despite feedback
+- mother (C2): Hans's parent; son of Hans
+- Gretel (C3): a person who gives gifts. Arc: changes from willing participant to rejecting Hans due to his inappropriate actions
+EVENTS:
+- E1 [grimm_clever_hans_01] Hans leaves home to visit Gretel.
+- E2 [grimm_clever_hans_01] Gretel gives Hans a needle as a gift. (because of E1)
+- E3 [grimm_clever_hans_01] Hans sticks the needle into a hay-cart and returns home. (because of E2)
+- E4 [grimm_clever_hans_01] Hans's mother tells him he should have kept the needle in his sleeve. (because of E3)
+- E5 [grimm_clever_hans_01] Hans visits Gretel again and receives a knife. (because of E1)
+- E6 [grimm_clever_hans_01] Hans puts the knife in his sleeve and returns home. (because of E5)
+- E7 [grimm_clever_hans_01] Hans's mother tells him he should have put the knife in his pocket. (because of E6)
+- E8 [grimm_clever_hans_02] Hans visits Gretel and receives a young goat. (because of E1)
+- E9 [grimm_clever_hans_02] Hans puts the goat in his pocket, and it suffocates. (because of E8)
+- E10 [grimm_clever_hans_02] Hans's mother tells him he should have tied the goat with a rope. (because of E9)
+- E11 [grimm_clever_hans_02] Hans visits Gretel and receives a piece of bacon. (because of E1)
+- E12 [grimm_clever_hans_02] Hans ties the bacon to a rope and drags it, but dogs eat it. (because of E11)
+- E13 [grimm_clever_hans_02] Hans's mother tells him he should have carried the bacon on his head. (because of E12)
+- E14 [grimm_clever_hans_03] Hans visits Gretel and receives a calf. (because of E1)
+- E15 [grimm_clever_hans_03] Hans puts the calf on his head, and it kicks him. (because of E14)
+- E16 [grimm_clever_hans_03] Hans's mother tells him he should have led the calf to a stall. (because of E15)
+- E17 [grimm_clever_hans_03] Hans visits Gretel again, and she agrees to go with him. (because of E1)
+- E18 [grimm_clever_hans_03] Hans ties Gretel to a rack and leaves her there with grass. (because of E17)
+- E19 [grimm_clever_hans_03] Hans's mother tells him he should have treated Gretel kindly. (because of E18)
+- E20 [grimm_clever_hans_03] Hans throws animal eyes at Gretel's face, she escapes and rejects him. (because of E19)
+CONFLICT: Hans repeatedly misunderstands how to properly handle gifts and social interactions, leading to failure and loss.
+RESOLUTION: Gretel rejects Hans after he treats her disrespectfully, ending their relationship.
+THEME: Lack of understanding and inability to learn from feedback lead to repeated failure in social and practical tasks.
+TONE: simple and repetitive, with ironic humor arising from persistent misunderstanding
+
+== CSIs (16) ==
+scene | span | category | foreignness
+01 | Hans | names | 2
+01 | Gretel | names | 2
+01 | needle | material_culture | 1
+01 | hay-cart | material_culture | 2
+02 | knife | material_culture | 1
+02 | young goat | material_culture | 2
+02 | bacon | taboo | 3
+02 | dogs come and devour the bacon | social_norms | 3
+03 | calf | material_culture | 2
+03 | led the calf, and put it in the stall | material_culture | 2
+03 | ties her to a rope | social_norms | 3
+03 | led her to the rack | material_culture | 3
+03 | scattered some grass for her | social_norms | 3
+03 | cast friendly eyes on her | gestures_habits | 2
+03 | cut out all the calves’ and sheep’s eyes | taboo | 3
+03 | threw them in Gretel’s face | offensive | 3
+
+== PLAN ==
+- Hans (Hans) -> Hari [localization]
+- Gretel (Gretel) -> Geeta [localization]
+- needle (needle) -> suyar ka sujan [localization]
+- hay-cart (hay-cart) -> bailgadi [localization]
+- knife (knife) -> churri [localization]
+- goat (young goat) -> bachda [localization]
+- bacon (bacon) -> gur [transformation]
+- dogs eating pork (dogs come and devour the bacon) -> dogs steal gur [transformation]
+- calf (calf) -> bachda [localization]
+- calf in stall (led the calf, and put it in the stall) -> gobar ke aangan mein baandhna [localization]
+- tying a woman to a rope (ties her to a rope) -> baandhne ki baat karna [transformation]
+- rack (led her to the rack) -> chabutra [localization]
+- giving grass to a woman (scattered some grass for her) -> roti dena [transformation]
+- cast friendly eyes (cast friendly eyes on her) -> pyar se dekhna [localization]
+- cutting animal eyes: leave out
+- throwing eyes at face (threw them in Gretel’s face) -> naak kaat kar phenkna [transformation]

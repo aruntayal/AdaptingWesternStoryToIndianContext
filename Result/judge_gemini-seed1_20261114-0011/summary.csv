@@ -1,0 +1,8 @@
+system,stories,errors_per_story,major_per_story,fit,plot,cultural_inaccuracy,unlikely_scenario,cliche,oversimplification,factual_error,linguistic_inaccuracy,logical_error,source_left,mixed_cultures
+zero_shot,3,5.33,4.33,2,5,1.33,0.33,0.33,0.0,1.0,0.67,0.67,1.0,0.0
+few_shot,3,5.67,4.67,1.67,5,2.67,0.67,0.0,0.0,0.67,1.0,0.33,0.33,0.0
+few_shot_rules,3,5.67,4.67,1.67,4.67,1.67,1.0,0.0,0.0,0.67,1.67,0.33,0.33,0.0
+few_shot_rules_v2,3,4.67,4.0,2,4.67,2.33,0.0,0.0,0.0,0.0,1.33,0.33,0.67,0.0
+pipeline,3,7.33,5.33,1.67,4.67,1.33,0.33,0.0,0.0,1.0,2.33,0.67,1.0,0.67
+pipeline_v2,3,4.67,4.0,1.67,5,1.33,0.67,0.0,0.0,1.0,1.33,0.0,0.33,0.0
+pipeline_critic_v2,3,6.33,4.33,2.33,5,2.0,0.67,0.0,0.0,1.67,1.33,0.0,0.33,0.33

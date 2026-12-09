@@ -1,0 +1,53 @@
+STORY: o_henry_sixes_sevens_at_arms_with_morpheus
+
+== SKELETON ==
+CHARACTERS:
+- Tom Hopkins (C1): a man who accidentally takes a dangerous dose of a substance; friend of Billy. Arc: goes from being careless and under the influence of a drug to regaining clarity and deciding to make amends for a past personal failure
+- Billy (C2): a friend and medical acquaintance who tries to save the other man; friend of Tom Hopkins. Arc: goes from frustration and sarcasm to compassion, ultimately helping his friend without seeking credit
+- Doctor Gales (C3): an experienced doctor called to assist
+- the young doctor (C4): a medical resident who helps treat the patient
+- the girl (C5): a woman from the past who matters to the patient; romantic interest of Tom Hopkins
+EVENTS:
+- E1 [o_henry_sixes_sevens_at_arms_with_morpheus_01] Tom Hopkins visits his friend Billy after a medical call.
+- E2 [o_henry_sixes_sevens_at_arms_with_morpheus_01] Tom says he feels unwell and decides to take what he believes is medicine for his symptoms. (because of E1)
+- E3 [o_henry_sixes_sevens_at_arms_with_morpheus_01] Tom takes a substance from the wrong bottle, mistaking it for a safe remedy. (because of E2)
+- E4 [o_henry_sixes_sevens_at_arms_with_morpheus_01] Tom quickly becomes unconscious due to the effects of the substance. (because of E3)
+- E5 [o_henry_sixes_sevens_at_arms_with_morpheus_01] Billy discovers the mistake and realizes Tom has taken a dangerous dose. (because of E4)
+- E6 [o_henry_sixes_sevens_at_arms_with_morpheus_01] Billy calls for medical help, including an experienced doctor and another medical worker. (because of E5)
+- E7 [o_henry_sixes_sevens_at_arms_with_morpheus_01] The doctors administer treatment to counteract the effects of the substance. (because of E6)
+- E8 [o_henry_sixes_sevens_at_arms_with_morpheus_02] After initial treatment, the doctors instruct Billy to keep Tom awake for an additional hour to ensure safety. (because of E7)
+- E9 [o_henry_sixes_sevens_at_arms_with_morpheus_02] Tom begins to fall asleep despite being told to stay awake. (because of E8)
+- E10 [o_henry_sixes_sevens_at_arms_with_morpheus_02] Billy realizes he cannot physically keep Tom awake and decides to try to stimulate his mind instead. (because of E9)
+- E11 [o_henry_sixes_sevens_at_arms_with_morpheus_03] Billy decides to provoke Tom emotionally by accusing him of betraying someone important to him. (because of E10)
+- E12 [o_henry_sixes_sevens_at_arms_with_morpheus_03] Billy insults Tom, claiming he abandoned a woman who cared for him after gaining wealth. (because of E11)
+- E13 [o_henry_sixes_sevens_at_arms_with_morpheus_04] Tom becomes angry and tries to defend himself, showing signs of mental alertness. (because of E12)
+- E14 [o_henry_sixes_sevens_at_arms_with_morpheus_04] Tom falls asleep again despite his anger, so Billy continues insulting him to keep him awake. (because of E13)
+- E15 [o_henry_sixes_sevens_at_arms_with_morpheus_05] Tom remains unable to stay awake and eventually falls into a stable sleep. (because of E14)
+- E16 [o_henry_sixes_sevens_at_arms_with_morpheus_05] Billy checks Tom’s vital signs and confirms he is out of danger. (because of E15)
+- E17 [o_henry_sixes_sevens_at_arms_with_morpheus_05] The next morning, Tom wakes up and appears to have no memory of the insults. (because of E16)
+- E18 [o_henry_sixes_sevens_at_arms_with_morpheus_05] Tom thanks Billy and reveals he plans to contact the woman from his past. (because of E17)
+CONFLICT: A man must stay awake after accidentally taking a dangerous substance, but cannot do so on his own, forcing his friend to find a way to keep him conscious.
+RESOLUTION: The friend emotionally provokes the man, which briefly works, and though the man eventually sleeps, he recovers fully and decides to make a positive life change.
+THEME: Guilt and emotional responsibility can be stronger motivators than physical danger.
+TONE: Tense with moments of irony and dry humor, ultimately resolving with quiet sincerity.
+
+== CSIs (8) ==
+scene | span | category | foreignness
+01 | Tom Hopkins | names | 1
+01 | Billy | names | 1
+01 | quinine | material_culture | 2
+01 | elixir of eucalyptus | material_culture | 3
+01 | briars | material_culture | 3
+01 | morphine | material_culture | 2
+01 | Doctor Gales | names | 1
+01 | two squares away | ecology | 3
+
+== PLAN ==
+- Tom Hopkins (Tom Hopkins) -> Amitabh Verma [localization]
+- Billy (Billy) -> Rahul Mehta [localization]
+- quinine (quinine) -> item:6724: Zardozi [localization]
+- elixir of eucalyptus (elixir of eucalyptus) -> item:6482: Alacha Fabric [localization]
+- briars (briars) -> thorny jamun hedge [transformation]
+- morphine (morphine) -> item:1534: Mor Dance [localization]
+- Doctor Gales (Doctor Gales) -> Dr. Arvind Malhotra [localization]
+- two squares away (two squares away) -> two gullies away [localization]

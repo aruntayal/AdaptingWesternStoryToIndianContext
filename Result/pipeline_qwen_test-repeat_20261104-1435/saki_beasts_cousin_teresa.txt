@@ -1,0 +1,92 @@
+STORY: saki_beasts_cousin_teresa
+
+== SKELETON ==
+CHARACTERS:
+- Basset (C1): the younger half-brother, a man of action; half-brother of Lucas; son of Colonel Harrowcluff. Arc: becomes surprised and possibly humbled by the unexpected success of his half-brother's idea, which he initially dismissed
+- Lucas (C2): the older half-brother, preoccupied with social and cultural pursuits; half-brother of Basset; son of Colonel Harrowcluff. Arc: gains unexpected recognition and success for a seemingly trivial idea, transforming from a figure of ridicule to one of public acclaim
+- Colonel Harrowcluff (C3): the father; father of Basset; father of Lucas. Arc: shifts from mild skepticism about his son's idea to quiet pride when the son is honored
+EVENTS:
+- E1 [saki_beasts_cousin_teresa_01] Basset returns home after years of service abroad, feeling accomplished and respected.
+- E2 [saki_beasts_cousin_teresa_01] Basset looks down on his half-brother Lucas for pursuing trivial activities. (because of E1)
+- E3 [saki_beasts_cousin_teresa_02] Lucas announces he has come up with a brilliant idea for a music-hall performance.
+- E4 [saki_beasts_cousin_teresa_02] Basset dismisses Lucas's idea as another one of his fleeting, unimportant schemes. (because of E3)
+- E5 [saki_beasts_cousin_teresa_03] Lucas describes in detail the performance act involving a woman walking dogs to a catchy refrain. (because of E3)
+- E6 [saki_beasts_cousin_teresa_03] Lucas leaves to present his idea to a theater contact, excited about its potential. (because of E5)
+- E7 [saki_beasts_cousin_teresa_04] The family expresses doubt that Lucas's idea will amount to anything. (because of E6)
+- E8 [saki_beasts_cousin_teresa_05] Lucas's performance act becomes an unexpected and massive success in the city. (because of E6)
+- E9 [saki_beasts_cousin_teresa_05] The refrain and performance spread widely, becoming a cultural phenomenon. (because of E8)
+- E10 [saki_beasts_cousin_teresa_06] People from all levels of society begin discussing the meaning and importance of the act. (because of E9)
+- E11 [saki_beasts_cousin_teresa_07] A government minister considers honoring Lucas for his cultural contribution. (because of E10)
+- E12 [saki_beasts_cousin_teresa_07] The minister decides to include Lucas in the list of honorees for public recognition. (because of E11)
+- E13 [saki_beasts_cousin_teresa_07] The father's earlier hope that his son would be honored is fulfilled, though not the son he expected. (because of E12)
+CONFLICT: A man of action dismisses his half-brother's creative idea as trivial, while the brother believes it is significant and worth pursuing.
+RESOLUTION: The idea becomes a widespread cultural success, earning the brother public acclaim and official recognition.
+THEME: Public value and recognition can arise from unexpected sources, often in contrast to traditional measures of achievement.
+TONE: Satirical and ironic, highlighting the unpredictability of fame and societal values.
+
+== CSIs (31) ==
+scene | span | category | foreignness
+01 | Basset Harrowcluff | names | 1
+01 | Whitehall | institutions | 2
+01 | Honours | institutions | 3
+01 | Lucas | names | 1
+01 | Clovis Sangrail | names | 1
+02 | Gambrinus | names | 3
+02 | Cæsar | names | 1
+02 | Fido | names | 1
+02 | Jock | names | 2
+02 | borzoi | material_culture | 3
+03 | Irish terrier | material_culture | 3
+03 | black poodle | material_culture | 2
+03 | fox-terrier | material_culture | 3
+03 | sables | material_culture | 3
+03 | Hermanova | names | 3
+04 | Colonel Harrowcluff | names | 1
+04 | Herrick | names | 3
+05 | revue | social_culture | 3
+05 | Metropolis | names | 2
+05 | Young Mens’ Endeavour League | institutions | 3
+05 | Nine Arts Club | institutions | 3
+06 | Servia | names | 3
+06 | Adriatic | names | 2
+06 | British | names | 1
+06 | polo | social_culture | 2
+06 | Aztec | names | 1
+06 | Nilotic | names | 3
+07 | Minister | institutions | 2
+07 | secretary | institutions | 2
+07 | knighthood | institutions | 3
+07 | L | currency_units | 3
+
+== PLAN ==
+- Basset Harrowcluff (Basset Harrowcluff) -> Arjun Thakur [localization]
+- Whitehall (Whitehall) -> Lutyens' Delhi [localization]
+- Honours (Honours) -> Padma Awards [localization]
+- Lucas (Lucas) -> Vikram Thakur [localization]
+- Clovis Sangrail: leave out
+- Gambrinus: leave out
+- Cæsar: leave out
+- Fido (Fido) -> Moti [localization]
+- Jock: leave out
+- borzoi (borzoi) -> Rampur Hound [localization]
+- Irish terrier (Irish terrier) -> Punjab Terrier [localization]
+- poodle (black poodle) -> Gaddi Kutta [localization]
+- fox-terrier (fox-terrier) -> Mudhol Hound [localization]
+- sables (sables) -> zari embroidery [transformation]
+- Hermanova: leave out
+- Colonel Harrowcluff (Colonel Harrowcluff) -> Colonel Rajendra Thakur [localization]
+- Herrick: leave out
+- revue (revue) -> Nautanki [localization]
+- Metropolis (Metropolis) -> Delhi [localization]
+- Young Mens’ Endeavour League (Young Mens’ Endeavour League) -> Youth Cultural Forum [localization]
+- Nine Arts Club (Nine Arts Club) -> Kala Sangam [localization]
+- Servia: leave out
+- Adriatic: leave out
+- British (British) -> colonial legacy [transformation]
+- polo (polo) -> elephant polo [localization]
+- Aztec: leave out
+- Nilotic: leave out
+- Minister: keep
+- secretary: keep
+- knighthood (knighthood) -> Padma Shri [localization]
+- L (L) -> crore [localization]

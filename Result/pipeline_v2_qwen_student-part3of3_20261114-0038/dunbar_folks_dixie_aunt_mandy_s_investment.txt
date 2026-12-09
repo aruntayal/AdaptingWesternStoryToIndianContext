@@ -1,0 +1,67 @@
+STORY: dunbar_folks_dixie_aunt_mandy_s_investment
+
+== SKELETON ==
+CHARACTERS:
+- Solomon Ruggles (C1): the company promoter. Arc: shifts from selfish swindler to someone who briefly shows remorse and acts with unexpected generosity
+- Mandy Smith (C2): an elderly investor; mother of C3. Arc: remains steadfast in hope and trust despite hardship
+- C3 (C3): the sick son; son of Mandy Smith
+EVENTS:
+- E1 [dunbar_folks_dixie_aunt_mandy_s_investment_01] the company promoter convinces a group of people to invest money into a business meant to benefit their community
+- E2 [dunbar_folks_dixie_aunt_mandy_s_investment_02] the company promoter argues that the community must keep money within itself to grow stronger (because of E1)
+- E3 [dunbar_folks_dixie_aunt_mandy_s_investment_03] the company promoter is troubled by low investment returns after a community event (because of E2)
+- E4 [dunbar_folks_dixie_aunt_mandy_s_investment_04] the elderly investor gives five dollars to the company promoter to invest, hoping to earn enough to bring her sick son home (because of E3)
+- E5 [dunbar_folks_dixie_aunt_mandy_s_investment_05] the elderly investor appeals to the company promoter's sense of family duty by speaking of a mother's care for her child (because of E4)
+- E6 [dunbar_folks_dixie_aunt_mandy_s_investment_05] the company promoter is moved by the elderly investor's words and promises to help her (because of E5)
+- E7 [dunbar_folks_dixie_aunt_mandy_s_investment_06] a crowd of investors discovers the company office is closed and the company promoter has disappeared (because of E6)
+- E8 [dunbar_folks_dixie_aunt_mandy_s_investment_06] the elderly investor arrives and shows a letter and money from the company promoter, claiming her investment earned a high return (because of E7)
+- E9 [dunbar_folks_dixie_aunt_mandy_s_investment_06] the crowd believes the company promoter is honest because the elderly investor received money (because of E8)
+- E10 [dunbar_folks_dixie_aunt_mandy_s_investment_06] the company promoter does not return (because of E9)
+CONFLICT: The community struggles to trust a financial scheme led by a man who exploits their hopes, while one elderly woman's faith in both family and the system is tested.
+RESOLUTION: The company promoter vanishes after stealing most of the money, but briefly redeems himself by sending unexpected returns to the one investor whose story moved him.
+THEME: Exploitation and fleeting redemption in the face of systemic distrust and personal vulnerability.
+TONE: Ironically hopeful, with a blend of cynicism and quiet humanity.
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | Coloured American Investment Company | institutions | 3
+01 | Mr. Solomon Ruggles | names | 1
+01 | Americans of African descent | social_culture | 3
+02 | Gent’men | gestures_habits | 2
+02 | my fellow colo’ed brotheren | social_culture | 3
+02 | Af’-Americans | social_culture | 3
+02 | white folks | social_culture | 2
+03 | Brother Jeremiah Buford | names | 1
+03 | Spriggins | names | 1
+03 | Coloured Improvement Company | institutions | 3
+03 | Saturday afternoon | material_culture | 2
+03 | picnic | social_culture | 2
+04 | Mandy Smif’s | names | 1
+04 | fi’ dollahs | currency_units | 2
+04 | out West | ecology | 3
+05 | div’den’ | institutions | 3
+06 | fi’ dollahs | currency_units | 2
+06 | $15 | currency_units | 2
+06 | DEAR MRS. SMITH | names | 1
+06 | S. RUGGLES | names | 1
+
+== PLAN ==
+- Coloured American Investment Company (Coloured American Investment Company) -> Ganga Seva Samiti [localization] (job: a community-focused investment scheme promising uplift)
+- Solomon Ruggles (Mr. Solomon Ruggles) -> Shivnath Jha [localization] (job: charismatic company promoter)
+- African descent (Americans of African descent) -> families affected by river pollution [transformation] (job: defines a marginalized community seeking empowerment)
+- Gent’men (Gent’men) -> Bhaiyon aur beheno [localization] (job: formal address to gain respect)
+- colo’ed brotheren (my fellow colo’ed brotheren) -> apne log [localization] (job: emphasizes shared identity and solidarity)
+- Af’-Americans (Af’-Americans) -> riverbank dwellers [transformation] (job: group identity facing systemic hardship)
+- white folks (white folks) -> big contractors [localization] (job: outsiders who control resources)
+- Jeremiah Buford (Brother Jeremiah Buford) -> Pandit Girish Tripathi [localization] (job: supportive community figure lending credibility)
+- Spriggins (Spriggins) -> Amit Rai [localization] (job: young, educated supporter showing promise)
+- Coloured Improvement Company (Coloured Improvement Company) -> Ganga Vikas Samiti [localization] (job: rebranded name of the investment scheme)
+- Saturday: keep
+- picnic (picnic) -> mela at Assi Ghat [localization] (job: community event causing financial distraction)
+- Mandy Smith (Mandy Smif’s) -> Malti Devi [localization] (job: elderly investor with emotional appeal)
+- dollar (fi’ dollahs; $15) -> five hundred rupees [localization] (job: small sum invested, symbol of hope)
+- West (out West) -> Delhi [localization] (job: distant place where son sought better life)
+- dividend (div’den’) -> labh [localization] (job: financial return tied to emotional appeal)
+- Mrs. Smith (DEAR MRS. SMITH) -> Shrimati Malti Devi [localization] (job: formal address in letter)
+- S. Ruggles (S. RUGGLES) -> S. Jha [localization] (job: signatory of letter sending money)
+- Auntie (Auntie) -> Chachi [localization] (job: term of respect for elderly woman)
+- Mistah (Mistah) -> Sahab [localization] (job: polite but distant address to authority figure)

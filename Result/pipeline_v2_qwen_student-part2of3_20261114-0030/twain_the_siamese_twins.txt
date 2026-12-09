@@ -1,0 +1,46 @@
+STORY: twain_the_siamese_twins
+
+== SKELETON ==
+CHARACTERS:
+- Eng (C1): one of the conjoined twins; twin brother of Chang. Arc: goes from unrequited love and suffering in silence to finding his own love and achieving domestic peace
+- Chang (C2): one of the conjoined twins; twin brother of Eng. Arc: remains consistent in his principles but learns to accept shared consequences despite moral innocence
+EVENTS:
+- E1 [twain_the_siamese_twins_01] The twins are inseparable from childhood, always found together.
+- E2 [twain_the_siamese_twins_02] Chang gets up an hour before Eng every morning as part of their routine. (because of E1)
+- E3 [twain_the_siamese_twins_02] Eng runs errands while Chang does indoor work by mutual agreement. (because of E2)
+- E4 [twain_the_siamese_twins_02] Chang consents to be baptized to please Eng, but insists it does not count for him. (because of E3)
+- E5 [twain_the_siamese_twins_02] Eng fights for the Union and Chang for the Confederacy in the war. (because of E4)
+- E6 [twain_the_siamese_twins_02] The twins capture each other at the battle of Seven Oaks. (because of E5)
+- E7 [twain_the_siamese_twins_02] A formal court declares both twins to be prisoner and captor and exchanges them. (because of E6)
+- E8 [twain_the_siamese_twins_03] The twins fight each other and are both injured and hospitalized. (because of E1)
+- E9 [twain_the_siamese_twins_04] Both twins court the same woman. (because of E1)
+- E10 [twain_the_siamese_twins_04] Eng is rejected by the woman who chooses Chang. (because of E9)
+- E11 [twain_the_siamese_twins_04] Eng endures long walks and late nights with the lovers without complaint. (because of E10)
+- E12 [twain_the_siamese_twins_04] Eng refrains from smoking during courtship because the woman dislikes tobacco. (because of E10)
+- E13 [twain_the_siamese_twins_04] The woman accepts Chang's proposal when Eng falls asleep from exhaustion. (because of E11, E12)
+- E14 [twain_the_siamese_twins_04] Eng blesses the couple at their marriage and promises never to leave them. (because of E13)
+- E15 [twain_the_siamese_twins_05] Eng marries the sister of his brother's wife. (because of E14)
+- E16 [twain_the_siamese_twins_05] The four live together in constant companionship. (because of E15)
+- E17 [twain_the_siamese_twins_06] The Good Templars test the twins with warm water and sugar for Chang and whisky for Eng.
+- E18 [twain_the_siamese_twins_06] Chang becomes physically drunk when Eng drinks, despite moral innocence. (because of E17)
+- E19 [twain_the_siamese_twins_06] The twins disrupt a temperance procession by yelling and throwing objects while both appear drunk. (because of E18)
+- E20 [twain_the_siamese_twins_07] The twins are fifty-one and fifty-three years old.
+CONFLICT: The twins are bound together physically, forcing them to share experiences, emotions, and consequences despite differing beliefs, desires, and moral choices.
+RESOLUTION: Despite their differences and shared hardships, the twins maintain loyalty and fidelity, finding domestic harmony through mutual endurance and love.
+THEME: Physical unity does not guarantee emotional or moral unity, yet enduring loyalty can transcend individual differences.
+TONE: Satirical and reflective, blending humor with moral commentary on human nature and society.
+
+== CSIs (1) ==
+scene | span | category | foreignness
+01 | Siamese Twins | names | 2
+
+== PLAN ==
+- Siamese Twins (Siamese Twins) -> conjoined twins [localization] (job: names the conjoined twins as a known cultural reference)
+- Baptist (Baptist) -> worships at a Hanuman temple [transformation] (job: denotes Eng's religious affiliation contrasting Chang's)
+- Catholic (Catholic) -> follows ancestral Vedic rituals [transformation] (job: denotes Chang's differing faith from Eng)
+- Chang (Chang) -> Lakshman [localization] (job: identifies one twin consistently)
+- Confederate (Confederate) -> supports zamindari restoration [transformation] (job: shows political division during war)
+- Eng (Eng) -> Ram [localization] (job: identifies the other twin consistently)
+- Roman: leave out
+- Templars (Templars) -> Sobriety Sabha [localization] (job: temperance group testing moral purity)
+- Union (Union) -> backs land redistribution [transformation] (job: shows Eng's opposing political side in war)

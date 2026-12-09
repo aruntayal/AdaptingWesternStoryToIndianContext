@@ -1,0 +1,123 @@
+STORY: saki_beasts_a_defensive_diamond
+
+== SKELETON ==
+CHARACTERS:
+- Treddleford (C1): a man avoiding unwanted conversation. Arc: gains confidence and asserts superiority over the bore by outdoing him in storytelling
+- Amblecope (C2): a talkative and self-centered man. Arc: is silenced and ultimately retreats, realizing he cannot dominate the conversation
+EVENTS:
+- E1 [saki_beasts_a_defensive_diamond_01] Treddleford relaxes in a club armchair, reading poetry and enjoying the rain outside.
+- E2 [saki_beasts_a_defensive_diamond_01] Amblecope sits nearby, holding a magazine to start a conversation. (because of E1)
+- E3 [saki_beasts_a_defensive_diamond_02] Amblecope tries to talk about a racehorse, but Treddleford interrupts to avoid the topic. (because of E2)
+- E4 [saki_beasts_a_defensive_diamond_03] Treddleford invents a story about his aunt chasing a wounded pheasant on horseback. (because of E3)
+- E5 [saki_beasts_a_defensive_diamond_04] Amblecope attempts to share a fishing story, but Treddleford counters with a tale about his uncle catching a giant trout after a van crashes and spills blotting paper into the river. (because of E4)
+- E6 [saki_beasts_a_defensive_diamond_05] Amblecope tries to begin another story about a narrow escape while motoring. (because of E5)
+- E7 [saki_beasts_a_defensive_diamond_06] Treddleford interrupts with a story about his sister using camels from a traveling show to reach a garden party after a carriage accident. (because of E6)
+- E8 [saki_beasts_a_defensive_diamond_07] The camels are commanded to kneel but instead march into the house, causing a shock to a governess. (because of E7)
+- E9 [saki_beasts_a_defensive_diamond_07] Amblecope, defeated and dispirited, leaves his seat and moves to another part of the room. (because of E8)
+- E10 [saki_beasts_a_defensive_diamond_07] Treddleford resumes reading his book in peace. (because of E9)
+- E11 [saki_beasts_a_defensive_diamond_07] Treddleford is called away by a page to answer a telephone. (because of E10)
+- E12 [saki_beasts_a_defensive_diamond_07] Treddleford and Amblecope meet again at the door, both leaving the room. (because of E11)
+- E13 [saki_beasts_a_defensive_diamond_07] Treddleford asserts his right to go first, declaring himself the superior storyteller. (because of E12)
+CONFLICT: Treddleford tries to enjoy solitude and reading, but Amblecope repeatedly attempts to impose dull, self-centered stories on him.
+RESOLUTION: Treddleford defeats Amblecope by telling increasingly absurd and dominant stories, forcing him into silence and retreat.
+THEME: The power of imagination and wit can be used as a defense against unwanted intrusion and boredom.
+TONE: Wry, ironic, and subtly humorous
+
+== CSIs (47) ==
+scene | span | category | foreignness
+01 | Treddleford | names | 3
+01 | arm-chair | material_culture | 2
+01 | club | institutions | 2
+01 | The Golden Journey to Samarkand | names | 3
+01 | Bagdad the Beautiful | names | 3
+01 | Sun Gate | names | 3
+01 | Amblecope | names | 3
+01 | golf links | social_culture | 2
+01 | turf | social_culture | 2
+01 | gaming table | social_culture | 2
+01 | Country Life | names | 3
+02 | Throstlewing | names | 3
+02 | Yellowstep | names | 3
+02 | Grand Prix | social_culture | 2
+02 | Mongolian pheasant | ecology | 3
+03 | Lincolnshire | names | 3
+03 | pheasant bag | social_culture | 3
+03 | Government Whip | institutions | 3
+03 | Ministerial M.P.'s | institutions | 3
+03 | by-elections | institutions | 2
+03 | shooting pony | material_culture | 3
+03 | pannier | material_culture | 3
+03 | Young Women’s Christian Association | institutions | 3
+04 | Exe | names | 3
+04 | Bishop of Southmolton | institutions | 3
+04 | Southmolton | names | 3
+04 | Ugworthy | names | 3
+04 | motor van | material_culture | 2
+04 | blotting-paper | material_culture | 3
+05 | Tommy Yarby | names | 3
+05 | North Wales | names | 3
+06 | carriage accident | material_culture | 3
+06 | garden-party | social_culture | 2
+06 | Lady Nineveh | names | 3
+06 | dogcart | material_culture | 3
+06 | camels | ecology | 2
+06 | piebald horses | ecology | 3
+06 | canary-coloured vans | material_culture | 3
+07 | Billy Doulton | names | 3
+07 | Dragoon Guards | institutions | 3
+07 | Aden | names | 3
+07 | Turkestan camels | ecology | 3
+07 | German governess | social_culture | 3
+07 | Hagenbeck heart | slang_idiom | 3
+07 | billiard-room | material_culture | 2
+07 | Newmarket | names | 3
+07 | Cambridgeshire | names | 3
+
+== PLAN ==
+- Treddleford (Treddleford) -> Amitabh Seth [localization]
+- arm-chair (arm-chair) -> charpai with cushion [localization]
+- club (club) -> family drawing room [localization]
+- The Golden Journey to Samarkand (The Golden Journey to Samarkand) -> Gulistan-e-Iqbal [localization]
+- Sun Gate (Sun Gate) -> Rumi Darwaza [localization]
+- Amblecope (Amblecope) -> Rajiv Malhotra [localization]
+- turf (turf) -> racecourse [localization]
+- gaming table (gaming table) -> carrom board [localization]
+- Country Life (Country Life) -> Kisan Kheti [localization]
+- Throstlewing (Throstlewing) -> Barhania [localization]
+- Yellowstep (Yellowstep) -> Saffron Lane [localization]
+- Grand Prix (Grand Prix) -> Derby Cup [localization]
+- Mongolian pheasant (Mongolian pheasant) -> sarissu bird [localization]
+- Lincolnshire (Lincolnshire) -> Rae Bareli [localization]
+- pheasant bag (pheasant bag) -> shikar record [localization]
+- Government Whip (Government Whip) -> Party Coordinator [localization]
+- by-elections: keep
+- shooting pony (shooting pony) -> hunting horse [localization]
+- pannier (pannier) -> kamra [localization]
+- Young Women’s Christian Association (Young Women’s Christian Association) -> Seva Mandir [localization]
+- Exe (Exe) -> Gomti [localization]
+- Southmolton (Southmolton) -> Agra [localization]
+- Ugworthy (Ugworthy) -> Unnao [localization]
+- motor van (motor van) -> truck [localization]
+- blotting-paper (blotting-paper) -> khadi paper [localization]
+- Tommy Yarby (Tommy Yarby) -> Raju Bhaiya [localization]
+- North Wales (North Wales) -> Kumaon [localization]
+- garden-party (garden-party) -> mehfil [localization]
+- Lady Nineveh (Lady Nineveh) -> Begum Husaini [localization]
+- dogcart (dogcart) -> tonga [localization]
+- camels (camels) -> elephants [localization]
+- piebald horses (piebald horses) -> spotted Marwari horses [localization]
+- Billy Doulton (Billy Doulton) -> Babloo Chacha [localization]
+- Dragoon Guards (Dragoon Guards) -> President's Bodyguard [localization]
+- Aden (Aden) -> Yemen [localization]
+- Turkestan camels (Turkestan camels) -> Kathiawar elephants [localization]
+- Hagenbeck heart (Hagenbeck heart) -> jungle courage [localization]
+- billiard-room (billiard-room) -> games corner [localization]
+- Newmarket (Newmarket) -> Malhar [localization]
+- Cambridgeshire (Cambridgeshire) -> Chitrakoot [localization]
+- golf: keep
+- vans: keep
+- Bishop: keep
+- Bagdad: keep
+- governess: keep
+- M.P.'s: keep
+- carriage: keep

@@ -1,0 +1,131 @@
+STORY: jacobs_more_english_fairy_the_wee_bannock
+
+== SKELETON ==
+CHARACTERS:
+- the old man (C1): an old man; wife of the old woman
+- the old woman (C2): an old woman; husband of the old man
+- the first goodwife (C3): a goodwife carding tow
+- the tailor (C4): a tailor; apprentice of first apprentice; apprentice of second apprentice
+- first apprentice (C5): an apprentice tailor; master of the tailor
+- second apprentice (C6): an apprentice tailor; master of the tailor
+- the weaver (C7): a weaver; wife of Tibby
+- Tibby (C8): the weaver's wife; husband of the weaver
+- the dairy worker (C9): a goodwife churning
+- the miller (C10): a miller
+- the smith (C11): a smith
+- the farmer (C12): a goodman cloving lint; wife of Janet
+- Janet (C13): the farmer's wife; husband of the farmer
+- Jock (C14): a son; mother of Jock's mother
+- Jock's mother (C15): a goodwife; son of Jock
+- another goodwife (C16): a goodwife scraping the pot; husband of another goodman
+- another goodman (C17): a goodman; wife of another goodwife
+- the final goodwife (C18): a goodwife raking the fire; husband of the final goodman
+- the final goodman (C19): a goodman; wife of the final goodwife
+- the fox (C20): a fox
+- the wee bannock (C21): a magical bannock. Arc: is destroyed
+EVENTS:
+- E1 [jacobs_more_english_fairy_the_wee_bannock_02] The old woman bakes two bannocks and sets them on the fire to harden.
+- E2 [jacobs_more_english_fairy_the_wee_bannock_02] The old man snaps one bannock in half, which causes the other bannock to run away. (because of E1)
+- E3 [jacobs_more_english_fairy_the_wee_bannock_02] The bannock runs to a house with three tailors and evades them as they try to catch it with shears, a goose, and tow-cards. (because of E2)
+- E4 [jacobs_more_english_fairy_the_wee_bannock_03] The weaver and his wife attempt to catch the bannock, with the weaver suggesting to throw a clue of yarn at it. (because of E3)
+- E5 [jacobs_more_english_fairy_the_wee_bannock_03] The dairy worker nearly overturns the churn while chasing the bannock around it. (because of E4)
+- E6 [jacobs_more_english_fairy_the_wee_bannock_03] The miller sees the bannock but does not pursue it. (because of E5)
+- E7 [jacobs_more_english_fairy_the_wee_bannock_03] The smith throws a hammer at the bannock when it refuses to be toasted. (because of E6)
+- E8 [jacobs_more_english_fairy_the_wee_bannock_03] The farmer and his wife try to catch the bannock with a clove and a heckle, but fail. (because of E7)
+- E9 [jacobs_more_english_fairy_the_wee_bannock_04] A household with a son named Jock tries to catch the bannock using a spurtle and sprit-binnings, but fail. (because of E8)
+- E10 [jacobs_more_english_fairy_the_wee_bannock_04] A household chases the bannock with spoons and a hat after it flees their fireside. (because of E9)
+- E11 [jacobs_more_english_fairy_the_wee_bannock_04] The bannock runs into a whin bush to hide. (because of E10)
+- E12 [jacobs_more_english_fairy_the_wee_bannock_05] The bannock enters a fox's hole. (because of E11)
+- E13 [jacobs_more_english_fairy_the_wee_bannock_05] The fox eats the bannock by snapping it in two in the middle. (because of E12)
+CONFLICT: A magical bannock flees to avoid being eaten, pursued by various characters who attempt to catch it.
+RESOLUTION: The bannock is finally caught and eaten by a fox after evading all human attempts to capture it.
+THEME: Cleverness and persistence are not always enough to escape fate.
+TONE: Playful and mischievous, with a touch of dark humor in the bannock's inevitable end.
+
+== CSIs (40) ==
+scene | span | category | foreignness
+01 | burn | ecology | 3
+01 | distaff | material_culture | 3
+01 | spindle | material_culture | 2
+01 | hearthstone | material_culture | 3
+02 | bannock | material_culture | 3
+02 | oatmeal | material_culture | 2
+02 | tow | material_culture | 3
+02 | goodwife | names | 3
+02 | tow-cards | material_culture | 3
+02 | goose | material_culture | 2
+02 | 'prentices | names | 3
+02 | lawbrod | material_culture | 3
+02 | big shears | material_culture | 2
+02 | thatched house | material_culture | 2
+03 | Tibby | names | 3
+03 | porrage | material_culture | 3
+03 | clue of yarn | material_culture | 3
+03 | neat-house | material_culture | 3
+03 | churning | social_culture | 2
+03 | brae | ecology | 3
+03 | mill | material_culture | 2
+03 | trough | material_culture | 2
+03 | meal | material_culture | 2
+03 | smithy | material_culture | 3
+03 | anvil | material_culture | 2
+03 | horse-nails | material_culture | 2
+03 | ale | material_culture | 2
+03 | peat-stack | material_culture | 3
+03 | goodman | names | 3
+03 | cloving lint | social_culture | 3
+03 | heckling | social_culture | 3
+03 | Janet | names | 3
+03 | John | names | 3
+04 | sprit-binnings | material_culture | 3
+04 | Jock | names | 3
+04 | spurtle | material_culture | 3
+04 | whins | ecology | 3
+05 | breeches | material_culture | 3
+05 | craft park | ecology | 3
+05 | fox's hole | ecology | 2
+
+== PLAN ==
+- burn (burn) -> nala [localization] (job: sets rural scene near water source)
+- distaff (distaff) -> charkha [localization] (job: shows old woman's domestic work)
+- spindle (spindle) -> charkha spindle [localization] (job: object kittens play with)
+- hearthstone (hearthstone) -> chulha [localization] (job: domestic center, site of activity)
+- bannock (bannock) -> roti [localization] (job: magical food that runs away)
+- oatmeal (oatmeal) -> atta [localization] (job: ingredient of bannock)
+- tow (tow) -> kapaas [localization] (job: material being carded)
+- goodwife (goodwife) -> gharbeti [localization] (job: title for married woman)
+- tow-cards (tow-cards) -> kamal [localization] (job: tool used to catch bannock)
+- goose (goose) -> murghi [localization] (job: animal used to catch bannock)
+- apprentice ('prentices) -> chela [localization] (job: assistant to tailor)
+- lawbrod (lawbrod) -> chaku [localization] (job: tool used by apprentice)
+- shears (big shears) -> kainchi [localization] (job: tool to catch bannock)
+- thatched house (thatched house) -> kutcha ghar [localization] (job: dwelling of tailors)
+- Tibby (Tibby) -> Lachmi [localization] (job: name of weaver's wife)
+- porridge (porrage) -> daal-chawal [localization] (job: meager meal mentioned)
+- clue of yarn (clue of yarn) -> dori [localization] (job: proposed tool to catch bannock)
+- neat-house (neat-house) -> gaushala [localization] (job: dairy room)
+- churning (churning) -> matki [localization] (job: action of dairy worker)
+- brae (brae) -> tir [localization] (job: slope down to mill)
+- mill (mill) -> chakki [localization] (job: grain processing site)
+- trough (trough) -> dabba [localization] (job: container for sifting)
+- meal (meal) -> aata [localization] (job: sifted grain)
+- smithy (smithy) -> loha karkhana [localization] (job: blacksmith's workplace)
+- anvil (anvil) -> hathoda [localization] (job: tool used by smith)
+- horse-nails (horse-nails) -> ghoda ke kila [localization] (job: item being made)
+- ale (ale) -> ganne ka ras [localization] (job: drink desired by smith)
+- peat-stack (peat-stack) -> koyal [localization] (job: fuel pile near house)
+- goodman (goodman) -> gharwala [localization] (job: title for married man)
+- cloving lint (cloving lint) -> kapaas chilna [localization] (job: husband's task)
+- heckling (heckling) -> kapaas kachna [localization] (job: wife's textile work)
+- Janet (Janet) -> Sita [localization] (job: name of farmer's wife)
+- John (John) -> Janki [localization] (job: name of character)
+- sprit-binnings (sprit-binnings) -> gobar ki katori [localization] (job: item used in household)
+- Jock (Jock) -> Baccha [localization] (job: name of son)
+- spurtle (spurtle) -> lakdi ka chammach [localization] (job: tool used to catch bannock)
+- whins (whins) -> babul [localization] (job: bush where bannock hides)
+- breeches (breeches) -> dhoti [localization] (job: garment thrown at bannock)
+- craft park (craft park) -> maidan [localization] (job: open field for chase)
+- fox's hole (fox's hole) -> lomdi ka baal [localization] (job: den where fox eats bannock)
+- Grannie (Grannie) -> Dadi [localization] (job: narrator of tale)
+- Hout (Hout) -> Arre [localization] (job: interjection of dismissal)
+- Willie (Willie) -> Bansi [localization] (job: name of character)

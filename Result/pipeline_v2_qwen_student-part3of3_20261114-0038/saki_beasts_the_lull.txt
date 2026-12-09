@@ -1,0 +1,140 @@
+STORY: saki_beasts_the_lull
+
+== SKELETON ==
+CHARACTERS:
+- Mrs. Durmot (C1): the hostess; aunt of Vera. Arc: remains unchanged, focused on maintaining a politics-free environment
+- Latimer Springfield (C2): the guest. Arc: goes from political exhaustion to suspicion and disillusionment
+- Vera (C3): the sixteen-year-old niece; niece of Mrs. Durmot. Arc: reveals a mischievous, manipulative nature beneath a dignified surface
+- the second housemaid (C4): a servant
+- the maid (C5): a servant
+EVENTS:
+- E1 [saki_beasts_the_lull_01] the hostess invites the guest to stay for a restful weekend free from politics
+- E2 [saki_beasts_the_lull_01] the hostess warns the niece to avoid wearing politically symbolic colors
+- E3 [saki_beasts_the_lull_02] the guest begins working on political notes after retiring to his room (because of E1)
+- E4 [saki_beasts_the_lull_03] the niece brings a small black pig and a gamecock into the guest's room, claiming a flood has isolated the house (because of E3)
+- E5 [saki_beasts_the_lull_03] the niece claims the house is surrounded by floodwaters and no rescue is possible (because of E4)
+- E6 [saki_beasts_the_lull_03] the niece says other gamecocks are being placed in bedrooms to prevent fighting (because of E4)
+- E7 [saki_beasts_the_lull_04] the niece says thirty Boy Scouts are being dried in the house after a failed rescue (because of E5)
+- E8 [saki_beasts_the_lull_04] the niece reveals the guest's new overcoat is being worn by Boy Scouts (because of E7)
+- E9 [saki_beasts_the_lull_05] the pig discovers the edge of the bed and uses it to scratch itself repeatedly (because of E4)
+- E10 [saki_beasts_the_lull_05] the guest tries to stop the pig but fails and is driven back into bed (because of E9)
+- E11 [saki_beasts_the_lull_06] the gamecock crows at dawn and attacks its reflection in the mirror (because of E4)
+- E12 [saki_beasts_the_lull_06] the guest covers the mirror to stop the gamecock's attack (because of E11)
+- E13 [saki_beasts_the_lull_06] the gamecock turns its aggression toward the sleeping pig and a violent fight ensues (because of E12)
+- E14 [saki_beasts_the_lull_06] a servant enters with tea and expresses shock that the guest wants the animals in his room (because of E13)
+- E15 [saki_beasts_the_lull_06] the pig and gamecock leave the room when the door is opened (because of E14)
+- E16 [saki_beasts_the_lull_06] the guest looks outside and sees no flood, realizing the niece lied (because of E15)
+- E17 [saki_beasts_the_lull_06] the guest confronts the niece about her lie (because of E16)
+- E18 [saki_beasts_the_lull_06] the niece admits the lie but claims she succeeded in keeping the guest's mind off politics (because of E17)
+CONFLICT: the guest struggles to rest and avoid politics, but is instead subjected to a chaotic and fabricated crisis orchestrated by the niece.
+RESOLUTION: the guest discovers the flood was a hoax and confronts the niece, who justifies her lie by claiming it succeeded in distracting him from politics.
+THEME: the manipulation of truth can be more effective than honesty in achieving a desired outcome.
+TONE: witty, ironic, and subtly mocking of political seriousness and social decorum.
+
+== CSIs (54) ==
+scene | span | category | foreignness
+01 | Latimer Springfield | names | 3
+01 | Mrs. Durmot | names | 3
+01 | Sunday | festivals_rituals | 1
+01 | election | institutions | 2
+01 | poll is on Wednesday | institutions | 2
+01 | electioneering | social_culture | 2
+01 | slushy country roads | ecology | 3
+01 | draughty schoolrooms | material_culture | 2
+01 | place of worship | institutions | 2
+01 | Vera | names | 3
+01 | Cromwell | names | 3
+01 | Long Parliament | institutions | 3
+01 | Lord Rosebery’s ‘Ladas’ | names | 3
+01 | smoking-room | material_culture | 2
+01 | blue or yellow | social_culture | 2
+01 | emerald green or orange | social_culture | 3
+01 | Home Rule | institutions | 3
+02 | fountain-pen | material_culture | 1
+02 | pocket-book | material_culture | 1
+02 | sheaf of notes | material_culture | 1
+02 | Vera | names | 3
+02 | small black pig | material_culture | 3
+02 | black-red gamecock | material_culture | 2
+03 | Vera | names | 3
+03 | Brinkley | names | 3
+03 | reservoir | material_culture | 2
+03 | billiard-room | material_culture | 2
+03 | second housemaid | social_culture | 3
+03 | engaged to | social_norms | 2
+03 | Parliamentary candidate | institutions | 2
+03 | Hartlepool’s Wonder | names | 3
+03 | gamecock | material_culture | 2
+03 | eight other gamecocks | material_culture | 2
+03 | fowl-houses | material_culture | 2
+03 | stye | material_culture | 3
+03 | chow | material_culture | 3
+04 | Vera | names | 3
+04 | Boy Scouts | social_culture | 2
+04 | hot-air cupboard | material_culture | 3
+04 | Tuke | names | 3
+04 | Melton overcoat | material_culture | 3
+04 | Birmingham | names | 3
+04 | Gloucester | names | 3
+04 | Hartlepool Helen | names | 3
+05 | Vera | names | 3
+05 | pigling | material_culture | 3
+05 | Saint Martin | names | 3
+05 | malgré lui | slang_idiom | 3
+06 | Stupor Hartlepooli | names | 3
+06 | Hague Tribunal | institutions | 3
+06 | wardrobe mirror | material_culture | 1
+06 | maid | social_culture | 2
+06 | early morning tea | material_culture | 1
+06 | Vera | names | 3
+
+== PLAN ==
+- Latimer Springfield (Latimer Springfield) -> Arvind Mehra [localization] (job: name of the guest, politically active man)
+- Mrs. Durmot (Mrs. Durmot) -> Shobha Mehra [localization] (job: name of the hostess, aunt)
+- Vera (Vera) -> Pihu Mehra [localization] (job: name of the niece, mischievous teen)
+- Sunday: keep
+- election (election) -> election [localization] (job: political context, source of stress)
+- election poll day (poll is on Wednesday) -> polling day is Wednesday [localization] (job: imminent political event)
+- electioneering (electioneering) -> campaigning in heavy rains, door-to-door in mohallas [transformation] (job: stressful political campaigning)
+- slushy roads (slushy country roads) -> muddy lanes after monsoon rains [localization] (job: image of difficult travel)
+- draughty schoolrooms (draughty schoolrooms) -> leaky community halls [localization] (job: uncomfortable public venues for speeches)
+- place of worship (place of worship) -> temple [localization] (job: expected Sunday duty for guest)
+- Cromwell (Cromwell) -> portrait of a fiery independence leader [localization] (job: political figure on wall, symbol of conflict)
+- Long Parliament (Long Parliament) -> Quit India protest [localization] (job: political event in artwork)
+- Lord Rosebery’s ‘Ladas’ (Lord Rosebery’s ‘Ladas’) -> horse racing print [localization] (job: distracting artwork removed)
+- smoking-room (smoking-room) -> drawing room [localization] (job: room where political art was removed)
+- party colours (blue or yellow) -> saffron and green ribbons [localization] (job: politically symbolic colors to avoid)
+- Home Rule colours (emerald green or orange) -> red and white ribbons [localization] (job: additional politically sensitive colors)
+- Home Rule (Home Rule) -> farmers' protest [localization] (job: political issue adding tension)
+- fountain-pen: keep
+- pocket-book: keep
+- sheaf of notes: keep
+- keeping pig as pet: keep
+- gamecock (black-red gamecock; gamecock) -> fighting rooster [localization] (job: aggressive bird causing chaos)
+- Brinkley (Brinkley) -> Bareilly canal overflow [localization] (job: place where reservoir burst)
+- reservoir (reservoir) -> irrigation canal [localization] (job: source of flood)
+- billiard-room (billiard-room) -> drawing room [localization] (job: room with window for floating bodies)
+- domestic servant hierarchy (second housemaid) -> maid [localization] (job: second housemaid has engagement)
+- pre-marital engagement (engaged to) -> maid's brother missing [transformation] (job: maid engaged to a man)
+- Parliamentary candidate (Parliamentary candidate) -> election candidate [localization] (job: guest's instinct to be in spotlight)
+- Hartlepool’s Wonder (Hartlepool’s Wonder) -> Bareilly Champion [localization] (job: name of gamecock, absurd prestige)
+- keeping multiple gamecocks (eight other gamecocks) -> eight other fighting roosters [localization] (job: reason for placing roosters in rooms)
+- fowl-houses (fowl-houses) -> chicken coop [localization] (job: flooded animal shelters)
+- stye (stye) -> pig's shed [localization] (job: pig's home, said to be flooded)
+- chow (chow) -> pet dog [localization] (job: pet dog, excuse for not helping)
+- Boy Scouts (Boy Scouts) -> NCC cadets [localization] (job: group being dried, wearing guest's coat)
+- hot-air cupboard (hot-air cupboard) -> clothes on heaters and rods [transformation] (job: drying clothes)
+- Tuke: leave out
+- Melton overcoat (Melton overcoat) -> woolen overcoat [localization] (job: guest's coat worn by boys)
+- Birmingham (Birmingham) -> Delhi [localization] (job: prestigious place of achievement)
+- Gloucester (Gloucester) -> Lucknow Poultry Show [localization] (job: prestigious poultry competition)
+- Hartlepool Helen (Hartlepool Helen) -> Lucky Lucknowi [localization] (job: named hen, comic detail)
+- pigling: keep
+- Saint Martin: leave out
+- malgré lui: leave out
+- Stupor Hartlepooli (Stupor Hartlepooli) -> Gaurav Gherao [localization] (job: comic Latin name for rooster)
+- Hague Tribunal: leave out
+- wardrobe mirror: keep
+- maid (maid) -> maid [localization] (job: servant bringing tea, shocked by animals)
+- morning tea (early morning tea) -> chai [localization] (job: morning drink, signals new day)
+- Couldn (Couldn) -> Kunal [localization] (job: name in suggestion about pig)

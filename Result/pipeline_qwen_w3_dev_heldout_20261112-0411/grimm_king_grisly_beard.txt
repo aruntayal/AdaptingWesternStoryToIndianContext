@@ -1,0 +1,61 @@
+STORY: grimm_king_grisly_beard
+
+== SKELETON ==
+CHARACTERS:
+- Princess (C1): the youngest daughter; father of King. Arc: She changes from being proud and dismissive of others to humble and willing to work, learning the value of kindness and humility.
+- King (C2): the ruler and father; daughter of Princess
+- Fiddler (C3): a traveling musician who becomes the princess's husband; husband of Princess. Arc: He transforms from a disguised suitor into a revealed noble who helps the princess grow through hardship.
+EVENTS:
+- E1 [grimm_king_grisly_beard_01] The princess mocks all her suitors at a royal feast, making fun of each one's appearance.
+- E2 [grimm_king_grisly_beard_01] The king becomes angry at his daughter's behavior and vows she will marry the next person who comes to the palace. (because of E1)
+- E3 [grimm_king_grisly_beard_02] A fiddler arrives at the palace, performs, and is granted the princess as his wife by the king. (because of E2)
+- E4 [grimm_king_grisly_beard_02] The princess is forced to leave the palace and travel with the fiddler to a distant place. (because of E3)
+- E5 [grimm_king_grisly_beard_02] As they pass through lands, the fiddler tells the princess that all these places belong to King Grisly-beard, whom she once rejected. (because of E4)
+- E6 [grimm_king_grisly_beard_03] They arrive at a small cottage where the fiddler says they will live, and he tells her she must do all the work. (because of E5)
+- E7 [grimm_king_grisly_beard_03] The princess fails at household tasks, so the fiddler makes her try weaving baskets. (because of E6)
+- E8 [grimm_king_grisly_beard_03] When weaving hurts her hands, she tries spinning, but that also fails due to her inexperience. (because of E7)
+- E9 [grimm_king_grisly_beard_03] The fiddler decides she should sell pots and pans in the market, and she reluctantly agrees. (because of E8)
+- E10 [grimm_king_grisly_beard_04] She sells goods in the market, but a soldier on horseback destroys her stall. (because of E9)
+- E11 [grimm_king_grisly_beard_04] The princess returns home in distress, and the fiddler arranges for her to work as a kitchen-maid. (because of E10)
+- E12 [grimm_king_grisly_beard_05] While working in the kitchen, the princess sees the king's son preparing for a wedding. (because of E11)
+- E13 [grimm_king_grisly_beard_05] The king's son enters, recognizes her, and asks her to dance, causing her basket to fall open and food to spill. (because of E12)
+- E14 [grimm_king_grisly_beard_05] The guests laugh at her, and she tries to flee in shame. (because of E13)
+- E15 [grimm_king_grisly_beard_05] The king's son stops her, reveals he is the fiddler, and explains he did it all to teach her humility. (because of E14)
+- E16 [grimm_king_grisly_beard_05] The princess is given fine clothes, and her father and court welcome her back. (because of E15)
+- E17 [grimm_king_grisly_beard_05] A grand wedding feast is held to celebrate her marriage to the king's son. (because of E16)
+CONFLICT: The princess's pride causes her to reject others and mistreat suitors, leading to her being punished by being forced to marry a seemingly lowly man and endure hardship.
+RESOLUTION: She learns humility through suffering and hard work, and her true love reveals himself and marries her once she has changed.
+THEME: Pride leads to downfall, but humility and personal growth can lead to redemption and happiness.
+TONE: Moralistic and transformative, moving from mockery and shame to redemption and joy.
+
+== CSIs (14) ==
+scene | span | category | foreignness
+01 | king | institutions | 1
+01 | princes | institutions | 1
+01 | dukes | institutions | 3
+01 | earls | institutions | 3
+01 | counts | institutions | 3
+01 | barons | institutions | 3
+01 | knights | institutions | 3
+01 | Grisly-beard | names | 2
+01 | parson | institutions | 3
+02 | fiddler | social_culture | 2
+02 | King Grisly-beard | names | 2
+03 | willows | ecology | 2
+04 | kitchen-maid | social_culture | 3
+05 | chamberlains | institutions | 3
+
+== PLAN ==
+- king: keep
+- prince (princes) -> yuvraj [localization]
+- duke: leave out
+- earl: leave out
+- count: leave out
+- baron: leave out
+- knight: leave out
+- Grisly-beard (Grisly-beard; King Grisly-beard) -> Rājā Ūnchḍor [localization]
+- parson: leave out
+- fiddler (fiddler) -> ragaaiya [localization]
+- willow (willows) -> bahera [localization]
+- kitchen-maid (kitchen-maid) -> chulha-sevika [localization]
+- chamberlain (chamberlains) -> pradhan [localization]

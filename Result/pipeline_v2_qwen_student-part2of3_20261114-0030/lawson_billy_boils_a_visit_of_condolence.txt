@@ -1,0 +1,87 @@
+STORY: lawson_billy_boils_a_visit_of_condolence
+
+== SKELETON ==
+CHARACTERS:
+- Bill Anderson (C1): a young working-class lad. Arc: moves from roughness to compassion and empathy
+- Arvie's mother (C2): a grieving mother; mother of Arvie. Arc: moves from isolation in grief to receiving unexpected kindness
+- Arvie (C3): the deceased boy; son of Arvie's mother
+- Bill's mother (C4): a working-class woman; mother of Bill Anderson
+- a child (C5): a younger sibling of the deceased; child of Arvie's mother. Arc: briefly comforted by an outsider
+EVENTS:
+- E1 [lawson_billy_boils_a_visit_of_condolence_01] the lad asks the woman if a boy lives at her house
+- E2 [lawson_billy_boils_a_visit_of_condolence_01] the woman rebukes the lad for his rude tone (because of E1)
+- E3 [lawson_billy_boils_a_visit_of_condolence_01] the lad explains he came to warn the boy about losing his job (because of E2)
+- E4 [lawson_billy_boils_a_visit_of_condolence_01] the woman reveals the boy has died (because of E3)
+- E5 [lawson_billy_boils_a_visit_of_condolence_02] the lad asks to see the body (because of E4)
+- E6 [lawson_billy_boils_a_visit_of_condolence_02] the lad enters the room and removes his hat (because of E5)
+- E7 [lawson_billy_boils_a_visit_of_condolence_02] the lad touches the dead boy's forehead (because of E6)
+- E8 [lawson_billy_boils_a_visit_of_condolence_03] the lad asks about the cause of death and compares his own father's death (because of E7)
+- E9 [lawson_billy_boils_a_visit_of_condolence_03] the lad and the woman discover their lives are similar in hardship (because of E8)
+- E10 [lawson_billy_boils_a_visit_of_condolence_04] the lad reveals the dead boy was mistreated at work (because of E9)
+- E11 [lawson_billy_boils_a_visit_of_condolence_04] the woman grieves deeply upon learning her son suffered in silence (because of E10)
+- E12 [lawson_billy_boils_a_visit_of_condolence_05] the lad asks about burial arrangements (because of E11)
+- E13 [lawson_billy_boils_a_visit_of_condolence_05] the lad offers help to the grieving woman (because of E12)
+- E14 [lawson_billy_boils_a_visit_of_condolence_06] the woman refuses the offer out of concern for the lad's mother (because of E13)
+- E15 [lawson_billy_boils_a_visit_of_condolence_06] the lad insists on sending his mother to help prepare the body (because of E14)
+- E16 [lawson_billy_boils_a_visit_of_condolence_06] the lad says goodbye and expresses sincere sorrow (because of E15)
+- E17 [lawson_billy_boils_a_visit_of_condolence_06] the lad comforts a child at the door (because of E16)
+CONFLICT: a young man's rough exterior clashes with a grieving mother's sorrow, but shared hardship reveals a deeper human connection.
+RESOLUTION: the lad transforms his brashness into compassion and offers genuine support to the bereaved family.
+THEME: solidarity among the poor emerges through shared suffering and unexpected kindness.
+TONE: gritty, empathetic, and quietly moving
+
+== CSIs (22) ==
+scene | span | category | foreignness
+01 | Arvie | names | 2
+01 | Grinder Brothers | names | 2
+01 | Jones's Alley | names | 2
+01 | policeman | institutions | 2
+01 | cops | slang_idiom | 2
+01 | Holy Mosis | slang_idiom | 3
+01 | influenza | social_culture | 2
+02 | pauper coffin | material_culture | 3
+02 | sofa | material_culture | 2
+02 | took his hat off | gestures_habits | 2
+02 | post mortem | institutions | 2
+03 | offices | material_culture | 2
+03 | half-past five | social_culture | 2
+04 | cod liver oil | material_culture | 3
+05 | Sydney | names | 1
+05 | the bush | ecology | 3
+05 | Rookwood | names | 3
+05 | Guvmint | slang_idiom | 2
+06 | carpenterin' | social_culture | 2
+06 | soft gizzard | slang_idiom | 3
+06 | fixing up a body | social_culture | 3
+06 | Keep yer pecker up | slang_idiom | 3
+
+== PLAN ==
+- Arvie (Arvie) -> Arvind [localization] (job: name of deceased boy)
+- Grinder Brothers (Grinder Brothers) -> Kashi Glass Works [localization] (job: workplace of the dead boy)
+- Jones's Alley (Jones's Alley) -> Ghanta Ghar Galli [localization] (job: poor residential lane)
+- policeman (policeman) -> police chowki [localization] (job: threat of authority)
+- cops (cops) -> chowki wale [localization] (job: slang for police, shows defiance)
+- Holy Mosis (Holy Mosis) -> Bhagwan Ram [localization] (job: exclamation of shock)
+- influenza: keep
+- pauper coffin (pauper coffin) -> bamboo kafan frame [transformation] (job: sign of poverty, burial container)
+- sofa (sofa) -> charpai [localization] (job: furniture where body lies)
+- removing hat indoors (took his hat off) -> took his headscarf off [transformation] (job: gesture of respect in mourning)
+- post mortem: keep
+- offices (offices) -> government offices [localization] (job: workplace for cleaning job)
+- half-past five: keep
+- cod liver oil (cod liver oil) -> ghee and turmeric [localization] (job: remedy suggested for illness)
+- Sydney (Sydney) -> Delhi [localization] (job: city to contrast origins)
+- the bush (the bush) -> village near Mirzapur [localization] (job: rural origin, far from city)
+- Rookwood (Rookwood) -> Manikarnika Ghat [localization] (job: cemetery name)
+- Guvmint (Guvmint) -> sarkar [localization] (job: slang for government, burial support)
+- carpenterin' (carpenterin') -> carpentering [localization] (job: trade the lad is learning)
+- preparing body for burial (fixing up a body) -> washing and wrapping the body [transformation] (job: ritual care of corpse)
+- Keep yer pecker up (Keep yer pecker up) -> Rukh mat, beta [localization] (job: encouragement to child)
+- Anderson (Anderson) -> Yadav [localization] (job: surname of Bill)
+- Bill (Bill) -> Babloo [localization] (job: name of protagonist)
+- Blarst (Blarst) -> Chhodo yaar [localization] (job: curse word, shows roughness)
+- Christ (Christ) -> Arre bhai [localization] (job: exclamation of shock)
+- Garn (Garn) -> Sach? [localization] (job: expression of disbelief)
+- Gord (Gord) -> Bhagwan [localization] (job: part of oath, shows rough speech)
+- Swelp (Swelp) -> Swear by [localization] (job: swearing phrase, rough tone)
+- soft gizzard: keep

@@ -1,0 +1,80 @@
+STORY: grimm_the_frog_prince
+
+== SKELETON ==
+CHARACTERS:
+- the princess (C1): the youngest daughter of the king; father of the king. Arc: learns to keep promises and accept responsibility
+- the king (C2): the ruler and father; daughter of the princess
+- the frog (C3): an enchanted prince. Arc: is transformed from a frog back into a prince
+- faithful Heinrich (C4): the prince's loyal servant; master of the frog. Arc: is relieved from sorrow when his master is freed
+EVENTS:
+- E1 [grimm_the_frog_prince_01] the princess loses her golden ball in a deep spring while playing alone
+- E2 [grimm_the_frog_prince_02] the frog offers to retrieve the ball in exchange for living with the princess, eating from her plate, and sleeping on her bed (because of E1)
+- E3 [grimm_the_frog_prince_02] the princess agrees to the frog's terms, though she does not intend to keep her promise (because of E2)
+- E4 [grimm_the_frog_prince_02] the frog retrieves the golden ball and returns it to the princess (because of E3)
+- E5 [grimm_the_frog_prince_02] the princess runs away with the ball and abandons the frog without acknowledging her promise (because of E4)
+- E6 [grimm_the_frog_prince_03] the frog arrives at the palace and knocks on the door, repeating the refrain to remind the princess of her promise (because of E5)
+- E7 [grimm_the_frog_prince_03] the princess tells the king about the frog and her broken promise (because of E6)
+- E8 [grimm_the_frog_prince_03] the king insists the princess keep her word and let the frog in (because of E7)
+- E9 [grimm_the_frog_prince_04] the frog eats from the princess's plate and asks to be carried upstairs (because of E8)
+- E10 [grimm_the_frog_prince_04] the princess carries the frog upstairs and places him on her pillow (because of E9)
+- E11 [grimm_the_frog_prince_04] the frog sleeps on the princess's pillow and hops downstairs and leaves the house the next morning (because of E10)
+- E12 [grimm_the_frog_prince_04] the frog returns the second night, repeats the refrain, and is again allowed in by the princess (because of E11)
+- E13 [grimm_the_frog_prince_04] the frog sleeps on the pillow for the second night and leaves the house the next morning (because of E12)
+- E14 [grimm_the_frog_prince_04] the frog returns the third night, repeats the refrain, and sleeps on the pillow again (because of E13)
+- E15 [grimm_the_frog_prince_04] the frog sleeps on the pillow for the third night and leaves the house the next morning (because of E14)
+- E16 [grimm_the_frog_prince_04] the princess wakes the next morning and finds the frog transformed into a prince (because of E15)
+- E17 [grimm_the_frog_prince_05] the prince explains that the princess broke the enchantment by fulfilling the conditions (because of E16)
+- E18 [grimm_the_frog_prince_05] the prince proposes marriage and the princess agrees before the coach arrives (because of E17)
+- E19 [grimm_the_frog_prince_05] the coach arrives with faithful Heinrich, who had suffered greatly during the prince's enchantment (because of E18)
+- E20 [grimm_the_frog_prince_05] the princess and prince depart for his kingdom with faithful Heinrich to live happily (because of E19)
+CONFLICT: The princess must choose between breaking her promise to a repulsive frog and facing her father's disapproval for dishonesty.
+RESOLUTION: The princess keeps her promise by allowing the frog to eat from her plate and sleep on her pillow for three nights, which breaks the enchantment and transforms him into a prince.
+THEME: Keeping promises and showing compassion can break even the strongest curses.
+TONE: Moralistic and magical, with moments of tension and wonder.
+
+== CSIs (21) ==
+scene | span | category | foreignness
+01 | bonnet | material_culture | 2
+01 | clogs | material_culture | 3
+01 | wood | ecology | 2
+01 | spring | ecology | 2
+01 | golden ball | material_culture | 3
+02 | golden plate | material_culture | 3
+02 | bed | material_culture | 2
+03 | marble staircase | material_culture | 3
+03 | Open the door, my princess dear, Open the door to thy true love here! And mind the words that thou and I said By the fountain cool, in the greenwood shade. | slang_idiom | 3
+03 | fountain | ecology | 3
+03 | greenwood shade | ecology | 3
+04 | lift me upon chair | gestures_habits | 2
+04 | carry me upstairs | gestures_habits | 2
+04 | slept upon her pillow | social_norms | 3
+05 | gay coach | material_culture | 3
+05 | eight beautiful horses | material_culture | 3
+05 | plumes of feathers | material_culture | 3
+05 | golden harness | material_culture | 3
+05 | faithful Heinrich | names | 3
+05 | his heart had well-nigh burst | slang_idiom | 3
+05 | prince’s kingdom | institutions | 2
+
+== PLAN ==
+- bonnet (bonnet) -> odhni [localization] (job: headwear worn by princess for outdoor walk)
+- clogs (clogs) -> mojris [localization] (job: footwear for walking in woods)
+- wood (wood) -> sacred grove [localization] (job: natural setting for spring and play)
+- spring: keep
+- golden ball (golden ball) -> golden gend [localization] (job: princess's prized plaything)
+- golden plate (golden plate) -> kansa thali [localization] (job: elegant dish from which frog eats)
+- bed (bed) -> charpai [localization] (job: sleeping place where frog rests)
+- marble staircase (marble staircase) -> chunar stone steps [localization] (job: grand palace feature for frog's entrance)
+- frog's rhyme (Open the door, my princess dear, Open the door to thy true love here! And mind the words that thou and I said By the fountain cool, in the greenwood shade.) -> Open the door, my princess dear, Open the door to thy true love here! And mind the words that thou and I said By the spring cool, in the grove's green shade. [transformation] (job: refrain to recall promise at door)
+- fountain (fountain) -> spring [localization] (job: site of promise between princess and frog)
+- greenwood (greenwood shade) -> grove's green shade [localization] (job: wooded area around spring)
+- asking to be lifted (lift me upon chair) -> lift me onto the charpai [localization] (job: frog's request to be seated)
+- carrying frog upstairs (carry me upstairs) -> carry me to the upper chamber [transformation] (job: princess carries frog to bed)
+- frog on pillow (slept upon her pillow) -> slept on her silk bolster [localization] (job: frog sleeps beside princess)
+- coach (gay coach) -> rath [localization] (job: vehicle for royal departure)
+- eight horses (eight beautiful horses) -> eight white kacche ghore [localization] (job: team pulling the coach)
+- plumes (plumes of feathers) -> peacock plumes [localization] (job: ornamental feathers on horses)
+- harness (golden harness) -> sona gharwa [localization] (job: horse gear, described as golden)
+- Heinrich (faithful Heinrich) -> Vidushak [localization] (job: loyal servant of the prince)
+- heart burst from grief: keep
+- kingdom (prince’s kingdom) -> janpad [localization] (job: prince's home realm)

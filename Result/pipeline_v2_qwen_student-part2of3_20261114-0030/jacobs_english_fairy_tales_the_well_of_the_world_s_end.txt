@@ -1,0 +1,53 @@
+STORY: jacobs_english_fairy_tales_the_well_of_the_world_s_end
+
+== SKELETON ==
+CHARACTERS:
+- the girl (C1): the youngest daughter; daughter of the father; stepdaughter of the stepmother. Arc: transforms from oppressed and helpless to empowered through courage and keeping her word
+- the father (C2): the husband; father of the girl; husband of the stepmother
+- the stepmother (C3): the cruel wife; stepmother of the girl; wife of the father. Arc: remains cruel and resentful, but is ultimately defeated by the consequences of her own actions
+- the frog (C4): the enchanted prince. Arc: transforms from a magical creature under a curse to a human prince freed by a brave act
+- the old woman (C5): the helper
+EVENTS:
+- E1 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_01] the stepmother gives the girl a sieve and orders her to fill it with water from the Well of the World's End, a task meant to be impossible.
+- E2 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_01] the girl asks for directions and is helped by a strange old woman who tells her how to reach the Well of the World's End. (because of E1)
+- E3 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_01] the girl arrives at the Well of the World's End and fails to fill the sieve with water. (because of E2)
+- E4 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_02] a frog offers to help the girl fill the sieve if she promises to obey its commands for one night. (because of E3)
+- E5 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_02] the girl follows the frog's instructions, stops the sieve with moss and clay, and successfully brings it full of water home. (because of E4)
+- E6 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_02] the frog reminds the girl of her promise as she leaves. (because of E5)
+- E7 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_03] the frog arrives at the house and demands to be let in, quoting a refrain the girl had agreed to. (because of E6)
+- E8 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_03] the stepmother forces the girl to obey the frog's demands, including lifting it onto her lap. (because of E7)
+- E9 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_03] the girl feeds the frog a bowl of milk and bread as it demands. (because of E8)
+- E10 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_04] the stepmother forces the girl to take the frog to bed with her, despite her disgust. (because of E9)
+- E11 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_04] the frog demands the girl chop off its head, reminding her of her promise. (because of E10)
+- E12 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_04] the girl hesitates but ultimately chops off the frog's head. (because of E11)
+- E13 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_04] the frog transforms into a prince who explains he was under a curse that could only be broken by a girl obeying him all night and beheading him at dawn. (because of E12)
+- E14 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_04] the stepmother is shocked and displeased when the prince declares he will marry the girl. (because of E13)
+- E15 [jacobs_english_fairy_tales_the_well_of_the_world_s_end_04] the girl and the prince marry and leave to live in his father's castle. (because of E14)
+CONFLICT: the girl must survive her stepmother's cruel tasks and keep a dangerous promise to a magical creature.
+RESOLUTION: the girl fulfills her promise by enduring the frog's demands and beheading it, breaking the enchantment and winning freedom and marriage to a prince.
+THEME: obedience to promises, even under duress, can lead to transformation and reward.
+TONE: darkly magical with moments of tension and wonder, ultimately hopeful
+
+== CSIs (10) ==
+scene | span | category | foreignness
+01 | Well of the World's End | names | 3
+02 | moss | ecology | 2
+02 | clay | material_culture | 1
+03 | hinny | slang_idiom | 3
+03 | meadow | ecology | 2
+03 | World's End Well | names | 3
+04 | axe | material_culture | 1
+04 | castle | material_culture | 2
+04 | king | institutions | 1
+04 | prince | institutions | 1
+
+== PLAN ==
+- Well of the World's End (Well of the World's End; World's End Well) -> Kosi River's edge at Sundarvan [localization] (job: impossible destination for a futile task)
+- moss (moss) -> wet river grass [localization] (job: seals sieve to hold water)
+- clay: keep
+- hinny (hinny) -> jaan [localization] (job: term of endearment in refrain)
+- meadow (meadow) -> sugarcane field [localization] (job: romantic, liminal meeting place)
+- axe: keep
+- castle (castle) -> rāj mahal [localization] (job: prince's ancestral home)
+- king (king) -> rājā [localization] (job: prince's father, ruler)
+- prince (prince) -> yuvrāj [localization] (job: enchanted noble, future husband)

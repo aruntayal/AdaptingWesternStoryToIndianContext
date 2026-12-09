@@ -1,0 +1,96 @@
+STORY: anderson_winesburg_nobody_knows
+
+== SKELETON ==
+CHARACTERS:
+- George Willard (C1): the young newspaper reporter; love interest of Louise Trunnion. Arc: moves from hesitation and fear to a false sense of confidence and secrecy
+- Louise Trunnion (C2): the woman who sends a letter; love interest of George Willard; daughter of Jake Trunnion. Arc: reveals quiet resistance beneath apparent compliance
+- Jake Trunnion (C3): the deaf father; father of Louise Trunnion
+EVENTS:
+- E1 [anderson_winesburg_nobody_knows_01] the young newspaper reporter leaves his office hurriedly at night, moving through dark alleys and avoiding people
+- E2 [anderson_winesburg_nobody_knows_02] the young newspaper reporter goes to the woman's house and calls to her from outside the fence (because of E1)
+- E3 [anderson_winesburg_nobody_knows_02] the woman comes out and tells the young newspaper reporter to wait by a barn (because of E2)
+- E4 [anderson_winesburg_nobody_knows_03] the young newspaper reporter recalls receiving a letter from the woman saying she is his if he wants her (because of E2)
+- E5 [anderson_winesburg_nobody_knows_03] the woman leaves her house and speaks to her father before going out (because of E3)
+- E6 [anderson_winesburg_nobody_knows_03] the young newspaper reporter and the woman meet by the barn and stand in silence (because of E3, E5)
+- E7 [anderson_winesburg_nobody_knows_04] the young newspaper reporter speaks passionately, overcoming doubt and becoming aggressive (because of E6, E4)
+- E8 [anderson_winesburg_nobody_knows_04] the young newspaper reporter takes the woman's hand and they walk together (because of E7)
+- E9 [anderson_winesburg_nobody_knows_04] the young newspaper reporter and the woman sit on a pile of boards in a field (because of E8)
+- E10 [anderson_winesburg_nobody_knows_04] the young newspaper reporter returns to town after ten, walking the streets in the rain (because of E9)
+- E11 [anderson_winesburg_nobody_knows_04] the young newspaper reporter buys a cigar and talks to a clerk under an awning (because of E10)
+- E12 [anderson_winesburg_nobody_knows_04] the young newspaper reporter stops whistling and listens into the darkness as if expecting a call (because of E11)
+- E13 [anderson_winesburg_nobody_knows_04] the young newspaper reporter mutters that no one knows what happened and walks on (because of E12)
+CONFLICT: the young newspaper reporter struggles between desire and fear, seeking connection while clinging to secrecy and control
+RESOLUTION: he returns to town believing his actions are hidden and that he has escaped consequence
+THEME: the illusion of secrecy and the isolation of emotional disconnection
+TONE: tense, introspective, and quietly tragic
+
+== CSIs (33) ==
+scene | span | category | foreignness
+01 | Winesburg Eagle | names | 3
+01 | George Willard | names | 3
+01 | Winesburg | names | 3
+01 | Myerbaum’s Notion Store | names | 3
+01 | Mrs. Willy | names | 3
+01 | Sid Green | names | 3
+01 | Ed Griffith’s saloon | names | 3
+01 | saloon | material_culture | 3
+01 | old Jerry Bird | names | 3
+01 | town drunkard | social_culture | 3
+01 | Will Henderson | names | 3
+02 | Louise Trunnion | names | 3
+02 | kerosene lamp | material_culture | 2
+02 | picket fence | material_culture | 3
+02 | potato patch | ecology | 2
+02 | Williams’ barn | names | 3
+03 | gingham dress | material_culture | 3
+03 | old Jake Trunnion | names | 3
+03 | gracious sakes | slang_idiom | 3
+03 | vacant lots where corn grew | ecology | 3
+04 | narrow brick sidewalk | material_culture | 3
+04 | tiny stream | ecology | 2
+04 | Will Overton | names | 3
+04 | berry field | ecology | 3
+04 | berry crates | material_culture | 3
+04 | Main Street | names | 3
+04 | Sylvester West’s Drug Store | names | 3
+04 | cigar | material_culture | 2
+04 | Shorty Crandall | names | 3
+04 | store awning | material_culture | 3
+04 | New Willard House | names | 3
+04 | Winney’s Dry Goods Store | names | 3
+04 | circus pictures | material_culture | 3
+
+== PLAN ==
+- Winesburg Eagle (Winesburg Eagle) -> Ganga Doot [localization] (job: newspaper office where reporter works)
+- George Willard (George Willard) -> Arjun Mehrotra [localization] (job: young male reporter, protagonist)
+- Winesburg (Winesburg) -> Varanasi [localization] (job: fictional town setting)
+- Myerbaum’s Notion Store (Myerbaum’s Notion Store) -> Shivnath General Store [localization] (job: small retail shop with household goods)
+- Mrs. Willy (Mrs. Willy) -> Mrs. Sharma [localization] (job: woman shopping at notion store)
+- Sid Green (Sid Green) -> Raju Bhaiya [localization] (job: clerk in notion store)
+- Ed Griffith’s saloon (Ed Griffith’s saloon) -> chai tapri near Dashashwamedh ghat [transformation] (job: bar where town drunk sleeps)
+- saloon (saloon) -> chai tapri [transformation] (job: place associated with drinking and idleness)
+- Jerry Bird (old Jerry Bird) -> Bunty Chamar [localization] (job: town drunkard, sleeping in public)
+- town drunkard (town drunkard) -> lathi-wala Bunty [localization] (job: symbol of public neglect and decay)
+- Will Henderson: leave out
+- Louise Trunnion (Louise Trunnion) -> Lata Trivedi [localization] (job: female love interest, sends letter)
+- kerosene lamp (kerosene lamp) -> diya [localization] (job: light source in house at night)
+- picket fence (picket fence) -> brick boundary wall with iron grill [localization] (job: barrier outside house, visual and symbolic)
+- potato patch (potato patch) -> bottle gourd patch [localization] (job: narrow field separating characters)
+- Williams’ barn (Williams’ barn) -> abandoned cowshed behind temple [localization] (job: meeting point outside house)
+- gingham dress (gingham dress) -> cotton sari [localization] (job: casual clothing while doing chores)
+- Jake Trunnion (old Jake Trunnion) -> Pandit Trivedi [localization] (job: deaf father, obstacle to daughter's freedom)
+- gracious sakes (gracious sakes) -> arre bhai [localization] (job: exclamation of surprise)
+- corn in vacant lots (vacant lots where corn grew) -> wild amaranth in vacant lots [localization] (job: visual detail of neglected urban land)
+- brick sidewalk (narrow brick sidewalk) -> cracked brick footpath [localization] (job: path with weeds growing through)
+- tiny stream (tiny stream) -> stormwater drain [localization] (job: small water crossing on way to field)
+- Will Overton (Will Overton) -> Ramesh Patel [localization] (job: owner of berry field)
+- berry field (berry field) -> banana grove [localization] (job: agricultural land near road)
+- berry crates (berry crates) -> banana crates [localization] (job: wooden crates stored in field)
+- Main Street (Main Street) -> Assi Ghat Road [localization] (job: main urban road returning to town)
+- Sylvester West’s Drug Store (Sylvester West’s Drug Store) -> Shree Ji Medical Hall [localization] (job: pharmacy open late at night)
+- cigar (cigar) -> beedi [transformation] (job: item bought to appear nonchalant)
+- Shorty Crandall (Shorty Crandall) -> Chhotu [localization] (job: clerk who talks under awning)
+- store awning (store awning) -> plastic sheet awning [localization] (job: shelter from rain during conversation)
+- New Willard House (New Willard House) -> Ganga View Guesthouse [localization] (job: landmark building in town)
+- Winney’s Dry Goods Store (Winney’s Dry Goods Store) -> Saxena Cloth House [localization] (job: store with fence covered in posters)
+- circus pictures (circus pictures) -> film posters [localization] (job: posters on fence, visual backdrop)

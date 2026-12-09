@@ -1,0 +1,13 @@
+system,source,stories,errors_per_1k,fit
+ALL,andersen,1,7.74,2.0
+ALL,grimm,4,6.6,1.5
+ALL,lawson,5,9.03,1.8
+ALL,o_henry,4,7.04,1.75
+ALL,saki,5,5.46,2.0
+ALL,twain,1,4.91,1.0
+pipeline_onepass,andersen,1,7.74,2.0
+pipeline_onepass,grimm,4,6.6,1.5
+pipeline_onepass,lawson,5,9.03,1.8
+pipeline_onepass,o_henry,4,7.04,1.75
+pipeline_onepass,saki,5,5.46,2.0
+pipeline_onepass,twain,1,4.91,1.0

@@ -1,0 +1,93 @@
+STORY: o_henry_sixes_sevens_witches_loaves
+
+== SKELETON ==
+CHARACTERS:
+- Miss Martha (C1): the bakery owner. Arc: She moves from hopeful romantic idealism to disillusionment and self-rejection after her good intentions cause unintended harm.
+- the customer (C2): a middle-aged man with spectacles and a trimmed beard. Arc: He shifts from polite, reserved customer to furious and humiliated when his work is ruined.
+- the young man (C3): a coworker of the customer; coworker of the customer
+EVENTS:
+- E1 [o_henry_sixes_sevens_witches_loaves_01] The bakery owner notices a customer who regularly buys stale bread and begins to imagine a romantic connection.
+- E2 [o_henry_sixes_sevens_witches_loaves_01] The bakery owner believes the customer is a struggling artist based on his appearance and habits. (because of E1)
+- E3 [o_henry_sixes_sevens_witches_loaves_02] The bakery owner places a painting behind the counter to test the customer's artistic knowledge. (because of E2)
+- E4 [o_henry_sixes_sevens_witches_loaves_02] The customer comments critically on the painting's perspective and balance, confirming the bakery owner's belief that he is an artist. (because of E3)
+- E5 [o_henry_sixes_sevens_witches_loaves_03] The customer lays his nickel on the counter and asks for stale bread, establishing a routine. (because of E1)
+- E6 [o_henry_sixes_sevens_witches_loaves_03] The bakery owner uses a bread knife to slash the stale loaves and insert butter, attempting to improve the customer's meal. (because of E5)
+- E7 [o_henry_sixes_sevens_witches_loaves_03] The bakery owner blushes while imagining the customer discovering the butter, revealing her romantic feelings. (because of E6)
+- E8 [o_henry_sixes_sevens_witches_loaves_04] The customer returns with the young man immediately after the butter has ruined his architectural drawing. (because of E6)
+- E9 [o_henry_sixes_sevens_witches_loaves_04] The customer shouts at the bakery owner in German, accusing her of ruining his work and calling her meddlesome. (because of E8)
+- E10 [o_henry_sixes_sevens_witches_loaves_05] The young man explains that the customer is an architectural draftsman whose drawing was ruined because he used stale bread to erase pencil lines and the butter made it unusable. (because of E9)
+- E11 [o_henry_sixes_sevens_witches_loaves_05] The bakery owner removes her blue-dotted silk waist and pours out her cosmetic mixture, rejecting her romantic self-image. (because of E10)
+CONFLICT: The bakery owner's well-intentioned act of kindness unintentionally destroys the customer's important professional work because she misreads his identity and needs.
+RESOLUTION: The truth is revealed, the damage is irreversible, and the bakery owner abandons her romantic illusions about herself and the customer.
+THEME: Misguided kindness based on assumptions can cause harm, and romantic idealization often blinds one to reality.
+TONE: Ironically tragic, with a surface lightness that gives way to quiet devastation.
+
+== CSIs (34) ==
+scene | span | category | foreignness
+01 | the little bakery | material_culture | 2
+01 | three steps | material_culture | 2
+01 | bank-book | institutions | 2
+01 | two thousand dollars | currency_units | 3
+01 | false teeth | material_culture | 2
+01 | chops | material_culture | 3
+01 | light rolls | material_culture | 2
+01 | jam | material_culture | 2
+01 | garret | material_culture | 3
+02 | a painting | material_culture | 2
+02 | Venetian scene | material_culture | 3
+02 | palazzio | material_culture | 3
+02 | gondolas | material_culture | 3
+02 | chiaro-oscuro | slang_idiom | 3
+03 | Sally Lunns | material_culture | 3
+03 | quince seeds and borax | material_culture | 3
+03 | dairyman | social_culture | 2
+03 | pound | currency_units | 3
+03 | bread knife | material_culture | 2
+04 | Dummkopf | slang_idiom | 3
+04 | Tausendonfer | slang_idiom | 3
+04 | meddingsome old cat | slang_idiom | 3
+05 | architectural draftsman | social_culture | 2
+05 | city hall | institutions | 3
+05 | India rubber | material_culture | 3
+05 | railroad sandwiches | slang_idiom | 3
+01 | Miss Martha Meacham | names | 1
+01 | Martha | names | 1
+02 | Martha | names | 1
+03 | Martha | names | 1
+04 | Martha | names | 1
+05 | Martha | names | 1
+04 | Blumberger | names | 3
+05 | Blumberger | names | 3
+
+== PLAN ==
+- bakery (the little bakery) -> bakery [localization] (job: place where bread is sold; central location for interactions)
+- steps at entrance (three steps) -> three steps [localization] (job: distinctive feature of the bakery's entrance)
+- bank-book: keep
+- dollar (two thousand dollars) -> rupees [localization] (job: unit of currency indicating savings)
+- false teeth (false teeth) -> false teeth [localization] (job: sign of age and self-consciousness)
+- chops (chops) -> aloo sabzi [localization] (job: part of a home-cooked meal showing comfort)
+- rolls (light rolls) -> phulka [localization] (job: accompanies meal; contrasts with stale bread)
+- jam (jam) -> jam [localization] (job: spread on bread; part of domestic meal)
+- garret (garret) -> top-floor room [localization] (job: romanticized poor living space for artist)
+- painting (a painting) -> Madhubani painting [localization] (job: test of customer's artistic knowledge)
+- Venetian scene (Venetian scene) -> Krishna leela scene [transformation] (job: foreign subject in painting; reveals customer's critique)
+- palazzio (palazzio) -> haveli [transformation] (job: architectural element in painting)
+- gondolas (gondolas) -> boat on Ganga [transformation] (job: romantic watercraft in painting)
+- chiaro-oscuro (chiaro-oscuro) -> light and shadow [transformation] (job: artistic term showing customer's knowledge)
+- Sally Lunns (Sally Lunns) -> kachori [localization] (job: delicious baked item not bought by customer)
+- quince seeds and borax (quince seeds and borax) -> aamla and honey mix [localization] (job: homemade youth potion; shows self-image effort)
+- dairyman (dairyman) -> milkman [localization] (job: supplies fresh butter daily)
+- pound (pound) -> half-kilo [localization] (job: unit of butter weight)
+- bread knife: keep
+- Dummkopf (Dummkopf) -> bewakoof [transformation] (job: insult in foreign language; shows anger)
+- Tausendonfer (Tausendonfer) -> pagal kutta [transformation] (job: nonsensical foreign curse; adds comic rage)
+- meddingsome old cat (meddingsome old cat) -> naak mein dum karna wali aurat [transformation] (job: insult implying unwanted interference)
+- architectural draftsman (architectural draftsman) -> architectural draftsman [localization] (job: customer's real profession; key to reveal)
+- city hall (city hall) -> municipal office [localization] (job: public building being designed)
+- India rubber (India rubber) -> rubber [localization] (job: eraser for pencil lines; contrast with bread)
+- railroad sandwiches (railroad sandwiches) -> pakora batter [transformation] (job: joke about ruined drawing being only good for food)
+- Miss Martha Meacham (Miss Martha Meacham) -> Lalita Devi [localization] (job: bakery owner; central character)
+- Martha (Martha) -> Lalita [localization] (job: name used throughout story)
+- Blumberger (Blumberger) -> Schmidt [localization] (job: customer's surname; foreign-sounding)
+- English: keep
+- German: keep

@@ -1,0 +1,34 @@
+# Setting labels for the 30 Dev stories (20 tune + 10 held-out), drafted from the story openings.
+# Same format and labels as pilot_settings.yaml; see setting_map.yaml. Checked by the team.
+# --- dev_tune ---
+andersen_the_happy_family: {setting: S2, note: "proposed: snails in the overgrown garden of an old manor-house; the manor-house becomes a haveli; snails as a delicacy is jarring, keep the satire on status without making eating snails a custom"}
+grimm_clever_hans: {setting: S3, note: "proposed: a simple village lad and his sweetheart; the gifts become village things"}
+grimm_the_golden_goose: {setting: S3, note: "proposed: the despised youngest son in a village and forest; the king and the princess who never laughed become a raja and rajkumari"}
+grimm_the_miser_in_the_bush: {setting: S3, note: "proposed: a farm servant paid three pennies, a magic fiddle, a miser and a judge; the miser must not be given any community, caste or religion"}
+grimm_the_twelve_huntsmen: {setting: S1, note: "proposed: a prince, his forgotten bride and her eleven look-alike companions disguised as huntsmen; a lion that can tell secrets"}
+grimm_the_wolf_and_the_seven_little_kids: {setting: S3, note: "wolves and goats are at home in a UP village; the clock-case needs a village hiding place"}
+lawson_billy_boils_hungerford: {setting: S6, note: "proposed: a sleepy town split by a state border; the colonies become two states, the customs-house a checkpost; no real politicians"}
+lawson_billy_boils_rats: {setting: S7, note: "proposed: three farm workers on a dusty track meet a half-mad old wanderer who boxes his bundle; shearers become seasonal farm labourers"}
+lawson_billy_boils_shooting_the_moon: {setting: S6, note: "proposed: two travellers swap yarns about slipping away from lodgings without paying; the pub becomes a dhaba or lodge"}
+mansfield_bliss_the_wind_blows: {setting: S5, note: "proposed: a windy day in a teenage girl's life: home, a music lesson, a walk with her brother by the sea; the sea needs a river or lake front"}
+o_henry_after_twenty_years: {setting: S5, note: "proposed: two friends meet at a city corner after twenty years; one has become a wanted man, the other a policeman; 'the West' becomes another far-off city"}
+o_henry_from_the_cabbys_seat: {setting: S5, note: "proposed: a city cab-driver and a woman he takes for a fare; the hansom becomes a tonga or auto-rickshaw; drink is part of the plot, handle without caricature"}
+o_henry_sixes_sevens_makes_the_whole_world_kin: {setting: S5, note: "proposed: a burglar and the householder bond over rheumatism; a house whose family is away for the summer"}
+o_henry_sixes_sevens_october_and_june: {setting: S6, note: "proposed: an old army veteran proposes to a young woman; the twist on age must survive; the war becomes an unnamed old campaign, no real conflict"}
+o_henry_sixes_sevens_the_pride_of_the_cities: {setting: S5, note: "proposed: a big-city man and a visitor from a small town compare their towns; New York becomes Lucknow or Kanpur, the visitor's town a small district town"}
+o_henry_the_romance_of_a_busy_broker: {setting: S5, note: "proposed: a share broker so busy he forgets he married his typist the day before; a city stock exchange office"}
+saki_beasts_fur: {setting: S8, note: "proposed: two society women and a rich admirer's birthday gift; the fur becomes another luxury gift that suits the climate"}
+saki_beasts_the_blind_spot: {setting: S9, note: "proposed: an uncle and nephew, a great-aunt's will and a cook who may be a murderer; keep the dark humour"}
+saki_beasts_the_yarkand_manner: {setting: S8, note: "proposed: a prominent family, a newspaper run on 'Yarkand' lines by a strange editor; no real newspapers or leaders"}
+scott_viger_the_pedler: {setting: S7, note: "proposed: a pedlar visits a village every spring; snow-melt spring becomes the end of winter"}
+# --- dev_heldout ---
+barrie_auld_licht_the_schoolhouse: {setting: S7, note: "proposed: a village schoolmaster's snowbound winter; the kirk and its strict sect become a strict local religious group, respectfully; DATA: scene 01 starts with the book's table of contents"}
+grimm_king_grisly_beard: {setting: S1, note: "proposed: a proud rajkumari married to a beggar-musician who is a raja in disguise"}
+grimm_sweetheart_roland: {setting: S3, note: "proposed: a witch-stepmother, the stepdaughter and her sweetheart flee by magic; the village wedding song must be a real custom"}
+grimm_the_turnip: {setting: S3, note: "proposed: two soldier brothers, a giant turnip given to the raja; the red coat becomes the soldier's uniform"}
+lawson_billy_boils_an_old_mate_of_your_father_s: {setting: S7, note: "proposed: old companions of the narrator's father from the mining days visit the village home; the diggings become old work at a distant mine or project"}
+o_henry_the_love_philtre_of_ikey_schoenstein: {setting: S5, note: "proposed: a chemist's assistant makes a sleeping draught for his rival's elopement; the drug store becomes a chemist's shop"}
+o_henry_trimmed_lamp_the_pendulum: {setting: S5, note: "proposed: a married man's dull routine broken when his wife goes away for a day; a city flat"}
+o_henry_voice_city_the_easter_of_the_soul: {setting: S5, note: "proposed: spring comes to a city clerk; Easter becomes a spring festival that fits the community (not Diwali, see R11)"}
+saki_beasts_laura: {setting: S9, note: "proposed: a woman who says she will be reborn as an animal; rebirth is familiar, keep it light; the otter and the 'Nubian boy' need care (the latter is a racial reference)"}
+saki_beasts_the_quince_tree: {setting: S9, note: "proposed: a well-off aunt and niece, a poor village tenant behind with her rent, and a quince tree"}

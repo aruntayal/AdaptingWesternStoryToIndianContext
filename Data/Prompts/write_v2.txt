@@ -1,0 +1,20 @@
+# Prompt write/v2 (frozen). Exported from Src/ for reading; the code is the source.
+# Text in {braces} is filled in at run time.
+
+You are adapting a story, one scene at a time, for this setting: {target}. Era: {era}.
+Place, community and time of year for the whole story: {setting}
+
+STORY OUTLINE (keep every event, in order):
+{outline}
+
+ADAPTATION PLAN (use these choices exactly, the same way in every scene):
+{plan}
+
+RULES (follow all of them):
+{rules}
+
+{before}SCENE TO WRITE NOW ({n} of {total}, about {words} words in the original):
+{scene}
+{after}{last}{notes}
+Write the adapted version of this scene only. Keep the same events, characters, relationships and tone, and about the same length; do not summarise. Use standard Indian English, no notes or comments.
+{title_rule}

@@ -1,0 +1,124 @@
+STORY: lawson_billy_boils_in_a_wet_season
+
+== SKELETON ==
+CHARACTERS:
+- John Smith (C1): a swagman and drover. Arc: gains temporary relief from hardship but remains marked by the journey
+- C2 (C2): a local influence figure
+- C3 (C3): a cattle agent
+- C4 (C4): a lady traveller
+EVENTS:
+- E1 [lawson_billy_boils_in_a_wet_season_01] the swagman stands at his camp watching the train pass
+- E2 [lawson_billy_boils_in_a_wet_season_02] the swagman walks through mud and water away from the town (because of E1)
+- E3 [lawson_billy_boils_in_a_wet_season_03] the train stops at a flat where sheep and riders move slowly through the rain (because of E2)
+- E4 [lawson_billy_boils_in_a_wet_season_04] the swagman receives a pass from a local influence figure to travel with cattle (because of E3)
+- E5 [lawson_billy_boils_in_a_wet_season_04] the swagman delivers a note of introduction but the intended recipient is absent (because of E4)
+- E6 [lawson_billy_boils_in_a_wet_season_04] the swagman spends the night in a damp passenger compartment (because of E5)
+- E7 [lawson_billy_boils_in_a_wet_season_04] the swagman lends his only dry cushion to a lady traveller (because of E6)
+- E8 [lawson_billy_boils_in_a_wet_season_05] the swagman reads the note and realizes the cattle's destination is uncertain (because of E5)
+- E9 [lawson_billy_boils_in_a_wet_season_05] the weather clears as the train approaches the final destination (because of E8)
+CONFLICT: a man struggles against relentless weather, isolation, and bureaucratic indifference to escape a harsh rural existence
+RESOLUTION: the man reaches a more hospitable region as the weather clears, but his future remains uncertain
+THEME: endurance in the face of indifferent nature and social systems
+TONE: bleak, observant, and quietly resilient
+
+== CSIs (47) ==
+scene | span | category | foreignness
+01 | Bourke | names | 3
+01 | scrub | ecology | 3
+01 | wire fence | material_culture | 2
+01 | clearing | ecology | 2
+01 | timber | ecology | 3
+01 | swagman | social_culture | 3
+01 | calico | material_culture | 2
+01 | billies | material_culture | 3
+01 | piece of beef | material_culture | 3
+01 | dingo | ecology | 3
+01 | Byrock | names | 3
+01 | trooper | institutions | 2
+01 | waterproof | material_culture | 2
+01 | fair enslavers | slang_idiom | 3
+01 | cheque season | social_culture | 3
+02 | swagman | social_culture | 3
+02 | dingo | ecology | 3
+02 | billy | material_culture | 3
+02 | swag | material_culture | 3
+02 | hawker's turn-out | material_culture | 3
+02 | teamster's camp | social_culture | 3
+02 | tarpaulins | material_culture | 2
+02 | cattle-dog | ecology | 3
+02 | heeled | gestures_habits | 3
+03 | shanties | material_culture | 3
+03 | weather-board | material_culture | 3
+03 | veranda | material_culture | 2
+03 | culvert | material_culture | 2
+03 | oilskin | material_culture | 3
+03 | three-bushel bag | material_culture | 3
+04 | Nyngan | names | 3
+04 | five trucks of cattle | material_culture | 3
+04 | shunted | social_culture | 2
+04 | goods train | material_culture | 2
+04 | shilling | currency_units | 3
+04 | Comanavadrink | names | 3
+04 | Local Influence | institutions | 3
+04 | Orange | names | 3
+05 | bullocks | ecology | 2
+05 | ring-barked | ecology | 3
+05 | van | material_culture | 2
+05 | matchboard | material_culture | 3
+05 | bead | material_culture | 2
+05 | Dubbo | names | 3
+05 | Bathurst | names | 3
+05 | Blue Mountains | names | 3
+05 | Sydney | names | 1
+
+== PLAN ==
+- Bourke (Bourke) -> Chunar [localization] (job: distant, desolate origin point for the train journey)
+- scrub (scrub) -> weedy fallow fields [localization] (job: evokes bleak, oppressive landscape)
+- wire fence (wire fence) -> mud bunds [localization] (job: symbol of human struggle against nature)
+- clearing (clearing) -> village clearing [localization] (job: false hope of openness in bleak terrain)
+- timber (timber) -> dead pipal trees [localization] (job: funereal natural feature)
+- swagman (swagman) -> migrant labourer [localization] (job: marginalized itinerant worker)
+- calico (calico) -> plastic tarpaulin [localization] (job: makeshift shelter material)
+- billy (billies; billy) -> steel pot [localization] (job: cooking vessel at campfire)
+- beef (piece of beef) -> leftover roti and dal [transformation] (job: food in swagman's camp)
+- dingo (dingo) -> stray dog [localization] (job: miserable animal reflecting man's condition)
+- Byrock (Byrock) -> railway siding near Mirzapur [localization] (job: temporary settlement of itinerants)
+- trooper (trooper) -> railway constable [localization] (job: symbol of state presence)
+- waterproof (waterproof) -> plastic poncho [localization] (job: protective rainwear)
+- fair enslavers (fair enslavers) -> contractors from Delhi [transformation] (job: derogatory term for city exploiters)
+- cheque season (cheque season) -> harvest payment season [localization] (job: time when city agents collect rural wealth)
+- swag (swag) -> cloth bundle [localization] (job: bundle carried by itinerant)
+- hawker's turn-out (hawker's turn-out) -> rickshaw vendor's cart [localization] (job: sorrowful mobile trade setup)
+- teamster (teamster's camp) -> bullock cart driver [localization] (job: mud-bound transport worker)
+- tarpaulin (tarpaulins) -> plastic sheeting [localization] (job: damp covering suggesting death)
+- cattle-dog (cattle-dog) -> village dog [localization] (job: working animal in rain)
+- heeled: keep
+- shanty (shanties) -> mud huts [localization] (job: ramshackle dwellings in mud)
+- weather-board (weather-board) -> mud walls [localization] (job: rotting building material)
+- veranda (veranda) -> veranda [localization] (job: dripping shelter)
+- culvert (culvert) -> culvert [localization] (job: crossing in flooded landscape)
+- oilskin (oilskin) -> plastic sheet [localization] (job: rain protection)
+- Nyngan (Nyngan) -> railway yard at Prayagraj [localization] (job: delay point for cattle transport)
+- shunted: keep
+- goods train: keep
+- shilling (shilling) -> rupee [localization] (job: currency of hardship)
+- Comanavadrink (Comanavadrink) -> block development office in Jaunpur [localization] (job: place where influence is sought)
+- Local Influence (Local Influence) -> block development officer [localization] (job: bureaucratic gatekeeper)
+- Orange (Orange) -> Lucknow [localization] (job: distant city of hope)
+- van (van) -> passenger coach [localization] (job: damp passenger compartment)
+- matchboard (matchboard) -> plywood panelling [localization] (job: cracked wooden wall holding water)
+- bead (bead) -> wooden trim [localization] (job: edge detail that traps water)
+- Dubbo (Dubbo) -> Varanasi [localization] (job: midpoint in journey)
+- Bathurst (Bathurst) -> Kanpur [localization] (job: approaching hospitable region)
+- Blue Mountains (Blue Mountains) -> Chambal ravines [localization] (job: natural barrier passed)
+- Sydney (Sydney) -> Delhi [localization] (job: final destination of hope)
+- Australian (Australian) -> Uttar Pradesh [transformation] (job: defining bleak scenery)
+- Cockney (Cockney) -> Delhi official [transformation] (job: outsider with colonial air)
+- Ello (Ello) -> Arre, bhai [transformation] (job: casual greeting in bar)
+- John (John) -> Ramesh [localization] (job: protagonist's first name)
+- Smith (Smith) -> Yadav [localization] (job: protagonist's last name)
+- Tom (Tom) -> Ramu [localization] (job: name in imagined bar scene)
+- cattle truck: keep
+- bullock: keep
+- ring-barking: keep
+- bushel: keep

@@ -1,0 +1,69 @@
+STORY: jacobs_english_fairy_tales_kate_crackernuts
+
+== SKELETON ==
+CHARACTERS:
+- Anne (C1): the king's daughter; stepsister of the queen; daughter of the king. Arc: transforms from a victim of enchantment to a restored royal
+- Kate (C2): the queen's daughter; stepsister of Anne; mother of the henwife. Arc: grows from a supportive sibling to a brave heroine who saves two lives
+- the queen (C3): the queen; mother of Kate; wife of the king. Arc: driven by jealousy, acts as antagonist but fades from the story
+- the king (C4): the king; father of Anne; husband of the queen
+- the henwife (C5): a magical advisor
+- the sick prince (C6): a cursed prince; brother of the well prince. Arc: transforms from a cursed, enchanted figure to a restored and healthy prince
+- the well prince (C7): the healthy prince; brother of the sick prince
+- the fairy baby (C8): a fairy child
+EVENTS:
+- E1 [jacobs_english_fairy_tales_kate_crackernuts_01] the queen is jealous that the king's daughter is more beautiful than her own daughter
+- E2 [jacobs_english_fairy_tales_kate_crackernuts_01] the queen consults the henwife to harm the king's daughter (because of E1)
+- E3 [jacobs_english_fairy_tales_kate_crackernuts_01] the king's daughter eats food on the way to the henwife, breaking the conditions of the spell (because of E2)
+- E4 [jacobs_english_fairy_tales_kate_crackernuts_01] the queen sends the king's daughter again, but she eats peas given by strangers (because of E3)
+- E5 [jacobs_english_fairy_tales_kate_crackernuts_01] the queen accompanies the king's daughter and the spell succeeds: a sheep's head replaces the king's daughter's head (because of E4)
+- E6 [jacobs_english_fairy_tales_kate_crackernuts_02] the queen's daughter wraps a cloth around her stepsister's head and takes her to seek help (because of E5)
+- E7 [jacobs_english_fairy_tales_kate_crackernuts_02] the queen's daughter offers to watch the sick prince in exchange for a reward (because of E6)
+- E8 [jacobs_english_fairy_tales_kate_crackernuts_02] the sick prince rides to a green hill at midnight and the queen's daughter follows him on horseback (because of E7)
+- E9 [jacobs_english_fairy_tales_kate_crackernuts_03] the queen's daughter hides inside the green hill and sees the prince dancing with fairies (because of E8)
+- E10 [jacobs_english_fairy_tales_kate_crackernuts_04] the queen's daughter overhears that three strokes of a wand can restore her stepsister's head (because of E9)
+- E11 [jacobs_english_fairy_tales_kate_crackernuts_04] the queen's daughter distracts the fairy baby and steals the wand (because of E10)
+- E12 [jacobs_english_fairy_tales_kate_crackernuts_04] the queen's daughter uses the wand to restore her stepsister's head (because of E11)
+- E13 [jacobs_english_fairy_tales_kate_crackernuts_04] the queen's daughter agrees to watch the prince a third time only if she may marry him (because of E12)
+- E14 [jacobs_english_fairy_tales_kate_crackernuts_04] the queen's daughter overhears that three bites of a bird can cure the sick prince (because of E13)
+- E15 [jacobs_english_fairy_tales_kate_crackernuts_04] the queen's daughter distracts the fairy baby and steals the bird (because of E14)
+- E16 [jacobs_english_fairy_tales_kate_crackernuts_05] the queen's daughter cooks the bird and gives three bites to the sick prince, curing him (because of E15)
+- E17 [jacobs_english_fairy_tales_kate_crackernuts_05] the healthy prince sees the king's daughter and falls in love with her (because of E16)
+- E18 [jacobs_english_fairy_tales_kate_crackernuts_05] the sick prince marries the king's daughter and the healthy prince marries the queen's daughter (because of E17)
+CONFLICT: a queen's jealousy leads to a curse on her stepdaughter, and a prince is trapped in a nightly enchantment, both requiring bravery and cunning to undo.
+RESOLUTION: the queen's daughter rescues both the cursed princess and the enchanted prince through stealth and sacrifice, leading to mutual marriages and restoration.
+THEME: true worth and loyalty overcome envy and magic, and kindness is rewarded with love and happiness.
+TONE: a blend of wonder, suspense, and warmth, with a folkloric rhythm and moral clarity
+
+== CSIs (13) ==
+scene | span | category | foreignness
+01 | henwife | institutions | 3
+01 | glen | ecology | 3
+01 | minnie | gestures_habits | 3
+02 | peck of silver | currency_units | 3
+02 | stable | material_culture | 2
+02 | saddled his horse | material_culture | 2
+02 | hound | material_culture | 2
+02 | greenwood | ecology | 3
+02 | green hill | ecology | 3
+03 | fairies | institutions | 2
+04 | cock crew | ecology | 2
+04 | peck of gold | currency_units | 3
+05 | dry cappy | material_culture | 3
+
+== PLAN ==
+- henwife (henwife) -> tantrik woman from the village [localization] (job: magical advisor consulted by the queen)
+- glen (glen) -> grove near the Saryu river [localization] (job: remote place where the henwife lives)
+- minnie (minnie) -> your rani maa [transformation] (job: mother; term of address for the queen)
+- peck (peck of silver; peck of gold) -> ser of silver; ser of gold [localization] (job: unit of reward; measure of silver and gold)
+- stable (stable) -> ashwa-shala [localization] (job: place where the prince keeps his horse)
+- saddling horse (saddled his horse) -> saddling the horse with a kharan [localization] (job: preparing the horse for midnight ride)
+- hound (hound) -> a loyal pariah dog [localization] (job: the prince's loyal animal companion)
+- greenwood (greenwood) -> mango grove [localization] (job: forest through which the prince rides)
+- green hill (green hill) -> kund on a raised mound [localization] (job: enchanted location where fairies gather)
+- fairies (fairies) -> yakshinis [localization] (job: supernatural beings who dance and reveal secrets)
+- cock crew: keep
+- cappy (dry cappy) -> brass lota [localization] (job: drinking vessel symbolizing joy and abundance)
+- Anne (Anne) -> Ananya [localization] (job: king's daughter, victim of the queen's jealousy)
+- Annie (Annie) -> Anu [localization] (job: affectionate form of Anne, used when she is loved)
+- Kate (Kate) -> Ketki [localization] (job: queen's daughter, brave and loyal stepsister)
+- Katie (Katie) -> Ketu [localization] (job: affectionate form of Kate, showing warmth)

@@ -1,0 +1,89 @@
+STORY: lawson_billy_boils_our_pipes
+
+== SKELETON ==
+CHARACTERS:
+- Mitchell (C1): the youngest son; son of Mitchell's mother; son of Mitchell's father. Arc: moves from youthful defiance to reflective remorse and reconciliation with memory
+- Mitchell's mother (C2): the mother; mother of Mitchell
+- Mitchell's father (C3): the father; father of Mitchell
+- Jim Brown (C4): a friend
+- the narrator (C5): a companion
+EVENTS:
+- E1 [lawson_billy_boils_our_pipes_01] the lad and the narrator arrive at a campsite after a long journey and prepare for rest
+- E2 [lawson_billy_boils_our_pipes_01] the lad and the narrator light their pipes and begin to talk (because of E1)
+- E3 [lawson_billy_boils_our_pipes_02] the lad recalls receiving an alight clay pipe from a friend to hold temporarily (because of E2)
+- E4 [lawson_billy_boils_our_pipes_02] the lad smokes from the alight pipe and becomes sick (because of E3)
+- E5 [lawson_billy_boils_our_pipes_02] the mother detects the smell of smoke and accuses the lad (because of E4)
+- E6 [lawson_billy_boils_our_pipes_02] the lad lies about the ownership of the pipe, blaming a friend (because of E5)
+- E7 [lawson_billy_boils_our_pipes_03] the mother punishes the lad for lying and smoking, not the friend (because of E6)
+- E8 [lawson_billy_boils_our_pipes_03] the lad repeatedly tries to hide smoking supplies, which the mother discovers and confiscates (because of E7)
+- E9 [lawson_billy_boils_our_pipes_03] the lad hides parts of a pipe in separate places to avoid detection (because of E8)
+- E10 [lawson_billy_boils_our_pipes_04] the mother finds the hidden bowl of the pipe by its smell (because of E9)
+- E11 [lawson_billy_boils_our_pipes_04] the lad gives up pipe smoking temporarily and switches to cigars (because of E10)
+- E12 [lawson_billy_boils_our_pipes_04] the lad resumes pipe smoking after the cigar phase due to cost (because of E11)
+- E13 [lawson_billy_boils_our_pipes_04] the mother gives in to the lad's continued pipe smoking (because of E12)
+- E14 [lawson_billy_boils_our_pipes_04] the father asks for tobacco upon learning of the lad's habit (because of E12)
+- E15 [lawson_billy_boils_our_pipes_04] the narrator asks the lad about his father's reaction to his smoking (because of E2)
+- E16 [lawson_billy_boils_our_pipes_04] the lad reflects on his father's changed behavior and their shared smoking (because of E15)
+- E17 [lawson_billy_boils_our_pipes_04] the lad expresses remorse for his past actions and blesses his mother (because of E13)
+CONFLICT: the lad defies his mother's authority by secretly smoking, leading to repeated confrontations and punishment
+RESOLUTION: the mother eventually accepts the lad's habit, and he later reflects on it with remorse and affection
+THEME: the tension between youthful rebellion and parental discipline evolves into memory, regret, and love
+TONE: contemplative and nostalgic, with moments of humor and warmth
+
+== CSIs (24) ==
+scene | span | category | foreignness
+01 | moon | ecology | 1
+01 | smoky plain | ecology | 2
+01 | mulga | ecology | 3
+01 | billy | material_culture | 3
+01 | swagmen | social_culture | 3
+01 | johnny-cakes | material_culture | 3
+01 | tucker-bags | material_culture | 3
+01 | pipes | material_culture | 2
+01 | tobacco | material_culture | 1
+02 | Sydney | names | 1
+02 | Surry Hills | names | 3
+02 | church-meeting | social_culture | 2
+02 | chapel | institutions | 2
+02 | clay pipe | material_culture | 3
+02 | niggerhead tobacco | slang_idiom | 3
+02 | tea-things | material_culture | 2
+03 | stove | material_culture | 2
+03 | cherry pipe | material_culture | 3
+04 | water-butt | material_culture | 3
+04 | dipper | material_culture | 3
+04 | cask | material_culture | 3
+04 | cigars | material_culture | 2
+04 | two shillings | currency_units | 3
+04 | matches | material_culture | 1
+
+== PLAN ==
+- moon: keep
+- smoky plain (smoky plain) -> Ganges riverbank at dusk [localization] (job: evokes dry, hazy landscape under moonlight)
+- mulga (mulga) -> banyan tree grove [localization] (job: forms natural arch framing the view)
+- billy (billy) -> brass kettle [localization] (job: container for boiling water)
+- swagmen (swagmen) -> travelling salesmen [transformation] (job: identifies the travelers as itinerant workers)
+- johnny-cakes (johnny-cakes) -> parathas [localization] (job: simple leftover food after journey)
+- tucker-bags (tucker-bags) -> cloth food wraps [localization] (job: bags holding food supplies)
+- pipes (pipes) -> hookah [localization] (job: smoking device central to the story)
+- tobacco: keep
+- Sydney (Sydney) -> Kanpur [localization] (job: city where family lived earlier)
+- Surry Hills (Surry Hills) -> Govindpura [localization] (job: specific neighborhood in the city)
+- church-meeting (church-meeting) -> temple prayer evening [transformation] (job: event where friend leaves pipe temporarily)
+- chapel (chapel) -> temple [localization] (job: building where meeting is held)
+- clay pipe (clay pipe) -> hookah bowl [localization] (job: smoking device passed alight, causes sickness)
+- niggerhead tobacco (niggerhead tobacco) -> strong black tobacco [transformation] (job: type of tobacco, now offensive term)
+- tea-things (tea-things) -> chai cups and plates [localization] (job: dishes used at meal, mother is cleaning them)
+- stove (stove) -> chulha [localization] (job: place where confiscated tobacco is destroyed)
+- cherry pipe (cherry pipe) -> brass hookah [localization] (job: new pipe bought after confiscation)
+- water-butt (water-butt) -> earthen water jar [localization] (job: large container near which pipe part is hidden)
+- dipper (dipper) -> ladle [localization] (job: tool used to fetch water, prompts mother's visit)
+- cask (cask) -> water jar [localization] (job: large container around which search happens)
+- cigars (cigars) -> beedis [localization] (job: alternative smoking form, more expensive)
+- matches: keep
+- Jack (Jack) -> Chintu [localization] (job: nickname for Mitchell)
+- Jim (Jim) -> Raju [localization] (job: friend blamed for the pipe)
+- Lord (Lord) -> God [transformation] (job: expression of gratitude, mild oath)
+- Mitchell (Mitchell) -> Seth [localization] (job: lad's surname, used throughout)
+- Tom (Tom) -> Amit [localization] (job: older brother away from home)
+- shilling: keep

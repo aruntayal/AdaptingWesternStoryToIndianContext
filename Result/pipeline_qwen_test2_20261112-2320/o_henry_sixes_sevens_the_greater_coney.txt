@@ -1,0 +1,185 @@
+STORY: o_henry_sixes_sevens_the_greater_coney
+
+== SKELETON ==
+CHARACTERS:
+- Dennis Carnahan (C1): a man recently unemployed and estranged from his sweetheart; romantic partner of Norah Flynn. Arc: moves from sadness and nostalgia to reconciliation and openness to change
+- Norah Flynn (C2): a woman estranged from her romantic partner; romantic partner of Dennis Carnahan. Arc: moves from pretending to enjoy new experiences to admitting her true feelings and reuniting with her partner
+EVENTS:
+- E1 [o_henry_sixes_sevens_the_greater_coney_01] Dennis Carnahan loses his job due to a union strike and feels upset.
+- E2 [o_henry_sixes_sevens_the_greater_coney_01] Dennis decides to visit Coney Island to distract himself from his troubles. (because of E1)
+- E3 [o_henry_sixes_sevens_the_greater_coney_02] Dennis arrives at the newly reformed Coney Island and observes the changes. (because of E2)
+- E4 [o_henry_sixes_sevens_the_greater_coney_03] Dennis realizes that the lively atmosphere does not help his sadness. (because of E3)
+- E5 [o_henry_sixes_sevens_the_greater_coney_03] Dennis goes to a quiet part of the beach near an old pavilion to reflect. (because of E4)
+- E6 [o_henry_sixes_sevens_the_greater_coney_04] Dennis remembers a happy past visit to the same spot with Norah Flynn. (because of E5)
+- E7 [o_henry_sixes_sevens_the_greater_coney_05] Dennis sees a young woman sitting and crying near the old pavilion. (because of E5)
+- E8 [o_henry_sixes_sevens_the_greater_coney_05] Dennis recognizes the woman as Norah Flynn. (because of E7)
+- E9 [o_henry_sixes_sevens_the_greater_coney_05] Dennis and Norah exchange polite but distant words about the new Coney Island. (because of E8)
+- E10 [o_henry_sixes_sevens_the_greater_coney_06] Dennis questions Norah about her experience at the new attractions. (because of E9)
+- E11 [o_henry_sixes_sevens_the_greater_coney_06] Norah gives vague and unconvincing answers about enjoying the new Coney Island. (because of E10)
+- E12 [o_henry_sixes_sevens_the_greater_coney_06] Dennis realizes Norah is pretending and confronts her gently. (because of E11)
+- E13 [o_henry_sixes_sevens_the_greater_coney_06] Norah admits she came to the old pavilion to remember the past and feel close to Dennis. (because of E12)
+- E14 [o_henry_sixes_sevens_the_greater_coney_06] Norah apologizes for their past argument and asks for forgiveness. (because of E13)
+- E15 [o_henry_sixes_sevens_the_greater_coney_06] Dennis forgives Norah and admits he came for the same reason. (because of E14)
+- E16 [o_henry_sixes_sevens_the_greater_coney_06] Dennis and Norah reconcile and decide to view the new Coney Island together. (because of E15)
+CONFLICT: Dennis and Norah are emotionally separated due to a past argument and each feels sadness that the place they once loved has changed, making them feel isolated.
+RESOLUTION: Dennis and Norah reunite at the old pavilion, admit their true feelings, and decide to give the new Coney Island a chance together.
+THEME: True connection allows people to embrace change and find joy in new experiences.
+TONE: wistful and reflective, with warmth and hope emerging at the end
+
+== CSIs (77) ==
+scene | span | category | foreignness
+01 | Coney Island | names | 2
+01 | phoenix bird | slang_idiom | 2
+01 | red-flannel eruption of Mount Vesuvius | material_culture | 3
+01 | pink silk ribbons on the race-suicide problems in the incubator kiosk | material_culture | 3
+01 | Bricklayers’ Union | institutions | 2
+01 | Lady Salmon Canners’ Lodge No.2, of Tacoma, Washington | institutions | 3
+01 | Dairymen and Street-Sprinkler Drivers’ semi-annual ball | social_culture | 3
+01 | prickly heat | slang_idiom | 2
+01 | Andy Coghlin | names | 1
+01 | chutes | material_culture | 2
+01 | short change | material_culture | 2
+01 | green-corn silk between the teeth | material_culture | 3
+02 | Coney | names | 2
+02 | Bowery | names | 3
+02 | tintype | material_culture | 3
+02 | knockout drops | material_culture | 3
+02 | palm read | social_culture | 1
+02 | Wall Street | names | 1
+02 | wienerwurst | material_culture | 2
+02 | news ticker | material_culture | 2
+02 | doughnuts | material_culture | 2
+02 | retired steamboat inspector | institutions | 3
+02 | nigger man’s head | offensive | 3
+02 | baseballs | social_culture | 2
+02 | automobile | material_culture | 1
+02 | Police Commissioner | institutions | 2
+02 | immoral amusements | social_norms | 2
+02 | city fires and floods painted on canvas | material_culture | 3
+02 | quarters | currency_units | 2
+02 | turnstiles | material_culture | 2
+02 | Babylonian towers | material_culture | 2
+02 | Hindoo roof gardens | material_culture | 2
+02 | electric lights | material_culture | 1
+02 | millionaires | social_culture | 1
+02 | popcorn | material_culture | 2
+02 | eight-dollar-a-week clothin’-store clerks | currency_units | 3
+02 | red automobiles | material_culture | 1
+03 | L | material_culture | 3
+03 | pavilion | material_culture | 2
+03 | Dreamland | names | 3
+03 | clam chowder | material_culture | 3
+03 | nickel | currency_units | 2
+03 | cully | gestures_habits | 3
+03 | vice was rampant | social_norms | 2
+03 | change | currency_units | 1
+03 | Welsh rabbits | material_culture | 3
+03 | Surf Avenue | names | 3
+03 | movin’-picture joints | material_culture | 2
+04 | graveyard | material_culture | 2
+04 | Paradise Roof Gardens | names | 3
+04 | hot corn | material_culture | 3
+04 | powdered sugar cruet | material_culture | 3
+04 | Zozookum, the gipsy palmist | names | 3
+04 | gipsy | offensive | 3
+04 | three children | social_norms | 1
+04 | red-headed gossoon with two crooked legs | slang_idiom | 3
+04 | flats | material_culture | 2
+04 | love business | slang_idiom | 2
+04 | black serge coat | material_culture | 2
+04 | white shirtwaist | material_culture | 2
+04 | moon and the dreams and the steeples corralled | material_culture | 3
+04 | slot machines | material_culture | 2
+04 | Interrupted Courtship | names | 3
+04 | movin’ pictures | material_culture | 2
+04 | Canals of Venice | material_culture | 2
+04 | sea battle by actual warships in a tank filled with real water | material_culture | 3
+05 | Denny Carnahan | names | 1
+05 | Norah Flynn | names | 1
+05 | Uncle Tim | names | 1
+05 | Durbar | festivals_rituals | 1
+05 | shoot the chutes | material_culture | 3
+05 | cigars | material_culture | 2
+06 | incubators | material_culture | 3
+06 | helter-skelter | material_culture | 3
+06 | midgets | offensive | 3
+06 | Venice | names | 1
+06 | greater Coney | names | 3
+
+== PLAN ==
+- Coney Island (Coney Island; Coney) -> Assi Ghat [localization]
+- phoenix bird: leave out
+- red-flannel eruption: leave out
+- incubator kiosk: leave out
+- Bricklayers’ Union (Bricklayers’ Union) -> construction workers' union [localization]
+- Lady Salmon Canners’ Lodge: leave out
+- semi-annual ball: leave out
+- prickly heat: leave out
+- Andy Coghlin: leave out
+- chutes (chutes) -> river steps [localization]
+- short change (short change) -> miscounted coins [transformation]
+- green-corn silk: leave out
+- tintype (tintype) -> pocket photo [localization]
+- knockout drops: leave out
+- palm read (palm read) -> palm reading [localization]
+- Wall Street (Wall Street) -> stock market [globalization]
+- wienerwurst (wienerwurst) -> chaat [localization]
+- news ticker (news ticker) -> mobile news app [localization]
+- doughnuts (doughnuts) -> jalebi [localization]
+- steamboat inspector: leave out
+- nigger man’s head: leave out
+- baseball (baseballs) -> cricket [localization]
+- automobile: keep
+- Police Commissioner: keep
+- immoral amusements (immoral amusements) -> questionable entertainment [transformation]
+- painted disasters (city fires and floods painted on canvas) -> temple murals [localization]
+- quarter (quarters) -> rupee coin [localization]
+- turnstiles (turnstiles) -> ticket gate [localization]
+- Babylonian towers (Babylonian towers) -> temple spires [localization]
+- Hindoo roof gardens (Hindoo roof gardens) -> temple courtyard [localization]
+- electric lights (electric lights) -> diyas and bulbs [localization]
+- millionaires (millionaires) -> wealthy people [globalization]
+- popcorn (popcorn) -> phuchka [localization]
+- eight-dollar-a-week (eight-dollar-a-week clothin’-store clerks) -> daily wage worker [localization]
+- automobiles: keep
+- L: leave out
+- pavilion (pavilion) -> old shelter at ghat [localization]
+- Dreamland (Dreamland) -> new riverside fair [localization]
+- clam chowder (clam chowder) -> dal pitha [localization]
+- nickel (nickel) -> coin [localization]
+- cully: leave out
+- vice rampant (vice was rampant) -> moral concerns [transformation]
+- change (change) -> coins [localization]
+- Welsh rabbit (Welsh rabbits) -> puri sabzi [localization]
+- Surf Avenue (Surf Avenue) -> Ganga Mahatmya Marg [localization]
+- movin’-picture joints (movin’-picture joints) -> video parlour [localization]
+- graveyard (graveyard) -> cremation ghat [localization]
+- Paradise Roof Gardens (Paradise Roof Gardens) -> terrace tea stall [localization]
+- hot corn (hot corn) -> roasted corn [localization]
+- sugar cruet (powdered sugar cruet) -> sugar bowl [localization]
+- Zozookum (Zozookum, the gipsy palmist) -> local palmist [localization]
+- gipsy: leave out
+- three children: keep
+- red-headed gossoon: leave out
+- flats (flats) -> residential buildings [localization]
+- love business (love business) -> personal matters [transformation]
+- black serge coat (black serge coat) -> woolen shawl [localization]
+- shirtwaist (white shirtwaist) -> cotton kurta [localization]
+- steeples corralled (moon and the dreams and the steeples corralled) -> temple spires [localization]
+- slot machines (slot machines) -> prize wheel [localization]
+- Interrupted Courtship (Interrupted Courtship) -> love story painting [localization]
+- movin’ pictures (movin’ pictures) -> film clips [localization]
+- Canals of Venice (Canals of Venice) -> temple water tank [localization]
+- sea battle tank (sea battle by actual warships in a tank filled with real water) -> mock naval scene [localization]
+- Denny Carnahan (Denny Carnahan) -> Dinesh Verma [localization]
+- Norah Flynn (Norah Flynn) -> Neha Shukla [localization]
+- Uncle Tim (Uncle Tim) -> Chacha Ramesh [localization]
+- Durbar (Durbar) -> Dussehra fair [localization]
+- shoot the chutes (shoot the chutes) -> slippery slide [localization]
+- cigars (cigars) -> beedi [localization]
+- incubators (incubators) -> handicraft kiosk [localization]
+- helter-skelter (helter-skelter) -> spiral slide [localization]
+- midgets: leave out
+- Venice (Venice) -> foreign city [globalization]
+- greater Coney (greater Coney) -> new riverside fair [localization]
+- Bowery: keep

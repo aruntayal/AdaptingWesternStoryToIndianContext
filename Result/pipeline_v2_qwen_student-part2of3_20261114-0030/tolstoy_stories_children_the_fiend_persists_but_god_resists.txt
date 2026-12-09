@@ -1,0 +1,45 @@
+STORY: tolstoy_stories_children_the_fiend_persists_but_god_resists
+
+== SKELETON ==
+CHARACTERS:
+- Aleb (C1): a slave. Arc: from being possessed and defiant to being freed and presumably liberated
+- C2 (C2): the master. Arc: remains steadfast in goodness, demonstrating spiritual strength over anger
+- C3 (C3): the devil. Arc: fails in corrupting the master and is defeated
+- C4 (C4): the other slaves
+EVENTS:
+- E1 [tolstoy_stories_children_the_fiend_persists_but_god_resists_01] The slaves praise their master for his kindness and fairness.
+- E2 [tolstoy_stories_children_the_fiend_persists_but_god_resists_01] The devil takes possession of Aleb to corrupt the slaves' loyalty. (because of E1)
+- E3 [tolstoy_stories_children_the_fiend_persists_but_god_resists_01] Aleb speaks during the slaves' praise and claims the master will turn cruel if wronged. (because of E2)
+- E4 [tolstoy_stories_children_the_fiend_persists_but_god_resists_02] The slaves dispute with Aleb and make a wager about whether he can anger the master. (because of E3)
+- E5 [tolstoy_stories_children_the_fiend_persists_but_god_resists_02] Aleb winks at the other slaves to signal he will carry out the wager. (because of E4)
+- E6 [tolstoy_stories_children_the_fiend_persists_but_god_resists_02] The master brings guests to the sheepfold the next morning to show his prized ram. (because of E4)
+- E7 [tolstoy_stories_children_the_fiend_persists_but_god_resists_03] The master asks Aleb to catch the prized ram with twisted horns. (because of E6)
+- E8 [tolstoy_stories_children_the_fiend_persists_but_god_resists_03] Aleb deliberately breaks the leg of the prized ram. (because of E7)
+- E9 [tolstoy_stories_children_the_fiend_persists_but_god_resists_03] The master initially looks blacker than night and frowns in reaction to the injury. (because of E8)
+- E10 [tolstoy_stories_children_the_fiend_persists_but_god_resists_03] The master shakes himself as though to throw off anger. (because of E9)
+- E11 [tolstoy_stories_children_the_fiend_persists_but_god_resists_03] The master looks to the sky, calms down, and smiles. (because of E10)
+- E12 [tolstoy_stories_children_the_fiend_persists_but_god_resists_03] The master declares that Aleb's master (the devil) has failed and that he will not punish Aleb. (because of E11)
+- E13 [tolstoy_stories_children_the_fiend_persists_but_god_resists_03] The master frees Aleb and tells him to take his own holiday garment. (because of E12)
+- E14 [tolstoy_stories_children_the_fiend_persists_but_god_resists_03] The devil, watching from a tree, rejoices at first but then is defeated when the master does not anger. (because of E8, E13)
+- E15 [tolstoy_stories_children_the_fiend_persists_but_god_resists_03] The devil grinds his teeth, falls from the tree, and sinks into the earth. (because of E14)
+CONFLICT: The devil, envious of the slaves' love for their kind master, possesses a slave to provoke the master into anger and cruelty.
+RESOLUTION: The master resists anger through spiritual strength, frees the possessed slave, and defeats the devil's scheme.
+THEME: Genuine goodness and inner peace can overcome evil and temptation.
+TONE: Moral and spiritual, with a tone of quiet triumph over darkness.
+
+== CSIs (7) ==
+scene | span | category | foreignness
+01 | Aleb | names | 1
+02 | Aleb | names | 1
+02 | sheepfold | material_culture | 2
+02 | thoroughbred rams | material_culture | 2
+03 | Aleb | names | 1
+03 | like a linden post | slang_idiom | 3
+03 | like a whip-cord | slang_idiom | 3
+
+== PLAN ==
+- Aleb (Aleb) -> Gopal [localization] (job: named slave possessed by the devil)
+- sheepfold (sheepfold) -> goat pen [transformation] (job: workplace where prized animals are kept)
+- thoroughbred rams (thoroughbred rams) -> prized billy goat [transformation] (job: valuable animals the master shows with pride)
+- like a linden post (like a linden post) -> like a dry neem branch [transformation] (job: simile for snapping bone)
+- like a whip-cord (like a whip-cord) -> like a jute rope [transformation] (job: simile for limp leg)

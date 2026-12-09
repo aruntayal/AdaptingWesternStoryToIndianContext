@@ -1,0 +1,107 @@
+STORY: saki_clovis_esme
+
+== SKELETON ==
+CHARACTERS:
+- Baroness (C1): a married woman and hunter. Arc: gains wealth and detachment through deception
+- Constance (C2): the Baroness's hunting companion. Arc: loses trust in the Baroness
+- motorist (C3): a young man who drives a motorcar; employer of William. Arc: feels guilt and offers reparation
+- William (C4): the motorist's chauffeur; employee of motorist
+- Esmé (C5): a hyaena. Arc: dies after being mistaken for a pet
+- gipsy child (C6): a small child picking berries. Arc: dies offscreen
+EVENTS:
+- E1 [saki_clovis_esme_01] the Baroness and Constance hunt a fox with a pack of hounds
+- E2 [saki_clovis_esme_01] the Baroness and Constance lose the hounds and stray from the hunt (because of E1)
+- E3 [saki_clovis_esme_02] the hounds break away from the main pack to follow the hyaena's scent (because of E2)
+- E4 [saki_clovis_esme_02] the Baroness identifies the beast as a hyaena (because of E3)
+- E5 [saki_clovis_esme_02] the hyaena shows friendliness toward the Baroness and Constance (because of E4)
+- E6 [saki_clovis_esme_03] the Baroness invents the name Esmé for the hyaena to cope with uncertainty about its sex (because of E5)
+- E7 [saki_clovis_esme_03] the Baroness, Constance, and the hyaena encounter a gipsy child picking berries (because of E6)
+- E8 [saki_clovis_esme_04] the hyaena seizes the gipsy child in its jaws (because of E7)
+- E9 [saki_clovis_esme_04] the hyaena kills the gipsy child offscreen (because of E8)
+- E10 [saki_clovis_esme_05] a motorist hits and kills the hyaena with his car (because of E9)
+- E11 [saki_clovis_esme_05] the motorist offers reparation for killing the hyaena (because of E10)
+- E12 [saki_clovis_esme_05] William digs a grave for the hyaena (because of E11)
+- E13 [saki_clovis_esme_06] the Baroness lies about the hyaena taking second in the puppy class at a dog show (because of E11)
+- E14 [saki_clovis_esme_06] the motorist sends the Baroness a brooch with the name Esmé and a sprig of rosemary (because of E13)
+- E15 [saki_clovis_esme_06] the Baroness sells the brooch (because of E14)
+- E16 [saki_clovis_esme_06] the Baroness refuses to share the proceeds from the brooch with Constance (because of E15)
+- E17 [saki_clovis_esme_06] Constance ends her friendship with the Baroness (because of E16)
+CONFLICT: the Baroness must conceal the true nature of a deadly hyaena while exploiting its death for personal gain.
+RESOLUTION: the Baroness successfully deceives the motorist and profits from the brooch, but loses her friend.
+THEME: deception and self-interest can yield rewards but erode trust and relationships.
+TONE: wry, detached, and darkly humorous
+
+== CSIs (32) ==
+scene | span | category | foreignness
+01 | hunting | social_culture | 2
+01 | Turf | institutions | 3
+01 | Baroness | names | 2
+01 | Constance Broddle | names | 1
+01 | meet | social_culture | 3
+01 | fox | ecology | 2
+01 | gorse-bushes | ecology | 3
+01 | hounds | ecology | 2
+01 | mounted | material_culture | 2
+01 | first flight | social_culture | 3
+02 | hyaena | ecology | 1
+02 | Lord Pabham | names | 2
+02 | Park | material_culture | 2
+02 | half-circle | gestures_habits | 2
+02 | horn | material_culture | 3
+02 | Crowley road | names | 3
+03 | cart-track | material_culture | 2
+03 | gipsy | names | 2
+03 | blackberries | ecology | 3
+03 | Esmé | names | 2
+04 | hulloed | gestures_habits | 3
+04 | thongless hunting-crop | material_culture | 3
+04 | sandwich case | material_culture | 3
+05 | motor | material_culture | 2
+05 | chauffeur | names | 2
+05 | William | names | 1
+05 | spade | material_culture | 2
+05 | grave | festivals_rituals | 2
+06 | puppy class | social_culture | 3
+06 | Birmingham | names | 3
+06 | rosemary | ecology | 2
+06 | diamond brooch | material_culture | 2
+
+== PLAN ==
+- hunting (hunting) -> pig-sticking with village dogs [localization] (job: elite leisure activity involving pursuit of animals with dogs)
+- Turf (Turf) -> cricket betting syndicates [transformation] (job: symbol of elite British institutions and gambling)
+- Baroness (Baroness) -> Savitri Devi [localization] (job: high-status married woman with authority and privilege)
+- Constance Broddle (Constance Broddle) -> Lata Mishra [localization] (job: companion of lower social weight, named plainly)
+- meet (meet) -> chowk assembly [localization] (job: gathering point for hunters before the chase)
+- fox (fox) -> wild boar [localization] (job: prey animal that triggers the hunt)
+- gorse (gorse-bushes) -> babul thicket [localization] (job: thorny cover where prey hides)
+- hounds (hounds) -> village pariah dogs [localization] (job: dogs used to track and chase prey)
+- mounted (mounted) -> riding scooters [transformation] (job: riding on horseback during the hunt)
+- first flight: keep
+- hyaena (hyaena) -> hyaena [localization] (job: misidentified wild predator that bonds then kills)
+- Lord Pabham (Lord Pabham) -> Raja of Ramnagar [localization] (job: absentee noble whose estate lost the animal)
+- Park (Park) -> Ramnagar Fort grounds [localization] (job: private estate where animal escaped from)
+- hounds in half-circle: keep
+- horn (horn) -> brass bell [localization] (job: signal to regroup or retreat)
+- Crowley road (Crowley road) -> Varanasi-Mirzapur Road [localization] (job: named route for navigation)
+- cart-track (cart-track) -> mud cart-track [localization] (job: faint rural path for walking)
+- gipsy (gipsy) -> Banjara child [localization] (job: marginalized child, seen as disposable)
+- blackberries (blackberries) -> ber [localization] (job: wild fruit picked by child)
+- Esmé: keep
+- hulloed (hulloed) -> called out [transformation] (job: calling out to attract attention)
+- hunting-crop (thongless hunting-crop) -> bamboo stick [localization] (job: symbol of futile authority, used in panic)
+- sandwich case (sandwich case) -> tiffin box [localization] (job: useless object thrown in desperation)
+- motor: keep
+- chauffeur (chauffeur) -> driver [localization] (job: driver employed by motorist)
+- William (William) -> Ramu [localization] (job: named servant, subordinate)
+- spade (spade) -> kudal [localization] (job: tool for digging grave)
+- grave (grave) -> grave [localization] (job: burial site for the hyaena)
+- puppy class (puppy class) -> cattle fair prize [transformation] (job: dog show event to fake hyaena's past)
+- Birmingham (Birmingham) -> Prayagraj [localization] (job: distant city lending false prestige)
+- rosemary (rosemary) -> rose [localization] (job: herb symbolizing remembrance on brooch)
+- brooch (diamond brooch) -> brooch [localization] (job: jeweled gift with name and herb)
+- Christmas: leave out
+- Clovis (Clovis) -> Rajan [localization] (job: storyteller framing the hunt)
+- English (English) -> Hindi [transformation] (job: language of command and panic)
+- French (French) -> English [transformation] (job: foreign language showing panic and range)
+- Heaven (Heaven) -> Ram Ram [transformation] (job: exclamation of shock)
+- Seraphs (Seraphs) -> yakshas [transformation] (job: heavenly beings for comparison of questioning)

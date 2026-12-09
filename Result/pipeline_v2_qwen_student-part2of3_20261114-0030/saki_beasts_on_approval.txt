@@ -1,0 +1,116 @@
+STORY: saki_beasts_on_approval
+
+== SKELETON ==
+CHARACTERS:
+- Gebhard Knopfschrank (C1): a struggling artist. Arc: goes from hopeful exile pursuing art to returning home in defeat, having abandoned his artistic ambitions
+- Sylvia Strubble (C2): a regular diner and self-styled art connoisseur
+- Mrs. Nougat-Jones (C3): a regular diner and aspiring art patron
+EVENTS:
+- E1 [saki_beasts_on_approval_01] the artist arrives regularly at the restaurant and keeps to himself
+- E2 [saki_beasts_on_approval_03] the artist shares his unsold sketches of wild animals in abandoned London streets (because of E1)
+- E3 [saki_beasts_on_approval_04] the diners debate whether the artist is a genius or a fraud (because of E2)
+- E4 [saki_beasts_on_approval_04] the artist falls into poverty and speaks wistfully of returning home (because of E2)
+- E5 [saki_beasts_on_approval_05] a diner suggests lowering the price of the sketches (because of E4)
+- E6 [saki_beasts_on_approval_05] the artist refuses to lower the price significantly (because of E5)
+- E7 [saki_beasts_on_approval_06] the artist returns in high spirits and orders an expensive meal (because of E6)
+- E8 [saki_beasts_on_approval_06] the diners assume the artist has sold his masterpiece to a wealthy foreign buyer (because of E7)
+- E9 [saki_beasts_on_approval_06] the diners quickly buy several of the artist's sketches at the original price (because of E8)
+- E10 [saki_beasts_on_approval_06] the artist announces he is leaving and will not return (because of E7)
+- E11 [saki_beasts_on_approval_07] the diners ask who bought the large painting (because of E10)
+- E12 [saki_beasts_on_approval_07] the artist reveals he did not sell any artwork (because of E11)
+- E13 [saki_beasts_on_approval_07] the artist explains his family received money from a wealthy traveler who damaged their property (because of E12)
+- E14 [saki_beasts_on_approval_07] the artist says he is returning home permanently (because of E13)
+- E15 [saki_beasts_on_approval_07] the artist says he will burn the unsold large painting (because of E14)
+CONFLICT: The artist struggles to gain recognition and survival through his art, while the diners struggle to judge his worth without risking their own status or money.
+RESOLUTION: The artist abandons his artistic career and returns home after receiving money from an unrelated event, leaving the diners mistaken and embarrassed.
+THEME: The gap between artistic ambition and economic reality, and the ease with which perception can be mistaken for truth.
+TONE: Ironic and subtly mocking, with a dry, observational humor.
+
+== CSIs (38) ==
+scene | span | category | foreignness
+01 | Restaurant Nuremberg | material_culture | 2
+01 | Owl Street | names | 3
+01 | Soho | names | 2
+01 | Gebhard Knopfschrank | names | 3
+01 | Pomerania | names | 3
+01 | swine tending | social_culture | 3
+01 | goose rearing | social_culture | 2
+01 | Stolpmünde | names | 3
+02 | Sledonti | names | 3
+02 | Grand Duke Constantine Constantinovitch | names | 3
+02 | Romanoffs | names | 3
+02 | Sylvia Strubble | names | 3
+02 | bortsch | material_culture | 3
+03 | ten shillings | currency_units | 3
+03 | Trafalgar Square | names | 2
+03 | Upper Berkeley Street | names | 3
+03 | Euston Station | names | 2
+03 | Hyænas asleep in Euston Station | material_culture | 3
+04 | Mrs. Nougat-Jones | names | 3
+04 | Sir James Beanquest | names | 3
+04 | Albert Memorial | names | 2
+04 | one-and-sixpenny | currency_units | 3
+04 | sevenpenny | currency_units | 3
+05 | schillings | currency_units | 3
+05 | nine schilling nine pence | currency_units | 3
+05 | seven and fourpence | currency_units | 3
+05 | smoked goosebreast | material_culture | 3
+05 | delikatessen | material_culture | 3
+05 | Coventry Street | names | 2
+05 | Rhine wine | material_culture | 3
+06 | American flag | material_culture | 2
+06 | pennies | currency_units | 3
+06 | music box | material_culture | 2
+06 | Star-spangled Banner | festivals_rituals | 2
+06 | Sousa march | social_culture | 3
+06 | Miss Strubble | names | 3
+06 | Athenæum Club | names | 3
+07 | Dantzig | names | 3
+
+== PLAN ==
+- Restaurant Nuremberg (Restaurant Nuremberg) -> Café Ganga Sagar [localization] (job: bohemian hangout with foreign name and pretense)
+- Owl Street (Owl Street) -> Assi Ghat Lane [localization] (job: quaint foreign street name)
+- Soho (Soho) -> Bhelupur [localization] (job: artsy urban district)
+- Gebhard Knopfschrank (Gebhard Knopfschrank) -> Arvind Chitrakar [localization] (job: foreign-sounding struggling artist)
+- Pomerania (Pomerania) -> Chunar [localization] (job: distant rural origin)
+- swine tending (swine tending) -> buffalo herding [transformation] (job: rural labor beneath artist's dignity)
+- goose rearing (goose rearing) -> poultry farming [transformation] (job: rural labor beneath artist's dignity)
+- Stolpmünde (Stolpmünde) -> Sonepur [localization] (job: obscure foreign port)
+- Sledonti (Sledonti) -> Bhola Paswan [localization] (job: forgotten artist later acclaimed)
+- Grand Duke Constantine Constantinovitch (Grand Duke Constantine Constantinovitch) -> National Gallery of Modern Art [localization] (job: foreign elite validator of art)
+- Romanoffs (Romanoffs) -> Nehru-Gandhi family [localization] (job: symbol of foreign aristocracy)
+- Sylvia Strubble (Sylvia Strubble; Miss Strubble) -> Suman Sharma [localization] (job: pretentious art commentator)
+- bortsch (bortsch) -> quinoa salad [transformation] (job: exotic foreign food showing sophistication)
+- shilling (ten shillings; one-and-sixpenny) -> five hundred rupees [localization] (job: fixed price unit for sketches)
+- Trafalgar Square (Trafalgar Square) -> Dashashwamedh Ghat [localization] (job: iconic urban landmark overtaken by nature)
+- Upper Berkeley Street (Upper Berkeley Street) -> Lal Bahadur Shastri Marg [localization] (job: urban location with exotic decay)
+- Euston Station (Euston Station) -> Varanasi Junction [localization] (job: urban infrastructure reclaimed by nature)
+- Hyænas asleep in Euston Station (Hyænas asleep in Euston Station) -> jackals sleeping in Varanasi Junction [transformation] (job: absurd wild animal in urban ruin)
+- Mrs. Nougat-Jones (Mrs. Nougat-Jones) -> Mrs. Meera Saxena [localization] (job: aspiring art patron with social pretensions)
+- Sir James Beanquest (Sir James Beanquest) -> Dr. Arvind Mehra [localization] (job: distant expert invoked for authority)
+- Albert Memorial (Albert Memorial) -> Tulsi Manas Temple [localization] (job: iconic monument with absurd fauna)
+- penny (sevenpenny; seven and fourpence) -> rupee [localization] (job: unit of declining purchasing power)
+- smoked goosebreast (smoked goosebreast) -> smoked paneer rolls [transformation] (job: exotic imported delicacy)
+- delikatessen (delikatessen) -> artisanal food stall at Godowlia [localization] (job: source of imported gourmet food)
+- Coventry Street (Coventry Street) -> Godowlia Market [localization] (job: foreign street with specialty shops)
+- Rhine wine (Rhine wine) -> imported red wine [transformation] (job: imported luxury drink)
+- American flag (American flag) -> USA sticker on notebook [localization] (job: symbol of foreign buyer implying sale)
+- music box (music box) -> mobile phone speaker [transformation] (job: device for playing patriotic music)
+- Star-spangled Banner (Star-spangled Banner) -> The Star-Spangled Banner ringtone [transformation] (job: patriotic song implying American buyer)
+- Sousa march (Sousa march) -> YMCA ringtone [transformation] (job: American patriotic music)
+- Athenæum Club (Athenæum Club) -> Banaras Hindu University campus [localization] (job: elite urban institution with absurd fauna)
+- Dantzig (Dantzig) -> Kolkata [localization] (job: distant destination for urgent travel)
+- Americans (Americans) -> NRIs [localization] (job: wealthy foreigners who cause windfalls)
+- Bohemian (Bohemian) -> struggling artist [transformation] (job: artistic, unconventional identity)
+- Bohemians (Bohemians) -> art students and freelancers [transformation] (job: group of unconventional artists)
+- European (European) -> international [localization] (job: foreign cultural validation)
+- Giraffes (Giraffes) -> elephants [transformation] (job: exotic animal in urban ruin)
+- London (London) -> Mumbai [localization] (job: cosmopolitan city for artistic ambition)
+- Munich (Munich) -> Delhi [localization] (job: alternative art city)
+- Paris (Paris) -> Kolkata [localization] (job: alternative art city)
+- Pomeranian (Pomeranian) -> Chunar-born [localization] (job: foreign artist label)
+- Russian (Russian) -> Russian [localization] (job: exotic foreign culture)
+- Siesta (Siesta) -> afternoon nap [transformation] (job: humorous title for artwork)
+- Syrian (Syrian) -> Korean [localization] (job: exotic foreign language)
+- Vultures: keep
+- Zoological (Zoological) -> Sarnath Zoo [localization] (job: source of escaped exotic animals)

@@ -1,0 +1,121 @@
+STORY: o_henry_trimmed_lamp_the_ferry_of_unfulfilment
+
+== SKELETON ==
+CHARACTERS:
+- Henry Blayden (C1): a man recently returned from a remote northern region; romantic interest of Claribel Colby. Arc: begins hopeful and sincere in pursuing connection, ends disillusioned after realizing his feelings are not reciprocated and his values misunderstood
+- Claribel Colby (C2): a tired working woman commuting home; unwilling object of attention of Henry Blayden. Arc: begins exhausted and emotionally vulnerable, ends unchanged as she remains unaware of the emotional significance of the encounter
+EVENTS:
+- E1 [S1] A man from a remote northern region stands at a busy street corner after returning from a long absence.
+- E2 [S1] The man sees a woman walking among a crowd and is immediately drawn to her appearance and manner. (because of E1)
+- E3 [S1] The man decides quickly that he wants to know the woman and follows her into the crowd. (because of E2)
+- E4 [S2] The woman walks quickly to a ferry terminal, tired from work and personal disappointments.
+- E5 [S2] The man reaches the ferry just in time and boards it near the woman. (because of E3, E4)
+- E6 [S2] The woman chooses a quiet seat on the ferry to rest and avoid others. (because of E4)
+- E7 [S3] The man approaches the woman and explains he followed her because he was strongly attracted to her. (because of E5, E6)
+- E8 [S3] The woman initially resists but allows the man to sit after judging him as sincere. (because of E7)
+- E9 [S3] The man introduces himself and reveals he has acquired wealth from his work in the north. (because of E8)
+- E10 [S3] The woman responds with sarcasm, misunderstanding his background and wealth as references to street labor. (because of E9)
+- E11 [S3] The man continues speaking earnestly about his desire for companionship and love over money. (because of E10)
+- E12 [S3] The woman falls asleep during the conversation, her head resting on the man's shoulder. (because of E11)
+- E13 [S3] The man remains still, interpreting the gesture as a positive sign but not acting on it physically. (because of E12)
+- E14 [S3] The man expresses concern that he may have emphasized his wealth too much and wants to be valued for himself. (because of E13)
+- E15 [S3] The man asks the woman what she would value more in a partner: love or money. (because of E14)
+- E16 [S3] The woman, still asleep, answers 'Cash!' in her dream, revealing her subconscious priorities. (because of E15)
+- E17 [S3] The woman wakes up suddenly, disoriented, and notices the man is gone. (because of E16)
+- E18 [S3] The man leaves the ferry without saying goodbye, having lost hope in the connection. (because of E16)
+CONFLICT: A man seeking genuine emotional connection misinterprets a tired woman's involuntary actions as interest, while she remains unaware of his intentions and values.
+RESOLUTION: The man realizes the woman does not share his values or feelings and quietly withdraws, ending his attempt at connection.
+THEME: Miscommunication and mismatched expectations can prevent meaningful human connection, even when one party sincerely desires it.
+TONE: Wistful and ironic, with a quiet sadness beneath a surface of humor
+
+== CSIs (44) ==
+scene | span | category | foreignness
+01 | Nome | names | 3
+01 | Arctic | ecology | 3
+01 | caribou cutlet | material_culture | 3
+01 | aurora borealis | ecology | 3
+01 | Niagara | names | 3
+01 | elevated trains | material_culture | 2
+01 | rubberless tires | material_culture | 3
+01 | cab and truck-drivers | social_culture | 2
+01 | scarifying repartee | slang_idiom | 3
+01 | cakes and ale | material_culture | 2
+01 | hundred thousand | currency_units | 2
+01 | Chilkoot | names | 3
+01 | Dead Sea apple pies | material_culture | 3
+01 | Sixth avenue | names | 3
+01 | Sieber-Mason’s | names | 3
+01 | Siwash | names | 3
+01 | Chilkat squaws | offensive | 3
+02 | Miss Claribel Colby | names | 3
+02 | Jersey commuters | social_culture | 3
+02 | ferry | material_culture | 2
+02 | Garden | names | 3
+02 | annual ball and oyster fry | festivals_rituals | 3
+02 | West Side Wholesale Fish Dealers’ Assistants’ Social Club No. 2 | institutions | 3
+02 | Mamie Tuthill | names | 3
+02 | Dockery girl | names | 3
+03 | Oh, gee! | slang_idiom | 2
+03 | mashers | slang_idiom | 3
+03 | eating onions | gestures_habits | 2
+03 | hatpins | material_culture | 3
+03 | Freddie | names | 3
+03 | steward | institutions | 2
+04 | Blayden | names | 3
+04 | Henry Blayden | names | 3
+04 | Nome | names | 3
+04 | dust | slang_idiom | 3
+04 | White Wings | names | 3
+04 | Oh, say! | slang_idiom | 3
+04 | persiflage | slang_idiom | 3
+04 | 5,000 ounces | currency_units | 3
+05 | Klondike | names | 3
+05 | Juneau | names | 3
+05 | Circle City | names | 3
+05 | Yukon | names | 3
+05 | Cash! | slang_idiom | 2
+
+== PLAN ==
+- Nome (Nome) -> Leh [localization]
+- Arctic (Arctic) -> Ladakh [localization]
+- aurora borealis (aurora borealis) -> evening aarti at Dashashwamedh Ghat [localization]
+- Niagara: leave out
+- elevated trains (elevated trains) -> buses [localization]
+- rubberless tires (rubberless tires) -> cycle rickshaws [localization]
+- scarifying repartee (scarifying repartee) -> sharp banter [transformation]
+- cakes and ale (cakes and ale) -> jalebi and chai [localization]
+- hundred thousand (hundred thousand) -> lakh [localization]
+- Chilkoot (Chilkoot) -> Zoji La [localization]
+- Dead Sea apple pies (Dead Sea apple pies) -> banana pakoras [localization]
+- Sixth avenue (Sixth avenue) -> Cantonment Road [localization]
+- Sieber-Mason’s (Sieber-Mason’s) -> Ghatside Tea Stall [localization]
+- Siwash: leave out
+- Chilkat squaws: leave out
+- Miss Claribel Colby (Miss Claribel Colby) -> Sunita Mishra [localization]
+- Jersey commuters (Jersey commuters) -> daily commuters [localization]
+- ferry (ferry) -> riverboat [localization]
+- Garden (Garden) -> Ramnagar Fort gardens [localization]
+- West Side Wholesale Fish Dealers’ Assistants’ Social Club No. 2 (West Side Wholesale Fish Dealers’ Assistants’ Social Club No. 2) -> Ghat Workers’ Union Meeting [localization]
+- Mamie Tuthill (Mamie Tuthill) -> Rekha Tiwari [localization]
+- Dockery girl (Dockery girl) -> neighbour's daughter [localization]
+- Oh, gee! (Oh, gee!) -> Arre yaar! [localization]
+- mashers (mashers) -> timepass guys [localization]
+- eating onions (eating onions) -> chewing paan [localization]
+- hatpins (hatpins) -> bangles [localization]
+- Freddie (Freddie) -> Raju [localization]
+- steward (steward) -> boatman [localization]
+- Blayden (Blayden) -> Bhardwaj [localization]
+- Henry Blayden (Henry Blayden) -> Amit Bhardwaj [localization]
+- dust (dust) -> paisa [localization]
+- White Wings: leave out
+- Oh, say! (Oh, say!) -> Sun! [localization]
+- persiflage (persiflage) -> light teasing [transformation]
+- ounces (5,000 ounces) -> grams [localization]
+- Klondike (Klondike) -> Ladakh [localization]
+- Juneau (Juneau) -> Kargil [localization]
+- Circle City (Circle City) -> Drass [localization]
+- Yukon (Yukon) -> Indus [localization]
+- Cash! (Cash!) -> Nakad! [localization]
+- oyster fry: keep
+- caribou: keep
+- truck-drivers: keep

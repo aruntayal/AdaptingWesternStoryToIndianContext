@@ -1,0 +1,97 @@
+STORY: jacobs_english_fairy_tales_childe_rowland
+
+== SKELETON ==
+CHARACTERS:
+- Childe Rowland (C1): the youngest brother; brother of Burd Ellen; brother of the eldest brother; mother of the good queen. Arc: from determined seeker to triumphant rescuer
+- Burd Ellen (C2): the sister; brother of Childe Rowland; brother of the eldest brother. Arc: from enchanted captive to freed sister
+- the eldest brother (C3): the eldest brother; brother of Childe Rowland; brother of Burd Ellen
+- the good queen (C4): the mother; son of Childe Rowland. Arc: from fearful mother to relieved parent
+- the Warlock Merlin (C5): the advisor
+- the horse-herd (C6): a herdsman in Elfland
+- the cow-herd (C7): a herdsman in Elfland
+- the hen-wife (C8): an old woman in Elfland
+- the King of Elfland (C9): the captor. Arc: from triumphant captor to defeated ruler
+EVENTS:
+- E1 [jacobs_english_fairy_tales_childe_rowland_01] the youngest brother and his two brothers play a game with their sister in the middle
+- E2 [jacobs_english_fairy_tales_childe_rowland_01] the sister vanishes after walking around a sacred structure in the forbidden direction (because of E1)
+- E3 [jacobs_english_fairy_tales_childe_rowland_01] the eldest brother consults the advisor to learn where the sister is (because of E2)
+- E4 [jacobs_english_fairy_tales_childe_rowland_01] the eldest brother sets out to rescue the sister after being given instructions (because of E3)
+- E5 [jacobs_english_fairy_tales_childe_rowland_02] the eldest brother fails to return, and is presumed lost (because of E4)
+- E6 [jacobs_english_fairy_tales_childe_rowland_02] the second brother consults the advisor and sets out to rescue the sister (because of E5)
+- E7 [jacobs_english_fairy_tales_childe_rowland_02] the second brother fails to return, and is presumed lost (because of E6)
+- E8 [jacobs_english_fairy_tales_childe_rowland_02] the youngest brother asks his mother for permission to go, and she eventually agrees (because of E7)
+- E9 [jacobs_english_fairy_tales_childe_rowland_02] the mother gives the youngest brother a magical weapon and blessing (because of E8)
+- E10 [jacobs_english_fairy_tales_childe_rowland_02] the youngest brother consults the advisor and receives two strict commands (because of E9)
+- E11 [jacobs_english_fairy_tales_childe_rowland_03] the youngest brother kills the horse-herd for speaking to him (because of E10)
+- E12 [jacobs_english_fairy_tales_childe_rowland_03] the youngest brother kills the cow-herd for speaking to him (because of E11)
+- E13 [jacobs_english_fairy_tales_childe_rowland_03] the youngest brother kills the old woman for speaking to him (because of E12)
+- E14 [jacobs_english_fairy_tales_childe_rowland_04] the youngest brother circles a hill in the forbidden direction and speaks the magic words three times (because of E13)
+- E15 [jacobs_english_fairy_tales_childe_rowland_04] the door to the Dark Tower opens and the youngest brother enters (because of E14)
+- E16 [jacobs_english_fairy_tales_childe_rowland_06] the youngest brother finds his sister and learns his brothers are enchanted (because of E15)
+- E17 [jacobs_english_fairy_tales_childe_rowland_06] the youngest brother nearly breaks the taboo by almost eating food offered in Elfland (because of E16)
+- E18 [jacobs_english_fairy_tales_childe_rowland_06] the youngest brother rejects the food, remembering the warning (because of E17)
+- E19 [jacobs_english_fairy_tales_childe_rowland_07] the youngest brother fights the King of Elfland and defeats him (because of E18)
+- E20 [jacobs_english_fairy_tales_childe_rowland_07] the King of Elfland releases the captives and the siblings return home (because of E19)
+CONFLICT: The youngest brother must rescue his sister and brothers from the King of Elfland, overcoming magical traps, taboos, and deadly enemies.
+RESOLUTION: The youngest brother defeats the King of Elfland in combat and secures the release of his siblings.
+THEME: Courage, obedience to wisdom, and resistance to temptation lead to victory over supernatural evil.
+TONE: Dark, suspenseful, and heroic, with a sense of ancient magic and moral peril.
+
+== CSIs (26) ==
+scene | span | category | foreignness
+01 | Childe Rowland | names | 3
+01 | Burd Ellen | names | 3
+01 | church | material_culture | 2
+01 | Warlock Merlin | names | 1
+01 | King of Elfland | names | 3
+01 | Dark Tower | names | 3
+01 | Christendom | institutions | 3
+02 | good queen | social_norms | 2
+02 | father's good brand | material_culture | 2
+02 | spell | institutions | 2
+03 | horse-herd | social_culture | 2
+03 | cow-herd | social_culture | 2
+03 | hen-wife | names | 3
+04 | widershins | slang_idiom | 3
+04 | Open, door! open, door! And let me come in. | slang_idiom | 3
+05 | gloaming | slang_idiom | 3
+05 | sheepsilver | material_culture | 3
+05 | rock spar | material_culture | 3
+05 | cathedral | material_culture | 2
+06 | God pity ye | gestures_habits | 3
+06 | bread and milk | material_culture | 2
+07 | Fee, fi, fo, fum | slang_idiom | 3
+07 | Christian man | institutions | 2
+07 | Bogle | names | 3
+07 | phial | material_culture | 2
+07 | blood-red liquor | material_culture | 2
+
+== PLAN ==
+- Childe Rowland (Childe Rowland) -> Rajat [localization] (job: youngest brother and hero)
+- Burd Ellen (Burd Ellen) -> Lalita [localization] (job: sister abducted for walking forbidden way)
+- Warlock Merlin (Warlock Merlin) -> Rajguru [transformation] (job: advisor who reveals truth)
+- King of Elfland (King of Elfland) -> Raja of Pretlok [localization] (job: supernatural captor)
+- Dark Tower (Dark Tower) -> Andheri Kosha [localization] (job: enchanted prison)
+- church (church) -> temple [localization] (job: sacred structure walked around)
+- Christendom (Christendom) -> all the three worlds [transformation] (job: measure of bravery)
+- queen: keep
+- brand (father's good brand) -> father's khadga [localization] (job: magical weapon that never fails)
+- spell (spell) -> mantra [transformation] (job: blessing ensuring weapon's power)
+- horse-herd (horse-herd) -> ashwapaal [localization] (job: first speaker in Elfland to be killed)
+- cow-herd (cow-herd) -> gopaal [localization] (job: second speaker in Elfland to be killed)
+- hen-wife (hen-wife) -> murgi-ma [localization] (job: third speaker in Elfland to be killed)
+- widershins (widershins) -> ulta parikrama [transformation] (job: forbidden direction causing magic effect)
+- Open door incantation (Open, door! open, door! And let me come in.) -> Khol dwar, khol dwar, aur mujhe andar aane de [localization] (job: magic words to open hill door)
+- gloaming (gloaming) -> sandhya [localization] (job: uncanny twilight in Elfland)
+- sheepsilver (sheepsilver) -> bakhera stone [localization] (job: glowing mineral in Elfland)
+- rock spar (rock spar) -> sphatik [localization] (job: crystalline mineral in Elfland)
+- cathedral (cathedral) -> raja's sabha [transformation] (job: measure of architectural grandeur)
+- God pity ye (God pity ye) -> Bhagwan daya kare [localization] (job: exclamation of doom)
+- bread and milk (bread and milk) -> roti and dahi [localization] (job: forbidden food causing entrapment)
+- Fee fi fo fum (Fee, fi, fo, fum) -> Dhum, dham, dhar, dhur [transformation] (job: boastful threat by villain)
+- Christian man (Christian man) -> manushya [transformation] (job: outsider whose blood is smelled)
+- Bogle (Bogle) -> Pishach [localization] (job: name of villain in challenge)
+- phial (phial) -> shisha [localization] (job: container of magical liquid)
+- blood-red liquor (blood-red liquor) -> kumkum ras [localization] (job: magical potion of power)
+- Elfin (Elfin) -> Pret [localization] (job: supernatural being)
+- Fairy (Fairy) -> Pretlok [localization] (job: land of supernatural beings)

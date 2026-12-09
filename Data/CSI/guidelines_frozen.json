@@ -1,0 +1,18 @@
+{
+ "date": "2026-11-02",
+ "approved_by": [
+  "annotator_1",
+  "annotator_2",
+  "annotator_3"
+ ],
+ "guidelines_doc": "Data/CSI/GUIDELINES.md",
+ "categories": "csi-cat/v1",
+ "detector_prompt": "csi/v1",
+ "foreignness_scale": "1-3. annotator_2 and annotator_3 drafted on 1-5 and were mapped with the same rule, 1->1, 2-3->2, 4-5->3; originals kept as orig_foreignness=N. annotator_1 used 1-3 on paper.",
+ "gold": {
+  "annotator_1": "manual, on the paper form (no LLM)",
+  "annotator_2": "LLM-drafted (Gemini), human-reviewed; foreignness re-rated by Gemini with the reader-centred definition (2026-11-02)",
+  "annotator_3": "LLM-drafted (model to be confirmed, planned Claude Sonnet), human-reviewed; foreignness mapped 1-5 to 1-3, not re-rated"
+ },
+ "note": "Frozen after Dev marking was done: the practice-story step and the 3-story manual audit were not carried out; annotator_1's manual sheets serve as the human-only check. No detector output had been seen before this date."
+}

@@ -1,0 +1,71 @@
+STORY: o_henry_after_twenty_years
+
+== SKELETON ==
+CHARACTERS:
+- Bob (C1): the man waiting for his friend; childhood friend of Jimmy Wells. Arc: learns that his success has come at a moral cost, and that his past has caught up with him
+- Jimmy Wells (C2): the policeman and childhood friend; childhood friend of Bob. Arc: chooses duty over personal loyalty after recognizing his friend is wanted by the law
+- C3 (C3): a plain clothes officer
+EVENTS:
+- E1 [o_henry_after_twenty_years_01] A policeman walks his patrol route through a mostly empty street at night.
+- E2 [o_henry_after_twenty_years_01] The policeman notices a man standing in a doorway, waiting. (because of E1)
+- E3 [o_henry_after_twenty_years_01] The man explains he is waiting for a friend he hasn't seen in twenty years, as part of a long-ago promise. (because of E2)
+- E4 [o_henry_after_twenty_years_02] The man recalls dining with his best friend twenty years earlier and making a pact to reunite at the same spot. (because of E3)
+- E5 [o_henry_after_twenty_years_03] The man shows an expensive watch, indicating his success, and says he traveled a long distance to keep the appointment. (because of E4)
+- E6 [o_henry_after_twenty_years_03] The policeman continues his patrol, leaving the man to wait. (because of E5)
+- E7 [o_henry_after_twenty_years_04] Twenty minutes later, a man arrives and greets the waiting man as if he were his old friend. (because of E6)
+- E8 [o_henry_after_twenty_years_04] The two men walk together, with the waiting man talking about his life and success. (because of E7)
+- E9 [o_henry_after_twenty_years_04] Under bright light, the waiting man realizes the other is not his friend. (because of E8)
+- E10 [o_henry_after_twenty_years_05] The imposter reveals he is a police officer and that the waiting man is under arrest. (because of E9)
+- E11 [o_henry_after_twenty_years_05] The imposter explains that the real Jimmy recognized the wanted man but could not arrest him personally. (because of E10)
+- E12 [o_henry_after_twenty_years_05] The arrested man reads a note from Jimmy explaining why he sent someone else. (because of E11)
+CONFLICT: A man keeps a sentimental promise to meet an old friend, but his past criminal actions make the reunion a trap set by the law.
+RESOLUTION: The childhood friend, now a policeman, chooses duty over personal loyalty and arranges for the wanted man's arrest without confronting him directly.
+THEME: The choices people make shape their futures, and time can reveal the consequences of those choices.
+TONE: Somber and ironic, with a sense of inevitable justice.
+
+== CSIs (21) ==
+scene | span | category | foreignness
+01 | policeman | institutions | 2
+01 | avenue | material_culture | 2
+01 | cigar store | material_culture | 2
+01 | all-night lunch counter | material_culture | 3
+01 | hardware store | material_culture | 3
+01 | Big Joe’ Brady’s restaurant | names | 3
+02 | West | names | 3
+02 | New York | names | 1
+02 | Jimmy Wells | names | 1
+02 | chum | slang_idiom | 2
+03 | watch | material_culture | 1
+03 | diamonds | material_culture | 1
+03 | drizzle | ecology | 2
+04 | overcoat | material_culture | 2
+04 | drug store | material_culture | 3
+04 | electric lights | material_culture | 1
+04 | Bob | names | 1
+05 | Silky Bob | names | 2
+05 | Chicago | names | 1
+05 | Patrolman Wells | names | 2
+05 | plain clothes man | institutions | 2
+
+== PLAN ==
+- policeman (policeman) -> police constable [localization]
+- avenue (avenue) -> ghat road [localization]
+- cigar store (cigar store) -> hookah stall [localization]
+- lunch counter (all-night lunch counter) -> thandai stall [localization]
+- hardware store: leave out
+- Big Joe’ Brady’s restaurant (Big Joe’ Brady’s restaurant) -> Kashi Paanwala [localization]
+- West (West) -> Delhi [transformation]
+- New York (New York) -> Mumbai [localization]
+- Jimmy Wells (Jimmy Wells) -> Jai Prasad [localization]
+- chum (chum) -> dost [localization]
+- watch: keep
+- diamond (diamonds) -> diamond-studded ring [localization]
+- drizzle (drizzle) -> cold mist [localization]
+- overcoat (overcoat) -> woolen shawl [localization]
+- drug store (drug store) -> medical store [localization]
+- electric lights (electric lights) -> streetlights [localization]
+- Bob (Bob) -> Bobby Singh [localization]
+- Silky Bob (Silky Bob) -> Bobby [localization]
+- Chicago (Chicago) -> Punjab [localization]
+- Patrolman Wells (Patrolman Wells) -> Police Sub-Inspector Jai Prasad [localization]
+- plain clothes man (plain clothes man) -> detective in civilian clothes [localization]

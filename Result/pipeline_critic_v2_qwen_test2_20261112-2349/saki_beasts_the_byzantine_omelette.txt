@@ -1,0 +1,137 @@
+STORY: saki_beasts_the_byzantine_omelette
+
+== SKELETON ==
+CHARACTERS:
+- Sophie Chattel-Monkheim (C1): the hostess. Arc: loses control over her household and social order, leading to a breakdown in her public life
+- Richardson (C2): the maid; employee of Sophie Chattel-Monkheim. Arc: remains steadfast in union loyalty, unmoved by personal relationship
+- Gaspare (C3): the emergency chef; employee of Sophie Chattel-Monkheim. Arc: dismissed due to union protest, becomes catalyst for escalation
+- Catherine Malsom (C4): a guest; wife of Henry Malsom. Arc: moves from outrage to shared helplessness
+- Henry Malsom (C5): the husband; husband of Catherine Malsom. Arc: trapped and helpless, becomes symbol of absurd dependency
+- the butler (C6): the household servant; employee of Sophie Chattel-Monkheim
+- the Duke of Syria (C7): an important guest
+EVENTS:
+- E1 [saki_beasts_the_byzantine_omelette_01] the hostess prepares for a family harvest feast with a distinguished guest present in the house.
+- E2 [saki_beasts_the_byzantine_omelette_02] the household servants go on strike to protest the employment of a strike-breaker.
+- E3 [saki_beasts_the_byzantine_omelette_02] the hostess refuses to dismiss the emergency chef because he is the only one who can prepare a special dish for the important guest. (because of E2)
+- E4 [saki_beasts_the_byzantine_omelette_03] the maid refuses to finish styling the hostess's hair as an act of solidarity with the strike. (because of E2)
+- E5 [saki_beasts_the_byzantine_omelette_03] another guest arrives unprepared and distressed due to lack of service. (because of E4)
+- E6 [saki_beasts_the_byzantine_omelette_04] the husband is trapped in a Turkish bath because he cannot operate it without his valet. (because of E2)
+- E7 [saki_beasts_the_byzantine_omelette_05] the hostess capitulates and orders the dismissal of the emergency chef. (because of E5, E6)
+- E8 [saki_beasts_the_byzantine_omelette_05] the hostess has her hair styled after the chef is dismissed. (because of E7)
+- E9 [saki_beasts_the_byzantine_omelette_05] the kitchen staff go on strike in solidarity after the chef is dismissed. (because of E7)
+- E10 [saki_beasts_the_byzantine_omelette_05] the butler announces there will be no dinner and returns the dinner rolls. (because of E9)
+- E11 [saki_beasts_the_byzantine_omelette_05] the hostess gathers the guests despite the absence of dinner. (because of E10)
+- E12 [saki_beasts_the_byzantine_omelette_05] the hostess suffers a social and psychological collapse due to the failed event. (because of E11)
+CONFLICT: The hostess's authority is challenged by a coordinated labor action among her servants, triggered by her hiring of a strike-breaker, which escalates when specialized staff withdraw their labor at critical moments.
+RESOLUTION: The hostess surrenders to the strikers' demands, but the victory of the strike is complete when dinner is canceled and the household's social order collapses.
+THEME: The fragility of social hierarchy when confronted with organized labor and the absurdity of dependency in privileged life.
+TONE: Satirical and darkly comic, with escalating absurdity undercutting social pretensions.
+
+== CSIs (51) ==
+scene | span | category | foreignness
+01 | Sophie Chattel-Monkheim | names | 3
+01 | Socialist | institutions | 2
+01 | Fabian conferences | institutions | 3
+01 | drawing-room meetings | social_culture | 2
+01 | Duke of Syria | names | 3
+01 | her dining-table | material_culture | 2
+01 | spring evening | ecology | 2
+01 | dinner-hour | social_norms | 2
+01 | her mirror | material_culture | 1
+01 | her maid | social_culture | 2
+01 | prevailing fashion | social_culture | 2
+01 | beneath her roof | slang_idiom | 2
+01 | house-party | social_culture | 3
+01 | princely caste | institutions | 3
+01 | hostesses | social_culture | 2
+02 | Richardson | names | 3
+02 | wine | material_culture | 2
+02 | downed tools | slang_idiom | 3
+02 | gone on strike | institutions | 2
+02 | Gaspare | names | 3
+02 | emergency chef | material_culture | 2
+02 | omelette specialist | material_culture | 3
+02 | valet | social_culture | 3
+02 | strike-breakers | institutions | 3
+02 | Lord Grimford’s | names | 3
+02 | union | institutions | 2
+02 | Byzantine omelette | material_culture | 3
+02 | Paris | names | 1
+03 | half-minute’s work | currency_units | 2
+03 | hair-pin | material_culture | 2
+03 | strike permit | institutions | 3
+03 | Catherine Malsom | names | 3
+03 | in public | social_norms | 2
+04 | Henry | names | 3
+04 | Turkish bath | material_culture | 2
+04 | hot steam | material_culture | 2
+04 | bearable | slang_idiom | 2
+04 | scarcely bearable | slang_idiom | 2
+04 | widow | social_norms | 1
+05 | library | material_culture | 3
+05 | Grand Salon | material_culture | 3
+05 | formal march | social_culture | 3
+05 | butler | social_culture | 3
+05 | dinner rolls | material_culture | 2
+05 | Union of Cooks and Kitchen Employees | institutions | 3
+05 | summary dismissal | institutions | 3
+05 | apology to the union | institutions | 3
+05 | eighteen months | currency_units | 1
+05 | doctors | institutions | 1
+05 | drawing-room meeting | social_culture | 2
+05 | Fabian conference | institutions | 3
+
+== PLAN ==
+- Sophie Chattel-Monkheim (Sophie Chattel-Monkheim) -> Sunita Sethji [localization] (job: hostess and socialist hypocrite preparing for a feast)
+- Richardson (Richardson) -> Laxmi [localization] (job: maid who belongs to the union and refuses to work in solidarity)
+- Gaspare (Gaspare) -> Ghasiram [localization] (job: strike-breaker emergency chef who knows a special dish)
+- Catherine Malsom (Catherine Malsom) -> Kavita Malhotra [localization] (job: guest arriving distressed due to lack of service)
+- Socialist: keep
+- Fabian conferences (Fabian conferences) -> policy roundtables in Delhi [transformation] (job: elite intellectual gatherings where hostess performs ideology)
+- drawing-room meetings (drawing-room meetings) -> salon discussions at cultural clubs [transformation] (job: social events where hostess criticizes capitalism)
+- dining-table (her dining-table) -> dining table [localization] (job: site of expected social order and hierarchy)
+- spring (spring evening) -> late autumn [transformation] (job: seasonal setting for the original story)
+- dinner-hour: keep
+- mirror: keep
+- maid (her maid) -> maid [localization] (job: domestic worker styling hair, part of union action)
+- fashion (prevailing fashion) -> current wedding-season fashion [localization] (job: prevailing style reflected in elaborate hair)
+- beneath her roof: keep
+- house-party (house-party) -> family gathering after Diwali [transformation] (job: social gathering with elite guests)
+- princely caste (princely caste) -> bureaucratic elite [transformation] (job: symbol of artificial social hierarchy)
+- wine (wine) -> imported whiskey [localization] (job: luxury item possibly causing servant unrest)
+- downed tools (downed tools) -> stopped work [transformation] (job: idiom for going on strike)
+- strike: keep
+- emergency chef (emergency chef) -> relief cook [localization] (job: temporary cook hired during labor dispute)
+- omelette specialist (omelette specialist) -> dosa master [transformation] (job: specific culinary skill justifying special hiring)
+- valet (valet) -> personal attendant [localization] (job: former job of strike-breaker, adds moral stain)
+- strike-breakers: keep
+- Lord Grimford (Lord Grimford’s) -> a big industrialist from Mumbai [transformation] (job: symbol of aristocratic estate where past strike occurred)
+- union: keep
+- Byzantine omelette (Byzantine omelette) -> fermented rice dosa [transformation] (job: special dish only one cook can make)
+- Paris (Paris) -> Bangalore [transformation] (job: distant place to send for a replacement cook)
+- hair-pin: keep
+- strike permit (strike permit) -> union authorization [transformation] (job: bureaucratic absurdity justifying refusal to work)
+- in public: keep
+- Turkish bath (Turkish bath) -> steam sauna cabin [transformation] (job: complex appliance that traps the husband)
+- hot steam: keep
+- bearable (bearable) -> mild [transformation] (job: label for steam setting, part of joke)
+- scarcely bearable (scarcely bearable) -> intense [transformation] (job: label for more intense steam, part of joke)
+- widow: keep
+- library (library) -> study room [localization] (job: private room for dismissal meeting)
+- Grand Salon (Grand Salon) -> drawing room [localization] (job: gathering space before formal dinner)
+- formal march (formal march) -> procession to dining area [transformation] (job: ritualized movement to dining room)
+- dinner rolls (dinner rolls) -> bread basket [localization] (job: bread returned after being served, symbol of failed dinner)
+- Union of Cooks (Union of Cooks and Kitchen Employees) -> Allied Kitchen Workers Union [transformation] (job: union that strikes in solidarity with dismissed cook)
+- summary dismissal: keep
+- apology to the union: keep
+- eighteen months: keep
+- doctors: keep
+- Committee (Committee) -> Strike Committee [transformation] (job: body directing the strike action)
+- England (England) -> South India [transformation] (job: place where only one cook can make the dish)
+- Fabian conference: keep
+- Duke of Syria: keep
+- hostess: keep
+- butler: keep
+- Henry: keep
+- half-minute: keep
+- drawing-room meeting: keep

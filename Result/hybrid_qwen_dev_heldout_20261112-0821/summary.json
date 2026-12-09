@@ -1,0 +1,13 @@
+{
+ "system": "hybrid",
+ "label": "qwen",
+ "model": "openrouter/qwen/qwen3-235b-a22b-2507",
+ "set": "dev_heldout",
+ "prompt": "hybrid/v1",
+ "items": 10,
+ "cost_usd": 0.0465,
+ "mean_length_ratio": 1.055,
+ "shortened": 0,
+ "title_missing": 0,
+ "hit_token_cap": 0
+}

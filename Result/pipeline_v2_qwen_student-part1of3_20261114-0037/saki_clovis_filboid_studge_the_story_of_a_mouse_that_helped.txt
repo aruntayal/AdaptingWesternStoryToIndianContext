@@ -1,0 +1,73 @@
+STORY: saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped
+
+== SKELETON ==
+CHARACTERS:
+- Mark Spayley (C1): a struggling artist; suitor of Leonore. Arc: goes from hopeful lover to disillusioned man
+- Leonore (C2): the daughter of a wealthy man; daughter of Duncan Dullamy; beloved of Mark Spayley
+- Duncan Dullamy (C3): a man facing financial ruin; father of Leonore. Arc: goes from desperate failure to restored wealth and status
+- Clovis (C4): an observer of events
+EVENTS:
+- E1 [saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped_01] the struggling artist asks the wealthy man for his daughter's hand in marriage
+- E2 [saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped_01] the wealthy man agrees to the marriage, hoping the artist can promote a failed product (because of E1)
+- E3 [saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped_02] the struggling artist rebrands the failed product with a new name and a shocking advertisement (because of E2)
+- E4 [saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped_03] the advertisement causes a mass demand for the product despite its unpleasant taste (because of E3)
+- E5 [saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped_03] people consume the product out of a sense of grim duty, not enjoyment (because of E4)
+- E6 [saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped_03] a military mutiny occurs because soldiers refuse to eat the product (because of E5)
+- E7 [saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped_04] the wealthy man sells his interest in the product at the height of its success (because of E4)
+- E8 [saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped_04] the wealthy man abandons the agreement to let his daughter marry the struggling artist (because of E7)
+- E9 [saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped_04] the struggling artist is left betrayed and disillusioned (because of E8)
+- E10 [saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped_04] an observer comments on the irony of unintended consequences (because of E9)
+CONFLICT: a struggling artist helps a failing businessman by creating a successful ad campaign, only to be discarded when the businessman regains wealth.
+RESOLUTION: the businessman sells the product at its peak and breaks the marriage agreement, leaving the artist betrayed.
+THEME: success driven by manipulation and irony often comes at a moral cost and rewards the cunning, not the sincere.
+TONE: satirical and ironic, with a darkly humorous critique of consumerism and social pretense.
+
+== CSIs (23) ==
+scene | span | category | foreignness
+01 | Mark Spayley | names | 3
+01 | Duncan Dullamy | names | 3
+01 | Leonore | names | 3
+01 | two hundred a year | currency_units | 3
+01 | Pipenta | names | 3
+02 | Mark | names | 3
+02 | Filboid Studge | names | 3
+02 | Turkish bath | material_culture | 3
+02 | massacre of Armenians | institutions | 3
+02 | Asia Minor | names | 3
+03 | Leonore | names | 3
+03 | pig-tailed daughters | gestures_habits | 3
+03 | National Liberal Club | institutions | 3
+03 | bishop | institutions | 2
+03 | peer's daughter | institutions | 3
+03 | infantry regiment mutinied and shot its officers | social_culture | 3
+03 | Lord Birrell of Blatherstone | names | 3
+03 | War Minister | institutions | 3
+04 | Leonore | names | 3
+04 | Mark Spayley | names | 3
+04 | Clovis | names | 3
+04 | his club | institutions | 3
+04 | 'tis not in mortals to countermand success | slang_idiom | 3
+
+== PLAN ==
+- Mark Spayley (Mark Spayley; Mark) -> Arvind Mehra [localization] (job: name of the struggling artist and suitor)
+- Leonore (Leonore) -> Kavita Mehra [localization] (job: name of the wealthy man's daughter, beloved)
+- Duncan Dullamy (Duncan Dullamy) -> Seth Ramesh Chand [localization] (job: name of the wealthy father facing ruin)
+- two hundred a year (two hundred a year) -> fifteen thousand rupees a month [localization] (job: shows artist's low income, contrast with wealth)
+- Pipenta (Pipenta) -> NutriMix Churna [localization] (job: failed breakfast product needing rebranding)
+- Filboid Studge (Filboid Studge) -> PowerStir Churna [localization] (job: new name for rebranded unpalatable product)
+- Turkish bath (Turkish bath) -> yoga detox camp [transformation] (job: illustrates social pretense and hypocrisy)
+- Armenian massacre: leave out
+- Asia Minor: leave out
+- pig-tailed daughters (pig-tailed daughters) -> braided daughters [transformation] (job: evokes image of dutiful, grim domestic ritual)
+- National Liberal Club (National Liberal Club) -> Lucknow Literary Club [localization] (job: elite urban institution where young men consume product)
+- bishop (bishop) -> retired judge [transformation] (job: religious figure opposing the product on moral grounds)
+- peer's daughter (peer's daughter) -> industrialist's daughter [localization] (job: high-status victim of product overconsumption)
+- regiment mutiny (infantry regiment mutinied and shot its officers) -> army mess strike [transformation] (job: military revolt over forced consumption, shows repulsiveness)
+- Lord Birrell of Blatherstone (Lord Birrell of Blatherstone) -> Defence Secretary [transformation] (job: War Minister who makes ironic comment on mutiny)
+- War Minister (War Minister) -> Defence Secretary [localization] (job: title of official who handles military crisis)
+- Clovis (Clovis) -> Vikram Sethi [localization] (job: observer who delivers ironic closing remark)
+- gentlemen's club (his club) -> city club [localization] (job: private urban space for elite male conversation)
+- 'tis not in mortals to countermand success: keep
+- Discipline: keep
+- Inferno (Inferno) -> Narak imagery [transformation] (job: inspiration for ad showing damned souls denied product)
+- Puritan (Puritan) -> fitness fanatic [transformation] (job: symbol of austerity in domestic habits)

@@ -1,0 +1,102 @@
+STORY: saki_beasts_the_yarkand_manner
+
+== SKELETON ==
+CHARACTERS:
+- Sir Lulworth Quayne (C1): an observer and narrator of events; uncle of the nephew. Arc: remains unchanged; serves as a detached commentator
+- the nephew (C2): listener and questioner; nephew of Sir Lulworth Quayne. Arc: becomes informed about the incident through dialogue
+- the office-boy (C3): the sole留守 staff member who takes control. Arc: transforms from an overlooked subordinate to a powerful, anonymous decision-maker, then returns to obscurity without consequence
+- the editor and editorial staff (C4): members of the newspaper team who disappear. Arc: are absent for most of the story and return to previous roles without change
+- the Prime Minister and deputation (C5): government representatives responding to a crisis. Arc: shift from authority figures to participants in a cover-up
+- the relatives of the staff (C6): families misled by forged letters; spouse or family member of the editor and editorial staff. Arc: are deceived and act on false information, then are retrieved
+EVENTS:
+- E1 [saki_beasts_the_yarkand_manner_01] Sir Lulworth and his nephew discuss animal migrations and compare them to human behavior.
+- E2 [saki_beasts_the_yarkand_manner_02] Sir Lulworth recounts a trend of newspaper staffs relocating to distant places for work. (because of E1)
+- E3 [saki_beasts_the_yarkand_manner_02] The staff of the Daily Intelligencer travels to Eastern Turkestan to prove the seriousness of their migration. (because of E2)
+- E4 [saki_beasts_the_yarkand_manner_04] The office-boy remains behind and becomes the only link between the paper's departments. (because of E3)
+- E5 [saki_beasts_the_yarkand_manner_04] The editorial staff is reported missing after being captured by brigands during their return journey. (because of E3)
+- E6 [saki_beasts_the_yarkand_manner_06] The office-boy receives a ransom letter but chooses to hide it. (because of E5)
+- E7 [saki_beasts_the_yarkand_manner_06] The office-boy assumes control of the newspaper by forging documents and writing content. (because of E6)
+- E8 [saki_beasts_the_yarkand_manner_05] The newspaper's foreign policy articles become aggressively direct, causing international tension. (because of E7)
+- E9 [saki_beasts_the_yarkand_manner_05] Government officials grow alarmed by the newspaper's influence and form a deputation to investigate. (because of E8)
+- E10 [saki_beasts_the_yarkand_manner_06] The deputation arrives at the newspaper office and finds it empty. (because of E9)
+- E11 [saki_beasts_the_yarkand_manner_06] The office-boy reveals the ransom letter explaining the staff's disappearance. (because of E10)
+- E12 [saki_beasts_the_yarkand_manner_07] The government decides to keep the incident secret and appoints a temporary staff. (because of E11)
+- E13 [saki_beasts_the_yarkand_manner_07] The office-boy forges letters to relatives, claiming the staff chose to stay in the East. (because of E6)
+- E14 [saki_beasts_the_yarkand_manner_07] Relatives travel to remote regions searching for their family members. (because of E13)
+- E15 [saki_beasts_the_yarkand_manner_07] The government retrieves the searching relatives and ends the misinformation campaign. (because of E14)
+- E16 [saki_beasts_the_yarkand_manner_07] The captured staff are eventually ransomed and returned in secret. (because of E12)
+- E17 [saki_beasts_the_yarkand_manner_07] The newspaper returns to its original editorial style and operations. (because of E16)
+CONFLICT: The newspaper staff disappears, and the remaining office-boy conceals the truth while taking control of the paper, creating a dangerous illusion of normalcy with real political consequences.
+RESOLUTION: The government uncovers the deception, rescues the captives and misled families, and restores the original operations of the newspaper in secret.
+THEME: Power can reside in unexpected places, and appearances of authority are often more influential than actual presence.
+TONE: Satirical and ironic, with a detached, understated delivery of absurd events.
+
+== CSIs (33) ==
+scene | span | category | foreignness
+01 | Sir Lulworth Quayne | names | 2
+01 | Mexico | names | 2
+01 | Zoological Society’s Gardens | names | 3
+02 | London | names | 1
+02 | Seine | names | 3
+02 | Montmartre | names | 3
+02 | Nürnberg | names | 3
+02 | Seville | names | 3
+02 | Salonica | names | 3
+02 | Trouville | names | 3
+02 | Monte Carlo | names | 3
+02 | Khartoum | names | 3
+02 | Daily Intelligencer | names | 3
+02 | Fleet Street | names | 3
+02 | Eastern Turkestan | names | 3
+02 | Drang nach Osten | slang_idiom | 3
+03 | wasn’t it | slang_idiom | 2
+04 | Baku | names | 3
+04 | Downing Street | names | 3
+04 | Voyagers’ Club | names | 3
+04 | Yarkand manner | names | 3
+05 | Twentieth Century London | names | 2
+05 | revenants | slang_idiom | 3
+05 | Downing Street | names | 3
+05 | Foreign Secretary | institutions | 3
+05 | Prime Minister | institutions | 2
+05 | Nonconformist divine | institutions | 3
+06 | Khokand | names | 3
+06 | quarter of a million | currency_units | 2
+07 | Oxus | names | 3
+07 | Gobi Desert | names | 2
+07 | Orenburg steppe | names | 3
+07 | Tigris Valley | names | 3
+
+== PLAN ==
+- Sir Lulworth Quayne (Sir Lulworth Quayne) -> Sethji Rameshwar Prasad [localization]
+- Mexico (Mexico) -> Nepal [localization]
+- Zoological Society’s Gardens (Zoological Society’s Gardens) -> Phool Bagh Public Gardens [localization]
+- London (London) -> Delhi [localization]
+- Seine (Seine) -> Ganges [localization]
+- Montmartre (Montmartre) -> The Mall Road [localization]
+- Nürnberg (Nürnberg) -> Jaipur [localization]
+- Seville (Seville) -> Hyderabad [localization]
+- Salonica (Salonica) -> Chennai [localization]
+- Trouville (Trouville) -> Puri [localization]
+- Monte Carlo (Monte Carlo) -> Goa [localization]
+- Khartoum (Khartoum) -> Srinagar [localization]
+- Daily Intelligencer (Daily Intelligencer) -> Kanpur Samachar [localization]
+- Fleet Street (Fleet Street) -> Ansari Road [localization]
+- Eastern Turkestan (Eastern Turkestan) -> Arunachal Pradesh [localization]
+- Drang nach Osten (Drang nach Osten) -> eastward expansion trend [transformation]
+- wasn’t it (wasn’t it) -> na? [localization]
+- Baku (Baku) -> Surat [localization]
+- Downing Street (Downing Street) -> South Block [localization]
+- Voyagers’ Club (Voyagers’ Club) -> Chamber of Commerce Club [localization]
+- Yarkand manner (Yarkand manner) -> Pahari style [localization]
+- Twentieth Century London (Twentieth Century London) -> Modern Delhi [localization]
+- revenants (revenants) -> wandering souls [localization]
+- Foreign Secretary (Foreign Secretary) -> Foreign Secretary [localization]
+- Prime Minister: keep
+- Nonconformist divine (Nonconformist divine) -> independent sadhu [localization]
+- Khokand (Khokand) -> Ladakh [localization]
+- quarter of a million (quarter of a million) -> two and a half lakh [localization]
+- Oxus (Oxus) -> Indus [localization]
+- Gobi Desert (Gobi Desert) -> Thar Desert [localization]
+- Orenburg steppe (Orenburg steppe) -> Deccan Plateau [localization]
+- Tigris Valley (Tigris Valley) -> Brahmaputra Valley [localization]

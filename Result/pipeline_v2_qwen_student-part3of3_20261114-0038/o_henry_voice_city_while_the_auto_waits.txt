@@ -1,0 +1,99 @@
+STORY: o_henry_voice_city_while_the_auto_waits
+
+== SKELETON ==
+CHARACTERS:
+- the girl in gray (C1): a wealthy young woman; employer of the young man. Arc: discovers a moment of authenticity but returns to her constrained life
+- the young man (C2): a restaurant cashier; acquaintance of the girl in gray. Arc: reveals himself to be more than he seemed, embracing deception to gain access
+EVENTS:
+- E1 [o_henry_voice_city_while_the_auto_waits_01] the girl in gray sits on a bench in a park and reads a book
+- E2 [o_henry_voice_city_while_the_auto_waits_01] the young man retrieves the book after it falls from the girl in gray's hands (because of E1)
+- E3 [o_henry_voice_city_while_the_auto_waits_01] the girl in gray allows the young man to sit beside her (because of E2)
+- E4 [o_henry_voice_city_while_the_auto_waits_02] the young man makes a flirtatious remark and the girl in gray rebukes him for it (because of E3)
+- E5 [o_henry_voice_city_while_the_auto_waits_03] the girl in gray expresses weariness with wealth and a desire to speak with someone genuine (because of E4)
+- E6 [o_henry_voice_city_while_the_auto_waits_03] the girl in gray asks the young man about his occupation (because of E5)
+- E7 [o_henry_voice_city_while_the_auto_waits_05] the young man says he is a cashier at a nearby restaurant (because of E6)
+- E8 [o_henry_voice_city_while_the_auto_waits_05] the girl in gray reveals she is waiting for an automobile and must leave (because of E7)
+- E9 [o_henry_voice_city_while_the_auto_waits_06] the girl in gray instructs the young man to remain on the bench for ten minutes after she leaves (because of E8)
+- E10 [o_henry_voice_city_while_the_auto_waits_06] the young man disobeys and follows the girl in gray through the park (because of E9)
+- E11 [o_henry_voice_city_while_the_auto_waits_06] the girl in gray walks past the automobile and enters the restaurant (because of E10)
+- E12 [o_henry_voice_city_while_the_auto_waits_06] the girl in gray removes her hat and veil inside the restaurant (because of E11)
+- E13 [o_henry_voice_city_while_the_auto_waits_07] the young man finds the book the girl in gray dropped and recognizes its title (because of E11)
+- E14 [o_henry_voice_city_while_the_auto_waits_07] the young man enters the automobile and gives the chauffeur an order (because of E13)
+CONFLICT: a wealthy woman seeks authenticity in a chance encounter, while a man uses deception to cross social boundaries.
+RESOLUTION: the young man reveals his awareness of the girl's true identity and assumes her privileged position by entering her automobile.
+THEME: the illusion of social roles and the fluidity of identity in urban life.
+TONE: ironic and subtly mocking, with a touch of urban melancholy
+
+== CSIs (34) ==
+scene | span | category | foreignness
+01 | small park | material_culture | 2
+01 | bench | material_culture | 2
+01 | turban hat | material_culture | 3
+01 | great joss, Luck | slang_idiom | 3
+01 | policeman on the beat | institutions | 2
+01 | weather | social_culture | 2
+02 | honeysuckle | slang_idiom | 3
+02 | lady | social_norms | 2
+03 | Parkenstacker | names | 3
+03 | incog | slang_idiom | 3
+03 | chauffeur | material_culture | 2
+03 | millions | currency_units | 2
+03 | champagne | material_culture | 2
+04 | champagn | material_culture | 2
+04 | Tartary | names | 3
+04 | Waldorf | names | 3
+04 | Madison Avenue | names | 3
+04 | green kid glove | material_culture | 3
+04 | olives | material_culture | 2
+04 | Grand Duke | institutions | 3
+04 | German principality | institutions | 3
+04 | English Marquis | institutions | 3
+05 | cashier | social_culture | 2
+05 | night turn | social_culture | 2
+05 | automobile | material_culture | 2
+05 | white body | material_culture | 3
+06 | red running gear | material_culture | 3
+06 | Pierre | names | 3
+06 | department store | material_culture | 2
+06 | standing cab | material_culture | 2
+06 | restaurant | material_culture | 2
+07 | New Arabian Nights | names | 3
+07 | Stevenson | names | 3
+07 | Club, Henri | names | 3
+
+== PLAN ==
+- park (small park) -> Ambedkar Park [localization] (job: setting for quiet, private encounter)
+- bench (bench) -> stone bench [localization] (job: seat for conversation and concealment)
+- turban hat (turban hat) -> chunni and cap [transformation] (job: part of disguise, signals elite fashion)
+- policeman on the beat: keep
+- weather: keep
+- honeysuckle (honeysuckle) -> jaan [transformation] (job: flirtatious pet name, provokes rebuke)
+- lady: keep
+- Parkenstacker (Parkenstacker) -> Pandey [localization] (job: absurd name, highlights class gap)
+- incog (incog) -> incognito [transformation] (job: signals disguise, ironic self-awareness)
+- chauffeur (chauffeur) -> driver [localization] (job: symbol of wealth, silent observer)
+- millions (millions) -> crores [localization] (job: emphasizes extreme wealth)
+- champagne (champagne; champagn) -> imported wine [localization] (job: symbol of elite excess)
+- Tartary (Tartary) -> Bhutan [transformation] (job: exotic foreign place, absurdity)
+- Waldorf (Waldorf) -> Taj Hotel [localization] (job: luxury hotel, global elite)
+- Madison Avenue (Madison Avenue) -> South Extension [localization] (job: epicenter of elite absurdity)
+- kid glove (green kid glove) -> designer mask [transformation] (job: absurd elite custom)
+- olives (olives) -> imported olives [localization] (job: foreign luxury food)
+- Grand Duke (Grand Duke) -> Nepalese royal [transformation] (job: absurd foreign title)
+- German principality (German principality) -> hill state [transformation] (job: ridiculous foreign origin)
+- cashier: keep
+- night turn: keep
+- automobile: keep
+- white body: keep
+- Pierre (Pierre) -> Raju [localization] (job: foreign name for driver, elite affectation)
+- department store (department store) -> mall [localization] (job: plausible excuse for delay)
+- standing cab (standing cab) -> auto-rickshaw [transformation] (job: hiding place, urban feature)
+- restaurant (restaurant) -> restaurant [localization] (job: workplace and destination)
+- New Arabian Nights (New Arabian Nights) -> Kathasaritsagara [localization] (job: title reveals literary irony)
+- Stevenson (Stevenson) -> Somadeva [localization] (job: author name, reveals book)
+- Prince (Prince) -> royal [transformation] (job: foreign elite origin)
+- Swift: keep
+- Henri: keep
+- great joss: keep
+- Marquis: keep
+- running gear: keep

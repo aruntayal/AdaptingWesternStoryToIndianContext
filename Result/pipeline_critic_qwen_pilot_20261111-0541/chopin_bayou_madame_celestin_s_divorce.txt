@@ -1,0 +1,67 @@
+STORY: chopin_bayou_madame_celestin_s_divorce
+
+== SKELETON ==
+CHARACTERS:
+- Madame Célestin (C1): a woman struggling to support herself and her children; spouse of Célestin. Arc: She grows determined to seek legal separation due to neglect, resists social and religious pressure, but ultimately abandons the plan when her spouse returns with promises of change.
+- Célestin (C2): the absent spouse; spouse of Madame Célestin
+- Lawyer Paxton (C3): a legal advisor who becomes emotionally involved. Arc: He begins as a detached professional, grows personally invested in the woman's cause, and develops romantic feelings, only to be disappointed when she decides against divorce.
+EVENTS:
+- E1 [S1] Madame Célestin regularly sweeps her porch each morning.
+- E2 [S1] Lawyer Paxton passes by and often stops to talk with Madame Célestin. (because of E1)
+- E3 [S1] Madame Célestin tells Lawyer Paxton about her financial struggles and her spouse's absence. (because of E2)
+- E4 [S2] Lawyer Paxton suggests that Madame Célestin could legally separate from her spouse due to abandonment and lack of support. (because of E3)
+- E5 [S2] Madame Célestin says she will consider the legal separation. (because of E4)
+- E6 [S3] Madame Célestin tells Lawyer Paxton that her family opposes the legal separation. (because of E5)
+- E7 [S3] Lawyer Paxton tells her that opposition is expected and she must decide for herself. (because of E6)
+- E8 [S3] Madame Célestin says she will consult her religious advisor to please her family but remains firm in her intent. (because of E6)
+- E9 [S4] Madame Célestin reports that the religious advisor strongly discouraged the legal separation, urging her to endure her situation. (because of E8)
+- E10 [S4] Madame Célestin reaffirms her decision to proceed with the legal separation despite religious advice. (because of E9)
+- E11 [S4] Lawyer Paxton begins to care more about his appearance and daydreams about marrying Madame Célestin. (because of E10)
+- E12 [S5] Lawyer Paxton walks to Madame Célestin's home with unusual nervousness. (because of E11)
+- E13 [S5] Madame Célestin tells Lawyer Paxton she no longer wants to pursue the legal separation. (because of E12)
+- E14 [S5] She explains that her spouse has returned and promised to change his behavior. (because of E13)
+CONFLICT: A woman considers legally ending her marriage due to abandonment and lack of support, but faces opposition from family, religious authorities, and her own hopes when her spouse returns with promises of change.
+RESOLUTION: The woman decides not to pursue legal separation after her spouse returns and makes promises to improve, leaving her advisor disappointed.
+THEME: The tension between personal autonomy and emotional hope in the face of repeated disappointment.
+TONE: Subtle and restrained, with underlying currents of longing, resignation, and quiet irony.
+
+== CSIs (18) ==
+scene | span | category | foreignness
+01 | calico wrapper | material_culture | 2
+01 | Watteau fold | material_culture | 3
+01 | St. Denis Street | names | 2
+01 | picket fence | material_culture | 2
+02 | picayune | currency_units | 3
+02 | Alexandria | names | 2
+02 | _pourtant_ | slang_idiom | 3
+02 | dolla' | currency_units | 1
+02 | divo'ce | institutions | 2
+03 | Creoles | social_culture | 3
+03 | Père Duchéron | names | 2
+03 | confessor | institutions | 3
+04 | Monseigneur | names | 3
+04 | Natchitoches parish | names | 3
+04 | bishop | institutions | 2
+04 | Pope | institutions | 2
+04 | Sunday one | material_culture | 2
+05 | Célestin | names | 2
+
+== PLAN ==
+- calico wrapper (calico wrapper) -> cotton odhni [localization]
+- Watteau fold: leave out
+- St. Denis Street (St. Denis Street) -> Chowk Bazaar Road [localization]
+- picket fence (picket fence) -> brick boundary wall [localization]
+- picayune (picayune) -> rupee coin [localization]
+- Alexandria (Alexandria) -> Lucknow [localization]
+- pourtant: leave out
+- dollar (dolla') -> rupee [localization]
+- divorce: keep
+- Creoles: leave out
+- Père Duchéron (Père Duchéron) -> Pandit Ji [localization]
+- confessor (confessor) -> family priest [transformation]
+- Monseigneur: leave out
+- Natchitoches (Natchitoches parish) -> Bareilly district [localization]
+- bishop: leave out
+- Pope: leave out
+- Sunday coat (Sunday one) -> clean cotton dhoti-kurta [localization]
+- Célestin (Célestin) -> Ramesh [localization]

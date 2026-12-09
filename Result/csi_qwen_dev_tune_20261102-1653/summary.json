@@ -1,0 +1,11 @@
+{
+ "label": "qwen",
+ "model": "openrouter/qwen/qwen3-235b-a22b-2507",
+ "prompt": "csi/v2",
+ "set": "dev_tune",
+ "stories": 20,
+ "items": 1048,
+ "problems": 46,
+ "cost_usd": 0.0,
+ "hit_token_cap": 0
+}

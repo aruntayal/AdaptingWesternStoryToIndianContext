@@ -1,0 +1,6 @@
+{
+ "dev_tune": {
+  "pipeline": "pipeline_qwen_dev_tune_20261111-1323",
+  "pipeline_v3": "pipeline_qwen_w3_dev_tune_20261112-0231"
+ }
+}

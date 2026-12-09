@@ -1,0 +1,99 @@
+STORY: andersen_the_story_of_a_mother
+
+== SKELETON ==
+CHARACTERS:
+- The Mother (C1): the mother; mother of The Child. Arc: She moves from desperate grief to acceptance of a greater will, sacrificing her desire to reclaim her child upon seeing the suffering it might entail.
+- The Child (C2): the sick child; child of The Mother
+- Death (C3): a cold old man who takes the child
+- Night (C4): a woman in black clothes
+- The Thorn-Bush (C5): a frozen thorn-bush
+- The Grave Woman (C6): an old woman who tends Death's greenhouse
+EVENTS:
+- E1 [andersen_the_story_of_a_mother_01] The mother sits beside her dying child and prays for its life.
+- E2 [andersen_the_story_of_a_mother_01] An old man enters, and the mother gives him drink while he rocks the cradle. (because of E1)
+- E3 [andersen_the_story_of_a_mother_01] The mother falls asleep for a moment, and the old man takes the child away. (because of E2)
+- E4 [andersen_the_story_of_a_mother_02] The mother runs outside and meets a woman in black who reveals that Death has taken her child. (because of E3)
+- E5 [andersen_the_story_of_a_mother_02] The mother sings all her lullabies to Night in exchange for the direction Death took. (because of E4)
+- E6 [andersen_the_story_of_a_mother_03] The mother presses a frozen thorn-bush to her chest, causing it to bloom and reveal the path. (because of E5)
+- E7 [andersen_the_story_of_a_mother_03] The mother attempts to drink a lake to cross it, and her eyes turn into pearls as she loses her sight. (because of E6)
+- E8 [andersen_the_story_of_a_mother_04] The mother meets an old grave woman who offers guidance in exchange for her black hair. (because of E7)
+- E9 [andersen_the_story_of_a_mother_04] The mother gives her black hair to the grave woman and receives white hair in return. (because of E8)
+- E10 [andersen_the_story_of_a_mother_05] The mother enters Death's greenhouse and listens to the heartbeat of plants to find her child's flower. (because of E9)
+- E11 [andersen_the_story_of_a_mother_05] The mother identifies her child's flower among millions by its heartbeat. (because of E10)
+- E12 [andersen_the_story_of_a_mother_06] Death arrives and the mother tries to stop him from taking the flower. (because of E11)
+- E13 [andersen_the_story_of_a_mother_06] The mother threatens to destroy other flowers, but stops when Death warns her she would cause another mother's sorrow. (because of E12)
+- E14 [andersen_the_story_of_a_mother_06] Death returns the mother's eyes, now brighter, and shows her the future lives of two flowers. (because of E13)
+- E15 [andersen_the_story_of_a_mother_07] The mother sees that one future is full of happiness and the other of misery, and learns that her child's fate was the suffering one. (because of E14)
+- E16 [andersen_the_story_of_a_mother_07] The mother begs Death to take her child rather than let it face a life of misery. (because of E15)
+- E17 [andersen_the_story_of_a_mother_07] The mother prays not to be heard, accepting that God's will is best. (because of E16)
+- E18 [andersen_the_story_of_a_mother_07] Death takes the child into the unknown land as the mother bows her head in submission. (because of E17)
+CONFLICT: The mother struggles against Death to reclaim her child, driven by love and grief, but must confront the moral weight of interfering with fate.
+RESOLUTION: The mother chooses to let Death take her child after seeing the suffering it would endure in life, accepting a higher will.
+THEME: A parent's love is powerful, but true love sometimes means letting go for the sake of the beloved.
+TONE: Solemn, sorrowful, and ultimately transcendent, blending despair with spiritual acceptance.
+
+== CSIs (30) ==
+scene | span | category | foreignness
+01 | ale | material_culture | 2
+01 | stove | material_culture | 2
+01 | horse-cloth | material_culture | 3
+01 | winter season | ecology | 3
+01 | Death himself | institutions | 2
+01 | Our Lord | institutions | 2
+02 | Night | institutions | 3
+03 | thorn-bush | ecology | 2
+03 | ice-flakes | ecology | 3
+03 | precious pearls | material_culture | 2
+03 | mile-broad | currency_units | 3
+04 | grave woman | institutions | 3
+04 | Death's great greenhouse | material_culture | 3
+04 | white hair | material_culture | 2
+05 | hyacinths | ecology | 2
+05 | glass bells | material_culture | 3
+05 | peonies | ecology | 2
+05 | water-snakes | ecology | 2
+05 | black crabs | ecology | 2
+05 | plantains | ecology | 1
+05 | parsley | ecology | 2
+05 | thyme | ecology | 2
+05 | China | names | 1
+05 | Greenland | names | 2
+05 | crocus | ecology | 2
+06 | icy cold | ecology | 3
+06 | blind mother | social_norms | 2
+06 | deep well | material_culture | 2
+07 | God's kingdom | institutions | 2
+07 | unknown land | institutions | 3
+
+== PLAN ==
+- ale (ale) -> mattha [localization] (job: warm drink offered to guest to show care and hospitality)
+- stove (stove) -> chulha [localization] (job: source of heat to warm drink)
+- horse-cloth (horse-cloth) -> loongi [localization] (job: heavy winter wrap for warmth)
+- winter season: keep
+- Death personified: keep
+- Our Lord (Our Lord) -> Bhagwan [localization] (job: name for God in prayer)
+- Night (Night) -> Ratri [localization] (job: personified force who knows the path)
+- thorn-bush (thorn-bush) -> bakain thorn-bush [localization] (job: frozen plant that blooms with mother's warmth)
+- ice-flakes (ice-flakes) -> sheetal ki pattiyan [localization] (job: visual sign of winter's severity)
+- precious pearls (precious pearls) -> moti [localization] (job: transformation of mother's eyes into valuable object)
+- mile (mile-broad) -> koss [localization] (job: unit of distance for greenhouse)
+- grave woman (grave woman) -> dai-ma [localization] (job: gatekeeper who trades for information)
+- greenhouse (Death's great greenhouse) -> sacred grove [transformation] (job: supernatural garden holding human lives)
+- white hair (white hair) -> safed kes [localization] (job: symbol of age traded for black hair)
+- hyacinths (hyacinths) -> narcissus [localization] (job: flowers representing human lives)
+- glass bells (glass bells) -> bell jars [transformation] (job: protective covers over delicate plants)
+- peonies (peonies) -> gulab [localization] (job: strong-stemmed flowers in greenhouse)
+- water-snakes (water-snakes) -> jal saanp [localization] (job: creatures harming water plants)
+- black crabs (black crabs) -> kala kankad [localization] (job: creatures pinching plant stalks)
+- plantains (plantains) -> kela [localization] (job: tall plants in greenhouse)
+- parsley (parsley) -> dhania [localization] (job: herb with name tied to life)
+- thyme (thyme) -> ajwain ke phool [localization] (job: flowering herb with life connection)
+- China (China) -> Tibet [localization] (job: distant land where a life exists)
+- Greenland (Greenland) -> Ladakh [localization] (job: distant cold land where a life exists)
+- crocus (crocus) -> zafraan phool [localization] (job: sickly flower representing the child)
+- icy cold: keep
+- blind mother: keep
+- deep well (deep well) -> baoli [localization] (job: source of vision into future lives)
+- God's kingdom (God's kingdom) -> Vaikuntha [localization] (job: divine realm where child is taken)
+- unknown land (unknown land) -> Preta Loka [localization] (job: afterlife realm beyond human sight)
+- Paradise (Paradise) -> Nandavanam [localization] (job: garden of the afterlife)

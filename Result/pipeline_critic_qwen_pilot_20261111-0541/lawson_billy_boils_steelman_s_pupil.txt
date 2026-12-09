@@ -1,0 +1,112 @@
+STORY: lawson_billy_boils_steelman_s_pupil
+
+== SKELETON ==
+CHARACTERS:
+- Steelman (C1): the mentor; pupil of Smith. Arc: begins as a hardened but disciplined con artist who takes responsibility for teaching another; becomes disillusioned and disgusted by repeated failures, but ultimately shows reluctant compassion; ends with a moment of trust that is betrayed, leading to a final, ironic realization of change
+- Smith (C2): the pupil; mentor of Steelman. Arc: starts as inept and clueless, gradually learns manipulation through forced training; regresses repeatedly, showing no improvement; ultimately betrays trust in a way that ironically proves he has finally learned—by successfully deceiving his teacher
+EVENTS:
+- E1 [lawson_billy_boils_steelman_s_pupil_01] Steelman decides to teach Smith how to successfully deceive people for survival.
+- E2 [lawson_billy_boils_steelman_s_pupil_01] Steelman uses threats and physical punishment to enforce compliance from Smith. (because of E1)
+- E3 [lawson_billy_boils_steelman_s_pupil_02] Smith attempts to beg from a store owner without proper preparation, prompting criticism from Steelman. (because of E1)
+- E4 [lawson_billy_boils_steelman_s_pupil_02] Steelman expresses frustration at Smith's lack of progress and calls him a failure. (because of E3)
+- E5 [lawson_billy_boils_steelman_s_pupil_03] Steelman transforms Smith's appearance to make him look like a dying man to evoke sympathy. (because of E4)
+- E6 [lawson_billy_boils_steelman_s_pupil_04] Steelman instructs Smith on how to act and speak convincingly as a terminally ill man with a tragic backstory. (because of E5)
+- E7 [lawson_billy_boils_steelman_s_pupil_05] Smith successfully obtains food, clothing, medicine, money, and a letter by pretending to be dying. (because of E6)
+- E8 [lawson_billy_boils_steelman_s_pupil_05] Smith returns triumphant, proving he can now deceive effectively when properly coached. (because of E7)
+- E9 [lawson_billy_boils_steelman_s_pupil_05] Steelman secures a stable job using his skills in manipulation and deception. (because of E8)
+- E10 [lawson_billy_boils_steelman_s_pupil_06] Smith returns destitute and seeks help from Steelman after failing on his own. (because of E9)
+- E11 [lawson_billy_boils_steelman_s_pupil_06] Steelman expresses deep disappointment in Smith's failure despite prior training. (because of E10)
+- E12 [lawson_billy_boils_steelman_s_pupil_06] Steelman gives Smith a small amount of money reluctantly, warning him to reform. (because of E11)
+- E13 [lawson_billy_boils_steelman_s_pupil_06] Steelman falls back into hardship and reunites with Smith to survive together again. (because of E12)
+- E14 [lawson_billy_boils_steelman_s_pupil_06] Steelman, temporarily successful again, hosts drinks for others at an inn. (because of E13)
+- E15 [lawson_billy_boils_steelman_s_pupil_06] Smith asks to borrow Steelman's overcoat because it is raining. (because of E14)
+- E16 [lawson_billy_boils_steelman_s_pupil_06] Steelman, feeling generous, lends his overcoat to Smith. (because of E15)
+- E17 [lawson_billy_boils_steelman_s_pupil_06] Smith pawns the overcoat and spends the money on alcohol. (because of E16)
+- E18 [lawson_billy_boils_steelman_s_pupil_06] Smith delivers the pawn ticket to Steelman the next day. (because of E17)
+- E19 [lawson_billy_boils_steelman_s_pupil_06] Smith's action shows he has finally learned to deceive even his teacher, marking a twisted success. (because of E18)
+CONFLICT: Steelman tries to teach Smith to be a skilled con artist, but Smith repeatedly fails to learn, forcing Steelman to question whether anyone can truly change.
+RESOLUTION: Smith ultimately proves he has learned by successfully deceiving Steelman himself, completing his transformation in an ironic and unexpected way.
+THEME: True learning may not be measured by obedience, but by the ability to outmaneuver even one's teacher.
+TONE: Cynical and darkly humorous, with moments of irony and resignation
+
+== CSIs (39) ==
+scene | span | category | foreignness
+01 | Steelman | names | 1
+01 | Smith | names | 1
+01 | Maoriland | names | 3
+02 | chew the old party's lug | slang_idiom | 3
+02 | tucker | material_culture | 2
+03 | doff | slang_idiom | 2
+03 | bush | ecology | 3
+03 | felt hat | material_culture | 2
+03 | 'lastic-sides | material_culture | 3
+03 | greasepaints | material_culture | 2
+03 | The Great Steelman and Smith Combination Star Dramatic Co. | names | 3
+04 | whare | material_culture | 3
+04 | Palmerston | names | 3
+04 | Aberdeen | names | 3
+04 | Bobbie Burns | names | 3
+04 | Sydney | names | 1
+04 | Bruce or Wallace Wynd | names | 3
+04 | Presbyterian | institutions | 3
+04 | U.P. | institutions | 3
+04 | Auld Kirk | institutions | 3
+04 | galloping consumption | social_culture | 3
+04 | Christmas | festivals_rituals | 2
+05 | shortbread | material_culture | 2
+05 | tweeds | material_culture | 2
+05 | 'lastic-sides | material_culture | 3
+05 | patent medicine | material_culture | 2
+05 | home-made consumption-cure | material_culture | 3
+05 | hospital-committee man | institutions | 3
+05 | shillings | currency_units | 3
+06 | hotel | material_culture | 2
+06 | billiard-marker | social_culture | 3
+06 | decoy | social_culture | 3
+06 | pub | material_culture | 2
+06 | quid | currency_units | 3
+06 | stoush | slang_idiom | 3
+06 | Wellington | names | 3
+06 | overcoat | material_culture | 2
+06 | pawned | social_culture | 2
+06 | pawn-ticket | material_culture | 2
+
+== PLAN ==
+- Steelman (Steelman) -> Ramesh [localization]
+- Smith (Smith) -> Babloo [localization]
+- Maoriland: leave out
+- chew the lug (chew the old party's lug) -> lecture harshly [transformation]
+- tucker (tucker) -> litti [localization]
+- doff (doff) -> remove [transformation]
+- bush (bush) -> slum outskirts [transformation]
+- felt hat (felt hat) -> Paag [localization]
+- elastic-sides ('lastic-sides) -> Chappals [localization]
+- greasepaints (greasepaints) -> Rangoli Making [localization]
+- Dramatic Co (The Great Steelman and Smith Combination Star Dramatic Co.) -> Nautanki troupe [localization]
+- whare (whare) -> chawl [localization]
+- Palmerston: leave out
+- Aberdeen: leave out
+- Bobbie Burns: leave out
+- Sydney: leave out
+- Bruce Wynd: leave out
+- Presbyterian: leave out
+- U.P.: keep
+- Auld Kirk: leave out
+- galloping consumption (galloping consumption) -> Thandai Consumption [localization]
+- Christmas (Christmas) -> Holi [transformation]
+- shortbread (shortbread) -> Sheermal [localization]
+- tweeds (tweeds) -> dhoti-kurta [localization]
+- patent medicine (patent medicine) -> herbal kadha [localization]
+- consumption-cure (home-made consumption-cure) -> home-made kadha [localization]
+- hospital-committee (hospital-committee man) -> panchayat volunteer [localization]
+- shilling (shillings) -> rupee [localization]
+- hotel (hotel) -> dhaba [localization]
+- billiard-marker: leave out
+- decoy (decoy) -> distraction tactic [transformation]
+- pub (pub) -> dhaba [localization]
+- quid (quid) -> rupee [localization]
+- stoush (stoush) -> fight [transformation]
+- Wellington: leave out
+- overcoat (overcoat) -> shawl [localization]
+- pawn (pawned) -> pawn [localization]
+- pawn-ticket (pawn-ticket) -> pawn-ticket [localization]

@@ -1,0 +1,87 @@
+STORY: chekhov_horse_stealers_gone_astray
+
+== SKELETON ==
+CHARACTERS:
+- Kozyavkin (C1): the first lawyer. Arc: realizes he is at the wrong house and faces consequences of his mistake
+- Laev (C2): the second lawyer. Arc: moves from exhaustion and trust to indignation and helplessness
+- C3 (C3): the cottage owner. Arc: discovers intrusion and demands accountability
+- C4 (C4): a woman with a lantern
+EVENTS:
+- E1 [chekhov_horse_stealers_gone_astray_01] The first lawyer expresses joy at arriving and describes the comforts of home.
+- E2 [chekhov_horse_stealers_gone_astray_01] The second lawyer complains of exhaustion and thirst.
+- E3 [chekhov_horse_stealers_gone_astray_02] The first lawyer sings a serenade under the window to summon his wife. (because of E1)
+- E4 [chekhov_horse_stealers_gone_astray_02] The first lawyer climbs into the window after failing to get a response. (because of E3)
+- E5 [chekhov_horse_stealers_gone_astray_03] The first lawyer discovers poultry inside and realizes he is in the wrong house. (because of E4)
+- E6 [chekhov_horse_stealers_gone_astray_03] The second lawyer demands the first lawyer come down immediately. (because of E5)
+- E7 [chekhov_horse_stealers_gone_astray_04] The second lawyer expresses indignation at the first lawyer for getting them into the situation. (because of E6)
+- E8 [chekhov_horse_stealers_gone_astray_04] The first lawyer finds and loses the portfolio while searching in the dark. (because of E5)
+- E9 [chekhov_horse_stealers_gone_astray_04] The second lawyer begins to doze off from exhaustion. (because of E7)
+- E10 [chekhov_horse_stealers_gone_astray_05] Dogs start barking, increasing the chaos while the first lawyer is still inside. (because of E5)
+- E11 [chekhov_horse_stealers_gone_astray_05] Someone climbs over the second lawyer's head into the window. (because of E10)
+- E12 [chekhov_horse_stealers_gone_astray_05] A woman with a lantern approaches the second lawyer while he is dozing. (because of E9)
+- E13 [chekhov_horse_stealers_gone_astray_05] The first lawyer finds the portfolio and announces he will leave soon. (because of E8)
+- E14 [chekhov_horse_stealers_gone_astray_06] The cottage owner confronts the first lawyer after people arrive and the noise grows. (because of E10, E11)
+- E15 [chekhov_horse_stealers_gone_astray_06] The cottage owner tells the first lawyer the location is Sicklystead, not Rottendale. (because of E14)
+- E16 [chekhov_horse_stealers_gone_astray_06] The first lawyer exclaims that he has taken the wrong turning upon learning the location. (because of E15)
+CONFLICT: Two lawyers mistakenly break into a cottage they believe is one's home, causing chaos and confrontation with the owner.
+RESOLUTION: The first lawyer realizes he is at the wrong house and offers to pay for the damage after the true location is revealed.
+THEME: Mistakes made in confusion and exhaustion lead to unintended consequences.
+TONE: Comedic and chaotic, with growing absurdity and embarrassment.
+
+== CSIs (25) ==
+scene | span | category | foreignness
+01 | Kozyavkin | names | 2
+01 | Laev | names | 2
+01 | Petya | names | 2
+01 | Verotchka | names | 2
+01 | red wine | material_culture | 2
+02 | cape | material_culture | 3
+02 | portfolio | material_culture | 3
+02 | serenade | social_culture | 2
+02 | Schubert's Serenade | names | 2
+02 | Aksinya | names | 2
+02 | my dumpling | gestures_habits | 3
+02 | my poppet | gestures_habits | 3
+02 | my little angel | gestures_habits | 2
+03 | Vera Stepanovna | names | 2
+03 | Alyosha | names | 2
+03 | give me a leg up | gestures_habits | 2
+03 | give me a hoist | gestures_habits | 2
+04 | light a match | material_culture | 2
+05 | visiting card | material_culture | 2
+06 | elder | institutions | 2
+06 | constable | institutions | 2
+06 | Rottendale | names | 3
+06 | Sicklystead | names | 3
+06 | match factory | material_culture | 2
+06 | summer visitors | social_culture | 2
+
+== PLAN ==
+- Kozyavkin (Kozyavkin) -> Amitabh [localization] (job: name of the first lawyer)
+- Laev (Laev) -> Rajiv [localization] (job: name of the second lawyer)
+- Petya (Petya) -> Bhaiya [localization] (job: familiar name used in dialogue)
+- Verotchka (Verotchka) -> Chhoti [localization] (job: wife's pet name)
+- red wine (red wine) -> thandai [localization] (job: drink associated with comfort and celebration)
+- cape (cape) -> blazer [localization] (job: outer garment removed before entry)
+- portfolio (portfolio) -> file folder [localization] (job: lost and found document case, proves profession)
+- serenade (serenade) -> qawwali [localization] (job: song to summon wife, comic performance)
+- Schubert's Serenade (Schubert's Serenade) -> Chhap Tilak [transformation] (job: specific song title, cultural reference in joke)
+- Aksinya (Aksinya) -> Lalli [localization] (job: maid or servant called by name)
+- my dumpling (my dumpling) -> meri jaan [localization] (job: affectionate pet name, comic tone)
+- my poppet (my poppet) -> jaaneman [localization] (job: affectionate pet name, comic tone)
+- my little angel (my little angel) -> sundari [localization] (job: flattering term for wife)
+- Vera Stepanovna (Vera Stepanovna) -> Sunita Devi [localization] (job: formal name for wife, mistaken identity)
+- Alyosha (Alyosha) -> Bhaiya [localization] (job: familiar name used in request)
+- give me a leg up: keep
+- give me a hoist: keep
+- light a match (light a match) -> use phone torch [localization] (job: attempt to see in the dark)
+- visiting card (visiting card) -> business card [localization] (job: proof of identity and profession)
+- elder (elder) -> pradhan [localization] (job: village authority figure)
+- constable: keep
+- Rottendale (Rottendale) -> Mirzapur [localization] (job: name of correct village, mistaken for another)
+- Sicklystead (Sicklystead) -> Sikandarpur [localization] (job: name of wrong village, punchline of location mix-up)
+- match factory (match factory) -> brick kiln [localization] (job: landmark to explain direction)
+- summer visitors (summer visitors) -> city people [localization] (job: reference to seasonal residents, social context)
+- Plucky (Plucky) -> meri himmat [localization] (job: affectionate name for wife, shows confidence)
+- Tphoo: keep
+- Whew: keep

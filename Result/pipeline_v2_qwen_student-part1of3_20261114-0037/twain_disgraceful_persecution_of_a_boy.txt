@@ -1,0 +1,96 @@
+STORY: twain_disgraceful_persecution_of_a_boy
+
+== SKELETON ==
+CHARACTERS:
+- the boy (C1): a well-dressed boy on his way to Sunday-school. Arc: goes from acting in accordance with societal teachings to being punished by the same society
+- the authorities (C2): the city officials and police
+- the public (C3): the community influenced by media and prejudice
+- the Chinaman (C4): a foreign man subjected to abuse and injustice
+- the parents (C5): the boy's intelligent, well-to-do parents; parents of the boy
+- the reporters (C6): the journalists who glorify police actions
+- the police (C7): the officers who selectively enforce laws; agents of the authorities
+EVENTS:
+- E1 [twain_disgraceful_persecution_of_a_boy_01] a well-dressed boy is arrested and imprisoned for throwing stones at a foreign man
+- E2 [twain_disgraceful_persecution_of_a_boy_01] the boy has access to newspapers that promote anti-foreign sentiment
+- E3 [twain_disgraceful_persecution_of_a_boy_01] the boy learns that foreign miners are taxed unfairly while others are not (because of E2)
+- E4 [twain_disgraceful_persecution_of_a_boy_01] the boy learns that tax collectors sometimes collect the same tax twice from foreign miners (because of E2)
+- E5 [twain_disgraceful_persecution_of_a_boy_02] the boy learns that a white man who steals is merely expelled, but a foreign man who steals is hanged (because of E2)
+- E6 [twain_disgraceful_persecution_of_a_boy_02] the boy learns that foreign men are lynched when unexplained crimes occur (because of E2)
+- E7 [twain_disgraceful_persecution_of_a_boy_02] the boy learns that police are praised for arresting foreign men for trivial offenses (because of E2)
+- E8 [twain_disgraceful_persecution_of_a_boy_03] the boy learns that foreign men must pay an excessive fee for mandatory medical treatment upon arrival (because of E2)
+- E9 [twain_disgraceful_persecution_of_a_boy_03] the boy learns that foreign men have no legal or social protections (because of E2)
+- E10 [twain_disgraceful_persecution_of_a_boy_03] the boy believes he is doing a virtuous act by stoning a foreign man (because of E3, E4, E5, E6, E7, E8, E9)
+- E11 [twain_disgraceful_persecution_of_a_boy_04] the boy is punished for doing what society implicitly encourages (because of E10)
+- E12 [twain_disgraceful_persecution_of_a_boy_04] the boy recalls seeing police tolerate violence against foreign men by local workers
+- E13 [twain_disgraceful_persecution_of_a_boy_04] a specific incident of extreme violence against a foreign man is suppressed by the press
+- E14 [twain_disgraceful_persecution_of_a_boy_05] the city authorities issue an order to arrest any boy who attacks a foreign man (because of E11)
+- E15 [twain_disgraceful_persecution_of_a_boy_05] the police benefit from the new order because arresting boys is safe and brings media praise (because of E14)
+- E16 [twain_disgraceful_persecution_of_a_boy_05] the media continues to glorify police actions, now including arrests of boys (because of E15)
+CONFLICT: a boy is punished for acting on the racist values that society, through media and institutions, has taught him.
+RESOLUTION: the authorities issue a new rule to arrest boys who attack foreign men, but the underlying hypocrisy and systemic injustice remain unchanged.
+THEME: societal hypocrisy in condemning individual acts of cruelty while perpetuating systemic oppression.
+TONE: satirical and indignant, exposing moral double standards through irony
+
+== CSIs (28) ==
+scene | span | category | foreignness
+01 | San Francisco | names | 2
+01 | Sunday-school | institutions | 3
+01 | Chinamen | names | 2
+01 | California | names | 2
+01 | John the foreigner | names | 3
+01 | Patrick the foreigner | names | 3
+01 | Mongol | names | 3
+01 | Celt | names | 3
+02 | Spaniards | names | 2
+02 | Mexicans | names | 2
+02 | Portuguese | names | 2
+02 | Hondurans | names | 3
+02 | Peruvians | names | 3
+02 | Chileans | names | 3
+02 | sluice-box | material_culture | 3
+02 | Pacific coast | names | 2
+02 | the Argus-eyed officer So-and-so | names | 3
+02 | the gallant officer Such-and-such-a-one | names | 3
+02 | almond-eyed son of Confucius | slang_idiom | 3
+02 | forty-dollar policeman | currency_units | 3
+03 | ten dollars | currency_units | 3
+03 | fifty cents | currency_units | 3
+03 | Constitution | institutions | 3
+04 | Gold Refinery | names | 3
+04 | Brannan Street | names | 3
+04 | half a brick | material_culture | 2
+04 | San Francisco journal | names | 2
+05 | Master Tommy Jones | names | 3
+
+== PLAN ==
+- San Francisco (San Francisco) -> Varanasi [localization] (job: setting of the original incident, implies a modern city with systemic bias)
+- Sunday school (Sunday-school) -> Sanskrit pathshala [transformation] (job: shows boy is morally instructed, well-mannered, not criminal)
+- Chinamen (Chinamen) -> Nepali worker [localization] (job: target of racial abuse and systemic injustice)
+- California (California) -> Uttar Pradesh [localization] (job: jurisdiction imposing unfair laws on foreigners)
+- Mongol (Mongol) -> Gorkha [transformation] (job: racial slur implying inferiority and foreignness)
+- Celt (Celt) -> Punjabi [localization] (job: contrasts racially privileged foreigner)
+- Spaniards (Spaniards) -> Bihari [localization] (job: part of list defining 'white man' as broad category)
+- Mexicans (Mexicans) -> Marwari [localization] (job: part of list defining privileged 'white man')
+- Portuguese (Portuguese) -> Sindhi [localization] (job: part of list defining privileged 'white man')
+- Hondurans (Hondurans) -> Bodo [localization] (job: exotic foreigner in list, adds absurdity)
+- Peruvians (Peruvians) -> Mizo [localization] (job: exotic foreigner in list, adds absurdity)
+- Chileans (Chileans) -> Naga [localization] (job: exotic foreigner in list, adds absurdity)
+- sluice box (sluice-box) -> river sand extraction site [localization] (job: site of theft, symbol of mining economy)
+- Pacific coast (Pacific coast) -> Gangetic plain [localization] (job: vast region where injustice is widespread)
+- So-and-so (the Argus-eyed officer So-and-so) -> Officer Sharma [localization] (job: generic name for praised police officer)
+- Such-and-such-a-one (the gallant officer Such-and-such-a-one) -> Officer Verma [localization] (job: generic name for praised police officer)
+- almond-eyed son of Confucius (almond-eyed son of Confucius) -> flat-nosed Gorkha [transformation] (job: derogatory, exoticizing term for Chinese man)
+- Constitution: keep
+- Gold Refinery (Gold Refinery) -> glass bangle factory [localization] (job: industrial site where police tolerate violence)
+- Brannan Street (Brannan Street) -> Godowlia [localization] (job: specific location of past violence)
+- San Francisco journal (San Francisco journal) -> Varanasi daily [localization] (job: media outlet suppressing truth for profit)
+- Tommy Jones (Master Tommy Jones) -> Master Arjun [localization] (job: generic name for boy arrested later)
+- dollar: keep
+- Chinese: keep
+- cent: keep
+- Chinaman: keep
+- John: keep
+- Irish: keep
+- America: keep
+- brick: keep
+- Patrick: keep

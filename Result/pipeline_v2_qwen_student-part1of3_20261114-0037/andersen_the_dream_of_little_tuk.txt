@@ -1,0 +1,112 @@
+STORY: andersen_the_dream_of_little_tuk
+
+== SKELETON ==
+CHARACTERS:
+- Tuk (C1): the young boy; brother of Augusta. Arc: grows from anxious and overwhelmed to peaceful and confident
+- Augusta (C2): the younger sister; sister of Tuk. Arc: transforms from a dependent child to a prophetic figure in a dream
+- the mother (C3): the mother; mother of Tuk; mother of Augusta
+- the old washerwoman (C4): the elderly neighbor. Arc: appears as a benevolent helper and later a grateful recipient of kindness
+- C5 (C5): a hen from a town
+- C6 (C6): a wooden popinjay
+- C7 (C7): a seaman
+- C8 (C8): a king
+- C9 (C9): an old peasant-woman. Arc: transforms into a frog and back, lulling the boy to sleep
+- C10 (C10): a knight
+EVENTS:
+- E1 [andersen_the_dream_of_little_tuk_01] the young boy holds his younger sister while trying to study his geography lesson
+- E2 [andersen_the_dream_of_little_tuk_01] the mother asks the young boy to help the old washerwoman carry water
+- E3 [andersen_the_dream_of_little_tuk_01] the young boy helps the old washerwoman and returns home in the dark (because of E2)
+- E4 [andersen_the_dream_of_little_tuk_02] the young boy places his geography book under his pillow and lies down to sleep (because of E3)
+- E5 [andersen_the_dream_of_little_tuk_02] the old washerwoman appears in a vision and promises help for the lesson (because of E4)
+- E6 [andersen_the_dream_of_little_tuk_02] a hen from a town appears and speaks about the number of inhabitants and a past battle (because of E5)
+- E7 [andersen_the_dream_of_little_tuk_03] a wooden popinjay falls and claims the number of inhabitants based on the nails in its body (because of E6)
+- E8 [andersen_the_dream_of_little_tuk_03] the wooden popinjay mentions a famous sculptor living nearby (because of E7)
+- E9 [andersen_the_dream_of_little_tuk_03] the young boy rides with a knight to a once-great town that crumbles into a small poor place (because of E8)
+- E10 [andersen_the_dream_of_little_tuk_04] a seaman from a growing town appears and speaks of progress, pride, and a poet (because of E9)
+- E11 [andersen_the_dream_of_little_tuk_05] a king appears by fountains and commands to remember the diet (because of E10)
+- E12 [andersen_the_dream_of_little_tuk_06] an old peasant-woman from a quiet town speaks of history and education (because of E11)
+- E13 [andersen_the_dream_of_little_tuk_06] the old peasant-woman transforms into a frog and speaks in a monotone that lulls the young boy to sleep (because of E12)
+- E14 [andersen_the_dream_of_little_tuk_07] the younger sister appears in a dream as a flying figure who prophesies the young boy's future (because of E13)
+- E15 [andersen_the_dream_of_little_tuk_07] the king interrupts the prophecy with the command to remember the diet (because of E14)
+- E16 [andersen_the_dream_of_little_tuk_07] the young boy wakes and suddenly knows his geography lesson (because of E15)
+- E17 [andersen_the_dream_of_little_tuk_07] the old washerwoman appears and thanks the young boy for his kindness (because of E16)
+CONFLICT: the young boy struggles to learn his lesson while caring for his sister and lacking light to study, fearing failure.
+RESOLUTION: through dreams influenced by his kindness and the wisdom of symbolic figures, he learns the lesson and gains inner peace.
+THEME: acts of kindness and quiet perseverance are rewarded with inner knowledge and hope for the future.
+TONE: dreamlike, gentle, and subtly moral, blending fantasy with quiet realism
+
+== CSIs (29) ==
+scene | span | category | foreignness
+01 | Charles | names | 2
+01 | Zealand | names | 3
+01 | candle | material_culture | 2
+01 | fountain | material_culture | 3
+02 | Kjoge | names | 3
+02 | Kickery-ki! kluk! kluk! kluk! | slang_idiom | 3
+03 | Prastoe | names | 3
+03 | popinjay | material_culture | 3
+03 | Thorwaldsen | names | 3
+03 | Bordingborg | names | 3
+03 | King Waldemar | names | 3
+03 | maids of honor | social_culture | 3
+04 | Corsor | names | 3
+04 | seaman | social_culture | 2
+04 | midshipman | social_culture | 3
+04 | steam-boats | material_culture | 3
+04 | stagecoaches | material_culture | 3
+04 | Baggesen | names | 3
+05 | Roeskilde | names | 3
+05 | King Hroar | names | 3
+05 | diet | institutions | 3
+06 | Soroe | names | 3
+06 | Holberg | names | 3
+06 | Absalon | names | 3
+06 | Hebrew, Greek | institutions | 3
+06 | Hauch | names | 3
+06 | Ingemann | names | 3
+06 | Croak! croak! | slang_idiom | 3
+07 | cock-a-doodle-doo | slang_idiom | 2
+
+== PLAN ==
+- Charles (Charles) -> Chandan [localization] (job: boy's real name, mispronounced as Tuk)
+- Tuk: keep
+- Augusta (Augusta) -> Gauri [localization] (job: sister's name, contrasts with Tuk)
+- Tukey: keep
+- Zealand (Zealand) -> Awadh [localization] (job: region to memorize for geography lesson)
+- candle (candle) -> diya [localization] (job: light for studying, unaffordable)
+- fountain (fountain) -> stepwell [localization] (job: distant water source)
+- Kjoge (Kjoge) -> Kannauj [localization] (job: origin of the hen, gives town identity)
+- Kickery-ki kluk kluk (Kickery-ki! kluk! kluk! kluk!) -> Kachra-ki! kuk-kuk-kuk! [transformation] (job: hen's speech, comic sound)
+- Prastoe (Prastoe) -> Prayagraj [localization] (job: origin of popinjay, town reference)
+- popinjay (popinjay) -> wooden peacock [localization] (job: wooden bird, falls and speaks)
+- Thorwaldsen (Thorwaldsen) -> Rajdev [localization] (job: famous sculptor nearby)
+- Bordingborg (Bordingborg) -> Vidisha [localization] (job: once-great town, now poor)
+- King Waldemar (King Waldemar) -> Raja Vikram [localization] (job: king in dream, symbol of past glory)
+- maids of honor (maids of honor) -> dancing girls [localization] (job: dancers in royal dream)
+- Corsor (Corsor) -> Kanpur [localization] (job: rising town with progress)
+- seaman (seaman) -> railway worker [localization] (job: messenger of progress and pride)
+- midshipman: leave out
+- steam-boats (steam-boats) -> trains [localization] (job: symbol of modern transport)
+- stagecoaches (stagecoaches) -> tongas [localization] (job: older transport, now replaced)
+- Baggesen (Baggesen) -> Maithili Sharan [localization] (job: famous poet from town)
+- Roeskilde (Roeskilde) -> Sarnath [localization] (job: town near fountains and king)
+- King Hroar (King Hroar) -> Raja Harishchandra [localization] (job: ancient king by fountains)
+- diet (diet) -> dharma [transformation] (job: repeated command, mnemonic device)
+- Soroe (Soroe) -> Shravasti [localization] (job: quiet town with history)
+- Holberg (Holberg) -> Bharatendu [localization] (job: famous playwright)
+- Absalon (Absalon) -> Chanakya [localization] (job: historical figure in stories)
+- Hebrew Greek (Hebrew, Greek) -> Sanskrit, Persian [localization] (job: subjects taught in school)
+- Hauch (Hauch) -> Suryakant [localization] (job: poet turned professor)
+- Ingemann (Ingemann) -> Sumitranandan [localization] (job: poet turned professor)
+- Croak croak (Croak! croak!) -> Bol bolo! bol bolo! [transformation] (job: frog's speech, lulls to sleep)
+- cock-a-doodle-doo (cock-a-doodle-doo) -> kuk-rookoo! [localization] (job: sound waking the boy)
+- British (British) -> Mughal [localization] (job: invading force in historical battle)
+- Danish (Danish) -> local rebels [localization] (job: local militia defending town)
+- Denmark (Denmark) -> Uttar Pradesh [localization] (job: country where sculptor lives)
+- English (English) -> Mughal [localization] (job: invading troops)
+- Kjoger (Kjoger) -> Kannauji [localization] (job: hen's origin, town identity)
+- Kribledy (Kribledy) -> Khidki se! dhapp! [transformation] (job: nonsense word, comic fall)
+- London (London) -> Kashi [localization] (job: expression for wonder or reward)
+- Moliere (Moliere) -> Bharatendu [localization] (job: comparative fame of playwright)
+- Soe (Soe) -> haveli [localization] (job: manor near sculptor's home)
+- Sorbe (Sorbe) -> Siddharthnagar [localization] (job: quiet, still town)

@@ -1,0 +1,148 @@
+STORY: o_henry_voice_city_a_philistine_in_bohemia
+
+== SKELETON ==
+CHARACTERS:
+- Katy (C1): the youngest daughter; daughter of Mrs. Dempsey. Arc: moves from suspicion and class-based hesitation to relief and affection upon learning the truth of her suitor's identity
+- Mrs. Dempsey (C2): a landlady and mother; mother of Katy
+- Mr. Brunelli (C3): a lodger. Arc: reveals his true identity and profession, shifting from mysterious suitor to open declarer of love
+- Flaherty (C4): a waiter
+EVENTS:
+- E1 [01] The city district is described as a haven for foreign exiles with pretensions and hidden identities.
+- E2 [02] Mrs. Dempsey and her daughter Katy struggle to make ends meet running a furnished-room house.
+- E3 [02] Mr. Brunelli lives as a lodger in the house, distinguished by his fine clothes and punctual rent payments.
+- E4 [03] Katy expresses suspicion that Mr. Brunelli may be a nobleman avoiding rent, like others she has known. (because of E3)
+- E5 [03] Mr. Brunelli invites Katy to dine out, suggesting a significant development in their relationship. (because of E4)
+- E6 [03] The restaurant 'Tonio's is introduced as an exclusive, secretive place that pretends to reject customers while profiting from them.
+- E7 [04] Mr. Brunelli brings Katy to the hidden restaurant through a basement entrance. (because of E5)
+- E8 [04] Mr. Brunelli is recognized by the crowd as 'Tonio' and receives enthusiastic applause before entering the kitchen. (because of E7)
+- E9 [05] Flaherty serves Katy an elaborate meal brought specially by the chef's attention. (because of E8)
+- E10 [05] Katy becomes distressed, fearing Mr. Brunelli is a titled foreigner who cannot afford rent. (because of E9)
+- E11 [06] Mr. Brunelli, now in chef's attire, inspects and perfects dishes for guests, confirming his role as the chef. (because of E8)
+- E12 [06] Guests show great admiration for Mr. Brunelli, treating him as a celebrated figure. (because of E11)
+- E13 [07] Mr. Brunelli returns to Katy's table and reveals his identity as Antonio Brunelli, the chef 'Tonio'. (because of E11)
+- E14 [07] Mr. Brunelli declares his love and proposes marriage to Katy. (because of E13)
+- E15 [07] Katy accepts the proposal with relief, admitting she had feared he was a penniless nobleman. (because of E14)
+CONFLICT: Katy hesitates to accept Mr. Brunelli's affection because she suspects he is a nobleman with no money, when in fact he is a working chef of high repute.
+RESOLUTION: Mr. Brunelli reveals he is the celebrated chef 'Tonio', resolving Katy's fears and leading to her joyful acceptance of his proposal.
+THEME: True worth lies in honest work and character, not in titles or appearances.
+TONE: humorous and satirical, with affectionate mockery of social pretensions and Bohemian culture
+
+== CSIs (52) ==
+scene | span | category | foreignness
+01 | George Washington | names | 1
+01 | Union Square | names | 2
+01 | Broadway | names | 1
+01 | Fourteenth Street | names | 2
+01 | Italy, Poland, the former Spanish possessions and the polyglot tribes of Austria-Hungary | names | 2
+01 | vaudeville | social_culture | 3
+01 | table d'hôte | material_culture | 3
+01 | doughnuts | material_culture | 2
+01 | upper Fifth Avenue | names | 2
+01 | coronets and crests | institutions | 3
+02 | Katy Dempsey | names | 1
+02 | Mrs. Dempsey | names | 1
+02 | Irish stew | material_culture | 2
+02 | Croton | material_culture | 3
+02 | Mr. Brunelli | names | 1
+02 | yellow tie | material_culture | 2
+02 | raiment | material_culture | 2
+02 | red dressing gown with green tassels | material_culture | 2
+03 | Mr. Kipling | names | 1
+03 | Alderman | institutions | 3
+03 | Dago | offensive | 3
+03 | Frinch nobleman | names | 2
+03 | Mrs. Toole | names | 1
+03 | Sunday pants | material_culture | 2
+03 | Bastile | names | 3
+03 | chat-taw | slang_idiom | 3
+03 | début | festival_rituals | 3
+03 | New York's Bohemia | names | 3
+03 | 'Tonio | names | 1
+03 | spaghetti | material_culture | 2
+03 | Banco di-- something with many gold vowels | names | 3
+04 | electric button | material_culture | 1
+04 | basement door | material_culture | 2
+04 | wash of clothes | material_culture | 2
+04 | ragout | material_culture | 3
+04 | 40 cents | currency_units | 1
+04 | 10 cents | currency_units | 1
+05 | table d'hôters | social_culture | 3
+05 | El Dorado | names | 3
+05 | claret | material_culture | 3
+05 | California | names | 1
+05 | plumes | material_culture | 3
+05 | Garsong | slang_idiom | 3
+05 | We, monseer | slang_idiom | 3
+05 | Hello, Mame | slang_idiom | 3
+05 | Flaherty | names | 1
+06 | filet mignon | material_culture | 3
+06 | Jeffriesonian elbows | names | 3
+06 | yachting cap | material_culture | 3
+07 | raspberry roll with Burgundy sauce | material_culture | 3
+07 | Burgundy | material_culture | 3
+07 | Andy | names | 1
+
+== PLAN ==
+- George Washington (George Washington) -> Mahatma Gandhi [localization] (job: symbol of foreign authority overlooking a cultural enclave)
+- Union Square (Union Square) -> Dashashwamedh Ghat [localization] (job: cultural hub for exiles and artists)
+- Broadway (Broadway) -> Assi Ghat Road [localization] (job: major urban thoroughfare with transit)
+- Fourteenth Street (Fourteenth Street) -> Bhelupur Main Road [localization] (job: urban location near cultural district)
+- Italy (Italy, Poland, the former Spanish possessions and the polyglot tribes of Austria-Hungary) -> Nepal and Bangladesh [transformation] (job: source of foreign exiles with pretensions)
+- vaudeville (vaudeville) -> Ramleela performance [localization] (job: popular entertainment mocking cultural pretensions)
+- table d'hôte (table d'hôte; table d'hôters) -> thali meal [localization] (job: affordable fixed-menu meal for bohemians)
+- doughnuts (doughnuts) -> litti [localization] (job: cheap food sold instead of noble daughters)
+- Fifth Avenue (upper Fifth Avenue) -> Cantonment area [localization] (job: luxury shopping street symbolizing elite taste)
+- coronets and crests (coronets and crests) -> family crests on wedding invitations [localization] (job: symbols of noble pretension without real value)
+- Katy Dempsey (Katy Dempsey) -> Kajal Verma [localization] (job: young woman with romantic fears about status)
+- Mrs. Dempsey (Mrs. Dempsey) -> Mrs. Verma [localization] (job: landlady managing a boarding house)
+- Irish stew (Irish stew) -> arhar dal with rice [localization] (job: humble daily meal indicating poverty)
+- Croton (Croton) -> municipal tap water [localization] (job: municipal water supply with low status)
+- Mr. Brunelli (Mr. Brunelli) -> Mr. Verma [localization] (job: lodger with mysterious noble air)
+- yellow tie (yellow tie) -> saffron scarf [localization] (job: sign of foreign fashion and distinction)
+- raiment (raiment) -> Banarasi silk kurta [localization] (job: fine clothes suggesting noble status)
+- dressing gown (red dressing gown with green tassels) -> silk angarkha [localization] (job: loungewear showing indulgent lifestyle)
+- Mr. Kipling: leave out
+- Alderman (Alderman) -> municipal councillor [localization] (job: local politician symbolizing civic duty)
+- Dago (Dago) -> Bihari accent [transformation] (job: slur suggesting foreignness and suspicion)
+- Frinch nobleman (Frinch nobleman) -> Nepali nobleman [localization] (job: foreign noble with false pretensions)
+- Mrs. Toole (Mrs. Toole) -> Mrs. Chatterjee [localization] (job: landlady with prior tenant story)
+- Sunday pants (Sunday pants) -> wedding sherwani [localization] (job: valued clothing used as collateral)
+- Bastile (Bastile) -> Patanjali certificate [localization] (job: symbol of noble heritage used as joke)
+- chat-taw (chat-taw) -> yoga diploma [transformation] (job: slang for heirloom or fake relic)
+- début (début) -> engagement party [localization] (job: formal entrance into society)
+- Bohemia (New York's Bohemia) -> Sankat Mochan artists' colony [localization] (job: artistic, pretentious cultural district)
+- spaghetti (spaghetti) -> kachori sabzi [localization] (job: signature dish showing culinary mastery)
+- Banco di-- (Banco di-- something with many gold vowels) -> Punjab National Bank locker [localization] (job: foreign bank name suggesting wealth)
+- electric button (electric button) -> doorbell [localization] (job: mechanism to open exclusive entrance)
+- basement door (basement door) -> courtyard gate [localization] (job: hidden entrance to secret restaurant)
+- wash of clothes (wash of clothes) -> laundry on line near kitchen [transformation] (job: visual pun on 'ragout')
+- ragout (ragout) -> ragda [transformation] (job: wordplay target with 'rag' and 'stew')
+- cents (40 cents; 10 cents) -> rupees [localization] (job: currency for joke about price and tip)
+- El Dorado (El Dorado) -> Kashi Vishwanath prasad [localization] (job: mythical place of gastronomic dreams)
+- claret (claret) -> imported whiskey [localization] (job: foreign wine symbolizing elite taste)
+- California (California) -> Dubai [localization] (job: place of failed dreams)
+- plumes (plumes) -> embroidered turban [localization] (job: exaggerated fashion in bohemian setting)
+- Garsong (Garsong) -> Bhaiya! [transformation] (job: waiter call showing faux-French pretension)
+- We, monseer (We, monseer) -> Sir jee! [transformation] (job: mock-French waiter phrase)
+- Hello, Mame (Hello, Mame) -> Madam jee! [transformation] (job: faux-French greeting in bohemian scene)
+- Flaherty (Flaherty) -> Raju [localization] (job: waiter serving protagonist)
+- filet mignon (filet mignon) -> paneer tikka [localization] (job: luxury dish showing special treatment)
+- Jeffriesonian: leave out
+- yachting cap (yachting cap) -> white turban [localization] (job: distinctive chef's headgear)
+- Burgundy sauce (raspberry roll with Burgundy sauce) -> rose syrup [localization] (job: luxurious sauce on dessert)
+- Burgundy (Burgundy) -> gulkand [localization] (job: foreign wine name in dessert)
+- Andy (Andy) -> Tota [localization] (job: term of endearment in romantic moment)
+- Antonio (Antonio) -> Amit Verma [localization] (job: chef's real name revealed in climax)
+- Bohemian (Bohemian) -> artist [localization] (job: artist type frequenting avant-garde spots)
+- Bohemians (Bohemians) -> artists [localization] (job: group of artists in cultural enclave)
+- Bravo (Bravo) -> Waah waah! [transformation] (job: applause cry for performer)
+- Congressmen (Congressmen) -> MLAs [localization] (job: source of witty political sayings)
+- Evansville: leave out
+- General (General) -> General [localization] (job: military title in cultural reference)
+- Haute: leave out
+- Latin (Latin) -> romantic nature [transformation] (job: temperament explaining romantic action)
+- Lucullian (Lucullian) -> royal banquet [localization] (job: suggests luxurious, elaborate meal)
+- Terre: leave out
+- Titles (Titles) -> honorifics [localization] (job: noble pretensions in exile community)
+- Yorker (Yorker) -> Varanasi resident [localization] (job: urbanite with specific cultural aspiration)
+- 'Tonio: keep

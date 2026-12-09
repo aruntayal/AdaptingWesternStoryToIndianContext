@@ -1,0 +1,57 @@
+STORY: twain_aurelia_s_unfortunate_young_man
+
+== SKELETON ==
+CHARACTERS:
+- Aurelia Maria (C1): the young woman engaged to the injured man; fiancée of Williamson Breckinridge Caruthers. Arc: She begins with deep love and compassion, endures repeated emotional trials due to her partner's escalating injuries, and evolves into someone facing a practical and moral dilemma about commitment, duty, and self-preservation.
+- Williamson Breckinridge Caruthers (C2): the young man who suffers repeated accidents; fiancé of Aurelia Maria. Arc: He starts as a healthy suitor, then undergoes a series of severe physical losses due to repeated accidents, becoming increasingly disabled while remaining passive in the face of his fate.
+EVENTS:
+- E1 [twain_aurelia_s_unfortunate_young_man_01] A young woman meets and falls in love with a man who is six years older than she.
+- E2 [twain_aurelia_s_unfortunate_young_man_01] The couple becomes engaged with the approval of their families. (because of E1)
+- E3 [twain_aurelia_s_unfortunate_young_man_01] The man contracts a severe illness that disfigures his face, leading the woman to consider ending the engagement. (because of E2)
+- E4 [twain_aurelia_s_unfortunate_young_man_02] Out of pity, the woman decides to postpone the wedding and give her fiancé another chance. (because of E3)
+- E5 [twain_aurelia_s_unfortunate_young_man_02] The man breaks one leg in an accident and has it amputated above the knee. (because of E4)
+- E6 [twain_aurelia_s_unfortunate_young_man_02] Despite the injury, the woman chooses to extend the engagement again. (because of E5)
+- E7 [twain_aurelia_s_unfortunate_young_man_02] The man loses one arm in a cannon accident and later the other in a machinery accident. (because of E6)
+- E8 [twain_aurelia_s_unfortunate_young_man_02] The woman feels emotional strain but resolves to continue the engagement. (because of E7)
+- E9 [twain_aurelia_s_unfortunate_young_man_02] The man develops an illness that causes him to lose the use of one eye. (because of E8)
+- E10 [twain_aurelia_s_unfortunate_young_man_02] The woman's family urges her to end the engagement, but she decides to extend it once more. (because of E9)
+- E11 [twain_aurelia_s_unfortunate_young_man_03] The man breaks his remaining leg. (because of E10)
+- E12 [twain_aurelia_s_unfortunate_young_man_03] The woman renews her commitment despite the worsening situation. (because of E11)
+- E13 [twain_aurelia_s_unfortunate_young_man_03] The man is scalped in an attack, losing all his hair. (because of E12)
+- E14 [twain_aurelia_s_unfortunate_young_man_03] The woman still claims to love what remains of her fiancé but faces strong opposition from her parents. (because of E13)
+- E15 [twain_aurelia_s_unfortunate_young_man_03] The woman's parents object to the marriage due to financial concerns and the man's inability to work. (because of E14)
+- E16 [twain_aurelia_s_unfortunate_young_man_04] The woman writes to a stranger for advice, expressing deep emotional conflict about what to do. (because of E15)
+- E17 [twain_aurelia_s_unfortunate_young_man_04] The advisor suggests providing artificial limbs and other aids to give the man another trial period. (because of E16)
+- E18 [twain_aurelia_s_unfortunate_young_man_04] The advisor reasons that if the man survives the trial, marriage could proceed, but if he dies, the woman would be free with little loss. (because of E17)
+CONFLICT: A woman struggles to decide whether to continue her engagement to a man who has suffered repeated, severe physical injuries through a series of accidents, facing emotional, social, and financial pressures.
+RESOLUTION: An advisor suggests a pragmatic solution: equip the man with prosthetics and give him a final trial period, after which the woman can decide based on his survival and stability.
+THEME: The limits of loyalty and love in the face of relentless misfortune, and the tension between emotional commitment and practical reality.
+TONE: Satirical and darkly humorous, with a surface of concern masking an underlying critique of sentimentality and endurance.
+
+== CSIs (12) ==
+scene | span | category | foreignness
+01 | San José | names | 2
+01 | Aurelia Maria | names | 2
+01 | New Jersey | names | 2
+01 | Williamson Breckinridge Caruthers | names | 3
+01 | waffle-mold | material_culture | 3
+02 | Fourth of July | festivals_rituals | 3
+02 | carding-machine | material_culture | 3
+03 | Owens River Indians | names | 3
+04 | wooden arms | material_culture | 2
+04 | wooden legs | material_culture | 2
+04 | glass eye | material_culture | 2
+04 | wig | material_culture | 2
+
+== PLAN ==
+- San José: leave out
+- Aurelia Maria (Aurelia Maria) -> Ananya Verma [localization]
+- New Jersey: leave out
+- Williamson Breckinridge Caruthers (Williamson Breckinridge Caruthers) -> Aditya Rajvanshi [localization]
+- waffle-mold: leave out
+- Fourth of July: leave out
+- carding-machine (carding-machine) -> cotton gin machine [localization]
+- Owens River Indians: leave out
+- wooden limbs (wooden arms; wooden legs) -> wooden legs [localization]
+- glass eye (glass eye) -> glass eye [localization]
+- wig (wig) -> turban [localization]

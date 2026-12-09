@@ -1,0 +1,43 @@
+STORY: grimm_the_mouse_the_bird_and_the_sausage
+
+== SKELETON ==
+CHARACTERS:
+- bird (C1): one of the three partners; housemate of mouse; housemate of sausage. Arc: changes from content worker to dissatisfied rebel, then to regretful participant in failure
+- mouse (C2): one of the three partners; housemate of bird; housemate of sausage. Arc: remains diligent but becomes victim of a failed new system
+- sausage (C3): one of the three partners; housemate of bird; housemate of mouse. Arc: dies due to being placed in an unsuitable role
+EVENTS:
+- E1 [grimm_the_mouse_the_bird_and_the_sausage_01] The mouse, bird, and sausage form a partnership and divide household tasks among themselves.
+- E2 [grimm_the_mouse_the_bird_and_the_sausage_01] The bird performs his task of gathering fuel while the mouse fetches water and the sausage cooks. (because of E1)
+- E3 [grimm_the_mouse_the_bird_and_the_sausage_01] The bird talks to another bird who criticizes the division of labor and suggests the bird is being exploited. (because of E2)
+- E4 [grimm_the_mouse_the_bird_and_the_sausage_02] The bird refuses to gather fuel anymore, wanting to change the work arrangement. (because of E3)
+- E5 [grimm_the_mouse_the_bird_and_the_sausage_02] The three partners draw lots to reassign their tasks. (because of E4)
+- E6 [grimm_the_mouse_the_bird_and_the_sausage_02] The sausage goes to gather wood and does not return. (because of E5)
+- E7 [grimm_the_mouse_the_bird_and_the_sausage_02] The bird flies out to search for the sausage and learns that a dog has eaten him. (because of E6)
+- E8 [grimm_the_mouse_the_bird_and_the_sausage_02] The bird returns and tells the mouse that the sausage is dead. (because of E7)
+- E9 [grimm_the_mouse_the_bird_and_the_sausage_03] The mouse attempts to cook by entering the pot as the sausage once did. (because of E8)
+- E10 [grimm_the_mouse_the_bird_and_the_sausage_03] The mouse dies after jumping into the boiling pot. (because of E9)
+- E11 [grimm_the_mouse_the_bird_and_the_sausage_03] The bird returns and cannot find the mouse. (because of E10)
+- E12 [grimm_the_mouse_the_bird_and_the_sausage_03] The bird panics and scatters wood across the floor. (because of E11)
+- E13 [grimm_the_mouse_the_bird_and_the_sausage_03] The scattered wood catches fire and begins to burn. (because of E12)
+- E14 [grimm_the_mouse_the_bird_and_the_sausage_03] The bird tries to fetch water to put out the fire. (because of E13)
+- E15 [grimm_the_mouse_the_bird_and_the_sausage_03] The bird drops the pail into the well and falls in after it. (because of E14)
+- E16 [grimm_the_mouse_the_bird_and_the_sausage_03] The bird drowns in the well. (because of E15)
+CONFLICT: The bird becomes dissatisfied with the division of labor after outside influence and insists on changing roles, disrupting a functioning system.
+RESOLUTION: All three partners die as a result of the new arrangement, showing the failure of the change.
+THEME: Disrupting a well-functioning system out of dissatisfaction or envy can lead to disaster.
+TONE: Cautionary and tragic
+
+== CSIs (5) ==
+scene | span | category | foreignness
+01 | sausage | material_culture | 2
+02 | dog | ecology | 2
+02 | false credentials | institutions | 3
+03 | pail | material_culture | 2
+03 | well | material_culture | 2
+
+== PLAN ==
+- sausage (sausage) -> Meat Salan [localization]
+- dog: keep
+- false credentials: leave out
+- pail (pail) -> matka [localization]
+- well (well) -> kuan [localization]

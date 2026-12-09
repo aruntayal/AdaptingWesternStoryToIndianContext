@@ -1,0 +1,87 @@
+STORY: o_henry_sixes_sevens_at_arms_with_morpheus
+
+== SKELETON ==
+CHARACTERS:
+- Tom Hopkins (C1): a man who accidentally takes a dangerous dose of a drug; close friend of Billy. Arc: goes from careless and drugged to remorseful and determined to make amends
+- Billy (C2): a medical man and friend of Tom; close friend of Tom Hopkins. Arc: goes from calm and amused to desperate and inventive, then relieved and reflective
+- Doctor Gales (C3): an experienced physician
+- the young doctor (C4): a medical resident
+- the girl (C5): a woman from Tom's past who matters to him; romantic interest of Tom Hopkins
+EVENTS:
+- E1 [o_henry_sixes_sevens_at_arms_with_morpheus_01] Tom Hopkins visits his friend Billy after a medical call.
+- E2 [o_henry_sixes_sevens_at_arms_with_morpheus_01] Tom says he feels unwell and decides to take what he believes is quinine. (because of E1)
+- E3 [o_henry_sixes_sevens_at_arms_with_morpheus_01] Tom mistakenly takes a large dose of a strong sedative instead of quinine. (because of E2)
+- E4 [o_henry_sixes_sevens_at_arms_with_morpheus_01] Billy discovers the mistake and realizes Tom is in danger. (because of E3)
+- E5 [o_henry_sixes_sevens_at_arms_with_morpheus_01] Billy calls for help and brings in two other doctors to treat Tom. (because of E4)
+- E6 [o_henry_sixes_sevens_at_arms_with_morpheus_01] The doctors perform intensive treatment to counteract the drug's effects. (because of E5)
+- E7 [o_henry_sixes_sevens_at_arms_with_morpheus_02] The doctors stabilize Tom but warn that he must stay awake for another hour. (because of E6)
+- E8 [o_henry_sixes_sevens_at_arms_with_morpheus_02] Tom begins to fall asleep despite warnings. (because of E7)
+- E9 [o_henry_sixes_sevens_at_arms_with_morpheus_02] Billy tries to keep Tom awake by talking and shaking him, but fails. (because of E8)
+- E10 [o_henry_sixes_sevens_at_arms_with_morpheus_03] Billy realizes he must stimulate Tom's mind to keep him conscious. (because of E9)
+- E11 [o_henry_sixes_sevens_at_arms_with_morpheus_03] Billy decides to provoke Tom emotionally by accusing him of betraying a woman who loves him. (because of E10)
+- E12 [o_henry_sixes_sevens_at_arms_with_morpheus_03] Billy insults Tom, claiming he abandoned a loyal woman for wealth and status. (because of E11)
+- E13 [o_henry_sixes_sevens_at_arms_with_morpheus_04] Tom becomes angry and tries to defend himself, staying awake briefly. (because of E12)
+- E14 [o_henry_sixes_sevens_at_arms_with_morpheus_04] Tom falls asleep again despite his anger. (because of E13)
+- E15 [o_henry_sixes_sevens_at_arms_with_morpheus_04] Billy continues insulting Tom to provoke a reaction and keep him awake. (because of E14)
+- E16 [o_henry_sixes_sevens_at_arms_with_morpheus_05] Tom eventually falls into a safe, natural sleep as his body recovers. (because of E15)
+- E17 [o_henry_sixes_sevens_at_arms_with_morpheus_05] Billy checks Tom's vital signs and confirms he is out of danger. (because of E16)
+- E18 [o_henry_sixes_sevens_at_arms_with_morpheus_05] The next morning, Tom wakes up and prepares to leave, unaware of the insults. (because of E17)
+- E19 [o_henry_sixes_sevens_at_arms_with_morpheus_05] Tom thanks Billy and reveals he plans to contact the woman from his past. (because of E18)
+CONFLICT: Tom is in danger of dying from a drug overdose and must be kept awake, but physical methods fail and his friend must find a psychological way to keep him conscious.
+RESOLUTION: Tom survives because his friend emotionally provokes him, and the experience leads Tom to reconnect with a person he had neglected.
+THEME: Emotional truth and personal responsibility can be awakened even in moments of physical helplessness.
+TONE: Tense and urgent at first, then ironic and reflective, ending with quiet hope.
+
+== CSIs (25) ==
+scene | span | category | foreignness
+01 | Tom Hopkins | names | 2
+01 | medical college | institutions | 2
+01 | quinine | material_culture | 2
+01 | elixir of eucalyptus | material_culture | 3
+01 | briars | material_culture | 3
+01 | morphine | material_culture | 2
+01 | Doctor Gales | names | 2
+01 | two squares away | slang_idiom | 3
+01 | citrate of caffeine | material_culture | 3
+01 | strong coffee | material_culture | 2
+01 | kicked | gestures_habits | 3
+02 | Tom | names | 2
+02 | Billy | names | 2
+02 | hum’n bird | slang_idiom | 3
+02 | jolly lot of most ’shpensive roses | slang_idiom | 3
+02 | bozzer | slang_idiom | 3
+03 | Cleopatra’s needle | names | 3
+03 | New York | names | 1
+03 | Southern gentlemen | social_norms | 3
+03 | Fifth Avenue | names | 2
+04 | loony | slang_idiom | 3
+04 | forty-seven times worse than a cad | slang_idiom | 3
+05 | white-oak chip | ecology | 3
+05 | telegraph | material_culture | 2
+05 | little girl | social_norms | 2
+
+== PLAN ==
+- Tom Hopkins (Tom Hopkins; Tom) -> Amit Verma [localization]
+- medical college: keep
+- quinine (quinine) -> giloy juice [localization]
+- elixir of eucalyptus (elixir of eucalyptus) -> adrak wali chai [localization]
+- briars: leave out
+- morphine (morphine) -> tramadol syrup [localization]
+- Doctor Gales (Doctor Gales) -> Dr. Arvind Mehrotra [localization]
+- two squares away (two squares away) -> ten minutes by rickshaw [transformation]
+- citrate of caffeine (citrate of caffeine) -> strong chai with elaichi [localization]
+- strong coffee (strong coffee) -> strong chai with elaichi [localization]
+- kicked (kicked) -> passed out [transformation]
+- Billy (Billy) -> Rahul Sharma [localization]
+- hum’n bird: leave out
+- ’shpensive roses (jolly lot of most ’shpensive roses) -> expensive red roses [transformation]
+- bozzer: leave out
+- Cleopatra’s needle: leave out
+- New York: leave out
+- Southern gentlemen: leave out
+- Fifth Avenue: leave out
+- loony (loony) -> pagal [transformation]
+- forty-seven times worse than a cad (forty-seven times worse than a cad) -> worse than a betrayer of trust [transformation]
+- white-oak chip: leave out
+- telegraph (telegraph) -> mobile phone call [localization]
+- little girl (little girl) -> young woman [transformation]

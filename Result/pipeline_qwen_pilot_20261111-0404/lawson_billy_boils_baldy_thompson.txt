@@ -1,0 +1,137 @@
+STORY: lawson_billy_boils_baldy_thompson
+
+== SKELETON ==
+CHARACTERS:
+- Baldy Thompson (C1): an older man who owns land and has worked in many jobs over his life. Arc: He remains resistant to change but reveals vulnerability through his generosity and need for intellectual connection, despite his gruff exterior.
+- C2 (C2): a traveler seeking work or food
+- C3 (C3): a worker who entertains Baldy with ideas
+EVENTS:
+- E1 [S1] Baldy Thompson, a landowner with a long history of hard work, expresses frustration about financial struggles and political distrust.
+- E2 [S1] Travelers respond sympathetically to Baldy's complaints, offering companionship if he ever leaves his land. (because of E1)
+- E3 [S1] Baldy offers food and shelter to travelers, especially those interested in political discussion. (because of E2)
+- E4 [S2] Travelers learn that pretending to agree with Baldy's political views leads to better treatment and more supplies. (because of E3)
+- E5 [S3] A young worker mistakes Baldy for a laborer and asks about working for him.
+- E6 [S3] Baldy pretends to be a wronged worker and speaks harshly about himself to discourage the young man from taking a job. (because of E5)
+- E7 [S3] Despite his harsh words, Baldy offers food to the young man. (because of E6)
+- E8 [S4] A visitor shares ideas with Baldy, pretending they are original, to gain his favor.
+- E9 [S4] Baldy allows the visitor to stay and eat, impressed by the conversation. (because of E8)
+- E10 [S4] The visitor reveals a connection to political writing, which increases Baldy's interest. (because of E9)
+- E11 [S4] Baldy gives the visitor a small coin as support for his work. (because of E10)
+- E12 [S4] It is revealed that disagreeing with Baldy is actually the best way to earn his respect. (because of E11)
+CONFLICT: Baldy Thompson resents the systems of power and money but also resists personal connection, creating tension between his harsh words and his underlying need for conversation and respect.
+RESOLUTION: People learn how to navigate Baldy's personality—either by pretending to agree or by boldly disagreeing—to receive his help and approval.
+THEME: People often hide kindness behind anger, and understanding someone's deeper needs can reveal unexpected generosity.
+TONE: Wry and observant, with a mix of humor and melancholy.
+
+== CSIs (54) ==
+scene | span | category | foreignness
+01 | Dampier | names | 3
+01 | squatter | social_culture | 3
+01 | new chum | slang_idiom | 3
+01 | swagman | social_culture | 3
+01 | drover | social_culture | 2
+01 | shearer | social_culture | 2
+01 | super | social_culture | 3
+01 | cocky | slang_idiom | 3
+01 | bank victim | social_culture | 3
+01 | parliament | institutions | 2
+01 | M.P. | institutions | 2
+01 | Labour leaders | institutions | 3
+01 | premier | institutions | 3
+01 | hard case | slang_idiom | 3
+01 | rouseabout | social_culture | 3
+01 | shed | material_culture | 3
+01 | tucker | slang_idiom | 3
+01 | burrs | ecology | 2
+01 | grass-seed | ecology | 2
+01 | threepence | currency_units | 3
+01 | roll up my swag | slang_idiom | 3
+01 | on the track | social_culture | 3
+02 | git out | slang_idiom | 2
+02 | blooming | slang_idiom | 2
+02 | swag | material_culture | 3
+02 | store | material_culture | 3
+02 | huts | material_culture | 3
+02 | dissolution of parliament | institutions | 3
+02 | electoral list | institutions | 3
+02 | nose-bag | material_culture | 3
+02 | New Year | festivals_rituals | 1
+02 | shearing stragglers | social_culture | 3
+02 | sacked them | social_culture | 2
+02 | practical joke | humour | 2
+02 | bush jokes | humour | 3
+03 | jackaroo | social_culture | 3
+03 | brother rouser | social_culture | 3
+03 | Adelaide | names | 2
+03 | Gulf country | names | 3
+03 | nigger | offensive | 3
+03 | skunk | slang_idiom | 2
+03 | sneak | slang_idiom | 2
+03 | whaler | social_culture | 3
+03 | humped bluey | slang_idiom | 3
+03 | Scabby Thompson | names | 3
+03 | tramp to hell | slang_idiom | 2
+03 | run in | institutions | 2
+03 | trespass | institutions | 2
+03 | camping on the run | social_culture | 3
+04 | literature and arts | social_culture | 2
+04 | station | material_culture | 3
+04 | mate | social_norms | 2
+04 | sovereign | currency_units | 3
+04 | wrap this in a piece of paper | gestures_habits | 2
+
+== PLAN ==
+- Dampier (Dampier) -> Ramesh [localization]
+- squatter (squatter) -> landless laborer [localization]
+- new chum (new chum) -> naya admi [localization]
+- swagman (swagman) -> migrant worker [localization]
+- drover (drover) -> cattle herder [localization]
+- shearer (shearer) -> field laborer [localization]
+- super (super) -> village elder [transformation]
+- cocky (cocky) -> zamindar [localization]
+- bank victim (bank victim) -> debt-ridden farmer [localization]
+- parliament (parliament) -> gram sabha [localization]
+- M.P. (M.P.) -> vidhayak [localization]
+- Labour (Labour leaders) -> political leaders [localization]
+- premier (premier) -> chief minister [localization]
+- hard case (hard case) -> kathor vyakti [localization]
+- rouseabout (rouseabout) -> khetal [localization]
+- shed (shed) -> kothi [localization]
+- tucker (tucker) -> khana [localization]
+- burrs (burrs) -> kantewali [localization]
+- grass-seed (grass-seed) -> dhub grass seeds [localization]
+- threepence (threepence) -> two-rupee coin [localization]
+- roll up swag (roll up my swag) -> bundle up cloth [localization]
+- on the track (on the track) -> parchai par [localization]
+- git out (git out) -> nikal [localization]
+- blooming (blooming) -> bakra [localization]
+- swag (swag) -> basta [localization]
+- store (store) -> dukaan [localization]
+- huts (huts) -> kaccha makaan [localization]
+- nose-bag (nose-bag) -> dhoti pocket [localization]
+- New Year: leave out
+- shearing stragglers (shearing stragglers) -> harvest stragglers [transformation]
+- sacked (sacked them) -> nikal diya [localization]
+- practical joke: keep
+- bush jokes (bush jokes) -> gaon ke chutkule [localization]
+- jackaroo (jackaroo) -> naujawan [localization]
+- brother rouser (brother rouser) -> bhaiyya [localization]
+- Adelaide (Adelaide) -> Prayagraj [localization]
+- Gulf country (Gulf country) -> Purvanchal [localization]
+- nigger: leave out
+- skunk (skunk) -> neele [localization]
+- sneak (sneak) -> nakab [localization]
+- whaler (whaler) -> matsyagiri [localization]
+- humped bluey (humped bluey) -> basta uthaya [localization]
+- Scabby Thompson (Scabby Thompson) -> Ramesh Chacha [localization]
+- tramp to hell (tramp to hell) -> narak ki yatra [localization]
+- run in (run in) -> thana ka sawal [localization]
+- trespass (trespass) -> ghuspaithiya [localization]
+- camping on the run (camping on the run) -> jungle mein basera [localization]
+- literature and arts (literature and arts) -> kavita aur kala [localization]
+- station (station) -> gaon ka makan [localization]
+- mate (mate) -> bhai [localization]
+- sovereign (sovereign) -> five-rupee coin [localization]
+- wrap coin in paper (wrap this in a piece of paper) -> kapde mein lipti [localization]
+- electoral list: keep
+- dissolution of parliament: keep

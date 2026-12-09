@@ -1,0 +1,40 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+grimm_king_grisly_beard_01,feast,festivals_rituals,2,word,feast,paper
+grimm_king_grisly_beard_01,dukes,institutions,3,word,dukes,paper
+grimm_king_grisly_beard_01,earls,institutions,3,word,earls,paper
+grimm_king_grisly_beard_01,as round as a tub,slang_idiom,2,word,as round as a tub,paper
+grimm_king_grisly_beard_01,maypole,material_culture,3,word,maypole,paper
+grimm_king_grisly_beard_01,What a dumpling,slang_idiom,3,word,What a dumpling,paper
+grimm_king_grisly_beard_01,Wallface,slang_idiom,3,word,Wallface,paper
+grimm_king_grisly_beard_01,Coxcomb,slang_idiom,3,word,Coxcomb,paper
+grimm_king_grisly_beard_01,"green stick, that had been laid to dry over a baker's oven",slang_idiom,3,situation,"green stick, that had been laid to dry over a baker's oven",paper
+grimm_king_grisly_beard_01,his beard is like an old mop,slang_idiom,3,situation,his beard is like an old mop,paper
+grimm_king_grisly_beard_01,Grisly-beard,names,3,word,Grisly-beard,paper
+grimm_king_grisly_beard_01,counts,institutions,3,word,counts,paper; written at the end of page 2
+grimm_king_grisly_beard_01,barons,institutions,3,word,barons,paper; written at the end of page 2
+grimm_king_grisly_beard_02,beg alms,social_culture,3,word,beg alms,paper
+grimm_king_grisly_beard_02,fiddler,social_culture,3,word,fiddler,paper
+grimm_king_grisly_beard_02,begged a boon,slang_idiom,3,word,begged a boon,paper
+grimm_king_grisly_beard_02,"I have sworn to give you to the first comer, and I will keep my word",social_norms,3,situation,"I have sworn to give you to the first comer, and I will keep my word","paper; written ""first corner"""
+grimm_king_grisly_beard_02,parson,institutions,3,word,parson,paper
+grimm_king_grisly_beard_02,green meadows,ecology,2,word,green meadows,"paper; written ""green medows"""
+grimm_king_grisly_beard_02,Grisly-beard,names,3,word,Grisly-beard,auto-repeat from scene 01
+grimm_king_grisly_beard_03,supper,material_culture,2,word,supper,paper
+grimm_king_grisly_beard_03,what a bargain,slang_idiom,2,word,what a bargain,paper
+grimm_king_grisly_beard_03,willows,ecology,3,word,willows,paper
+grimm_king_grisly_beard_03,pots and pans,material_culture,1,word,pots and pans,paper
+grimm_king_grisly_beard_03,court,institutions,1,word,court,paper
+grimm_king_grisly_beard_03,fiddler,social_culture,3,word,fiddler,auto-repeat from scene 02
+grimm_king_grisly_beard_04,earthenware,material_culture,2,word,earthenware,paper
+grimm_king_grisly_beard_04,kitchen-maid,social_culture,2,word,kitchen-maid,paper
+grimm_king_grisly_beard_04,meat,material_culture,1,word,meat,paper
+grimm_king_grisly_beard_05,golden clothes,material_culture,1,word,golden clothes,paper
+grimm_king_grisly_beard_05,he took her by the hand,gestures_habits,3,situation,he took her by the hand,paper
+grimm_king_grisly_beard_05,partner in the dance,social_culture,2,word,partner in the dance,paper
+grimm_king_grisly_beard_05,chamberlains,institutions,3,word,chamberlains,paper
+grimm_king_grisly_beard_05,robes,material_culture,3,word,robes,paper
+grimm_king_grisly_beard_05,marriage feast,festivals_rituals,2,word,marriage feast,paper
+grimm_king_grisly_beard_05,Grisly-beard,names,3,word,Grisly-beard,auto-repeat from scene 01
+grimm_king_grisly_beard_05,fiddler,social_culture,3,word,fiddler,auto-repeat from scene 02
+grimm_king_grisly_beard_05,court,institutions,1,word,court,auto-repeat from scene 03
+grimm_king_grisly_beard_05,meats,material_culture,1,word,meat,auto-repeat from scene 04

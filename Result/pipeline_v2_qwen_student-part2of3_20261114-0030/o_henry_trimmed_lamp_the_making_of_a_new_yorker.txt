@@ -1,0 +1,112 @@
+STORY: o_henry_trimmed_lamp_the_making_of_a_new_yorker
+
+== SKELETON ==
+CHARACTERS:
+- Raggles (C1): a poet and wanderer. Arc: from believing the city is heartless to recognizing its hidden compassion
+- elderly gentleman (C2): a symbol of the city's wealth and frigid unconcern. Arc: revealed as compassionate
+- elegant woman (C3): a symbol of the city's cold beauty. Arc: revealed as empathetic
+- swaggering man (C4): a symbol of the city's harshness. Arc: revealed as helpful
+- newsboy (C5): a bystander
+- young man with notebook (C6): a reporter
+- surgeon (C7): a medical professional
+- nurse (C8): a medical professional
+- other patient (C9): a transient man in the hospital
+EVENTS:
+- E1 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_01] Raggles, a poet who lives his art, travels from city to city seeking their souls.
+- E2 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_04] Raggles enters Manhattan and feels alienated by its cold, indifferent people. (because of E1)
+- E3 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_05] Raggles observes three symbolic figures who embody the city's coldness and arrogance. (because of E2)
+- E4 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_06] Raggles attempts to beg for alms but is ignored by the city's people. (because of E2)
+- E5 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_06] A vehicle strikes Raggles as he crosses the street, knocking him unconscious. (because of E4)
+- E6 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_07] The elegant woman kneels beside Raggles, showing unexpected compassion. (because of E5)
+- E7 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_07] The elderly gentleman uses his hat to protect Raggles and protests against reckless driving. (because of E5)
+- E8 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_07] The swaggering man brings a drink to Raggles to help him recover. (because of E5)
+- E9 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_07] A newsboy places his paper under Raggles's elbow to protect it from the pavement. (because of E5)
+- E10 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_07] A young man with a notebook asks for names at the scene of the accident. (because of E5)
+- E11 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_07] A surgeon examines Raggles and speaks to him calmly. (because of E5)
+- E12 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_07] The nurse wipes blood from Raggles's brow with a delicate cloth. (because of E11)
+- E13 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_07] Raggles realizes the city has a heart after seeing the compassion of those who help him. (because of E6, E7, E8, E11, E12)
+- E14 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_07] Raggles is taken to the hospital and recovers on a cot. (because of E13)
+- E15 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_07] Raggles moves to the convalescent ward in the hospital. (because of E14)
+- E16 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_07] Raggles attacks another patient who speaks ill of the city. (because of E15)
+- E17 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_07] The nurse questions Raggles about the fight. (because of E16)
+- E18 [o_henry_trimmed_lamp_the_making_of_a_new_yorker_07] Raggles declares his loyalty to the city, calling it 'Noo York'. (because of E17)
+CONFLICT: Raggles believes the city is heartless and indifferent, but must reconcile this with acts of unexpected compassion he later witnesses.
+RESOLUTION: Raggles discovers the city's soul through the selfless actions of strangers, transforming his perception and earning his loyalty.
+THEME: True belonging comes not from outward warmth but from recognizing hidden acts of humanity in an indifferent world.
+TONE: Initially cynical and alienated, shifting to ironic warmth and quiet revelation.
+
+== CSIs (32) ==
+scene | span | category | foreignness
+01 | Raggles | names | 2
+02 | Chicago | names | 1
+02 | Mrs. Partington | names | 3
+02 | patchouli | material_culture | 2
+02 | Pittsburg | names | 2
+02 | Othello | names | 1
+02 | Dockstader’s minstrels | names | 3
+02 | pigs’ feet | material_culture | 3
+02 | New Orleans | names | 2
+02 | banquette | material_culture | 3
+02 | chansonette | slang_idiom | 3
+02 | Allons! | slang_idiom | 3
+03 | Boston | names | 1
+03 | Manhattan | names | 1
+03 | ferry-boat | material_culture | 2
+03 | cosmopolite | social_culture | 2
+03 | unidentified man | social_culture | 3
+03 | transcontinental tailors | material_culture | 3
+03 | suit case, suspenders, silk handkerchief and pearl studs | material_culture | 2
+04 | Broadway | names | 1
+05 | cigar signs | material_culture | 2
+06 | sport | gestures_habits | 2
+06 | crimson fluid | material_culture | 2
+07 | camphor | material_culture | 2
+07 | newsboy | social_culture | 2
+07 | notebook | material_culture | 1
+07 | bell clanged | material_culture | 2
+07 | ambulance | material_culture | 1
+07 | surgeon | institutions | 1
+07 | convalescent ward | institutions | 2
+07 | freight train collision | material_culture | 2
+07 | Noo York | names | 1
+
+== PLAN ==
+- Raggles (Raggles) -> Kavi Anand [localization] (job: name of the poet wanderer)
+- Chicago (Chicago) -> Kanpur [localization] (job: city evoking breezy, bold character)
+- Mrs. Partington: leave out
+- patchouli (patchouli) -> ittar [localization] (job: scent associated with bohemian artistry)
+- Pittsburg (Pittsburg) -> Prayagraj [localization] (job: city symbolizing raw, hearty warmth)
+- Othello (Othello) -> Ramlila [transformation] (job: foreign literary reference)
+- Dockstader’s minstrels (Dockstader’s minstrels) -> street nautanki troupe [transformation] (job: absurd foreign cultural performance)
+- pigs’ feet (pigs’ feet) -> kachori [transformation] (job: unusual food suggesting homely excess)
+- New Orleans (New Orleans) -> Jaunpur [localization] (job: city with languid, sensual presence)
+- banquette (banquette) -> ghat steps [localization] (job: urban pavement washed at dawn)
+- chansonette (chansonette) -> thumri [transformation] (job: flirtatious foreign song)
+- Allons!: leave out
+- Boston (Boston) -> Allahabad [localization] (job: city symbolizing reserved intellect)
+- Manhattan (Manhattan) -> Varanasi [localization] (job: target city of cold indifference)
+- ferry-boat (ferry-boat) -> boat [localization] (job: means of arrival by water)
+- cosmopolite (cosmopolite) -> bhadralok [transformation] (job: attitude of worldly indifference)
+- unidentified man (unidentified man) -> dhoti-kurta [localization] (job: appearance of anonymity through mismatched clothes)
+- transcontinental tailors (transcontinental tailors) -> railway parcel tailor [transformation] (job: absurd image of distant, ill-fitting clothes)
+- suit case (suit case, suspenders, silk handkerchief and pearl studs) -> cardboard box [localization] (job: container for mailed clothes)
+- Broadway (Broadway) -> Dashashwamedh Road [localization] (job: main street of alienation)
+- cigar signs (cigar signs) -> hookah stall [localization] (job: urban fixture to lean against)
+- sport (sport) -> bhaiya [transformation] (job: colloquial address showing rough kindness)
+- crimson fluid (crimson fluid) -> thandai [localization] (job: mysterious red drink offering comfort)
+- camphor (camphor) -> kapoor [localization] (job: medicinal suggestion in crisis)
+- newsboy (newsboy) -> chai boy [localization] (job: bystander showing quiet care)
+- notebook: keep
+- bell clanged (bell clanged) -> siren wailed [localization] (job: sound of ambulance arrival)
+- ambulance: keep
+- surgeon: keep
+- convalescent ward: keep
+- freight train collision (freight train collision) -> railway platform fall [transformation] (job: cause of injury for another patient)
+- Noo York (Noo York) -> Banares [transformation] (job: mispronounced city name showing affection)
+- Bostonian (Bostonian) -> Allahabadi [localization] (job: symbol of cold, intellectual charity)
+- Limerick (Limerick) -> doha [transformation] (job: poetic form suggesting brevity and wit)
+- Odyssey (Odyssey) -> yatra [transformation] (job: epic journey metaphor)
+- Paradise (Paradise) -> temple flowers [localization] (job: scent suggesting divine comfort)
+- Russian (Russian) -> Punjabi [transformation] (job: foreign language for absurd performance)
+- Samaritans (Samaritans) -> onlookers [transformation] (job: bystanders showing compassion)
+- Louisville: keep

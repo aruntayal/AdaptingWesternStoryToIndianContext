@@ -1,0 +1,88 @@
+STORY: lawson_billy_boils_an_unfinished_love_story
+
+== SKELETON ==
+CHARACTERS:
+- Brook (C1): a man returning to his childhood home after many years. Arc: moves from detached curiosity to emotional involvement, then back to withdrawal
+- Lizzie (C2): a young woman living on the property; niece of the tenant. Arc: moves from emotional reserve to tentative openness, then to heartbreak
+- the tenant (C3): Lizzie's aunt, who manages the property; aunt of Lizzie
+EVENTS:
+- E1 [lawson_billy_boils_an_unfinished_love_story_01] Brook arrives at the old family property and opens a gate for cattle to pass through.
+- E2 [lawson_billy_boils_an_unfinished_love_story_01] Brook reflects on his past life there, which he now views with contempt. (because of E1)
+- E3 [lawson_billy_boils_an_unfinished_love_story_02] Lizzie helps guide a steer through the gate and observes Brook struggling with the gate rails. (because of E1)
+- E4 [lawson_billy_boils_an_unfinished_love_story_02] Brook struggles to reassemble the gate, becoming frustrated and hurting his knee. (because of E3)
+- E5 [lawson_billy_boils_an_unfinished_love_story_03] Lizzie asks Brook if he is hurt, and they begin a quiet conversation. (because of E4)
+- E6 [lawson_billy_boils_an_unfinished_love_story_03] Brook and Lizzie sit together on a log, and he announces he will leave the next day. (because of E5)
+- E7 [lawson_billy_boils_an_unfinished_love_story_04] Brook asks Lizzie if she has ever been in love, and she says she has not. (because of E6)
+- E8 [lawson_billy_boils_an_unfinished_love_story_04] Brook kisses Lizzie, startling her, and she becomes agitated. (because of E7)
+- E9 [lawson_billy_boils_an_unfinished_love_story_04] A call from the house interrupts them, and Lizzie insists they return. (because of E8)
+- E10 [lawson_billy_boils_an_unfinished_love_story_04] Brook persuades Lizzie to go for a walk with him after tea, and she reluctantly agrees. (because of E9)
+- E11 [lawson_billy_boils_an_unfinished_love_story_05] Brook helps Lizzie milk the cows the next morning, and they share quiet moments. (because of E10)
+- E12 [lawson_billy_boils_an_unfinished_love_story_05] Brook and Lizzie exchange brief, intimate gestures while transferring milk. (because of E11)
+- E13 [lawson_billy_boils_an_unfinished_love_story_06] Brook helps Lizzie feed a calf, getting splashed and injured in the process. (because of E12)
+- E14 [lawson_billy_boils_an_unfinished_love_story_06] Brook delays his departure and stays for two more days, spending evenings with Lizzie. (because of E13)
+- E15 [lawson_billy_boils_an_unfinished_love_story_06] Brook and Lizzie say goodbye quietly, having grown closer. (because of E14)
+- E16 [lawson_billy_boils_an_unfinished_love_story_06] As the coach leaves, Brook sees Lizzie watching from the window and waving. (because of E15)
+- E17 [lawson_billy_boils_an_unfinished_love_story_06] Brook sees Lizzie suddenly bury her face in her hands in a gesture of sorrow. (because of E16)
+- E18 [lawson_billy_boils_an_unfinished_love_story_06] Brook returns to the city and goes to a bar, resuming his urban life. (because of E17)
+- E19 [lawson_billy_boils_an_unfinished_love_story_06] It is said that Lizzie was deeply heartbroken after Brook left. (because of E18)
+CONFLICT: A man reconnects with a place from his past and forms a brief, intense emotional bond with a young woman, but his plans to leave create tension between fleeting connection and lasting commitment.
+RESOLUTION: The man leaves, returning to his previous life, while the woman is left behind, emotionally devastated.
+THEME: The pain of transient relationships and the consequences of emotional ambiguity.
+TONE: Melancholic and restrained, with moments of quiet intensity
+
+== CSIs (26) ==
+scene | span | category | foreignness
+01 | sliprails | material_culture | 3
+01 | native apple-trees | ecology | 3
+01 | sidling | ecology | 3
+01 | red poley cow | ecology | 3
+01 | stringy-bark | ecology | 3
+01 | selection | institutions | 3
+02 | print frock | material_culture | 2
+02 | 'lastic-sides | material_culture | 3
+02 | school-teacher | social_culture | 2
+03 | homestead | material_culture | 3
+03 | saplings | ecology | 2
+03 | log | ecology | 2
+04 | tea | material_culture | 2
+04 | boy | names | 1
+05 | bails | material_culture | 3
+05 | yard | material_culture | 2
+05 | bark dairy | material_culture | 3
+05 | cloth | material_culture | 1
+06 | slop-buckets | material_culture | 3
+06 | pigsty | material_culture | 2
+06 | poddy | social_culture | 3
+06 | oil-drum | material_culture | 2
+06 | skim milk | material_culture | 2
+06 | coach | material_culture | 2
+06 | kitchen window | material_culture | 2
+06 | private bar | institutions | 3
+
+== PLAN ==
+- sliprails (sliprails) -> bamboo cattle gate [localization]
+- native apple-trees (native apple-trees) -> peepal saplings [localization]
+- sidling (sidling) -> leading bullock [transformation]
+- red poley cow (red poley cow) -> Sahiwal cow [localization]
+- stringy-bark: leave out
+- selection (selection) -> leased farmland [transformation]
+- print frock (print frock) -> cotton print kurta [localization]
+- elastic-sides ('lastic-sides) -> rubber-chappals [localization]
+- school-teacher (school-teacher) -> village schoolteacher [localization]
+- homestead (homestead) -> walled courtyard house [localization]
+- saplings (saplings) -> mango saplings [localization]
+- log (log) -> mud platform [localization]
+- tea (tea) -> kadak chai [localization]
+- boy (boy) -> lad [localization]
+- bails (bails) -> mud storage bins [localization]
+- yard (yard) -> angan [localization]
+- bark dairy (bark dairy) -> clay milk pots [localization]
+- cloth (cloth) -> cotton cloth [localization]
+- slop-buckets (slop-buckets) -> brass pails [localization]
+- pigsty: leave out
+- poddy (poddy) -> calf pen [transformation]
+- oil-drum (oil-drum) -> metal drum [localization]
+- skim milk (skim milk) -> tond milk [localization]
+- coach (coach) -> state bus [localization]
+- kitchen window (kitchen window) -> latticed window [localization]
+- private bar (private bar) -> city pub [localization]

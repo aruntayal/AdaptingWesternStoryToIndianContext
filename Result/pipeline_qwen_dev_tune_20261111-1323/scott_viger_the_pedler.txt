@@ -1,0 +1,97 @@
+STORY: scott_viger_the_pedler
+
+== SKELETON ==
+CHARACTERS:
+- Jean-François (C1): the pedler. Arc: He begins as a mysterious, powerful figure who commands attention and compels purchases, but after his blindness is revealed and he is exposed, he becomes vulnerable and enraged, then disappears, transforming into a legend.
+- Henri Lamoureux (C2): a villager. Arc: He starts as a hesitant customer trying to pass a counterfeit coin, acts impulsively in a moment of conflict, and ends up shaken and haunted by guilt and fear after the pedler's exposure.
+- Widow Laroque (C3): a villager. Arc: She begins as a skeptic who distrusts pedlers, remains hostile throughout, and ends by interpreting the event as supernatural, reinforcing her existing beliefs without personal change.
+EVENTS:
+- E1 [scott_viger_the_pedler_01] The pedler arrives in the village each spring, drawing immediate attention due to his unusual appearance and silent authority.
+- E2 [scott_viger_the_pedler_02] The pedler sets up in the center of the village and begins selling goods without visiting homes, using a calm but compelling presence that pressures people to buy. (because of E1)
+- E3 [scott_viger_the_pedler_03] A crowd gathers around the pedler on a stormy April day, creating excitement and jostling as people try to see and buy his wares. (because of E2)
+- E4 [scott_viger_the_pedler_03] The Widow Laroque expresses her dislike for pedlers and watches from her window, refusing to join the crowd. (because of E3)
+- E5 [scott_viger_the_pedler_04] Henri Lamoureux considers buying a small item and plans to use a questionable coin to pay for it. (because of E3)
+- E6 [scott_viger_the_pedler_04] Henri asks the price of the item, receives the answer, and takes the coin from his pocket. (because of E5)
+- E7 [scott_viger_the_pedler_04] After Henri makes the purchase and turns to leave, the pedler grabs his coat, suspecting fraud. (because of E6)
+- E8 [scott_viger_the_pedler_04] Henri's dog bites the pedler's leg, causing a struggle during which Henri's arm knocks the pedler's goggles loose. (because of E7)
+- E9 [scott_viger_the_pedler_04] The pedler's goggles fall into the basket, revealing that he has no eyes, only scarred tissue where they should be. (because of E8)
+- E10 [scott_viger_the_pedler_05] The pedler, realizing his secret is exposed, reacts with fury, raises his arms, and shouts a powerful curse that terrifies the crowd. (because of E9)
+- E11 [scott_viger_the_pedler_05] The crowd flees in fear, leaving the pedler alone in the street. (because of E10)
+- E12 [scott_viger_the_pedler_05] The pedler gathers his belongings despite being blind and begins to walk away from the village. (because of E11)
+- E13 [scott_viger_the_pedler_05] A sudden storm descends on the village, covering the pedler's retreat in dust and rain. (because of E12)
+- E14 [scott_viger_the_pedler_05] Henri Lamoureux, watching from a distance, claims he saw the pedler walking violently on the hills during the storm, and realizes he no longer has the purchased item. (because of E13)
+- E15 [scott_viger_the_pedler_06] Villagers question what happened, with some expressing fear and others disbelief. (because of E14)
+- E16 [scott_viger_the_pedler_06] The Widow Laroque insists the pedler was not human but a supernatural being, reinforcing her earlier prejudice. (because of E15)
+- E17 [scott_viger_the_pedler_06] The pedler is never seen again, but some villagers claim to see his figure during storms, turning him into a lasting legend. (because of E13)
+CONFLICT: The tension between the pedler's mysterious authority and the villagers' curiosity and suspicion comes to a head when his physical vulnerability is exposed, triggering fear and rejection.
+RESOLUTION: The pedler leaves the village in rage and blindness, never to return, and becomes a mythic figure remembered during storms.
+THEME: Fear of the unknown and the consequences of exposing hidden truths can transform a person into a legend shaped by collective guilt and imagination.
+TONE: Mysterious and somber, with a growing sense of unease that culminates in awe and lingering dread.
+
+== CSIs (32) ==
+scene | span | category | foreignness
+01 | spring-time | ecology | 2
+01 | snow | ecology | 3
+01 | grosbeaks | ecology | 3
+01 | cedar buds | ecology | 3
+01 | strange cohosh | ecology | 3
+01 | dog-tooth violet | ecology | 3
+01 | St. Valérie | names | 3
+01 | Viger | names | 3
+02 | bandbox | material_culture | 3
+02 | J. F. | names | 3
+02 | Jean-François | names | 3
+02 | handkerchiefs | material_culture | 2
+02 | laces | material_culture | 2
+02 | jewelry | material_culture | 2
+02 | little sacred pictures | material_culture | 3
+02 | matches in colored boxes | material_culture | 2
+02 | little cased looking-glasses | material_culture | 3
+02 | mouth-organs | material_culture | 3
+03 | post-office | institutions | 2
+03 | Widow Laroque | names | 3
+04 | La Bonne St. Anne | festivals_rituals | 3
+04 | horn comb | material_culture | 3
+04 | Henri Lamoureux | names | 3
+04 | shoe-string | material_culture | 2
+04 | green goggles | material_culture | 3
+05 | God have mercy! | slang_idiom | 2
+05 | Holy St. Anne protect us! | festivals_rituals | 3
+05 | He curses his Baptism! | festivals_rituals | 3
+05 | quarter | currency_units | 3
+05 | stone fence | material_culture | 3
+06 | Old Boy | slang_idiom | 3
+06 | the old Devil himself | offensive | 2
+
+== PLAN ==
+- spring: keep
+- snow: leave out
+- grosbeaks (grosbeaks) -> bulbuls [localization]
+- cedar (cedar buds) -> neem [localization]
+- cohosh (strange cohosh) -> safed musli [localization]
+- dog-tooth violet (dog-tooth violet) -> kachnar [localization]
+- St. Valérie: leave out
+- Viger (Viger) -> Vijay [localization]
+- bandbox (bandbox) -> Bandhani cloth bundle [localization]
+- J. F. (J. F.) -> J. F. [localization]
+- Jean-François (Jean-François) -> Jafar Khan [localization]
+- handkerchiefs (handkerchiefs) -> cotton handkerchiefs [localization]
+- laces (laces) -> Banarasi silk trimmings [localization]
+- jewelry (jewelry) -> beaded jewelry [localization]
+- sacred pictures (little sacred pictures) -> Sanjhi stencils [localization]
+- colored matchboxes (matches in colored boxes) -> hand-painted matchboxes [localization]
+- cased looking-glasses (little cased looking-glasses) -> brass-framed mirrors [localization]
+- mouth-organ (mouth-organs) -> bansuri flute [localization]
+- post-office (post-office) -> post office [globalization]
+- Widow Laroque (Widow Laroque) -> Dulari Devi [localization]
+- St. Anne (La Bonne St. Anne; Holy St. Anne protect us!) -> Mata Vaishno [localization]
+- horn comb (horn comb) -> brass comb [localization]
+- Henri Lamoureux (Henri Lamoureux) -> Hari Prasad [localization]
+- shoe-string (shoe-string) -> leather shoelace [localization]
+- goggles (green goggles) -> darkened glasses [localization]
+- God have mercy (God have mercy!) -> Bhagwan bachao [localization]
+- cursing Baptism (He curses his Baptism!) -> cursing his mother's name [transformation]
+- quarter (quarter) -> 20-rupee coin [localization]
+- stone fence (stone fence) -> mud boundary wall [localization]
+- Old Boy (Old Boy) -> bhaiya [localization]
+- Devil (the old Devil himself) -> bhoot [localization]

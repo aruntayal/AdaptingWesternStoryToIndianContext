@@ -1,0 +1,111 @@
+STORY: o_henry_strictly_business_the_robe_of_peace
+
+== SKELETON ==
+CHARACTERS:
+- Johnny Bellchambers (C1): a wealthy man obsessed with fine clothing. Arc: from a man defined by external perfection to one who finds inner peace through simplicity
+- Tom Eyres (C2): an old friend; friend of Johnny Bellchambers
+- Lancelot Gilliam (C3): an old friend; friend of Johnny Bellchambers
+- Brother Cristofer (C4): a monk who hosts visitors
+- the abbot (C5): the head of the monastery
+EVENTS:
+- E1 [o_henry_strictly_business_the_robe_of_peace_01] the man is known for his obsession with perfectly tailored clothing, especially trousers that never wrinkle or sag
+- E2 [o_henry_strictly_business_the_robe_of_peace_02] the man vanishes without explanation, leaving no trace or motive (because of E1)
+- E3 [o_henry_strictly_business_the_robe_of_peace_02] two of his friends travel to a remote monastery in the mountains
+- E4 [o_henry_strictly_business_the_robe_of_peace_03] the friends hear of a monastery that has never admitted an Englishman (because of E3)
+- E5 [o_henry_strictly_business_the_robe_of_peace_03] the friends arrive at the monastery and are welcomed by the monks (because of E3)
+- E6 [o_henry_strictly_business_the_robe_of_peace_03] the friends see a monk who looks exactly like the missing man (because of E5)
+- E7 [o_henry_strictly_business_the_robe_of_peace_04] the friends confirm it is the missing man, now living as a monk (because of E6)
+- E8 [o_henry_strictly_business_the_robe_of_peace_04] the abbot allows the friends to speak with the man (because of E7)
+- E9 [o_henry_strictly_business_the_robe_of_peace_04] the man greets his friends calmly and shows no desire to return (because of E8)
+- E10 [o_henry_strictly_business_the_robe_of_peace_05] the friends plead with the man to leave the monastery and return to his old life (because of E9)
+- E11 [o_henry_strictly_business_the_robe_of_peace_05] the man explains that he has found perfect happiness in the simplicity of monastic life (because of E10)
+- E12 [o_henry_strictly_business_the_robe_of_peace_05] the man touches his robe and says it never sags at the knees, revealing his true reason for staying (because of E11)
+- E13 [o_henry_strictly_business_the_robe_of_peace_05] the bell rings, signaling the end of the visit, and the man leaves without saying goodbye (because of E12)
+- E14 [o_henry_strictly_business_the_robe_of_peace_05] the friends leave the monastery without seeing the man again (because of E13)
+CONFLICT: a man who valued external perfection above all disappears and is found living a life of spiritual simplicity, forcing his friends to confront the emptiness of his former world.
+RESOLUTION: the man remains in the monastery, having found true contentment in a life where his deepest obsession—perfectly fitting clothes—is finally satisfied in an unexpected way.
+THEME: the search for perfection can lead to unexpected forms of fulfillment when freed from vanity and materialism.
+TONE: ironic, wry, and quietly revelatory
+
+== CSIs (36) ==
+scene | span | category | foreignness
+01 | Johnny Bellchambers | names | 1
+01 | New York | names | 1
+01 | America | names | 1
+01 | Gotham | names | 2
+01 | trousers | material_culture | 1
+02 | Tom Eyres | names | 1
+02 | Lancelot Gilliam | names | 1
+02 | Italy | names | 1
+02 | Switzerland | names | 1
+02 | Swiss Alps | names | 2
+02 | monastery | institutions | 2
+02 | benedictine | material_culture | 3
+02 | chartreuse | material_culture | 3
+03 | St. Gondrau | names | 3
+03 | snow | ecology | 2
+03 | sandaled feet | gestures_habits | 2
+03 | refectory | material_culture | 3
+04 | Brother Cristofer | names | 1
+04 | took the vows | institutions | 3
+04 | reverend abbot | institutions | 3
+04 | dining hall | material_culture | 1
+04 | broth | material_culture | 2
+04 | coarse, brown bowl | material_culture | 2
+04 | shook hands | gestures_habits | 1
+05 | Brother Ambrose | names | 1
+05 | waistcoats | material_culture | 2
+05 | Broadway | names | 1
+05 | wore the willow | slang_idiom | 3
+05 | get a dispensation | institutions | 3
+05 | ice factory | slang_idiom | 3
+05 | catarrh | social_culture | 2
+05 | socks | material_culture | 1
+05 | sandaled feet | gestures_habits | 2
+05 | great brass bell | material_culture | 2
+05 | devotions | institutions | 2
+05 | wave of his hand | gestures_habits | 1
+
+== PLAN ==
+- Johnny Bellchambers (Johnny Bellchambers) -> Arvind Malhotra [localization] (job: wealthy man obsessed with fine clothing)
+- Tom Eyres (Tom Eyres) -> Rahul Mehra [localization] (job: old friend of Johnny)
+- Lancelot Gilliam (Lancelot Gilliam) -> Vikram Kapoor [localization] (job: old friend of Johnny)
+- Brother Cristofer (Brother Cristofer) -> Bhikshu Anand [localization] (job: monk who hosts visitors)
+- New York (New York) -> Delhi [localization] (job: city symbolizing elite fashion and modernity)
+- America (America) -> India [localization] (job: country representing global modernity and wealth)
+- Gotham (Gotham) -> Lutyens' Delhi [localization] (job: nickname for a major city symbolizing elite society)
+- trousers (trousers) -> kurta-pyjama [localization] (job: symbol of the man's obsession with perfect clothing fit)
+- Italy (Italy) -> Goa [localization] (job: foreign travel destination suggesting leisure and luxury)
+- Switzerland (Switzerland) -> Himachal Pradesh [localization] (job: alpine country suggesting remoteness and purity)
+- Swiss Alps (Swiss Alps) -> Himalayas near Dharamshala [localization] (job: remote, inaccessible mountain setting for monastery)
+- monastery (monastery) -> Buddhist vihara [localization] (job: remote spiritual retreat that admits few outsiders)
+- benedictine (benedictine) -> single malt whisky [transformation] (job: luxury foreign drink symbolizing indulgence)
+- chartreuse (chartreuse) -> imported cognac [transformation] (job: exotic foreign liqueur representing elite taste)
+- St. Gondrau (St. Gondrau) -> Vipassana Shanti Vihar [localization] (job: name of the monastery)
+- snow: keep
+- sandaled feet (sandaled feet) -> rubber chappals [localization] (job: shows monks' simplicity and quiet discipline)
+- refectory (refectory) -> dining hall [localization] (job: dining space where monks eat in silence)
+- taking monastic vows (took the vows) -> taking bhikkhu vows [localization] (job: ritual entry into monastic life)
+- dining hall: keep
+- broth (broth) -> dal [localization] (job: simple food showing monastic austerity)
+- shaking hands (shook hands) -> nod and slight bow [localization] (job: greeting showing familiarity and calm)
+- Brother Ambrose (Brother Ambrose) -> Bhikshu Anand [localization] (job: monastic name of the protagonist)
+- waistcoats (waistcoats) -> jackets [localization] (job: fashion item showing continued elite concern)
+- Broadway (Broadway) -> Connaught Place [localization] (job: symbol of fashion trends in elite circles)
+- wore the willow (wore the willow) -> were heartbroken [transformation] (job: idiom for mourning a romantic loss)
+- dispensation (get a dispensation) -> leave the order [transformation] (job: formal release from monastic duty)
+- ice factory (ice factory) -> frozen hermitage [transformation] (job: slang for cold, austere monastery)
+- catarrh (catarrh) -> cold and cough [localization] (job: health concern showing physical discomfort in cold)
+- socks (socks) -> socks [localization] (job: absent item showing monastic simplicity)
+- devotions (devotions) -> evening meditation [localization] (job: religious duty that ends the meeting)
+- Chancellor (Chancellor) -> style icon [transformation] (job: title exaggerating the man's fashion authority)
+- Mahatma (Mahatma) -> legend [transformation] (job: title showing revered status in social circles)
+- Royal (Royal) -> top [transformation] (job: emphasizes elite status)
+- Tommy (Tommy) -> Rahul [localization] (job: familiar nickname)
+- Englishman (Englishman) -> outsider from Delhi [transformation] (job: emphasizes exclusivity of monastery's admission)
+- European (European) -> Himalayan [localization] (job: geographic origin of the tour)
+- Gothamites (Gothamites) -> Delhiites [localization] (job: term for elite city dwellers)
+- brass bell: keep
+- brown bowl: keep
+- waving hand: keep
+- abbot: keep

@@ -1,0 +1,77 @@
+STORY: saki_beasts_the_quince_tree
+
+== SKELETON ==
+CHARACTERS:
+- Vera (C1): young relative; niece of Mrs. Bebberly Cumble. Arc: uses imagination to manipulate a situation for compassionate ends, revealing a playful yet effective approach to problem-solving
+- Mrs. Bebberly Cumble (C2): aunt; aunt of Vera. Arc: shifts from rigid adherence to rules to quietly accepting an unorthodox solution to avoid scandal and protect family interests
+- Betsy Mullen (C3): elderly tenant
+- Cuthbert (C4): fiancé of the aunt's daughter; future son-in-law of Mrs. Bebberly Cumble
+EVENTS:
+- E1 [saki_beasts_the_quince_tree_01] Vera tells her aunt that Betsy Mullen is struggling to pay her rent.
+- E2 [saki_beasts_the_quince_tree_01] The aunt refuses to help Betsy and insists she move to a cheaper home. (because of E1)
+- E3 [saki_beasts_the_quince_tree_01] Vera argues that Betsy’s cottage is valuable because of its unique quince tree. (because of E2)
+- E4 [saki_beasts_the_quince_tree_02] Vera hints that there is a secret of great value hidden in Betsy’s cottage. (because of E3)
+- E5 [saki_beasts_the_quince_tree_02] The aunt becomes curious and presses Vera to reveal the secret. (because of E4)
+- E6 [saki_beasts_the_quince_tree_03] Vera claims that stolen valuable items are hidden in Betsy’s cottage. (because of E5)
+- E7 [saki_beasts_the_quince_tree_03] Vera says the items were placed there by Cuthbert to help a friend. (because of E6)
+- E8 [saki_beasts_the_quince_tree_04] The aunt is shocked that Cuthbert is involved and considers contacting the police. (because of E7)
+- E9 [saki_beasts_the_quince_tree_04] Vera warns that exposing the secret would damage Cuthbert’s reputation and ruin his engagement. (because of E8)
+- E10 [saki_beasts_the_quince_tree_05] The aunt decides not to act immediately and plans to speak to Cuthbert after the wedding. (because of E9)
+- E11 [saki_beasts_the_quince_tree_05] Betsy continues to live in her cottage rent-free, receiving extra care from the aunt. (because of E10)
+- E12 [saki_beasts_the_quince_tree_05] Vera reveals to a friend that she invented the story about the stolen items. (because of E11)
+- E13 [saki_beasts_the_quince_tree_05] Vera explains that her real goal was to prevent Betsy from being forced to move. (because of E12)
+CONFLICT: The aunt wants to enforce financial responsibility by evicting a struggling tenant, while her niece wants to protect the tenant from displacement due to compassion and attachment to her home.
+RESOLUTION: The niece fabricates a story that forces the aunt to preserve the tenant's living situation to avoid personal and social consequences.
+THEME: Compassion can be achieved through deception when direct appeals to empathy or justice fail.
+TONE: Wry and subtly humorous, with irony underlying moral and social pretensions.
+
+== CSIs (23) ==
+scene | span | category | foreignness
+01 | Betsy Mullen | names | 2
+01 | Vera | names | 2
+01 | Mrs. Bebberly Cumble | names | 2
+01 | fifteen weeks | currency_units | 2
+01 | cottage | material_culture | 2
+01 | village | material_culture | 2
+01 | quince tree | ecology | 3
+01 | quince jam | material_culture | 3
+01 | parish | institutions | 3
+02 | terrier | ecology | 2
+03 | Louvre picture | institutions | 2
+03 | La Something or other, the woman with the smile | names | 2
+03 | Dublin | names | 2
+03 | Mrs. Lamper | names | 2
+03 | district visiting | social_culture | 3
+03 | soup and flannel and improving literature | material_culture | 3
+04 | Canon | institutions | 3
+05 | Cuthbert | names | 2
+05 | Beatrice | names | 2
+05 | Pegginson | names | 2
+05 | Quaker | institutions | 3
+05 | smaller Navy | institutions | 3
+05 | telephone | material_culture | 2
+
+== PLAN ==
+- Betsy Mullen (Betsy Mullen) -> Lakshmi Devi [localization]
+- Vera (Vera) -> Vedika [localization]
+- Mrs. Bebberly Cumble (Mrs. Bebberly Cumble) -> Smt. Shobha Singh [localization]
+- weeks (fifteen weeks) -> months [localization]
+- cottage (cottage) -> kutcha house with courtyard [localization]
+- village: keep
+- quince tree (quince tree) -> amrood (guava) tree [localization]
+- quince jam (quince jam) -> amrood ka murabba [localization]
+- parish (parish) -> gram sabha [transformation]
+- terrier (terrier) -> desi kutta (local dog) [localization]
+- Louvre (Louvre picture) -> National Museum, Delhi [localization]
+- Mona Lisa (La Something or other, the woman with the smile) -> Raja Ravi Varma painting [localization]
+- Dublin (Dublin) -> Lucknow [localization]
+- Mrs. Lamper (Mrs. Lamper) -> Smt. Lalita Mehrotra [localization]
+- district visiting (district visiting) -> social welfare visits by family women [transformation]
+- soup and flannel (soup and flannel and improving literature) -> chawal-chanadal and blankets [localization]
+- Canon (Canon) -> retired District Magistrate [transformation]
+- Cuthbert (Cuthbert) -> Chaitanya Mehra [localization]
+- Beatrice (Beatrice) -> Bhavna Singh [localization]
+- Pegginson: leave out
+- Quaker: leave out
+- Navy (smaller Navy) -> Indian Army [transformation]
+- telephone (telephone) -> mobile phone [localization]

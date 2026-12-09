@@ -1,0 +1,50 @@
+STORY: twain_aurelia_s_unfortunate_young_man
+
+== SKELETON ==
+CHARACTERS:
+- Aurelia Maria (C1): the young woman engaged to the unfortunate man; fiancée of Williamson Breckinridge Caruthers. Arc: She begins with deep love and compassion, endures repeated emotional trials due to her lover's escalating misfortunes, and evolves into someone torn between loyalty and practicality, ultimately seeking guidance to make a rational decision about her future.
+- Williamson Breckinridge Caruthers (C2): the young man who suffers repeated physical injuries; fiancé of Aurelia Maria
+- C3 (C3): the advisor receiving the letter
+EVENTS:
+- E1 [twain_aurelia_s_unfortunate_young_man_01] A young woman writes a letter to an advisor, seeking help with a personal dilemma involving her engagement.
+- E2 [twain_aurelia_s_unfortunate_young_man_01] The woman met and fell in love with a man six years her senior when she was sixteen. (because of E1)
+- E3 [twain_aurelia_s_unfortunate_young_man_01] The couple became engaged with the approval of their families. (because of E2)
+- E4 [twain_aurelia_s_unfortunate_young_man_01] The man contracted a severe illness that left his face permanently scarred. (because of E3)
+- E5 [twain_aurelia_s_unfortunate_young_man_01] The woman considered ending the engagement but chose to delay the wedding out of pity. (because of E4)
+- E6 [twain_aurelia_s_unfortunate_young_man_02] The man broke his leg and had it amputated the day before the rescheduled wedding. (because of E5)
+- E7 [twain_aurelia_s_unfortunate_young_man_02] The woman again delayed the wedding, choosing to continue the engagement despite the new injury. (because of E6)
+- E8 [twain_aurelia_s_unfortunate_young_man_02] The man lost both arms in separate accidents. (because of E7)
+- E9 [twain_aurelia_s_unfortunate_young_man_02] The woman was deeply distressed by her lover's worsening condition but resolved to stay with him. (because of E8)
+- E10 [twain_aurelia_s_unfortunate_young_man_02] The man lost the use of one eye due to illness. (because of E9)
+- E11 [twain_aurelia_s_unfortunate_young_man_02] The woman's family urged her to end the engagement, but she chose to extend it again. (because of E10)
+- E12 [twain_aurelia_s_unfortunate_young_man_03] The man broke his other leg. (because of E11)
+- E13 [twain_aurelia_s_unfortunate_young_man_03] The woman renewed her engagement despite the loss of another limb. (because of E12)
+- E14 [twain_aurelia_s_unfortunate_young_man_03] The man was scalped, losing all his hair. (because of E13)
+- E15 [twain_aurelia_s_unfortunate_young_man_03] The woman is now uncertain whether to continue the engagement, as her lover has no means to support himself and her family opposes the marriage. (because of E14)
+- E16 [twain_aurelia_s_unfortunate_young_man_04] The advisor receives the letter and considers the woman's dilemma. (because of E15)
+- E17 [twain_aurelia_s_unfortunate_young_man_04] The advisor suggests providing the man with artificial limbs and other prosthetics to restore his appearance and function. (because of E16)
+- E18 [twain_aurelia_s_unfortunate_young_man_04] The advisor proposes giving the man one final trial period of ninety days to see if he remains unharmed. (because of E17)
+- E19 [twain_aurelia_s_unfortunate_young_man_04] The advisor notes that if the man dies during the trial, the woman would face little loss, especially if married and entitled to his belongings. (because of E18)
+- E20 [twain_aurelia_s_unfortunate_young_man_04] The advisor concludes that this is the best available option for the woman to resolve her dilemma. (because of E19)
+CONFLICT: A woman is torn between her emotional commitment to her severely injured fiancé and the practical realities of supporting him, as his repeated accidents leave him increasingly disabled and unable to work.
+RESOLUTION: An advisor suggests giving the man prosthetics and a final trial period, after which the woman can decide whether to marry him, with the understanding that his likely death would resolve the dilemma with minimal personal loss.
+THEME: The tension between loyalty and self-interest in the face of overwhelming adversity, and the limits of compassion when personal sacrifice becomes unsustainable.
+TONE: Satirical and darkly humorous, using exaggeration to explore serious emotional and ethical dilemmas.
+
+== CSIs (7) ==
+scene | span | category | foreignness
+01 | San José | names | 2
+01 | Aurelia Maria | names | 2
+01 | New Jersey | names | 2
+01 | Williamson Breckinridge Caruthers | names | 3
+02 | Fourth of July | festivals_rituals | 3
+02 | Owens River Indians | names | 3
+04 | Maria | names | 2
+
+== PLAN ==
+- San José: leave out
+- Aurelia Maria (Aurelia Maria; Maria) -> Ananya Mishra [localization]
+- New Jersey: leave out
+- Williamson Breckinridge Caruthers (Williamson Breckinridge Caruthers) -> Arjun Varma [localization]
+- Fourth of July (Fourth of July) -> Diwali [transformation]
+- Owens River Indians: leave out

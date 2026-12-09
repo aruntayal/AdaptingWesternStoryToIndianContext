@@ -1,0 +1,85 @@
+STORY: andersen_the_swineherd
+
+== SKELETON ==
+CHARACTERS:
+- Prince (C1): a young ruler of a small kingdom who seeks to marry. Arc: He starts as a hopeful suitor, becomes disguised and humiliated, then reveals his true identity and gains confidence and self-respect, ultimately rejecting someone who once rejected him.
+- Princess (C2): the daughter of the Emperor, proud and superficial; daughter of Emperor. Arc: She begins as arrogant and dismissive of true value, faces public shame and loss, and ends in regret and sorrow after realizing her mistakes too late.
+- Emperor (C3): the ruler and father of the Princess; father of Princess. Arc: He acts as an authority figure who enforces discipline, but does not change significantly.
+- Court Lady (C4): a servant and companion to the Princess; attendant of Princess
+EVENTS:
+- E1 [andersen_the_swineherd_01] The Prince sends a rare flower and a singing bird as gifts to the Princess to win her favor.
+- E2 [andersen_the_swineherd_01] The Princess rejects the gifts because they are natural rather than artificial and refuses to marry the Prince. (because of E1)
+- E3 [andersen_the_swineherd_02] The Prince disguises himself and asks the Emperor for work at the palace. (because of E2)
+- E4 [andersen_the_swineherd_02] The Emperor hires the disguised Prince to care for the pigs. (because of E3)
+- E5 [andersen_the_swineherd_03] The Prince creates a pot that plays music and reveals what food is being cooked in the city. (because of E4)
+- E6 [andersen_the_swineherd_03] The Princess hears the music and asks to buy the pot. (because of E5)
+- E7 [andersen_the_swineherd_03] The Prince demands ten kisses from the Princess in exchange for the pot, which she reluctantly agrees to. (because of E6)
+- E8 [andersen_the_swineherd_04] The Prince builds a rattle that plays all known dance tunes. (because of E7)
+- E9 [andersen_the_swineherd_04] The Princess wants the rattle and sends a lady to negotiate. (because of E8)
+- E10 [andersen_the_swineherd_04] The Prince demands a hundred kisses from the Princess for the rattle. (because of E9)
+- E11 [andersen_the_swineherd_04] The Princess agrees to give the kisses, with her ladies forming a screen to hide the act. (because of E10)
+- E12 [andersen_the_swineherd_05] The Emperor sees the hidden gathering and discovers the kissing. (because of E11)
+- E13 [andersen_the_swineherd_05] The Emperor becomes angry and banishes both the Princess and the swineherd from the city. (because of E12)
+- E14 [andersen_the_swineherd_05] The Princess laments her situation and regrets rejecting the Prince. (because of E13)
+- E15 [andersen_the_swineherd_06] The Prince reveals his true identity by washing off his disguise and changing into royal clothes. (because of E14)
+- E16 [andersen_the_swineherd_06] The Princess bows before the Prince upon recognizing his nobility. (because of E15)
+- E17 [andersen_the_swineherd_06] The Prince declares his contempt for the Princess for valuing trinkets over true gifts and honor. (because of E16)
+- E18 [andersen_the_swineherd_06] The Prince returns to his kingdom and shuts her out. (because of E17)
+CONFLICT: The Prince is rejected by the Princess for superficial reasons and must disguise himself to test her values, leading to a clash between true worth and shallow desires.
+RESOLUTION: The Prince reveals his identity and rejects the Princess after she fails the test of valuing genuine gifts over trivial amusements, leaving her in regret.
+THEME: True value lies in sincerity and character, not in appearances or material pleasures.
+TONE: Moralistic and ironic, with moments of humor and regret.
+
+== CSIs (25) ==
+scene | span | category | foreignness
+01 | Prince | names | 2
+01 | Emperor's daughter | names | 2
+01 | Will you have me? | social_norms | 3
+01 | rose tree | ecology | 2
+01 | nightingale | ecology | 2
+01 | silver caskets | material_culture | 2
+01 | Visiting | social_culture | 3
+01 | ladies of the court | institutions | 3
+02 | Fie, papa! | slang_idiom | 3
+02 | Superbe! Charmant! | slang_idiom | 2
+02 | blessed Empress | institutions | 3
+02 | musical box | material_culture | 2
+02 | Imperial Swineherd | institutions | 3
+02 | pigsty | material_culture | 3
+03 | Ach! du lieber Augustin | slang_idiom | 3
+03 | kitchen-pot | material_culture | 2
+03 | ten kisses from the Princess | social_norms | 3
+03 | wooden slippers | material_culture | 3
+04 | rattle | material_culture | 3
+04 | waltzes and jig tunes | social_culture | 3
+04 | a hundred kisses from the Princess | social_norms | 3
+05 | spectacles | material_culture | 2
+05 | boxed the Princess's ears with his slipper | gestures_habits | 3
+05 | thrust out of the city | institutions | 3
+06 | princely robes | material_culture | 2
+
+== PLAN ==
+- Prince (Prince) -> Raja Kumar Aryan [localization]
+- Emperor (Emperor's daughter) -> Samrat Veerendra [localization]
+- direct marriage proposal (Will you have me?) -> Swayamvar invitation through envoys [transformation]
+- rose tree (rose tree) -> Ashoka tree with fragrant blossoms [localization]
+- nightingale (nightingale) -> Koyal (Indian cuckoo) [localization]
+- caskets (silver caskets) -> brass sandook from Khurja [localization]
+- Visiting (Visiting) -> Doot (messenger) sent to court [transformation]
+- court ladies: keep
+- Fie (Fie, papa!) -> Arre pita ji! [localization]
+- Superbe Charmant: leave out
+- Empress (blessed Empress) -> Rani Maata [localization]
+- musical box (musical box) -> ghunghroo-embedded veena [localization]
+- Imperial Swineherd (Imperial Swineherd) -> Imperial pig caretaker (Dhono) [transformation]
+- pigsty (pigsty) -> paigah near stables [localization]
+- Ach du lieber Augustin: leave out
+- kitchen-pot (kitchen-pot) -> mitti ka handi from Khurja [localization]
+- kissing request (ten kisses from the Princess; a hundred kisses from the Princess) -> touching forehead to ground before him [transformation]
+- wooden slippers (wooden slippers) -> kharraon (wooden paduka) [localization]
+- rattle (rattle) -> ghunghroo-mandal for dance [localization]
+- waltzes jig tunes (waltzes and jig tunes) -> kathak and rasiya tunes [localization]
+- spectacles (spectacles) -> kanch ki chashma from Ferozabad [localization]
+- hitting with slipper (boxed the Princess's ears with his slipper) -> rebuke with royal danda gesture [transformation]
+- exile from city: keep
+- princely robes (princely robes) -> silk jama with zari and dhoti [localization]

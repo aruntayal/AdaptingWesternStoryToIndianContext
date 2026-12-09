@@ -1,0 +1,80 @@
+STORY: jacobs_english_fairy_tales_the_three_sillies
+
+== SKELETON ==
+CHARACTERS:
+- the gentleman (C1): the suitor; suitor of the daughter. Arc: begins skeptical of foolishness, seeks greater folly, returns to accept love despite silliness
+- the daughter (C2): the farmer's daughter; daughter of the father; daughter of the mother; beloved of the gentleman
+- the father (C3): the farmer; father of the daughter; husband of the mother. Arc: moves from practicality to shared absurd grief, then back
+- the mother (C4): the farmer's wife; mother of the daughter; wife of the father. Arc: moves from practicality to shared absurd grief, then back
+- the woman with the cow (C5): a cottager. Arc: persists in irrational plan leading to death
+- the traveller (C6): a man at the inn. Arc: learns a simple truth, remains unchanged
+EVENTS:
+- E1 [jacobs_english_fairy_tales_the_three_sillies_01] the daughter sees a mallet in the cellar beam and imagines it might fall on a future son and kill him
+- E2 [jacobs_english_fairy_tales_the_three_sillies_01] the daughter puts down the jug and candle and begins to cry (because of E1)
+- E3 [jacobs_english_fairy_tales_the_three_sillies_02] the mother goes to the cellar and sees the beer spilling and the daughter crying (because of E2)
+- E4 [jacobs_english_fairy_tales_the_three_sillies_02] the mother hears the daughter's fear and begins to cry too (because of E3)
+- E5 [jacobs_english_fairy_tales_the_three_sillies_02] the father goes to the cellar and sees the two women crying and the beer spilling (because of E4)
+- E6 [jacobs_english_fairy_tales_the_three_sillies_02] the father hears the fear and begins to cry as well (because of E5)
+- E7 [jacobs_english_fairy_tales_the_three_sillies_03] the suitor goes down to the cellar and sees the three crying and the beer spilling (because of E6)
+- E8 [jacobs_english_fairy_tales_the_three_sillies_03] the suitor turns the tap to stop the beer from spilling (because of E7)
+- E9 [jacobs_english_fairy_tales_the_three_sillies_03] the suitor asks why they are crying (because of E8)
+- E10 [jacobs_english_fairy_tales_the_three_sillies_03] the father explains the fear about the mallet falling on a future son (because of E9)
+- E11 [jacobs_english_fairy_tales_the_three_sillies_03] the suitor laughs, removes the mallet, and declares the three to be great sillies (because of E10)
+- E12 [jacobs_english_fairy_tales_the_three_sillies_03] the suitor declares he will find three bigger sillies before marrying the daughter (because of E11)
+- E13 [jacobs_english_fairy_tales_the_three_sillies_04] the suitor sees a woman trying to get her cow onto the roof to eat grass (because of E12)
+- E14 [jacobs_english_fairy_tales_the_three_sillies_04] the woman ties a string to the cow's neck, runs it down the chimney, and fastens it to her wrist (because of E13)
+- E15 [jacobs_english_fairy_tales_the_three_sillies_04] the cow falls off the roof, is strangled by the string, and pulls the woman up the chimney where she is stuck and smothered in soot (because of E14)
+- E16 [jacobs_english_fairy_tales_the_three_sillies_05] the suitor stays at an inn and meets another traveller (because of E15)
+- E17 [jacobs_english_fairy_tales_the_three_sillies_05] the traveller hangs his trousers on the chest and tries to jump into them from a distance (because of E16)
+- E18 [jacobs_english_fairy_tales_the_three_sillies_05] the suitor shows the traveller how to put on trousers normally (because of E17)
+- E19 [jacobs_english_fairy_tales_the_three_sillies_05] the suitor sees a crowd trying to rake the moon out of a pond (because of E18)
+- E20 [jacobs_english_fairy_tales_the_three_sillies_05] the suitor realizes the people are sillier than the farmer's family and decides to return and marry the daughter (because of E19)
+CONFLICT: The suitor rejects the family's exaggerated fear as foolishness and sets out to find greater folly before agreeing to marry.
+RESOLUTION: The suitor encounters increasingly absurd acts of silliness and concludes that the original family's behavior was not the most foolish, so he returns to marry the daughter.
+THEME: Folly is relative, and what seems absurd may be no more irrational than other common human behaviors.
+TONE: Humorous and gently mocking, with a light, folkloric touch.
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | cellar | material_culture | 2
+01 | draw the beer | material_culture | 3
+01 | mallet | material_culture | 2
+01 | candle | material_culture | 1
+01 | jug | material_culture | 1
+02 | settle | material_culture | 3
+02 | beer running over the floor | material_culture | 3
+03 | tap | material_culture | 2
+03 | gentleman | social_norms | 2
+04 | cottage | material_culture | 2
+04 | ladder | material_culture | 1
+04 | chimney | material_culture | 3
+04 | soot | material_culture | 3
+05 | inn | material_culture | 2
+05 | double-bedded room | material_culture | 2
+05 | chest of drawers | material_culture | 2
+05 | trousers | material_culture | 1
+05 | handkerchief | material_culture | 2
+05 | rakes, brooms, pitchforks | material_culture | 2
+05 | Moon's tumbled into the pond | slang_idiom | 3
+
+== PLAN ==
+- cellar (cellar) -> earthen cellar [localization] (job: underground storage for drinks)
+- drawing beer from cellar tap (draw the beer) -> drawing handia from clay jar [localization] (job: fetching drink for supper)
+- mallet (mallet) -> wooden pestle [localization] (job: object stuck in beam, feared to fall)
+- candle: keep
+- jug (jug) -> matka [localization] (job: container for carrying drink)
+- settle (settle) -> charpoy [localization] (job: seat where daughter sits crying)
+- wasting beer on floor (beer running over the floor) -> spilling handia on floor [localization] (job: shows distress and neglect)
+- tap (tap) -> plugging the matka spout [transformation] (job: stop flow of drink)
+- gentleman (gentleman) -> young schoolteacher [localization] (job: suitor of daughter)
+- cottage (cottage) -> mud hut [localization] (job: dwelling of cow woman)
+- ladder (ladder) -> bamboo ladder [localization] (job: means to climb roof)
+- chimney (chimney) -> smoke vent in roof [transformation] (job: passage for string from roof to room)
+- soot (soot) -> soot [localization] (job: covers woman stuck in vent)
+- inn (inn) -> dhaba with rooms [localization] (job: place where traveller stays)
+- shared bedroom at inn: keep
+- chest of drawers (chest of drawers) -> almirah [localization] (job: furniture to hang trousers on)
+- trousers (trousers) -> dhoti [localization] (job: clothing jumped into from afar)
+- handkerchief (handkerchief) -> gamcha [localization] (job: wipes sweat after failed jump)
+- rake (rakes, brooms, pitchforks) -> broomstick [localization] (job: tool to pull moon from pond)
+- moon in pond illusion: keep

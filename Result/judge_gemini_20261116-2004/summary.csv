@@ -1,0 +1,3 @@
+system,stories,errors_per_story,major_per_story,fit,plot,cultural_inaccuracy,unlikely_scenario,cliche,oversimplification,factual_error,linguistic_inaccuracy,logical_error,source_left,mixed_cultures
+student_p11_e5r32,20,9.1,7.25,1.3,4.7,1.4,1.1,0.0,0.05,1.0,0.65,0.85,4.0,0.05
+qwen8b_few_shot_rules_v2,20,9.25,7.8,1.1,4.9,0.55,0.75,0.0,0.0,0.9,0.3,0.3,6.35,0.1

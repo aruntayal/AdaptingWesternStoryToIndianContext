@@ -1,0 +1,242 @@
+STORY: o_henry_voice_city_the_harbinger
+
+== SKELETON ==
+CHARACTERS:
+- Mr. Peters (C1): the husband; husband of Mrs. Peters. Arc: begins as a manipulative schemer relying on deceit to obtain money, but is emotionally overwhelmed by genuine affection he did not expect to receive, leading to regret and self-awareness
+- Mrs. Peters (C2): the wife; wife of Mr. Peters. Arc: begins as hardened and resentful, emotionally withdrawn, but reverts to vulnerability and longing for affection, ultimately expressing sincere love that transforms the moment
+- Mr. Ragsdale (C3): a friend and companion
+- Mr. Kidd (C4): a friend and companion
+EVENTS:
+- E1 [o_henry_voice_city_the_harbinger_01] the narrator introduces the idea that the true sign of spring is not nature but the human heart awakening to love
+- E2 [o_henry_voice_city_the_harbinger_02] the husband tells his friends that his wife has a small coin and they conspire to take it (because of E1)
+- E3 [o_henry_voice_city_the_harbinger_02] one friend suggests using violence to steal the coin from the wife (because of E2)
+- E4 [o_henry_voice_city_the_harbinger_02] the husband boasts that he can get the coin by choking his wife, showing his violent intent (because of E3)
+- E5 [o_henry_voice_city_the_harbinger_04] the wife sits alone, weeping, in their room before the husband enters (because of E2)
+- E6 [o_henry_voice_city_the_harbinger_04] the husband enters and calculates whether to attack his wife immediately by force (because of E5)
+- E7 [o_henry_voice_city_the_harbinger_04] the wife produces the coin and crackles it teasingly in front of the husband (because of E6)
+- E8 [o_henry_voice_city_the_harbinger_05] the husband lies about being offered a job to justify asking for the coin (because of E7)
+- E9 [o_henry_voice_city_the_harbinger_05] the wife rejects the lie and accuses the husband of dishonesty (because of E8)
+- E10 [o_henry_voice_city_the_harbinger_06] the husband pretends affection and calls his wife a term of endearment to manipulate her (because of E9)
+- E11 [o_henry_voice_city_the_harbinger_06] the wife breaks down emotionally and clings to the husband in tears (because of E10)
+- E12 [o_henry_voice_city_the_harbinger_07] the husband internally mocks his success and compares himself to a romantic hero (because of E11)
+- E13 [o_henry_voice_city_the_harbinger_07] the wife leaves to buy medicine (because of E11)
+- E14 [o_henry_voice_city_the_harbinger_07] the wife returns with a drink and gives it to the husband (because of E13)
+- E15 [o_henry_voice_city_the_harbinger_07] the wife sits on the husband's lap and asks to be called by a term of endearment again (because of E14)
+- E16 [o_henry_voice_city_the_harbinger_07] the husband remains still, overwhelmed by the unexpected emotional connection (because of E15)
+- E17 [o_henry_voice_city_the_harbinger_07] the husband regrets not having taken the coin by force earlier (because of E16)
+CONFLICT: the husband seeks to steal a small coin from his wife through manipulation or force, while she holds onto it as a symbol of her labor and dignity
+RESOLUTION: the husband abandons his plan when his wife responds to false affection with genuine love, leaving him emotionally trapped and regretful
+THEME: true emotional connection cannot be faked or forced, and sometimes awakens unexpectedly in the most hardened hearts
+TONE: ironic and bittersweet, blending humor with melancholy and social critique
+
+== CSIs (102) ==
+scene | span | category | foreignness
+01 | springtide | slang_idiom | 2
+01 | yokel | slang_idiom | 3
+01 | city man | social_culture | 2
+01 | eggs and toast | material_culture | 2
+01 | morning paper | material_culture | 2
+01 | journalism | institutions | 2
+01 | Associated Press | institutions | 3
+01 | vernalism | slang_idiom | 3
+01 | robin | ecology | 3
+01 | Hackensack | names | 3
+01 | maple sap | ecology | 3
+01 | Bennington | names | 3
+01 | pussy willows | ecology | 3
+01 | Main Street | names | 3
+01 | Syracuse | names | 3
+01 | bluebird | ecology | 3
+01 | Blue Point | ecology | 3
+01 | tornado | ecology | 3
+01 | St. Louis | names | 3
+01 | peach pessimist | slang_idiom | 3
+01 | Pompton, N. J. | names | 3
+01 | tame wild goose | ecology | 3
+01 | Bilgewater Junction | names | 3
+01 | Drug Trust | institutions | 3
+01 | quinine | material_culture | 2
+01 | House | institutions | 3
+01 | Congressman Jinks | names | 3
+01 | tall poplar | ecology | 3
+01 | lightning | ecology | 2
+01 | picknickers | social_culture | 2
+01 | ice jam | ecology | 3
+01 | Allegheny River | names | 3
+01 | violet | ecology | 3
+01 | mossy bed | ecology | 3
+01 | Round Corners | names | 3
+01 | Strephon | names | 3
+01 | Chloe | names | 3
+01 | Mike | names | 2
+01 | Maggie | names | 2
+01 | five-foot rattler | ecology | 3
+01 | Squire Pettigrew | names | 3
+02 | Mr. Peters | names | 2
+02 | Mr. Ragsdale | names | 2
+02 | Mr. Kidd | names | 2
+02 | D'Artagnan | names | 3
+02 | loafers | social_culture | 2
+02 | bench | material_culture | 2
+02 | Union Square | names | 3
+02 | matrimony | social_norms | 2
+02 | dollar | currency_units | 2
+02 | coalman | social_culture | 3
+02 | washing | social_culture | 2
+02 | heel of a loaf | material_culture | 2
+02 | coffee | material_culture | 2
+02 | punch 'er | slang_idiom | 3
+02 | stick a towel in 'er mouth | situation | 3
+02 | cop the coin | slang_idiom | 3
+02 | Ragsy | names | 2
+02 | Kidd | names | 2
+03 | Maguire | names | 2
+03 | bock beer | material_culture | 3
+03 | sign | material_culture | 2
+03 | case note | slang_idiom | 3
+03 | Second Avenue | names | 3
+03 | river | ecology | 2
+03 | tenement-house | material_culture | 3
+03 | back room | material_culture | 2
+03 | landlord | institutions | 2
+03 | scrubbing | social_culture | 2
+03 | five years | currency_units | 1
+04 | 200 pounds | currency_units | 2
+04 | brick wall | material_culture | 2
+04 | furniture | material_culture | 2
+04 | pushcart | material_culture | 2
+04 | fox-terrier eyes | ecology | 3
+04 | loafer's love | social_culture | 3
+04 | throttling | taboo | 3
+04 | bock | material_culture | 3
+04 | Culmbacher | material_culture | 3
+04 | lighting of a cigar | gestures_habits | 2
+05 | tea store | material_culture | 3
+05 | congress gaiters | material_culture | 3
+05 | Talleyrand | names | 3
+05 | rainbow of hope | slang_idiom | 3
+05 | walkin' one by one through the narrow isles of Spain | slang_idiom | 3
+05 | carbolic | material_culture | 2
+05 | château | material_culture | 3
+05 | park bench | material_culture | 2
+05 | rickety cast-iron legs | material_culture | 3
+05 | wassail | material_culture | 3
+06 | tootsum wootsum | slang_idiom | 3
+06 | Cupid | institutions | 3
+06 | Niobe | names | 3
+06 | Niagara | names | 3
+07 | James | names | 2
+07 | Terrible Turk | names | 3
+07 | Claude Melnotte | names | 3
+07 | lower East Side | names | 3
+07 | soft soap | slang_idiom | 3
+07 | sarsaparilla | material_culture | 3
+07 | tablespoonful | currency_units | 2
+07 | goddess of spring | fetivals_rituals | 3
+
+== PLAN ==
+- springtide (springtide) -> basant [localization] (job: symbol of emotional renewal in city dwellers)
+- yokel (yokel) -> gaonwala [localization] (job: contrast between rural and urban awareness)
+- city man (city man) -> shehri aadmi [localization] (job: urban dweller sensitive to emotional shifts)
+- eggs and toast (eggs and toast) -> paratha and chai [localization] (job: urban breakfast symbolizing modernity)
+- morning paper: keep
+- journalism: keep
+- Associated Press (Associated Press) -> national news service [globalization] (job: foreign news agency symbolizing modernity)
+- vernalism (vernalism) -> pyaar ka mausam [transformation] (job: slang for spring sentiment)
+- robin (robin) -> koel [localization] (job: harbinger of spring)
+- Hackensack: leave out
+- maple sap: leave out
+- Bennington: leave out
+- pussy willows (pussy willows) -> amaltas blossoms [localization] (job: sign of spring in foreign setting)
+- Main Street (Main Street) -> market road [localization] (job: generic American location)
+- Syracuse: leave out
+- bluebird (bluebird) -> bulbul [localization] (job: symbol of spring arrival)
+- Blue Point: leave out
+- tornado (tornado) -> dust storm [localization] (job: exotic natural event in news)
+- St. Louis: leave out
+- peach pessimist (peach pessimist) -> mango grump [transformation] (job: absurd news headline)
+- Pompton: leave out
+- tame wild goose (tame wild goose) -> tame peacock [localization] (job: absurd news item)
+- Bilgewater Junction: leave out
+- Drug Trust (Drug Trust) -> pharma cartel [localization] (job: corporate villain in news)
+- quinine (quinine) -> paracetamol [localization] (job: medicine in political news)
+- House (House) -> Lok Sabha [localization] (job: legislative body)
+- Congressman Jinks (Congressman Jinks) -> MP Sharma [localization] (job: comic political figure)
+- tall poplar (tall poplar) -> peepal tree [localization] (job: tree struck by lightning)
+- lightning: keep
+- picknickers (picknickers) -> temple visitors [localization] (job: victims of weather in news)
+- ice jam: leave out
+- Allegheny River: leave out
+- violet (violet) -> genda phool [localization] (job: spring flower in foreign list)
+- mossy bed (mossy bed) -> ghat steps [localization] (job: romantic natural setting)
+- Round Corners: leave out
+- Strephon (Strephon) -> Radha [localization] (job: poetic lover figure)
+- Chloe (Chloe) -> Krishna [localization] (job: beloved in poetic couple)
+- Mike (Mike) -> Raju [localization] (job: common man seeking love)
+- Maggie (Maggie) -> Sunita [localization] (job: beloved of common man)
+- rattlesnake (five-foot rattler) -> cobra [localization] (job: dangerous animal in news)
+- Squire Pettigrew (Squire Pettigrew) -> lambardar Tiwari [localization] (job: comic rural landowner)
+- Mr. Peters (Mr. Peters) -> Ramesh [localization] (job: husband seeking to steal coin)
+- Mr. Ragsdale (Mr. Ragsdale) -> Brijesh [localization] (job: friend encouraging theft)
+- Mr. Kidd (Mr. Kidd) -> Sanjay [localization] (job: friend suggesting violence)
+- D'Artagnan (D'Artagnan) -> Abhimanyu [localization] (job: romantic hero comparison)
+- loafers (loafers) -> timepass youth [localization] (job: idle men in public space)
+- bench (bench) -> chabutra [localization] (job: public seating for conspiring)
+- Union Square (Union Square) -> Dashashwamedh square [localization] (job: public meeting place)
+- matrimony: keep
+- dollar (dollar) -> fifty rupees [localization] (job: small sum of money)
+- coalman (coalman) -> milkman [localization] (job: third-party witness to wife's possession)
+- washing (washing) -> laundry [localization] (job: wife's labor to earn the coin)
+- heel of a loaf (heel of a loaf) -> leftover roti [localization] (job: meager breakfast showing neglect)
+- coffee (coffee) -> chai [localization] (job: basic drink in meager breakfast)
+- cop the coin (cop the coin) -> le lo sikka [transformation] (job: slang for stealing the coin)
+- Ragsy (Ragsy) -> Birju [localization] (job: nickname for Ragsdale)
+- Kidd (Kidd) -> Sanju [localization] (job: nickname for Mr. Kidd)
+- Maguire (Maguire) -> Bhola [localization] (job: example of man using violence)
+- bock beer (bock beer) -> thandai [localization] (job: drink symbolizing indulgence)
+- sign (sign) -> thandai board [localization] (job: advertisement for beer)
+- case note (case note) -> sikka [transformation] (job: slang for the coin)
+- Second Avenue (Second Avenue) -> Assi Ghat lane [localization] (job: urban location near tenement)
+- river (river) -> Ganga [localization] (job: geographical feature near home)
+- back room (back room) -> pichhara kamra [localization] (job: gloomy, isolated living space)
+- landlord: keep
+- scrubbing (scrubbing) -> mopping [localization] (job: husband's occasional work)
+- five years: keep
+- 200 pounds (200 pounds) -> eighty kilograms [localization] (job: wife's heavy build)
+- brick wall: keep
+- furniture (furniture) -> kursi aur charpai [localization] (job: meager household items)
+- pushcart (pushcart) -> theela [localization] (job: means of moving furniture)
+- throttling: keep
+- bock (bock) -> thandai [localization] (job: cool drink giving courage)
+- Culmbacher (Culmbacher) -> cold drink [localization] (job: fancy foreign beer)
+- lighting cigar (lighting of a cigar) -> lighting beedi [localization] (job: gesture of false confidence)
+- tea store (tea store) -> paan shop [localization] (job: fake job to justify needing money)
+- congress gaiters (congress gaiters) -> pyjama strings [localization] (job: clothing for lifting)
+- Talleyrand (Talleyrand) -> Chanakya [localization] (job: symbol of diplomacy)
+- rainbow of hope (rainbow of hope) -> aas ki kiran [transformation] (job: melodramatic phrase in lie)
+- carbolic (carbolic) -> dettol [localization] (job: medicine on shelf)
+- château (château) -> khandar haveli [localization] (job: romanticized location for meeting)
+- park bench (park bench) -> chabutra [localization] (job: meeting place for friends)
+- cast-iron legs (rickety cast-iron legs) -> katai leg [localization] (job: describe flimsy bench)
+- wassail (wassail) -> dhamaal [localization] (job: drinking and revelry)
+- tootsum wootsum (tootsum wootsum) -> meri jaan [transformation] (job: term of endearment from past)
+- Cupid (Cupid) -> Kamdev [localization] (job: symbol of love and marriage)
+- Niobe (Niobe) -> Draupadi [localization] (job: mythological weeper)
+- Niagara (Niagara) -> Ganga dhamaka [localization] (job: hyperbolic comparison for weeping)
+- James (James) -> Ramesh [localization] (job: husband's name in dialogue)
+- Terrible Turk (Terrible Turk) -> Kumbhakarna [localization] (job: distant memory during emotional moment)
+- Claude Melnotte (Claude Melnotte) -> Abhimanyu [localization] (job: romantic hero self-comparison)
+- lower East Side (lower East Side) -> Assi Ghat side [localization] (job: poor urban area)
+- soft soap (soft soap) -> naram dhamaka [transformation] (job: slang for flattery)
+- sarsaparilla (sarsaparilla) -> soda [localization] (job: drink brought home)
+- tablespoonful: keep
+- goddess of spring (goddess of spring) -> basanti devi [localization] (job: symbol of awakened love)
+- Clara (Clara) -> Sunita [localization] (job: wife's name in dialogue)
+- Harbinger (Harbinger) -> samaan [localization] (job: symbol of approaching emotion)
+- loafer: keep
+- fox terrier: keep
+- tenement: keep
+- narrow isles of Spain: keep
+- towel in mouth: keep
+- Peterses: keep
+- punch: keep

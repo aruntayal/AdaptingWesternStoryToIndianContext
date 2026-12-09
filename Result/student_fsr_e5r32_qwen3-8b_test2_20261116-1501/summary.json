@@ -1,0 +1,8 @@
+{
+ "system": "student_fsr_e5r32",
+ "label": "qwen3-8b",
+ "set": "test2",
+ "items": 20,
+ "mean_length_ratio": 0.875,
+ "title_missing": 0
+}

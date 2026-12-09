@@ -1,0 +1,57 @@
+# Prompt template hybrid/v2 (hybrid with rules v2). Built from the code constants in Src/zeroShot.py, Src/fewShot.py
+# and Src/hybrid.py, so it is exactly what the code fills in. hybrid/v1 is the same with rules R1-R11.
+#
+# Fixed for every story: the system message, the 4 worked examples, the rules, the task wording, the checklist wording.
+# Filled in per story ({...}):
+#   {place}, {era}        from the story's setting label S1-S9 (Src/configs/setting_map.yaml), e.g.
+#                         "a Hindi-belt village and its fields and forest" / "folk-tale time, once upon a time, not tied to any date"
+#   {register_text}       always "standard Indian English"
+#   {title}, {text}       the original story
+#   {events}              the story's key events, one "- ..." line each, in order: from its skeleton (Src/skeleton.py,
+#                         an LLM outline checked by retelling; generated once per story and cached)
+#   {words}, {min_words}  the original's word count, and 90% of it
+# An example with everything filled in: Data/Prompts/hybrid_v2.txt
+
+===== SYSTEM =====
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+===== USER =====
+Here are 4 worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+[repeated for i = 1..4, filled from Data/Examples/b1_examples.json; here {place}, {era}, {title}, {text} are the
+ EXAMPLE story's, and {adapted_title}, {adapted_text} its approved adaptation:]
+EXAMPLE {i}
+Setting: {place}. Time: {era}. Language register: standard Indian English.
+
+ORIGINAL TITLE: {title}
+
+ORIGINAL STORY:
+{text}
+
+ADAPTATION:
+TITLE: {adapted_title}
+
+{adapted_text}
+
+Follow these rules, learned from reviews of earlier adaptations:
+{rules: R1-R14, one per line, from Data/Guide/guide_rules.csv}
+
+Now the story to adapt.
+
+Adapt the story below for this cultural setting.
+
+Setting: {place}. Time: {era}. Language register: {register_text}.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: {title}
+
+STORY:
+{text}
+
+BEFORE YOU WRITE, two requirements for this story:
+1. Keep every one of these events of the original, in this order (they are written without the original's cultural details; you choose those):
+{events}
+2. The original has about {words} words. Your adaptation must be about as long: at least {min_words} words. Retell every scene in full, keep the dialogue, and do not summarise or skip anything.

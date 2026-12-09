@@ -1,0 +1,65 @@
+STORY: andersen_the_naughty_boy
+
+== SKELETON ==
+CHARACTERS:
+- the old poet (C1): an elderly poet. Arc: becomes disillusioned and warns others after being betrayed
+- Cupid (C2): a mischievous supernatural boy. Arc: revealed as deceptive and persistent in causing emotional harm
+EVENTS:
+- E1 [andersen_the_naughty_boy_01] The old poet sits by the fire during a storm and expresses concern for those caught outside.
+- E2 [andersen_the_naughty_boy_01] A naked boy knocks at the poet's door, drenched and shivering from the storm. (because of E1)
+- E3 [andersen_the_naughty_boy_01] The old poet takes the boy in, warms him, and offers him food and drink. (because of E2)
+- E4 [andersen_the_naughty_boy_02] The boy recovers and dances around the room, appearing angelic. (because of E3)
+- E5 [andersen_the_naughty_boy_02] The boy reveals his identity as Cupid and shows his bow and arrows. (because of E4)
+- E6 [andersen_the_naughty_boy_02] Cupid tests his bow and shoots an arrow into the old poet's heart, then runs away laughing. (because of E5)
+- E7 [andersen_the_naughty_boy_02] The old poet weeps from the pain caused by the arrow. (because of E6)
+- E8 [andersen_the_naughty_boy_03] The old poet denounces Cupid as naughty and warns children to avoid him. (because of E7)
+- E9 [andersen_the_naughty_boy_03] Cupid deceives university students by disguising himself as one and walking among them.
+- E10 [andersen_the_naughty_boy_03] Cupid follows young maidens to church and confirmation, shooting them with arrows.
+- E11 [andersen_the_naughty_boy_03] Cupid appears in a chandelier at the theater, disguised as a flame.
+- E12 [andersen_the_naughty_boy_03] Cupid shoots arrows into the hearts of the listeners' parents long ago.
+- E13 [andersen_the_naughty_boy_03] Cupid shoots an arrow into the listeners' grandmother's heart, an event she remembers but does not currently suffer from.
+- E14 [andersen_the_naughty_boy_03] The old poet urges the listeners to ask their parents about Cupid's actions, making the warning personal. (because of E8)
+CONFLICT: A kind old poet is emotionally wounded by a seemingly innocent child who reveals himself as the deceitful Cupid, prompting a warning against trusting his mischievous nature.
+RESOLUTION: The poet shares his experience to educate others, exposing Cupid’s pattern of deception and emotional harm.
+THEME: Appearances can be deceiving, and kindness may be met with betrayal by those who thrive on chaos.
+TONE: Moralizing with a mix of warmth, irony, and cautionary humor
+
+== CSIs (18) ==
+scene | span | category | foreignness
+01 | poet | social_culture | 2
+01 | chimney-corner | material_culture | 3
+01 | roasting apple | material_culture | 2
+01 | hearth | material_culture | 3
+01 | Cupid | names | 3
+01 | bow | material_culture | 2
+01 | arrows | material_culture | 2
+02 | sweet wine | material_culture | 2
+02 | Cupid | names | 3
+03 | Cupid | names | 3
+03 | university students | social_culture | 2
+03 | black coat | material_culture | 2
+03 | examined by the clergyman | institutions | 3
+03 | confirmed | festivals_rituals | 3
+03 | the play | social_culture | 2
+03 | chandelier | material_culture | 2
+03 | palace | material_culture | 2
+03 | ramparts | material_culture | 3
+
+== PLAN ==
+- poet (poet) -> kavi [localization] (job: represents a wise, kind elder who tells stories)
+- chimney-corner (chimney-corner) -> chulha [localization] (job: domestic safe space during storm)
+- roasting apple (roasting apple) -> roasting arsa [localization] (job: homely warmth and comfort by fire)
+- hearth (hearth) -> chulha [localization] (job: source of warmth and domestic life)
+- Cupid (Cupid) -> Kamadeva [localization] (job: mischievous supernatural child causing emotional wounds)
+- bow (bow) -> bamboo bow [localization] (job: symbol of Kamadeva's power and identity)
+- arrows (arrows) -> sugarcane arrows [localization] (job: cause of emotional pain and transformation)
+- sweet wine (sweet wine) -> panak [localization] (job: nourishment and hospitality to guest)
+- university students (university students) -> gurukul shishyas [transformation] (job: targets of deception in academic setting)
+- black coat (black coat) -> dhoti-kurta with shawl [transformation] (job: disguise to blend with students)
+- clergyman examination (examined by the clergyman) -> guru's moral teaching [transformation] (job: religious rite marking moral instruction)
+- confirmation (confirmed) -> Upanayana [transformation] (job: rite of passage for young people)
+- the play (the play) -> nautanki [localization] (job: public entertainment where deception occurs)
+- chandelier (chandelier) -> diya chandelier [localization] (job: high place where flame disguise fools people)
+- palace: keep
+- ramparts: keep
+- Fie (Fie) -> Shame! [localization] (job: expression of moral disapproval)

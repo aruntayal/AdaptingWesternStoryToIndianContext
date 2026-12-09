@@ -1,0 +1,93 @@
+STORY: gale_friendship_village_covers_for_seven
+
+== SKELETON ==
+CHARACTERS:
+- Calliope (C1): a woman who organizes a meal for others. Arc: She moves from feeling isolated and purposeless to creating connection and finding meaning through action, helping others rediscover joy.
+- the narrator (C2): a person who offers their home for the gathering. Arc: They begin emotionally detached and lonely but become engaged and emotionally uplifted by the shared experience.
+- Libbie Liberty (C3): one of the helpers in the kitchen. Arc: She shifts from solemn and disengaged to joyful and invested in the preparations.
+- Miss Viny (C4): one of the helpers in the kitchen. Arc: She moves from quiet focus to participating in shared excitement.
+- Miss Lucy (C5): one of the helpers in the kitchen. Arc: She transitions from downcast and reserved to delighted and involved.
+- Mis' Mayor Uppers (C6): a community member who brings food and helps prepare. Arc: She changes from formal and distant to warmly involved in the work and celebration.
+- Mis' Holcomb (C7): a woman who initially doubts the purpose of the gathering. Arc: She evolves from cynical and indifferent to emotionally moved and reconnected with life.
+EVENTS:
+- E1 [gale_friendship_village_covers_for_seven_01] Calliope announces she has arranged for seven guests to come to a family harvest feast.
+- E2 [gale_friendship_village_covers_for_seven_01] The narrator and others begin preparing food for the meal. (because of E1)
+- E3 [gale_friendship_village_covers_for_seven_02] Calliope interacts gently with each helper, lifting their spirits while keeping the guest list a secret. (because of E2)
+- E4 [gale_friendship_village_covers_for_seven_03] Mis' Mayor Uppers arrives with food and joins the preparation. (because of E2)
+- E5 [gale_friendship_village_covers_for_seven_03] The narrator sets the dining table with care, anticipating the guests. (because of E1)
+- E6 [gale_friendship_village_covers_for_seven_04] Mis' Holcomb arrives with more food and expresses skepticism about the need for charity. (because of E1)
+- E7 [gale_friendship_village_covers_for_seven_04] The kitchen becomes lively as everyone works together in the final preparations. (because of E3, E4, E6)
+- E8 [gale_friendship_village_covers_for_seven_04] Calliope prepares to welcome the guests and gives instructions for serving. (because of E7)
+- E9 [gale_friendship_village_covers_for_seven_05] The clock strikes twelve and Calliope rings a bell to signal the guests' arrival. (because of E8)
+- E10 [gale_friendship_village_covers_for_seven_05] The group carries the food into the dining room, excited and nervous. (because of E9)
+- E11 [gale_friendship_village_covers_for_seven_05] They enter the dining room and see that the guest chairs are empty. (because of E10)
+- E12 [gale_friendship_village_covers_for_seven_05] Calliope reveals that the six helpers and herself are the true guests, all in need of care and connection. (because of E11)
+- E13 [gale_friendship_village_covers_for_seven_06] The group sits down together at the table, stunned but moved. (because of E12)
+- E14 [gale_friendship_village_covers_for_seven_06] Calliope explains that she realized they were all emotionally hungry and in need of kindness. (because of E12)
+- E15 [gale_friendship_village_covers_for_seven_06] The others express gratitude and emotional renewal. (because of E14)
+- E16 [gale_friendship_village_covers_for_seven_06] Mis' Holcomb says she feels something she hasn't felt in a long time. (because of E15)
+CONFLICT: The characters are emotionally isolated and believe there is no one in need to care for, but they themselves are the ones who are truly lonely and in need of connection.
+RESOLUTION: Calliope realizes that the people preparing the meal are the ones who need the feast, and by including them as guests, she restores their sense of belonging and joy.
+THEME: Acts of care and shared rituals can heal emotional loneliness, even when the need is invisible.
+TONE: Warm, reflective, and quietly uplifting, with a tone of gentle revelation and emotional rediscovery.
+
+== CSIs (28) ==
+scene | span | category | foreignness
+01 | Calliope | names | 2
+01 | Thanksgiving | festivals_rituals | 3
+01 | turkey | material_culture | 2
+01 | Liberty sisters | names | 2
+01 | custard | material_culture | 2
+01 | sunshine cake | material_culture | 3
+01 | Cloth-o'-Gold rose | material_culture | 3
+02 | Libbie Liberty | names | 2
+02 | Miss Viny | names | 2
+02 | Miss Lucy | names | 2
+02 | Mis' Holcomb | names | 2
+02 | oysters | material_culture | 3
+02 | scallop | material_culture | 3
+02 | seedless raisins | material_culture | 2
+02 | preserved cherries | material_culture | 3
+02 | sweet almonds | material_culture | 2
+03 | Mis' Mayor Uppers | names | 2
+03 | cherry pies | material_culture | 3
+03 | sponge cakes | material_culture | 2
+03 | pineapple and pie-plant preserves | material_culture | 2
+03 | sweet potatoes | material_culture | 2
+03 | hothouse fruit | material_culture | 3
+04 | Mis' Holcomb-that-was-Mame-Bliss | names | 2
+04 | call-bell | material_culture | 3
+04 | sideboard | material_culture | 2
+05 | macaroni | material_culture | 2
+05 | Thanksgiving snow | ecology | 3
+06 | coffee-pot | material_culture | 2
+
+== PLAN ==
+- Calliope (Calliope) -> Saroj Devi [localization]
+- Thanksgiving (Thanksgiving) -> annakoot festival [transformation]
+- turkey (turkey) -> puris [localization]
+- Liberty sisters: leave out
+- custard (custard) -> rabri [localization]
+- sunshine cake (sunshine cake) -> petha [localization]
+- Cloth-o'-Gold rose (Cloth-o'-Gold rose) -> Kota saree [localization]
+- Libbie Liberty (Libbie Liberty) -> Lalita [localization]
+- Miss Viny (Miss Viny) -> Vinodini [localization]
+- Miss Lucy (Miss Lucy) -> Laxmi [localization]
+- Mis' Holcomb (Mis' Holcomb) -> Mata Devki [localization]
+- oysters (oysters) -> paneer [localization]
+- scallop (scallop) -> soy chunks [localization]
+- raisins (seedless raisins) -> kishmish [localization]
+- cherries (preserved cherries) -> aamras [localization]
+- almonds (sweet almonds) -> badam [localization]
+- Mis' Mayor Uppers (Mis' Mayor Uppers) -> Sarpanch Shobha Rani [localization]
+- cherry pie (cherry pies) -> khoya pie [localization]
+- sponge cake (sponge cakes) -> malai cake [localization]
+- pie-plant preserves (pineapple and pie-plant preserves) -> aam ka achar [localization]
+- sweet potatoes (sweet potatoes) -> shakarkandi [localization]
+- hothouse fruit (hothouse fruit) -> late-season mangoes [localization]
+- Mame Bliss (Mis' Holcomb-that-was-Mame-Bliss) -> Devki Devi [localization]
+- call-bell (call-bell) -> ghanta [localization]
+- sideboard (sideboard) -> almirah [localization]
+- macaroni (macaroni) -> seviyan [localization]
+- snow on Thanksgiving: leave out
+- coffee-pot (coffee-pot) -> kadhai [localization]

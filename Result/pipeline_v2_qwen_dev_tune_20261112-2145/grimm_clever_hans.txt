@@ -1,0 +1,73 @@
+STORY: grimm_clever_hans
+
+== SKELETON ==
+CHARACTERS:
+- Hans (C1): the son; son of the mother. Arc: remains foolish throughout, fails to learn from repeated mistakes
+- the mother (C2): the mother. Arc: repeatedly corrects her son but fails to change his behavior
+- Gretel (C3): a young woman who gives gifts. Arc: goes from generous to angry and leaves
+EVENTS:
+- E1 [grimm_clever_hans_01] the son tells his mother he is going to visit a young woman
+- E2 [grimm_clever_hans_01] the young woman gives the son a needle (because of E1)
+- E3 [grimm_clever_hans_01] the son sticks the needle in a hay-cart and loses it (because of E2)
+- E4 [grimm_clever_hans_01] the mother tells the son he should have kept the needle in his sleeve (because of E3)
+- E5 [grimm_clever_hans_01] the young woman gives the son a knife (because of E1)
+- E6 [grimm_clever_hans_01] the son puts the knife in his sleeve (because of E5)
+- E7 [grimm_clever_hans_01] the mother tells the son he should have put the knife in his pocket (because of E6)
+- E8 [grimm_clever_hans_02] the young woman gives the son a young animal (because of E1)
+- E9 [grimm_clever_hans_02] the son puts the animal in his pocket and it suffocates (because of E8)
+- E10 [grimm_clever_hans_02] the mother tells the son he should have tied the animal with a rope (because of E9)
+- E11 [grimm_clever_hans_02] the young woman gives the son a piece of meat (because of E1)
+- E12 [grimm_clever_hans_02] the son drags the meat behind him and dogs eat it (because of E11)
+- E13 [grimm_clever_hans_02] the mother tells the son he should have carried the meat on his head (because of E12)
+- E14 [grimm_clever_hans_03] the young woman gives the son a larger animal (because of E1)
+- E15 [grimm_clever_hans_03] the son puts the animal on his head and it injures him (because of E14)
+- E16 [grimm_clever_hans_03] the mother tells the son he should have led the animal to a stall (because of E15)
+- E17 [grimm_clever_hans_03] the young woman agrees to go with the son (because of E1)
+- E18 [grimm_clever_hans_03] the son ties the young woman to a rack like an animal (because of E17)
+- E19 [grimm_clever_hans_03] the mother tells the son he should have treated the young woman with kindness (because of E18)
+- E20 [grimm_clever_hans_03] the son throws animal eyes at the young woman, she becomes angry and leaves (because of E19)
+CONFLICT: the son's inability to understand how to properly handle gifts and relationships leads to repeated failures
+RESOLUTION: the young woman rejects the son after he treats her like an animal and throws animal eyes at her
+THEME: foolishness and lack of understanding can ruin opportunities, no matter how much guidance one receives
+TONE: satirical and cautionary, with a tone of absurd humor
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | Hans | names | 2
+01 | Gretel | names | 2
+01 | needle | material_culture | 1
+01 | hay-cart | material_culture | 2
+01 | sleeve | material_culture | 1
+01 | knife | material_culture | 1
+01 | pocket | material_culture | 1
+02 | Hans | names | 2
+02 | Gretel | names | 2
+02 | young goat | material_culture | 2
+02 | bacon | material_culture | 3
+02 | dogs | ecology | 1
+03 | Hans | names | 2
+03 | Gretel | names | 2
+03 | calf | material_culture | 2
+03 | rack | material_culture | 3
+03 | scattered some grass for her | social_norms | 3
+03 | cast friendly eyes on her | gestures_habits | 2
+03 | calves’ and sheep’s eyes | taboo | 3
+03 | threw them in Gretel’s face | taboo | 3
+
+== PLAN ==
+- Hans (Hans) -> Gopal [localization] (job: name of the son)
+- Gretel (Gretel) -> Radha [localization] (job: name of the young woman)
+- needle: keep
+- hay-cart (hay-cart) -> bullock cart loaded with straw [localization] (job: vehicle carrying hay, used to lose needle)
+- sleeve: keep
+- knife (knife) -> small iron knife [localization] (job: sharp tool, misplaced in sleeve)
+- pocket (pocket) -> waistband of dhoti [transformation] (job: safer place for knife than sleeve)
+- goat (young goat) -> young goat [localization] (job: young animal that suffocates in pocket)
+- bacon (bacon) -> piece of mutton [transformation] (job: meat dragged and eaten by dogs)
+- dogs: keep
+- calf (calf) -> calf [localization] (job: larger animal placed on head, causes injury)
+- rack (rack) -> cattle shed post [localization] (job: structure to tie animals, used for woman)
+- treating woman like animal (scattered some grass for her) -> tied her near shed and threw hay [transformation] (job: insulting act of scattering grass)
+- romantic gaze (cast friendly eyes on her) -> offered her paan and sat beside her [transformation] (job: expected kind gesture toward partner)
+- animal eyes (calves’ and sheep’s eyes) -> calves’ eyes [localization] (job: taboo object thrown, causes offense)
+- throwing animal parts at person: keep

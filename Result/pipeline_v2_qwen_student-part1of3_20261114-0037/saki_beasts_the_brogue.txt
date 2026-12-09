@@ -1,0 +1,103 @@
+STORY: saki_beasts_the_brogue
+
+== SKELETON ==
+CHARACTERS:
+- Toby Mullet (C1): the son; son of Mrs. Mullet; brother of Jessie. Arc: goes from desperate to sell a problematic animal to relieved it is no longer his responsibility
+- Mrs. Mullet (C2): the mother; mother of Toby Mullet; mother of Jessie. Arc: shifts from anxiety over a lost marriage prospect to relief when the threat is neutralized
+- Jessie (C3): the youngest daughter; daughter of Mrs. Mullet; sister of Toby Mullet. Arc: moves from romantic excitement to fear of impending disaster, then back to secure engagement
+- Clovis Sangrail (C4): the family friend. Arc: remains clever and detached, using wit to navigate crisis
+- Mr. Penricarde (C5): the suitor; suitor of Jessie. Arc: transforms from inexperienced rider to groom who turns a dangerous gift into a symbolic gesture
+- The Brogue (C6): the horse. Arc: remains unchanged, a persistent source of chaos and difficulty
+EVENTS:
+- E1 [saki_beasts_the_brogue_01] the family has long tried to sell the horse because it is nearly impossible to get rid of
+- E2 [saki_beasts_the_brogue_02] the son sells the horse to the suitor (because of E1)
+- E3 [saki_beasts_the_brogue_02] the mother learns the suitor is courting the youngest daughter (because of E2)
+- E4 [saki_beasts_the_brogue_02] the mother realizes the sale of the horse may ruin the courtship (because of E2, E3)
+- E5 [saki_beasts_the_brogue_03] the family friend suggests stealing the horse back (because of E4)
+- E6 [saki_beasts_the_brogue_04] the youngest daughter asks for the horse back, claiming it was sold under false pretenses (because of E4)
+- E7 [saki_beasts_the_brogue_04] the suitor refuses to return the horse (because of E6)
+- E8 [saki_beasts_the_brogue_05] the suitor proposes to the youngest daughter and she accepts (because of E7)
+- E9 [saki_beasts_the_brogue_05] the suitor plans to ride the horse the next day despite inexperience (because of E8)
+- E10 [saki_beasts_the_brogue_06] the family friend devises a plan to prevent the suitor from riding the horse (because of E9)
+- E11 [saki_beasts_the_brogue_07] rain cancels the picnic meant to distract the suitor (because of E10)
+- E12 [saki_beasts_the_brogue_07] the suitor rides the horse and is thrown in an accident (because of E11, E9)
+- E13 [saki_beasts_the_brogue_07] the youngest daughter nurses the suitor back to health (because of E12)
+- E14 [saki_beasts_the_brogue_07] the suitor gives the horse as a wedding present to the youngest daughter (because of E13)
+CONFLICT: the family fears the suitor will be injured or alienated by the dangerous horse they sold him, threatening a marriage that would benefit them.
+RESOLUTION: the suitor survives the accident, marries the daughter, and gives the horse back as a wedding present, neutralizing the threat.
+THEME: the unpredictable consequences of trying to manipulate circumstances for personal gain.
+TONE: wry, ironic, and subtly humorous
+
+== CSIs (30) ==
+scene | span | category | foreignness
+01 | hunting season | social_culture | 3
+01 | West Wessex | names | 3
+01 | 15.1 | currency_units | 3
+02 | Mrs. Mullet | names | 1
+02 | Sylvester Mullet | names | 1
+02 | Toby Mullet | names | 1
+02 | Clovis Sangrail | names | 3
+02 | Mr. Penricarde | names | 3
+02 | Cornwall | names | 2
+02 | Red House | names | 3
+02 | Rectory garden party | festivals_rituals | 3
+02 | carnations | material_culture | 2
+02 | clove and malmaison | material_culture | 3
+02 | links | social_culture | 3
+03 | Votes for Women | institutions | 3
+03 | Suffragette | institutions | 3
+04 | repairing lease | institutions | 3
+05 | sixth hole | social_culture | 3
+05 | seventh hole | social_culture | 3
+05 | Corsica | names | 2
+05 | Naples | names | 2
+05 | Honiton lace | material_culture | 3
+05 | the Row | names | 3
+05 | Norfolk | names | 2
+06 | rector | institutions | 3
+06 | Crowleigh | names | 3
+06 | cottage hospital | institutions | 3
+07 | rectory orchard | material_culture | 3
+07 | hen turkey | material_culture | 2
+07 | wedding presents | festivals_rituals | 2
+
+== PLAN ==
+- hunting season (hunting season) -> Sonepur Cattle Fair [localization] (job: marks time when horse was unsold; social context for equestrian use)
+- West Wessex (West Wessex) -> Lucknow Horse Riding Club [localization] (job: prestigious riding group; establishes Toby's equestrian credibility)
+- 15.1 (15.1) -> 15 hands [transformation] (job: horse height in imperial units; conveys size)
+- Mrs. Mullet (Mrs. Mullet) -> Mrs. Shanti Devi [localization] (job: mother; central planner; status as widow)
+- Sylvester Mullet (Sylvester Mullet) -> Ram Charan [localization] (job: deceased husband; explains family's reduced status)
+- Toby Mullet (Toby Mullet) -> Rahul Sharma [localization] (job: son who sells horse; impulsive decision-maker)
+- Clovis Sangrail (Clovis Sangrail) -> Vijay Mehra [localization] (job: clever family friend; suggests theft)
+- Mr. Penricarde (Mr. Penricarde) -> Mr. Arvind Malhotra [localization] (job: wealthy suitor; inexperienced rider)
+- Cornwall (Cornwall) -> Rajasthan [localization] (job: distant source of wealth; exotic mining income)
+- Red House (Red House) -> haveli [localization] (job: impressive residence; shows suitor's wealth)
+- garden party (Rectory garden party) -> mela at Kashi Vishwanath temple [localization] (job: social event where courtship begins)
+- carnations (carnations) -> marigolds [localization] (job: flowers sent as romantic gesture)
+- clove and malmaison (clove and malmaison) -> golden and red marigolds [localization] (job: specific carnation types; shows effort in gift)
+- links (links) -> riverbank walk [localization] (job: golf course; planned outing for couple)
+- Votes for Women (Votes for Women) -> land rights protest [transformation] (job: political cause; joke about blaming activists)
+- Suffragette (Suffragette) -> activists [transformation] (job: activist group; blamed for horse theft)
+- repairing lease (repairing lease) -> village land dispute [transformation] (job: legal excuse to sell horse)
+- sixth hole: leave out
+- seventh hole: leave out
+- Corsica (Corsica) -> Goa [localization] (job: exotic honeymoon destination)
+- Naples (Naples) -> Kerala [localization] (job: optional exotic destination)
+- Honiton lace (Honiton lace) -> Banarasi silk [localization] (job: luxury wedding fabric; shows extravagance)
+- the Row (the Row) -> Ramnagar Fort road [localization] (job: famous riding area; shows limited experience)
+- Norfolk (Norfolk) -> Allahabad [localization] (job: distant place of childhood ride)
+- rector (rector) -> village school headmaster [transformation] (job: clergyman; to be used in distraction plan)
+- Crowleigh (Crowleigh) -> Mirzapur [localization] (job: distant place; to distract suitor)
+- cottage hospital (cottage hospital) -> primary health centre [localization] (job: construction project; distraction excuse)
+- rectory orchard (rectory orchard) -> temple grove [localization] (job: place horse breaks into; shows destructive nature)
+- hen turkey (hen turkey) -> goose [localization] (job: animal destroyed by horse; shows violence)
+- wedding presents (wedding presents) -> wedding gifts [localization] (job: list includes returned horse; ironic closure)
+- Berserker (Berserker) -> Baghwa [localization] (job: original horse name; implies violent nature)
+- Brogue (Brogue) -> Bajrangi [transformation] (job: horse name; pun on 'hard to get rid of')
+- Couldn: keep
+- Jessie (Jessie) -> Pooja [localization] (job: youngest daughter; courted and marries suitor)
+- Lockyer (Lockyer) -> Yadav [localization] (job: farm name; location on route)
+- London: keep
+- Mullets (Mullets) -> Sharmas [localization] (job: family name; identity of owners)
+- Suffragettes (Suffragettes) -> land rights activists [transformation] (job: activists blamed for theft; joke about scandal)
+- Vincent (Vincent) -> Ramesh [localization] (job: person to warn about horse's fear)

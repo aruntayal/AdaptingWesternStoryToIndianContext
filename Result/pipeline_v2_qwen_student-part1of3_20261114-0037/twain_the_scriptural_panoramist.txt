@@ -1,0 +1,62 @@
+STORY: twain_the_scriptural_panoramist
+
+== SKELETON ==
+CHARACTERS:
+- the showman (C1): the traveling exhibitor of a moral-religious panorama; employer of the pianist. Arc: loses control of his performance and is publicly humiliated
+- the pianist (C2): the hired musician with limited understanding; employee of the showman. Arc: remains unaware of his mistakes throughout, then is dismissed
+EVENTS:
+- E1 [twain_the_scriptural_panoramist_01] the showman hires the pianist to provide music for a scriptural panorama.
+- E2 [twain_the_scriptural_panoramist_01] the showman criticizes the pianist for playing music that does not match the tone of the scenes. (because of E1)
+- E3 [twain_the_scriptural_panoramist_01] the showman instructs the pianist to match each scene with appropriate music. (because of E2)
+- E4 [twain_the_scriptural_panoramist_02] the audience gathers for the evening's performance. (because of E3)
+- E5 [twain_the_scriptural_panoramist_02] the showman introduces the scene of the Prodigal Son. (because of E4)
+- E6 [twain_the_scriptural_panoramist_02] the pianist plays a raucous song during the Prodigal Son scene, mismatching the mood. (because of E5)
+- E7 [twain_the_scriptural_panoramist_02] the audience reacts with mixed amusement and discomfort. (because of E6)
+- E8 [twain_the_scriptural_panoramist_02] the showman introduces the scene of Christ on the Sea of Galilee. (because of E7)
+- E9 [twain_the_scriptural_panoramist_02] the pianist plays a seafaring ballad that mocks the sacred tone of the scene. (because of E8)
+- E10 [twain_the_scriptural_panoramist_02] the audience laughs and groans, and some leave in disapproval. (because of E9)
+- E11 [twain_the_scriptural_panoramist_03] the showman introduces the scene of the raising of Lazarus. (because of E10)
+- E12 [twain_the_scriptural_panoramist_03] the pianist plays a resurrection-themed folk tune with comic effect. (because of E11)
+- E13 [twain_the_scriptural_panoramist_03] the audience erupts in laughter and the remaining solemn attendees leave in anger. (because of E12)
+- E14 [twain_the_scriptural_panoramist_03] the showman confronts and fires the pianist. (because of E13)
+- E15 [twain_the_scriptural_panoramist_03] the showman dismisses the audience due to circumstances beyond his control. (because of E14)
+CONFLICT: The showman struggles to maintain the dignity of his religious presentation, but the pianist's inappropriate music undermines the intended effect.
+RESOLUTION: The showman fires the pianist and ends the performance early, unable to recover the audience's respect.
+THEME: The gap between intention and perception can unravel even the most carefully planned performances.
+TONE: Satirical and humorous, with a tone of escalating absurdity and public embarrassment.
+
+== CSIs (13) ==
+scene | span | category | foreignness
+01 | Mr. Nickerson | names | 2
+01 | scriptural panorama | material_culture | 3
+01 | piano | material_culture | 2
+01 | camp-meeting revival | festivals_rituals | 3
+01 | young bucks and heifers | slang_idiom | 3
+01 | taste one another's complexions | slang_idiom | 3
+02 | mud-Jobber | slang_idiom | 3
+02 | Oh, we'll all get blind drunk When Johnny comes marching home | slang_idiom | 3
+02 | deacons | institutions | 3
+03 | A life on the ocean wave | slang_idiom | 3
+03 | Come rise up, William Ri-i-ley | slang_idiom | 3
+03 | chowder-headed old clam | slang_idiom | 3
+03 | vamose the ranch | slang_idiom | 3
+
+== PLAN ==
+- Mr. Nickerson (Mr. Nickerson) -> Shri Ramnarayan Dubey [localization] (job: employer of the musician, presenter of moral-religious show)
+- scriptural panorama (scriptural panorama) -> pandavani scroll performance [localization] (job: moral-religious visual storytelling show)
+- piano (piano) -> harmonium [localization] (job: instrument played by hired musician)
+- camp-meeting revival (camp-meeting revival) -> katha saptah [transformation] (job: religious gathering with public audience)
+- young bucks and heifers (young bucks and heifers) -> young couples whispering in the back rows [localization] (job: slang for flirtatious youth in audience)
+- taste one another's complexions (taste one another's complexions) -> stealing glances and sharing ladoos [localization] (job: euphemism for flirtation in audience)
+- mud-Jobber (mud-Jobber) -> that old harmonium-wala [localization] (job: derogatory term for pianist, shows low regard)
+- deacons (deacons) -> temple trustees [localization] (job: respected church members in audience)
+- A life on the ocean wave (A life on the ocean wave) -> Koi aa raha hai ghat se, sung as a boatman's parody [localization] (job: seafaring ballad mocking sacred scene)
+- Come rise up, William Ri-i-ley (Come rise up, William Ri-i-ley) -> Utho beta Utho, sung like a wedding wake-up song [localization] (job: comic resurrection folk tune)
+- chowder-headed old clam (chowder-headed old clam) -> bewakoof purane aadmi [localization] (job: insult for foolish musician)
+- vamose the ranch (vamose the ranch) -> ab jao, yahan kya dekhoge [localization] (job: dismissal command to leave)
+- Bible (Bible) -> Puranas [localization] (job: scriptural source of stories)
+- Galilee (Galilee) -> Ganga [localization] (job: sacred location in religious story)
+- Lazarus (Lazarus) -> a drowned boatman brought back [localization] (job: resurrected figure in final scene)
+- Prodigal (Prodigal) -> runaway grandson returning to family [localization] (job: wayward son returning home)
+- Saviour: keep
+- Oh, we'll all get blind drunk: keep

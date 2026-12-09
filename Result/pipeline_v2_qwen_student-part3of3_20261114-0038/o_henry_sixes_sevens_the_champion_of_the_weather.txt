@@ -1,0 +1,138 @@
+STORY: o_henry_sixes_sevens_the_champion_of_the_weather
+
+== SKELETON ==
+CHARACTERS:
+- Bud Kingsbury (C1): the guide; friend of Summers. Arc: learns the limits of forced connection in an alien culture and chooses to leave rather than adapt
+- the young man (C2): a city visitor. Arc: seeks connection through poetic expression, but is met with indifference
+- Summers (C3): a friend in the city; friend of Bud Kingsbury
+- the café worker (C4): a city worker. Arc: is coerced into conversation, reveals vulnerability under pressure
+EVENTS:
+- E1 [o_henry_sixes_sevens_the_champion_of_the_weather_01] the young man says it is a nice night to the guide
+- E2 [o_henry_sixes_sevens_the_champion_of_the_weather_01] the guide responds with mild sarcasm (because of E1)
+- E3 [o_henry_sixes_sevens_the_champion_of_the_weather_01] the hunters ask the guide how he knew the young man was from the city (because of E1, E2)
+- E4 [o_henry_sixes_sevens_the_champion_of_the_weather_02] the guide recalls feeling isolated in the city due to lack of conversation (because of E3)
+- E5 [o_henry_sixes_sevens_the_champion_of_the_weather_03] the café worker offers a brief comment about the weather to the guide (because of E4)
+- E6 [o_henry_sixes_sevens_the_champion_of_the_weather_03] the guide attempts to extend the conversation (because of E5)
+- E7 [o_henry_sixes_sevens_the_champion_of_the_weather_03] the café worker walks away without responding (because of E6)
+- E8 [o_henry_sixes_sevens_the_champion_of_the_weather_03] the guide receives a note from his friend (because of E7)
+- E9 [o_henry_sixes_sevens_the_champion_of_the_weather_03] the guide learns the comment was not an invitation to talk (because of E8)
+- E10 [o_henry_sixes_sevens_the_champion_of_the_weather_04] the guide decides to force the café worker to continue the conversation (because of E9)
+- E11 [o_henry_sixes_sevens_the_champion_of_the_weather_04] the guide confronts the café worker and threatens him (because of E10)
+- E12 [o_henry_sixes_sevens_the_champion_of_the_weather_05] the café worker begins to describe the weather in detail (because of E11)
+- E13 [o_henry_sixes_sevens_the_champion_of_the_weather_05] the guide demands more personal information (because of E12)
+- E14 [o_henry_sixes_sevens_the_champion_of_the_weather_05] the café worker reveals details about his family and work (because of E13)
+- E15 [o_henry_sixes_sevens_the_champion_of_the_weather_05] the guide tells the café worker to stop using weather as small talk (because of E14)
+- E16 [o_henry_sixes_sevens_the_champion_of_the_weather_05] the guide leaves the city the next day (because of E15)
+- E17 [o_henry_sixes_sevens_the_champion_of_the_weather_01] the young man gives a long, poetic description of the night (because of E1, E2)
+- E18 [o_henry_sixes_sevens_the_champion_of_the_weather_01] the guide responds after a pause with simple indifference (because of E17)
+CONFLICT: a man from a culture of open conversation clashes with a city where speech is minimal and transactional
+RESOLUTION: the guide forces a conversation at gunpoint but ultimately rejects the city and returns to his own world
+THEME: the tension between genuine human connection and social ritual in different cultures
+TONE: wry, ironic, and subtly melancholic
+
+== CSIs (48) ==
+scene | span | category | foreignness
+01 | Kiowa Reservation | names | 3
+01 | New Yorker | names | 2
+01 | Parsifal | names | 3
+01 | Bud Kingsbury | names | 1
+01 | antelope steaks | material_culture | 3
+01 | Broadway | names | 2
+01 | Rancho Manhattan | names | 3
+01 | Panhandle | names | 3
+01 | Cheyenne | names | 3
+01 | Amarillo | names | 3
+01 | Geronimo | names | 3
+01 | Grover Cleveland | names | 3
+01 | Watson boys | names | 3
+01 | ghost dance | festivals_rituals | 3
+01 | green corn pow-wow | festivals_rituals | 3
+02 | Summers | names | 1
+02 | corn-fed metropolis | slang_idiom | 3
+02 | electric lights | material_culture | 1
+02 | phonographs | material_culture | 3
+02 | second-story railroads | material_culture | 3
+02 | grub emporium | slang_idiom | 2
+02 | Baldwin-Ziegler | names | 3
+02 | Abilene | names | 3
+02 | Waco | names | 3
+02 | paseado | slang_idiom | 3
+02 | mayor of them places | institutions | 2
+02 | first citizen | social_norms | 2
+02 | raffle | social_culture | 2
+02 | music box | material_culture | 2
+03 | caffy | slang_idiom | 2
+03 | Judas | names | 2
+03 | William Kingsbury | names | 1
+03 | meteorology | institutions | 2
+03 | New York etiquette | social_norms | 2
+04 | street car | material_culture | 2
+04 | back corral | material_culture | 3
+04 | drinks | material_culture | 2
+04 | thirty-eight | material_culture | 2
+04 | Spitzbergen | names | 3
+04 | muzzled oyster | slang_idiom | 3
+05 | farmers | social_culture | 1
+05 | up-State | names | 3
+05 | measles | taboo | 1
+05 | piano | material_culture | 2
+05 | civilized | social_norms | 2
+05 | small change | slang_idiom | 2
+05 | rolls up my blankets | material_culture | 2
+05 | hits the trail | slang_idiom | 3
+
+== PLAN ==
+- Kiowa Reservation (Kiowa Reservation) -> Dandakaranya [localization] (job: foreign, obscure place unknown to city dwellers)
+- New Yorker (New Yorker) -> Delhiite [localization] (job: archetype of detached, hurried city dweller)
+- Parsifal (Parsifal) -> Tristan und Isolde [localization] (job: obscure cultural reference)
+- Bud Kingsbury (Bud Kingsbury) -> Brijmohan Dubey [localization] (job: guide's name, Western-sounding)
+- antelope steaks (antelope steaks) -> meat salan [localization] (job: exotic food showing guide's origin)
+- Broadway (Broadway) -> MG Marg [localization] (job: iconic city street symbolizing urban life)
+- Rancho Manhattan (Rancho Manhattan) -> Lallanpur Colony [transformation] (job: satirical name for city as ranch)
+- Panhandle (Panhandle) -> Purvanchal [localization] (job: rural reference point for contrast)
+- Cheyenne (Cheyenne) -> Jaisalmer [localization] (job: distant Western town for comparison)
+- Amarillo (Amarillo) -> Bikaner [localization] (job: another distant Western town)
+- Geronimo (Geronimo) -> Bhagat Singh [localization] (job: exotic Native American name for camaraderie)
+- Grover Cleveland (Grover Cleveland) -> Zakir Husain [localization] (job: obscure American president)
+- Watson boys (Watson boys) -> Chaturvedi brothers [localization] (job: generic Western name for locals)
+- ghost dance (ghost dance) -> Charkula dance [localization] (job: exotic ritual symbolizing cultural depth)
+- green corn pow-wow (green corn pow-wow) -> Kartik Cultural Festival [localization] (job: harvest ritual symbolizing community)
+- Summers (Summers) -> Suman Tiwari [localization] (job: friend's name in the city)
+- corn-fed metropolis (corn-fed metropolis) -> tube-well-fed city [transformation] (job: mock name for city's artificial abundance)
+- electric lights (electric lights) -> diya lighting [localization] (job: symbol of urban dazzle)
+- phonographs (phonographs) -> loudspeakers [localization] (job: noisy urban technology)
+- second-story railroads (second-story railroads) -> flyover [transformation] (job: elevated urban transit)
+- grub emporium (grub emporium) -> dhaba [localization] (job: casual eatery)
+- Baldwin-Ziegler (Baldwin-Ziegler) -> Nehru look [transformation] (job: absurd, suspicious look)
+- Abilene (Abilene) -> Ballia [localization] (job: small town with open culture)
+- Waco (Waco) -> Deoria [localization] (job: another open small town)
+- paseado (paseado) -> sair [localization] (job: leisure trip)
+- mayor (mayor of them places) -> pradhan [localization] (job: local official who socializes)
+- first citizen (first citizen) -> first villager [localization] (job: any local willing to talk)
+- raffle (raffle) -> mela game [localization] (job: small communal event)
+- music box (music box) -> plastic radio [localization] (job: trinket in a raffle)
+- caffy (caffy) -> dhaba [localization] (job: café or eatery)
+- Judas (Judas) -> Kansa [transformation] (job: traitorous look)
+- William Kingsbury (William Kingsbury) -> Brijmohan Dubey [localization] (job: guide's full name for formality)
+- meteorology: keep
+- New York etiquette (New York etiquette) -> city manners [localization] (job: code of non-communication)
+- street car (street car) -> city bus [localization] (job: public transport for return)
+- back corral (back corral) -> chabutra [localization] (job: outdoor seating area)
+- drinks (drinks) -> chai [localization] (job: beverages consumed by patrons)
+- thirty-eight: keep
+- Spitzbergen (Spitzbergen) -> Siachen [localization] (job: remote, icy place for insult)
+- muzzled oyster (muzzled oyster) -> locked trunk [transformation] (job: insult for silent person)
+- farmers (farmers) -> kisans [localization] (job: rural group needing rain)
+- up-State (up-State) -> Purvanchal [localization] (job: rural hinterland)
+- measles: keep
+- piano (piano) -> TV set [localization] (job: luxury household item)
+- civilized: keep
+- small change: keep
+- blankets (rolls up my blankets) -> dari [localization] (job: symbol of departure)
+- hits the trail (hits the trail) -> boards the bus [transformation] (job: leaves the city)
+- Albany (Albany) -> Lucky [localization] (job: state capital, political reference)
+- Billy (Billy) -> Babloo [localization] (job: worker's name for confrontation)
+- Pardner (Pardner) -> bhaiya [localization] (job: term of false camaraderie)
+- Territorial (Territorial) -> railway coolie [transformation] (job: boastful talker)
+- Territories (Territories) -> Purvanchal [localization] (job: rural place with open talk)
+- Thomas (Thomas) -> Tiwari [localization] (job: worker's name for revelation)

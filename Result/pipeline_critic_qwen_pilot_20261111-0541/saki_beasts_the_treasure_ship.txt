@@ -1,0 +1,88 @@
+STORY: saki_beasts_the_treasure_ship
+
+== SKELETON ==
+CHARACTERS:
+- Lulu (C1): a wealthy duchess; aunt of Vasco. Arc: She begins with ambition to claim a sunken treasure through a new invention, but ends up losing control of the situation when her nephew discovers compromising information and uses it to secure a comfortable life, leaving her powerless and disillusioned.
+- Vasco (C2): a young man with limited income and many relatives; nephew of Lulu. Arc: He starts as a dependent relative with a reputation for exploiting connections, but gains power and independence by discovering incriminating documents and using them for personal gain.
+EVENTS:
+- E1 [saki_beasts_the_treasure_ship_01] A sunken galleon lies underwater, believed by some to contain valuable treasure.
+- E2 [saki_beasts_the_treasure_ship_02] The Duchess learns of an invention that can locate and retrieve objects from the ocean floor. (because of E1)
+- E3 [saki_beasts_the_treasure_ship_02] The Duchess buys the invention and equipment to search for the treasure. (because of E2)
+- E4 [saki_beasts_the_treasure_ship_03] The Duchess decides to involve her nephew in the treasure recovery effort. (because of E3)
+- E5 [saki_beasts_the_treasure_ship_03] The Duchess provides her nephew with a remote house near a deep bay to conduct experiments. (because of E4)
+- E6 [saki_beasts_the_treasure_ship_04] The nephew reports that the equipment works and has found a sunken motorboat. (because of E5)
+- E7 [saki_beasts_the_treasure_ship_04] The nephew reveals he found a water-tight box containing papers in the sunken boat. (because of E6)
+- E8 [saki_beasts_the_treasure_ship_05] The nephew shows the Duchess a list of people who would be implicated in a scandal if the papers were made public. (because of E7)
+- E9 [saki_beasts_the_treasure_ship_05] The Duchess demands the papers be destroyed, but the nephew refuses. (because of E8)
+- E10 [saki_beasts_the_treasure_ship_05] The nephew reveals he intends to live off the leverage the papers give him, without taking further action. (because of E9)
+- E11 [saki_beasts_the_treasure_ship_05] The nephew plans to buy a villa and collect art, funded by silent blackmail. (because of E10)
+- E12 [saki_beasts_the_treasure_ship_05] The Duchess gives an angry response to a relative’s suggestion about further marine inventions. (because of E10)
+CONFLICT: The Duchess seeks to recover sunken treasure using new technology, but her nephew discovers compromising information that shifts power from her to him.
+RESOLUTION: The nephew keeps the incriminating papers and uses them to secure a life of comfort and independence without revealing their contents.
+THEME: Power can shift unexpectedly when hidden information is uncovered, and ambition can be undermined by personal vulnerability.
+TONE: Ironic and subtly critical, with a dry, understated humor.
+
+== CSIs (30) ==
+scene | span | category | foreignness
+01 | galleon | material_culture | 3
+01 | northern bay | ecology | 2
+01 | income-tax assessor | institutions | 2
+01 | goblin gold | slang_idiom | 3
+01 | Lulu | names | 1
+01 | Duchess of Dulverton | names | 2
+02 | Maid of Honour | institutions | 3
+02 | Court of Monaco | names | 2
+02 | Throne | institutions | 2
+02 | Monegaskan savant | names | 3
+02 | Mediterranean sardine | ecology | 3
+02 | fathoms | currency_units | 3
+02 | ball-room brilliancy | social_culture | 3
+02 | electric suction dredge | material_culture | 3
+02 | francs | currency_units | 2
+02 | Medina Sidonia | names | 3
+03 | Vasco Honiton | names | 1
+03 | Vasco | names | 1
+03 | west coast of Ireland | names | 2
+03 | shingle, rock, and heather | ecology | 3
+03 | lobster | material_culture | 2
+03 | mayonnaise | material_culture | 2
+03 | Innisgluther | names | 3
+04 | Sub-Rosa | names | 3
+04 | Billy Yuttley | names | 1
+04 | the Point | names | 3
+05 | strong-box | material_culture | 2
+05 | Florence | names | 2
+05 | Villa Sub-Rosa | names | 3
+05 | Raeburns | material_culture | 3
+
+== PLAN ==
+- galleon (galleon) -> sunken riverboat from British era [localization]
+- northern bay (northern bay) -> Ganges river near Varanasi [localization]
+- income-tax assessor: keep
+- goblin gold (goblin gold) -> chudail ke sona [transformation]
+- Lulu (Lulu) -> Lalita Devi [localization]
+- Duchess of Dulverton (Duchess of Dulverton) -> widow of a former MLA [localization]
+- Maid of Honour: leave out
+- Court of Monaco (Court of Monaco) -> foreign offshore accounts [globalization]
+- Throne (Throne) -> family patriarch's chair [transformation]
+- Monegaskan savant (Monegaskan savant) -> IIT-trained engineer [localization]
+- Mediterranean sardine (Mediterranean sardine) -> Ganges river sprat [localization]
+- fathoms (fathoms) -> kaddu [transformation]
+- ball-room brilliancy (ball-room brilliancy) -> wedding mandap decoration [localization]
+- electric suction dredge (electric suction dredge) -> modified silt pump [localization]
+- francs (francs) -> rupees [localization]
+- Medina Sidonia: leave out
+- Vasco Honiton (Vasco Honiton) -> Vikas Seth [localization]
+- Vasco (Vasco) -> Vikas [localization]
+- west coast of Ireland (west coast of Ireland) -> Ghats of Varanasi [localization]
+- heather (shingle, rock, and heather) -> creeping fig and river reeds [localization]
+- lobster (lobster) -> Ganges prawn [localization]
+- mayonnaise (mayonnaise) -> garlic-chili aioli [localization]
+- Innisgluther: leave out
+- Sub-Rosa (Sub-Rosa) -> Sundar Ghar [localization]
+- Billy Yuttley: leave out
+- the Point (the Point) -> Manikarnika Ghat [localization]
+- strong-box (strong-box) -> ironwood almirah with lock [localization]
+- Florence (Florence) -> Jaipur [localization]
+- Villa Sub-Rosa (Villa Sub-Rosa) -> Sundar Ghar [localization]
+- Raeburns (Raeburns) -> Bikaner school miniatures [localization]

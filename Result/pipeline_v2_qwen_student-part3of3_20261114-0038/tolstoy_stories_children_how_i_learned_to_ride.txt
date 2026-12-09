@@ -1,0 +1,72 @@
+STORY: tolstoy_stories_children_how_i_learned_to_ride
+
+== SKELETON ==
+CHARACTERS:
+- the narrator (C1): the youngest son; son of the father; brother of the older brother; brother of the other older brother. Arc: gains confidence and skill through persistence despite fear and failure
+- the father (C2): parent; father of the narrator
+- the older brother (C3): older brother; brother of the narrator
+- the other older brother (C4): older brother; brother of the narrator
+- the valet (C5): servant; employer of the narrator
+- the riding-master (C6): instructor; teacher of the narrator. Arc: shifts from skepticism to approval of the youngest son's courage
+EVENTS:
+- E1 [tolstoy_stories_children_how_i_learned_to_ride_01] the father decides that all the sons must learn to ride
+- E2 [tolstoy_stories_children_how_i_learned_to_ride_01] the youngest son asks to learn to ride and promises not to cry if he falls (because of E1)
+- E3 [tolstoy_stories_children_how_i_learned_to_ride_01] the father allows the youngest son to attend riding school on the condition that he does not cry when he falls (because of E2)
+- E4 [tolstoy_stories_children_how_i_learned_to_ride_01] the sons arrive at the riding-school, which has a dim light, the smell of horses, and the sound of hooves and whips (because of E3)
+- E5 [tolstoy_stories_children_how_i_learned_to_ride_02] the valet requests horses for the boys from the riding-master (because of E4)
+- E6 [tolstoy_stories_children_how_i_learned_to_ride_02] the riding-master expresses doubt about the youngest son's ability to ride due to his small size (because of E5)
+- E7 [tolstoy_stories_children_how_i_learned_to_ride_02] the valet reminds the riding-master that the youngest son promised not to cry if he falls (because of E6)
+- E8 [tolstoy_stories_children_how_i_learned_to_ride_02] the riding-master brings a small red pony with a cut-off tail named Ruddy for the youngest son (because of E7)
+- E9 [tolstoy_stories_children_how_i_learned_to_ride_02] the riding-master lifts the youngest son onto the saddle because he cannot mount alone (because of E8)
+- E10 [tolstoy_stories_children_how_i_learned_to_ride_02] the riding-master jokes that the youngest son weighs only two pounds (because of E9)
+- E11 [tolstoy_stories_children_how_i_learned_to_ride_02] the riding-master holds the youngest son's hand while Ruddy walks slowly (because of E9)
+- E12 [tolstoy_stories_children_how_i_learned_to_ride_02] the youngest son asks the riding-master to let go of his hand (because of E11)
+- E13 [tolstoy_stories_children_how_i_learned_to_ride_02] the riding-master checks that the youngest son is secure in the saddle before letting go (because of E12)
+- E14 [tolstoy_stories_children_how_i_learned_to_ride_03] the riding-master clicks his tongue and tells the youngest son to go at a slow trot after confirming he is steady (because of E13)
+- E15 [tolstoy_stories_children_how_i_learned_to_ride_03] the riding-master stops paying attention when his friend arrives and begins talking (because of E14)
+- E16 [tolstoy_stories_children_how_i_learned_to_ride_03] the youngest son begins to slip sideways on the saddle but stays silent out of pride (because of E15)
+- E17 [tolstoy_stories_children_how_i_learned_to_ride_03] the youngest son falls off Ruddy while the riding-master is distracted (because of E16)
+- E18 [tolstoy_stories_children_how_i_learned_to_ride_03] the riding-master laughs and comments that the child's body is soft after seeing the fall (because of E17)
+- E19 [tolstoy_stories_children_how_i_learned_to_ride_03] the youngest son asks to be put back on the horse and is remounted (because of E18)
+- E20 [tolstoy_stories_children_how_i_learned_to_ride_03] the youngest son continues lessons and eventually rides well without falling (because of E19)
+CONFLICT: the youngest son must overcome his fear and physical limitations to learn to ride despite initial doubt from the instructor and a humiliating fall.
+RESOLUTION: the youngest son persists through embarrassment and continues riding until he masters the skill and gains confidence.
+THEME: courage and perseverance in the face of fear and failure lead to growth and mastery.
+TONE: reflective, humble, and quietly triumphant
+
+== CSIs (16) ==
+scene | span | category | foreignness
+01 | Sundays | festivals_rituals | 2
+01 | holidays | festivals_rituals | 2
+01 | riding-school | institutions | 3
+01 | porch | material_culture | 3
+01 | sand | material_culture | 2
+01 | valet | social_culture | 3
+02 | saddled horses | material_culture | 3
+02 | cloaks | material_culture | 3
+02 | stirrup | material_culture | 2
+02 | pony | material_culture | 2
+02 | Ruddy | names | 3
+02 | young gentleman | social_norms | 3
+03 | clicked his tongue | gestures_habits | 2
+03 | Well done, young gentleman! | gestures_habits | 3
+03 | I declare | slang_idiom | 3
+03 | A child's body is soft | slang_idiom | 3
+
+== PLAN ==
+- Sunday (Sundays) -> Sunday [localization] (job: day of rest and play)
+- holiday (holidays) -> Diwali [localization] (job: day of rest and play)
+- riding school (riding-school) -> equestrian academy [localization] (job: place where boys learn to ride horses)
+- porch (porch) -> courtyard entrance [transformation] (job: entry space before main room)
+- sand floor: keep
+- valet (valet) -> household attendant [localization] (job: servant who arranges horses)
+- saddled horse: keep
+- cloak (cloaks) -> sherwani [transformation] (job: outer garment removed before riding)
+- stirrup: keep
+- pony: keep
+- Ruddy (Ruddy) -> Lalwa [localization] (job: name of the pony, sounds like 'ruddy' red)
+- young gentleman (young gentleman) -> young sahib [transformation] (job: term of mock-respect from master to boy)
+- tongue click to signal horse: keep
+- praise with title (Well done, young gentleman!) -> Well done, young sahib! [transformation] (job: mock praise while ignoring the boy)
+- I declare (I declare) -> Arre wah [transformation] (job: exclamation of surprise at the fall)
+- child's body is soft (A child's body is soft) -> Bacche ki haddiyan jhoothi hoti hain [transformation] (job: dismissive joke about the boy's fall)

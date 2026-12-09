@@ -1,0 +1,71 @@
+STORY: tolstoy_stories_children_bulka_and_the_wild_boar
+
+== SKELETON ==
+CHARACTERS:
+- Búlka (C1): the hunting dog. Arc: survives a near-fatal injury and recovers through endurance and loyalty
+- C2 (C2): the hunter; owner of Búlka. Arc: learns the depth of the dog's courage and devotion through shared danger
+EVENTS:
+- E1 [tolstoy_stories_children_bulka_and_the_wild_boar_01] the hunter and the hunting dog go into the forest to hunt a wild boar during the season when the boars are fat from eating ripe fruit.
+- E2 [tolstoy_stories_children_bulka_and_the_wild_boar_01] the hunting dog runs ahead following the sound of the hounds and disappears into the forest. (because of E1)
+- E3 [tolstoy_stories_children_bulka_and_the_wild_boar_02] the hunter runs through the forest toward the sound of the hounds barking in a way that signals the boar has stopped. (because of E1)
+- E4 [tolstoy_stories_children_bulka_and_the_wild_boar_02] the hunting dog reappears, having lost his way and now rushing toward the sound of the hounds and the hunter. (because of E2)
+- E5 [tolstoy_stories_children_bulka_and_the_wild_boar_02] the hunter follows the dog into a dense thicket where the boar is cornered by the hounds. (because of E4)
+- E6 [tolstoy_stories_children_bulka_and_the_wild_boar_03] the hunter sees the boar and hears the hunting dog whining, realizing the dog has engaged the boar alone. (because of E5)
+- E7 [tolstoy_stories_children_bulka_and_the_wild_boar_03] the hunter shoots the boar, wounding him, and the boar flees with the dogs in pursuit. (because of E6)
+- E8 [tolstoy_stories_children_bulka_and_the_wild_boar_03] the hunter finds the hunting dog lying wounded with his guts exposed, having been attacked by the boar. (because of E6)
+- E9 [tolstoy_stories_children_bulka_and_the_wild_boar_03] the hunter leaves the wounded dog temporarily to pursue the boar. (because of E8)
+- E10 [tolstoy_stories_children_bulka_and_the_wild_boar_03] the hunter catches up with the boar and kills him with a second shot at close range. (because of E7, E9)
+- E11 [tolstoy_stories_children_bulka_and_the_wild_boar_03] the hunter returns to the hunting dog, who is crawling toward him in pain. (because of E10)
+- E12 [tolstoy_stories_children_bulka_and_the_wild_boar_03] the hunter and his companions treat the dog's wound by putting his organs back and sewing his belly shut. (because of E11)
+- E13 [tolstoy_stories_children_bulka_and_the_wild_boar_03] the dog licks the hunter's hand during the painful treatment, showing trust and affection. (because of E12)
+- E14 [tolstoy_stories_children_bulka_and_the_wild_boar_03] the dead boar is tied to a horse to be dragged out of the forest. (because of E10)
+- E15 [tolstoy_stories_children_bulka_and_the_wild_boar_03] the wounded dog is placed on the horse to be carried home. (because of E12)
+- E16 [tolstoy_stories_children_bulka_and_the_wild_boar_03] the dog remains sick for six weeks. (because of E8)
+- E17 [tolstoy_stories_children_bulka_and_the_wild_boar_03] the dog recovers fully from his injuries. (because of E16)
+CONFLICT: a loyal hunting dog risks his life confronting a dangerous boar alone, suffering grave injury in the process.
+RESOLUTION: the boar is killed, and the dog survives after receiving medical care and recovers over time.
+THEME: courage, loyalty, and the bond between a human and an animal are tested and affirmed through shared hardship.
+TONE: gritty, respectful, and quietly moving, with understated admiration for animal bravery
+
+== CSIs (19) ==
+scene | span | category | foreignness
+01 | Caucasus | names | 3
+01 | November | festivals_rituals | 2
+01 | wild grapes | ecology | 2
+01 | cones | ecology | 3
+01 | acorns | ecology | 3
+01 | wild plums | ecology | 2
+01 | frost | ecology | 3
+01 | hounds | material_culture | 2
+01 | hunt the wild boar | social_culture | 3
+02 | Búlka | names | 3
+02 | cap | material_culture | 2
+02 | garments | material_culture | 2
+03 | dappled hound | material_culture | 2
+03 | barrel | material_culture | 2
+03 | bristles caught fire | ecology | 3
+03 | cadaver | slang_idiom | 3
+03 | sewed up his belly | social_culture | 2
+03 | horse's tail | material_culture | 2
+03 | put on the horse | material_culture | 2
+
+== PLAN ==
+- Caucasus (Caucasus) -> Vindhyachal forests [localization] (job: geographic location of the hunt)
+- November (November) -> Kartik [localization] (job: time when boars are fat from ripe fruit)
+- wild grapes (wild grapes) -> jamun [localization] (job: fruit that fattens boars)
+- cones: leave out
+- acorns: leave out
+- wild plums (wild plums) -> ber [localization] (job: fruit that fattens boars)
+- frost (frost) -> cool dry season [transformation] (job: triggers ripening of fruits for boar feeding)
+- hounds (hounds) -> pariah dogs [localization] (job: pack dogs that track and corner boar)
+- Búlka (Búlka) -> Moti [localization] (job: name of the hunting dog)
+- cap (cap) -> gamcha [localization] (job: headwear knocked off during forest chase)
+- garments (garments) -> kurta and dhoti [localization] (job: clothing caught in thorns during chase)
+- barrel (barrel) -> katta [localization] (job: gun part pressed against boar for close shot)
+- cadaver (cadaver) -> carcass [transformation] (job: term for boar's body after death)
+- tying boar to horse's tail: keep
+- hunting wild boar: keep
+- carrying dog on horse: keep
+- bristles catching fire: keep
+- hound: keep
+- field sewing of dog wound: keep

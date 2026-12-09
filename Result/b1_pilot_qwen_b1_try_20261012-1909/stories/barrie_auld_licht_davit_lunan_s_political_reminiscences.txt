@@ -1,0 +1,219 @@
+STORY: barrie_auld_licht_davit_lunan_s_political_reminiscences
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b1
+SETTING: S7 · a village in Uttar Pradesh · present-day
+WORDS: source 1792, adapted 1586   COST: $0.0000
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Here are 4 worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+EXAMPLE 1
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: THE OLD MAN AND HIS GRANDSON
+
+ORIGINAL STORY:
+There was once a very old man, whose eyes had become dim, his ears dull of hearing, his knees trembled, and when he sat at table he could hardly hold the spoon, and spilt the broth upon the table-cloth or let it run out of his mouth. His son and his son’s wife were disgusted at this, so the old grandfather at last had to sit in the corner behind the stove, and they gave him his food in an earthenware bowl, and not even enough of it. And he used to look towards the table with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they brought him a wooden bowl for a few half-pence, out of which he had to eat.
+
+They were once sitting thus when the little grandson of four years old began to gather together some bits of wood upon the ground. ‘What are you doing there?’ asked the father. ‘I am making a little trough,’ answered the child, ‘for father and mother to eat out of when I am big.’
+
+The man and his wife looked at each other for a while, and presently began to cry. Then they took the old grandfather to the table, and henceforth always let him eat with them, and likewise said nothing if he did spill a little of anything.
+
+ADAPTATION:
+TITLE: Dadaji and His Grandson
+
+There was once a very old man in a village in Uttar Pradesh, and everyone called him Dadaji. His eyes had grown dim, his ears dull of hearing, and his knees trembled. When he sat down to eat he could hardly hold the spoon, and he spilt the dal on the mat or let it run out of his mouth. His son and his son's wife were disgusted at this, so at last Dadaji had to sit in a corner near the chulha, and they gave him his food in an old clay bowl, and not even enough of it. He used to look towards the others with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they bought him a battered tin bowl for a few rupees, and he had to eat out of that.
+
+They were sitting like this one day when their little grandson, four years old, began to gather bits of wood and a little mud together on the ground. ‘What are you doing there?’ asked his father. ‘I am making a little trough,’ answered the child, ‘like the one for our buffalo. Papa and Mummy can eat from it when I am big.’
+
+The man and his wife looked at each other for a while, and then they began to cry. They took Dadaji to the mat and seated him between them, and from that day he always ate with them, and nobody said a word if he spilt a little.
+
+EXAMPLE 2
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Real Princess
+
+ORIGINAL STORY:
+There was once a Prince who wished to marry a Princess; but then she must be a real Princess. He travelled all over the world in hopes of finding such a lady; but there was always something wrong. Princesses he found in plenty; but whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a real Princess for his wife.
+
+One evening a fearful tempest arose, it thundered and lightened, and the rain poured down from the sky in torrents: besides, it was as dark as pitch. All at once there was heard a violent knocking at the door, and the old King, the Prince's father, went out himself to open it.
+
+It was a Princess who was standing outside the door. What with the rain and the wind, she was in a sad condition; the water trickled down from her hair, and her clothes clung to her body. She said she was a real Princess.
+
+“Ah! we shall soon see that!” thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead. She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+Upon this bed the Princess was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!”
+
+Now it was plain that the lady must be a real Princess, since she had been able to feel the three little peas through the twenty mattresses and twenty feather beds. None but a real Princess could have had such a delicate sense of feeling.
+
+The Prince accordingly made her his wife; being now convinced that he had found a real Princess. The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+Wasn't this a lady of real delicacy?
+
+ADAPTATION:
+TITLE: The True Rajkumari
+
+There was once a Rajkumar who wished to marry a rajkumari, but she must be a true rajkumari. He travelled through all the kingdoms of the land in the hope of finding such a lady, but there was always something wrong. Rajkumaris he found in plenty, but whether they were true rajkumaris he could not decide, for now one thing and now another seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a true rajkumari for his wife.
+
+One evening a fearful storm broke over the kingdom. It thundered and lightened, the monsoon rain poured down in torrents, and it was as dark as pitch. All at once there was a violent knocking at the palace gate, and the old Raja, the Rajkumar’s father, went out himself to open it.
+
+A young woman was standing outside. What with the rain and the wind she was in a sad condition: the water trickled down from her hair, and her dupatta and her clothes clung to her body. She said she was a true rajkumari.
+
+“Ah! we shall soon see that!” thought the old Rajmata. But she said not a word of what she meant to do. She went quietly into the guest chamber, took all the bedding off the bed, and laid three little peas on the bedstead. Over the peas she piled twenty gaddas, one upon another, and over the gaddas she spread twenty soft razais.
+
+On this bed the young woman was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night. I do not know what was in my bed, but there was something hard under me, and I am black and blue all over. It has hurt me so much!”
+
+Now it was plain that she must be a true rajkumari, since she had felt the three little peas through twenty gaddas and twenty razais. None but a true rajkumari could have such delicate skin.
+
+The Rajkumar accordingly made her his wife, being now sure that he had found a true rajkumari. The three peas were put away in the palace toshakhana, where they can still be seen, unless somebody has lost them.
+
+Was she not a lady of truly delicate feeling?
+
+EXAMPLE 3
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Garage Sale
+
+ORIGINAL STORY:
+Ellie Brooks had been planning the garage sale for two weeks. On Saturday morning she dragged a folding table to the end of the driveway, covered it with a checked cloth, and laid out everything her mother had agreed she could sell: three stuffed bears, a box of paperbacks, a lamp with a crooked shade, and a jar of pencils. She wrote a price on each thing in her neatest handwriting and put a pitcher of lemonade at the end for anyone who stopped. She needed twenty dollars. Her grandfather’s birthday was on Tuesday, and she wanted to buy him the book of bird pictures he had been admiring in the window of the bookshop on Main Street.
+
+By ten o’clock the neighbours were wandering past. Mrs. Pratt bought a bear for a dollar and said the lemonade was a bit sour. A boy from down the street haggled over the paperbacks until Ellie gave in at two dollars. By noon she had fifteen dollars and the cloth was nearly bare.
+
+Then her mother came out of the garage carrying an old record player in a worn brown case. “This was in the wrong box,” she said. “Let’s get it out of the way. Put five dollars on it.”
+
+Ellie did not look at it closely. A man walked up, Mr. Hollis from the corner house, who never smiled and always complained about the leaves from her family’s tree landing on his lawn. He paid the five dollars without a word, tucked the case under his arm, and went home.
+
+That evening Ellie counted her money and found twenty dollars. She did a little dance in the kitchen. Then her mother went pale. “That record player was your grandfather’s,” she said. “He has been looking for it for years.”
+
+The next morning, before breakfast, there was a knock at the door. Mr. Hollis stood on the porch holding the brown case. “I saw a name scratched inside the lid,” he said gruffly. “Thought someone would want it back.” Ellie held out the five dollars, but he would not take them. He left before she could thank him.
+
+ADAPTATION:
+TITLE: Pinki and Nanaji’s Gramophone
+
+Pinki Gupta had been waiting two weeks for the Diwali safai. Every year the storeroom was emptied, and every year Mummy let the children keep the raddi money. This year Pinki needed one hundred and fifty rupees. Nanaji’s birthday fell on Tuesday, and his eyes had grown too weak for the small print of his old Ramcharitmanas. She wanted to buy him the big-print one from the Gita Press shop near the clock tower.
+
+On Saturday she tied the old newspapers into bundles, collected the empty bottles, a broken pressure-cooker lid and a bent table lamp, and stacked her outgrown comics on top. Then she sat on the step to wait.
+
+The kabadiwala came down the lane at eleven, calling “Raddi-wala! Purana saaman!” from his cycle. Rafiq chacha was a thin, unsmiling man who had bought the Guptas’ newspapers for twelve years and complained every time about the stairs. He hung his scale from the verandah hook. “Twelve rupees a kilo,” he said. “Fourteen,” said Pinki, watching the needle as Mummy had taught her. He grunted and wrote six kilos in his notebook. When the bottles and the iron were weighed too, she had seventy rupees.
+
+Then Mummy came out of the storeroom with an old gramophone in a cracked brown case. “This is only taking up space,” she said. “Put it with the iron.” Rafiq chacha turned it over once, weighed it with the rest, counted out eighty rupees without a word, tied the case onto his carrier and pedalled away.
+
+That evening Pinki counted her money twice: exactly one hundred and fifty rupees. She was dancing round the kitchen when Mummy stopped, the rolling pin still in her hand. “That gramophone was Nanaji’s,” she said. “From his wedding. He asked about it only last Holi.”
+
+Next morning, before anyone had had tea, there was a knock. Rafiq chacha stood at the door with the brown case. “There is a name written inside the lid,” he said. “This is not kabad.” Pinki held out his eighty rupees. He would not take them. Mummy would not let him leave empty-handed either, and pressed a box of Diwali mithai into his hands. He took it, grumbled that the stairs got worse every year, and was gone before Pinki could say thank you.
+
+EXAMPLE 4
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Carving Knife
+
+ORIGINAL STORY:
+Every November, Margaret Cole wrote her son the same short letter: dinner at four, the usual table, the usual pie. For three years Daniel had not answered. He had walked out of the family hardware store in Ohio the day his father called his music “a hobby for children,” and he had been playing in a bar band in Chicago ever since.
+
+This year the letter was different. “Your father fell off the ladder in September,” his mother wrote. “He is all right, but his hands shake now. He says he will carve the turkey anyway. He won’t let anyone else do it.”
+
+Daniel read it twice and put it in a drawer.
+
+On Thanksgiving morning the snow came early. The highway was slow, and by the time he turned into the gravel drive the windows were lit and the family was already sitting down. Through the glass he saw his father stand, pick up the carving knife, and set it down again because his hand would not keep still.
+
+His sister Amy saw Daniel first. She did not say anything; she just got up and opened the door. The room went quiet. His mother put her napkin to her mouth.
+
+His father looked at him for a long moment. Then he held out the knife, handle first.
+
+Daniel carved. He made a mess of the first slices, the way his father always said he would, and nobody mentioned it.
+
+When the pie came out they went round the table, as they always did, each saying what they were thankful for. Amy was thankful for her new job. His mother could not finish her sentence. Daniel said he was thankful for the drive.
+
+His father went last. He cleared his throat and looked at his plate.
+
+“I’m thankful the roads were clear,” he said.
+
+The roads had not been clear. Everyone at the table knew exactly what he meant.
+
+ADAPTATION:
+TITLE: Papa’s Daura
+
+Every year, a week before Chhath, Maa sent Manish the same short message: the ghat, the dates, the thekua she would make. For three years Manish had not answered. He had walked out of the family hardware shop in Ballia the day Papa called his singing “naach-gaana for idle boys,” and he had been singing at weddings and stage shows in Delhi ever since.
+
+This year the message was different. “Your Papa fell from the ladder in the shop in Bhado,” Maa said. “He is all right, but his back is weak now. He says he will carry the daura to the ghat anyway. He won’t let anyone else touch it.”
+
+Manish listened to it twice and put the phone face down.
+
+On the day of the evening arghya the Chhath trains were packed to the doors. He stood most of the way from Delhi, and by the time he reached the Ganga ghat the sun was low and the family was already at the water. Through the crowd he saw Papa bend to lift the bamboo daura, heavy with sugarcane, fruit and thekua, and set it down again because his back would not straighten.
+
+His sister Rinki saw Manish first. She did not say anything; she just took his bag. Maa stood in the river with her hands folded and the end of her sari to her mouth.
+
+Papa looked at him for a long moment. Then he stepped back from the daura and nodded at it.
+
+Manish lifted it onto his head. He held it crooked at first, the sugarcane tipping, the way Papa always said he would, and nobody mentioned it.
+
+Next morning, after the dawn arghya, the family sat on the ghat steps sharing thekua, and the relatives asked each of them their news. Rinki had a new job at the bank. Maa could not finish her sentence. Manish said the train had been very crowded.
+
+Papa was asked last. He broke a thekua in half and looked at the river.
+
+“Train was on time this year,” he said.
+
+No train is on time at Chhath. Everyone on the steps knew exactly what he meant.
+
+Now the story to adapt.
+
+Adapt the story below for this cultural setting.
+
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: Davit Lunan's Political Reminiscences
+
+STORY:
+When an election-day comes round now, it takes me back to the time of 1832.  I would be eight or ten year old at the time.  James Strachan was at the door by five o'clock in the morning in his Sabbath clothes, by arrangement.  We was to go up to the hill to see them building the bonfire.  Moreover, there was word that Mr. Scrimgour was to be there tossing pennies, just like at a marriage.  I was wakened before that by my mother at the pans and bowls.  I have always associated elections since that time with jelly-making; for just as my mother would fill the cups and tankers and bowls with jelly to save cans, she was emptying the pots and pans to make way for the ale and porter.  James and me was to help to carry it home from the square--him in the pitcher and me in a flagon, because I was silly for my age and not strong in the arms.
+
+It was a very blowy morning, though the rain kept off, and what part of the bonfire had been built already was found scattered to the winds. Before we rose a great mass of folk was getting the barrels and things together again; but some of them was never recovered, and suspicion pointed to William Geddes, it being well known that William would not hesitate to carry off anything if unobserved.  More by token Chirsty Lamby had seen him rolling home a barrowful of firewood early in the morning, her having risen to hold cold water in her mouth, being down with the toothache.  When we got up to the hill everybody was making for the quarry, which being more sheltered was now thought to be a better place for the bonfire.  The masons had struck work, it being a general holiday in the whole country-side.  There was a great commotion of people, all fine dressed and mostly with glengarry bonnets; and me and James was well acquaint with them, though mostly weavers and the like and not my father's equal.  Mr. Scrimgour was not there himself; but there was a small active body in his room as tossed the money for him fair enough; though not so liberally as was expected, being mostly ha'pence where pennies was looked for.  Such was not my father's opinion, and him and a few others only had a vote.  He considered it was a waste of money giving to them that had no vote and so taking out of other folks' mouths, but the little man said it kept everybody in good-humour and made Mr. Scrimgour popular.  He was an extraordinary affable man and very spirity, running about to waste no time in walking, and gave me a shilling, saying to me to be a truthful boy and tell my father.  He did not give James anything, him being an orphan, but clapped his head and said he was a fine boy.
+
+The Captain was to vote for the Bill if he got in, the which he did. It was the Captain was to give the ale and porter in the square like a true gentleman.  My father gave a kind of laugh when I let him see my shilling, and said he would keep care of it for me; and sorry I was I let him get it, me never seeing the face of it again to this day.  Me and James was much annoyed with the women, especially Kitty Davie, always pushing in when there was tossing, and tearing the very ha'pence out of our hands: us not caring so much about the money, but humiliated to see women mixing up in politics.  By the time the topmost barrel was on the bonfire there was a great smell of whisky in the quarry, it being a confined place.  My father had been against the bonfire being in the quarry, arguing that the wind on the hill would have carried off the smell of the whisky; but Peter Tosh said they did not want the smell carried off; it would be agreeable to the masons for weeks to come.  Except among the women there was no fighting nor wrangling at the quarry but all in fine spirits.
+
+I misremember now whether it was Mr. Scrimgour or the Captain that took the fancy to my father's pigs; but it was this day, at any rate, that the Captain sent him the gamecock.  Whichever one it was that fancied the litter of pigs, nothing would content him but to buy them, which he did at thirty shillings each, being the best bargain ever my father made.  Nevertheless I'm thinking he was windier of the cock.  The Captain, who was a local man when not with his regiment, had the grandest collection of fighting-cocks in the county, and sometimes came into the town to try them against the town cocks.  I mind well the large wicker cage in which they were conveyed from place to place, and never without the Captain near at hand.  My father had a cock that beat all the other town cocks at the cock fight at our school, which was superintended by the elder of the kirk to see fair play; but the which died of its wounds the next day but one.  This was a great grief to my father, it having been challenged to fight the Captain's cock. Therefore it was very considerate of the Captain to make my father a present of his bird; father, in compliment to him, changing its name from the "Deil" to the "Captain."
+
+During the forenoon, and I think until well on in the day, James and me was busy with the pitcher and the flagon.  The proceedings in the square, however, was not so well conducted as in the quarry, many of the folk there assembled showing a mean and grasping spirit.  The Captain had given orders that there was to be no stint of ale and porter, and neither there was; but much of it lost through hastiness. Great barrels was hurled into the middle of the square, where the country wives sat with their eggs and butter on market-day, and was quickly stove in with an axe or paving-stone or whatever came handy. Sometimes they would break into the barrel at different points; and then, when they tilted it up to get the ale out at one hole, it gushed out at the bottom till the square was flooded.  My mother was fair disgusted when told by me and James of the waste of good liquor.  It is gospel truth I speak when I say I mind well of seeing Singer Davie catching the porter in a pan as it ran down the sire, and, when the pan was full to overflowing, putting his mouth to the stream and drinking till he was as full as the pan.  Most of the men, however, stuck to the barrels, the drink running in the street being ale and porter mixed, and left it to the women and the young folk to do the carrying.  Susy M'Queen brought as many pans as she could collect on a barrow, and was filling them all with porter, rejecting the ale; but indignation was aroused against her, and as fast as she filled, the others emptied.
+
+My father scorned to go to the square to drink ale and porter with the crowd, having the election on his mind and him to vote.  Nevertheless he instructed me and James to keep up a brisk trade with the pans, and run back across the gardens in case we met dishonest folk in the streets who might drink the ale.  Also, said my father, we was to let the excesses of our neighbours be a warning in sobriety to us; enough being as good as a feast, except when you can store it up for the winter.  By and by my mother thought it was not safe me being in the streets with so many wild men about, and would have sent James himself, him being an orphan and hardier; but this I did not like, but, running out, did not come back for long enough.  There is no doubt that the music was to blame for firing the men's blood, and the result most disgraceful fighting with no object in view.  There was three fiddlers and two at the flute, most of them blind, but not the less dangerous on that account; and they kept the town in a ferment, even playing the countryfolk home to the farms, followed by bands of townsfolk.  They were a quarrelsome set, the ploughmen and others; and it was generally admitted in the town that their overbearing behaviour was responsible for the fights.  I mind them being driven out of the square, stones flying thick; also some stand-up fights with sticks, and others fair enough with fists.  The worst fight I did not see.  It took place in a field.  At first it was only between two who had been miscalling one another; but there was many looking on, and when the town man was like getting the worst of it the others set to, and a most heathenish fray with no sense in it ensued.  One man had his arm broken.  I mind Hobart the bellman going about ringing his bell and telling all persons to get within doors; but little attention was paid to him, it being notorious that Snecky had had a fight earlier in the day himself.
+
+When James was fighting in the field, according to his own account, I had the honour of dining with the electors who voted for the Captain, him paying all expenses.  It was a lucky accident my mother sending me to the town-house, where the dinner came off, to try to get my father home at a decent hour, me having a remarkable power over him when in liquor but at no other time.  They were very jolly, however, and insisted on my drinking the Captain's health and eating more than was safe.  My father got it next day from my mother for this; and so would I myself, but it was several days before I left my bed, completely knocked up as I was with the excitement and one thing or another.  The bonfire, which was built to celebrate the election of Mr. Scrimgour, was set ablaze, though I did not see it, in honour of the election of the Captain; it being thought a pity to lose it, as no doubt it would have been.  That is about all I remember of the celebrated election of '32 when the Reform Bill was passed.
+
+CHAPTER X
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+Baleshwar Singh’s Election Memories
+
+======================================================================
+ADAPTED STORY
+======================================================================
+When election-day comes round now, it takes me back to the time of 1982. I would be eight or ten years old at the time. Ramesh Patel was at the gate by five o’clock in the morning in his best kurta-pyjama, by arrangement. We were to go up to the field near the temple to see them piling the wood for the bonfire. Moreover, there was word that Chaudhary Sahab was to be there handing out rupees, just like at a wedding. I was wakened before that by my mother at the pots and buckets. I have always associated elections since that time with kheer-making; for just as my mother would fill the bowls and steel tiffins with kheer to save on extra cooking, she was emptying the same vessels to carry the nimbu-pani and lassi. Ramesh and I were to help carry it home from the chowk—him in a steel pitcher and me in a large glass jug, because I was small for my age and not strong in the arms.
+
+It was a very windy morning, though the rain kept off, and what part of the bonfire had been built already was found scattered by the gusts. Before we got there, a great crowd was gathering the logs and tyres back together; but some of them were never recovered, and suspicion fell on Bansi Lal, it being well known that Bansi would not hesitate to drag off anything if unwatched. More by token, Phoolmati had seen him wheeling a cart full of firewood early in the morning, having risen to rinse her mouth, suffering from toothache. When we reached the field, everyone was shifting to the old brick kiln, which being more sheltered was now thought better for the bonfire. The kiln workers had stopped for the day—it being a holiday across the patti and outlying hamlets. There was a great crowd of people, all finely dressed, many in gamchhas and lungis, some with Gandhi caps; and Ramesh and I knew many of them, though mostly farmers and labourers, not my father’s equals. Chaudhary Sahab was not there himself; but a short, sharp man stood in his place and tossed coins just the same, though not so generously as expected—mostly one-rupee coins where five-rupee notes were hoped for. Such was not my father’s opinion, and he, along with a few others, actually had a vote. He said it was a waste giving money to those who couldn’t vote, taking food from others’ mouths; but the little man said it kept everyone happy and made Chaudhary Sahab popular. He was an extraordinary friendly fellow, full of energy, darting about so as not to waste a second, and gave me a ten-rupee note, telling me to be an honest boy and tell my father. He did not give Ramesh anything—he being an orphan—but patted his head and said he was a fine lad.
+
+The Captain was to support the new land bill if elected, and he did win. It was the Captain who provided the nimbu-pani and lassi in the chowk like a true sahukar. My father gave a kind of laugh when I showed him my ten-rupee note and said he would keep it safe for me; and sorry I was I let him take it, never seeing it again to this day. Ramesh and I were much annoyed with the women, especially Lachhi Devi, always pushing in during the coin toss and snatching the very coins from our hands—we didn’t care so much about the money, but felt ashamed to see women mixing so boldly in politics. By the time the topmost tyre was heaped on the bonfire, there was a strong smell of desi daru in the kiln, it being an enclosed space. My father had been against the bonfire in the kiln, saying the open field would let the fumes blow away; but Nathu said they didn’t want the smell gone—it would keep the rats away and please the men for days. Except among the women, there was no fighting in the kiln, and everyone was in high spirits.
+
+I forget now whether it was Chaudhary Sahab or the Captain who took a liking to my father’s goats; but it was that day, at any rate, that the Captain sent him a fighting rooster. Whichever one had admired the goat kids, nothing would satisfy him but to buy them, which he did at fifty rupees each—being the best deal my father ever made. Nevertheless, I think he was prouder of the rooster. The Captain, who lived in the next village when not posted with the army, had the finest collection of ladaaku murghas in the district, and sometimes came to town to match them against local birds. I remember well the large bamboo cage in which they were carried, always guarded by the Captain himself. My father had a rooster that defeated all others at the cockfight held in the school ground, supervised by the village pradhan to ensure fair play; but it died of its wounds two days later. This was a great sorrow to my father, as it had been set to fight the Captain’s champion. So it was kind of the Captain to gift my father one of his own birds; and in honour of him, father renamed it from “Shaitan” to “Captain Saheb.”
+
+During the morning, and I think until well into the afternoon, Ramesh and I were busy with the pitcher and jug. The scene in the chowk, however, was not as orderly as at the kiln, many of those gathered showing greed and haste. The Captain had ordered that there should be no limit on the drinks, and there wasn’t; but much was wasted in the rush. Big plastic drums were rolled into the middle of the chowk, where women usually sold vegetables on haat-day, and smashed open with bricks or iron rods. Sometimes they broke the drums at multiple places; then, when they tilted them to pour, the drink gushed from the bottom, flooding the chowk. My mother was furious when we told her of the waste. I swear it’s true—I saw Phagu catching nimbu-pani in a steel bowl as it ran down the drain, and when the bowl overflowed, putting his mouth to the stream and drinking till he swelled like a frog. Most men stayed by the drums, the mixed drink flowing in the gutters, leaving the carrying to women and boys. Beena brought as many vessels as she could load on a cycle, filling them with lassi and refusing the nimbu-pani; but others grew angry, and as fast as she filled, they spilled it out.
+
+My father refused to go to the chowk to drink with the crowd, his mind fixed on the election and his vote. Still, he told Ramesh and me to keep fetching drinks in the pans and to cut through the back lanes in case we met rowdy men who might steal our load. Also, said my father, we should take the wildness of others as a lesson in restraint—enough is as good as a feast, unless you can save it for summer. Later, my mother thought it unsafe for me to be in the streets with so many drunken men about, and wanted to send Ramesh alone—he being an orphan and tougher; but I didn’t like that, and running off, stayed away long enough. There is no doubt the music stirred the men’s blood, and the result was shameful fights without reason. There were three dhol players and two shehnai-walas, most half-blind, but no less fierce for that; they kept the village boiling, even playing the farmers back to their fields, followed by gangs of town boys. The farmers were a quarrelsome lot; and it was widely said in the patti that their pride sparked most of the brawls. I remember them being chased from the chowk, stones flying; also stick fights and bare-knuckle brawls. The worst fight I didn’t see. It broke out in a mustard field. At first it was between two men who had insulted each other; but a crowd gathered, and when the town boy seemed to be losing, his friends joined in, and a wild, senseless fight broke out. One man had his hand broken. I remember Bholu the watchman going around with his bell, shouting for people to go home; but no one listened—everyone knew Bholu himself had fought near the chowk earlier that day.
+
+While Ramesh was in the field fighting, according to his own story, I had the honour of eating with the voters who backed the Captain, all expenses paid by him. It was lucky my mother sent me to the panchayat bhavan, where the dinner was held, to bring my father home at a decent hour—I had a strange hold over him when he was drunk, and at no other time. They were very merry, and insisted I drink the Captain’s health and eat more sweets than was wise. My father got a scolding from my mother the next day for that; and so would I have, but I stayed in bed for days, completely worn out by the excitement and all that had happened. The bonfire, built to celebrate Chaudhary Sahab’s expected win, was lit anyway in honour of the Captain’s victory; people thought it a pity to waste it, as surely it would have rotted otherwise. That is about all I remember of the famous election of ’82, when the new land reforms were passed.

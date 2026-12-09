@@ -1,0 +1,225 @@
+STORY: twain_riley_newspaper_correspondent
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b1
+SETTING: S5 · a Hindi-belt city (e.g. Lucknow, Kanpur, Varanasi) · present-day
+WORDS: source 1374, adapted 995   COST: $0.0000
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Here are 4 worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+EXAMPLE 1
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: THE OLD MAN AND HIS GRANDSON
+
+ORIGINAL STORY:
+There was once a very old man, whose eyes had become dim, his ears dull of hearing, his knees trembled, and when he sat at table he could hardly hold the spoon, and spilt the broth upon the table-cloth or let it run out of his mouth. His son and his son’s wife were disgusted at this, so the old grandfather at last had to sit in the corner behind the stove, and they gave him his food in an earthenware bowl, and not even enough of it. And he used to look towards the table with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they brought him a wooden bowl for a few half-pence, out of which he had to eat.
+
+They were once sitting thus when the little grandson of four years old began to gather together some bits of wood upon the ground. ‘What are you doing there?’ asked the father. ‘I am making a little trough,’ answered the child, ‘for father and mother to eat out of when I am big.’
+
+The man and his wife looked at each other for a while, and presently began to cry. Then they took the old grandfather to the table, and henceforth always let him eat with them, and likewise said nothing if he did spill a little of anything.
+
+ADAPTATION:
+TITLE: Dadaji and His Grandson
+
+There was once a very old man in a village in Uttar Pradesh, and everyone called him Dadaji. His eyes had grown dim, his ears dull of hearing, and his knees trembled. When he sat down to eat he could hardly hold the spoon, and he spilt the dal on the mat or let it run out of his mouth. His son and his son's wife were disgusted at this, so at last Dadaji had to sit in a corner near the chulha, and they gave him his food in an old clay bowl, and not even enough of it. He used to look towards the others with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they bought him a battered tin bowl for a few rupees, and he had to eat out of that.
+
+They were sitting like this one day when their little grandson, four years old, began to gather bits of wood and a little mud together on the ground. ‘What are you doing there?’ asked his father. ‘I am making a little trough,’ answered the child, ‘like the one for our buffalo. Papa and Mummy can eat from it when I am big.’
+
+The man and his wife looked at each other for a while, and then they began to cry. They took Dadaji to the mat and seated him between them, and from that day he always ate with them, and nobody said a word if he spilt a little.
+
+EXAMPLE 2
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Real Princess
+
+ORIGINAL STORY:
+There was once a Prince who wished to marry a Princess; but then she must be a real Princess. He travelled all over the world in hopes of finding such a lady; but there was always something wrong. Princesses he found in plenty; but whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a real Princess for his wife.
+
+One evening a fearful tempest arose, it thundered and lightened, and the rain poured down from the sky in torrents: besides, it was as dark as pitch. All at once there was heard a violent knocking at the door, and the old King, the Prince's father, went out himself to open it.
+
+It was a Princess who was standing outside the door. What with the rain and the wind, she was in a sad condition; the water trickled down from her hair, and her clothes clung to her body. She said she was a real Princess.
+
+“Ah! we shall soon see that!” thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead. She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+Upon this bed the Princess was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!”
+
+Now it was plain that the lady must be a real Princess, since she had been able to feel the three little peas through the twenty mattresses and twenty feather beds. None but a real Princess could have had such a delicate sense of feeling.
+
+The Prince accordingly made her his wife; being now convinced that he had found a real Princess. The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+Wasn't this a lady of real delicacy?
+
+ADAPTATION:
+TITLE: The True Rajkumari
+
+There was once a Rajkumar who wished to marry a rajkumari, but she must be a true rajkumari. He travelled through all the kingdoms of the land in the hope of finding such a lady, but there was always something wrong. Rajkumaris he found in plenty, but whether they were true rajkumaris he could not decide, for now one thing and now another seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a true rajkumari for his wife.
+
+One evening a fearful storm broke over the kingdom. It thundered and lightened, the monsoon rain poured down in torrents, and it was as dark as pitch. All at once there was a violent knocking at the palace gate, and the old Raja, the Rajkumar’s father, went out himself to open it.
+
+A young woman was standing outside. What with the rain and the wind she was in a sad condition: the water trickled down from her hair, and her dupatta and her clothes clung to her body. She said she was a true rajkumari.
+
+“Ah! we shall soon see that!” thought the old Rajmata. But she said not a word of what she meant to do. She went quietly into the guest chamber, took all the bedding off the bed, and laid three little peas on the bedstead. Over the peas she piled twenty gaddas, one upon another, and over the gaddas she spread twenty soft razais.
+
+On this bed the young woman was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night. I do not know what was in my bed, but there was something hard under me, and I am black and blue all over. It has hurt me so much!”
+
+Now it was plain that she must be a true rajkumari, since she had felt the three little peas through twenty gaddas and twenty razais. None but a true rajkumari could have such delicate skin.
+
+The Rajkumar accordingly made her his wife, being now sure that he had found a true rajkumari. The three peas were put away in the palace toshakhana, where they can still be seen, unless somebody has lost them.
+
+Was she not a lady of truly delicate feeling?
+
+EXAMPLE 3
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Garage Sale
+
+ORIGINAL STORY:
+Ellie Brooks had been planning the garage sale for two weeks. On Saturday morning she dragged a folding table to the end of the driveway, covered it with a checked cloth, and laid out everything her mother had agreed she could sell: three stuffed bears, a box of paperbacks, a lamp with a crooked shade, and a jar of pencils. She wrote a price on each thing in her neatest handwriting and put a pitcher of lemonade at the end for anyone who stopped. She needed twenty dollars. Her grandfather’s birthday was on Tuesday, and she wanted to buy him the book of bird pictures he had been admiring in the window of the bookshop on Main Street.
+
+By ten o’clock the neighbours were wandering past. Mrs. Pratt bought a bear for a dollar and said the lemonade was a bit sour. A boy from down the street haggled over the paperbacks until Ellie gave in at two dollars. By noon she had fifteen dollars and the cloth was nearly bare.
+
+Then her mother came out of the garage carrying an old record player in a worn brown case. “This was in the wrong box,” she said. “Let’s get it out of the way. Put five dollars on it.”
+
+Ellie did not look at it closely. A man walked up, Mr. Hollis from the corner house, who never smiled and always complained about the leaves from her family’s tree landing on his lawn. He paid the five dollars without a word, tucked the case under his arm, and went home.
+
+That evening Ellie counted her money and found twenty dollars. She did a little dance in the kitchen. Then her mother went pale. “That record player was your grandfather’s,” she said. “He has been looking for it for years.”
+
+The next morning, before breakfast, there was a knock at the door. Mr. Hollis stood on the porch holding the brown case. “I saw a name scratched inside the lid,” he said gruffly. “Thought someone would want it back.” Ellie held out the five dollars, but he would not take them. He left before she could thank him.
+
+ADAPTATION:
+TITLE: Pinki and Nanaji’s Gramophone
+
+Pinki Gupta had been waiting two weeks for the Diwali safai. Every year the storeroom was emptied, and every year Mummy let the children keep the raddi money. This year Pinki needed one hundred and fifty rupees. Nanaji’s birthday fell on Tuesday, and his eyes had grown too weak for the small print of his old Ramcharitmanas. She wanted to buy him the big-print one from the Gita Press shop near the clock tower.
+
+On Saturday she tied the old newspapers into bundles, collected the empty bottles, a broken pressure-cooker lid and a bent table lamp, and stacked her outgrown comics on top. Then she sat on the step to wait.
+
+The kabadiwala came down the lane at eleven, calling “Raddi-wala! Purana saaman!” from his cycle. Rafiq chacha was a thin, unsmiling man who had bought the Guptas’ newspapers for twelve years and complained every time about the stairs. He hung his scale from the verandah hook. “Twelve rupees a kilo,” he said. “Fourteen,” said Pinki, watching the needle as Mummy had taught her. He grunted and wrote six kilos in his notebook. When the bottles and the iron were weighed too, she had seventy rupees.
+
+Then Mummy came out of the storeroom with an old gramophone in a cracked brown case. “This is only taking up space,” she said. “Put it with the iron.” Rafiq chacha turned it over once, weighed it with the rest, counted out eighty rupees without a word, tied the case onto his carrier and pedalled away.
+
+That evening Pinki counted her money twice: exactly one hundred and fifty rupees. She was dancing round the kitchen when Mummy stopped, the rolling pin still in her hand. “That gramophone was Nanaji’s,” she said. “From his wedding. He asked about it only last Holi.”
+
+Next morning, before anyone had had tea, there was a knock. Rafiq chacha stood at the door with the brown case. “There is a name written inside the lid,” he said. “This is not kabad.” Pinki held out his eighty rupees. He would not take them. Mummy would not let him leave empty-handed either, and pressed a box of Diwali mithai into his hands. He took it, grumbled that the stairs got worse every year, and was gone before Pinki could say thank you.
+
+EXAMPLE 4
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Carving Knife
+
+ORIGINAL STORY:
+Every November, Margaret Cole wrote her son the same short letter: dinner at four, the usual table, the usual pie. For three years Daniel had not answered. He had walked out of the family hardware store in Ohio the day his father called his music “a hobby for children,” and he had been playing in a bar band in Chicago ever since.
+
+This year the letter was different. “Your father fell off the ladder in September,” his mother wrote. “He is all right, but his hands shake now. He says he will carve the turkey anyway. He won’t let anyone else do it.”
+
+Daniel read it twice and put it in a drawer.
+
+On Thanksgiving morning the snow came early. The highway was slow, and by the time he turned into the gravel drive the windows were lit and the family was already sitting down. Through the glass he saw his father stand, pick up the carving knife, and set it down again because his hand would not keep still.
+
+His sister Amy saw Daniel first. She did not say anything; she just got up and opened the door. The room went quiet. His mother put her napkin to her mouth.
+
+His father looked at him for a long moment. Then he held out the knife, handle first.
+
+Daniel carved. He made a mess of the first slices, the way his father always said he would, and nobody mentioned it.
+
+When the pie came out they went round the table, as they always did, each saying what they were thankful for. Amy was thankful for her new job. His mother could not finish her sentence. Daniel said he was thankful for the drive.
+
+His father went last. He cleared his throat and looked at his plate.
+
+“I’m thankful the roads were clear,” he said.
+
+The roads had not been clear. Everyone at the table knew exactly what he meant.
+
+ADAPTATION:
+TITLE: Papa’s Daura
+
+Every year, a week before Chhath, Maa sent Manish the same short message: the ghat, the dates, the thekua she would make. For three years Manish had not answered. He had walked out of the family hardware shop in Ballia the day Papa called his singing “naach-gaana for idle boys,” and he had been singing at weddings and stage shows in Delhi ever since.
+
+This year the message was different. “Your Papa fell from the ladder in the shop in Bhado,” Maa said. “He is all right, but his back is weak now. He says he will carry the daura to the ghat anyway. He won’t let anyone else touch it.”
+
+Manish listened to it twice and put the phone face down.
+
+On the day of the evening arghya the Chhath trains were packed to the doors. He stood most of the way from Delhi, and by the time he reached the Ganga ghat the sun was low and the family was already at the water. Through the crowd he saw Papa bend to lift the bamboo daura, heavy with sugarcane, fruit and thekua, and set it down again because his back would not straighten.
+
+His sister Rinki saw Manish first. She did not say anything; she just took his bag. Maa stood in the river with her hands folded and the end of her sari to her mouth.
+
+Papa looked at him for a long moment. Then he stepped back from the daura and nodded at it.
+
+Manish lifted it onto his head. He held it crooked at first, the sugarcane tipping, the way Papa always said he would, and nobody mentioned it.
+
+Next morning, after the dawn arghya, the family sat on the ghat steps sharing thekua, and the relatives asked each of them their news. Rinki had a new job at the bank. Maa could not finish her sentence. Manish said the train had been very crowded.
+
+Papa was asked last. He broke a thekua in half and looked at the river.
+
+“Train was on time this year,” he said.
+
+No train is on time at Chhath. Everyone on the steps knew exactly what he meant.
+
+Now the story to adapt.
+
+Adapt the story below for this cultural setting.
+
+Setting: a Hindi-belt city (e.g. Lucknow, Kanpur, Varanasi). Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: Riley-Newspaper Correspondent
+
+STORY:
+One of the best men in Washington--or elsewhere--is RILEY, correspondent of one of the great San Francisco dailies.
+
+Riley is full of humor, and has an unfailing vein of irony, which makes his conversation to the last degree entertaining (as long as the remarks are about somebody else).  But notwithstanding the possession of these qualities, which should enable a man to write a happy and an appetizing letter, Riley's newspaper letters often display a more than earthly solemnity, and likewise an unimaginative devotion to petrified facts, which surprise and distress all men who know him in his unofficial character.  He explains this curious thing by saying that his employers sent him to Washington to write facts, not fancy, and that several times he has come near losing his situation by inserting humorous remarks which, not being looked for at headquarters, and consequently not understood, were thought to be dark and bloody speeches intended to convey signals and warnings to murderous secret societies, or something of that kind, and so were scratched out with a shiver and a prayer and cast into the stove.  Riley says that sometimes he is so afflicted with a yearning to write a sparkling and absorbingly readable letter that he simply cannot resist it, and so he goes to his den and revels in the delight of untrammeled scribbling; and then, with suffering such as only a mother can know, he destroys the pretty children of his fancy and reduces his letter to the required dismal accuracy.  Having seen Riley do this very thing more than once, I know whereof I speak.  Often I have laughed with him over a happy passage, and grieved to see him plow his pen through it.  He would say, “I had to write that or die; and I've got to scratch it out or starve.  They wouldn't stand it, you know.”
+
+I think Riley is about the most entertaining company I ever saw.  We lodged together in many places in Washington during the winter of '67-8, moving comfortably from place to place, and attracting attention by paying our board--a course which cannot fail to make a person conspicuous in Washington.  Riley would tell all about his trip to California in the early days, by way of the Isthmus and the San Juan River; and about his baking bread in San Francisco to gain a living, and setting up tenpins, and practising law, and opening oysters, and delivering lectures, and teaching French, and tending bar, and reporting for the newspapers, and keeping dancing-schools, and interpreting Chinese in the courts--which latter was lucrative, and Riley was doing handsomely and laying up a little money when people began to find fault because his translations were too “free,” a thing for which Riley considered he ought not to be held responsible, since he did not know a word of the Chinese tongue, and only adopted interpreting as a means of gaining an honest livelihood. Through the machinations of enemies he was removed from the position of official interpreter, and a man put in his place who was familiar with the Chinese language, but did not know any English.  And Riley used to tell about publishing a newspaper up in what is Alaska now, but was only an iceberg then, with a population composed of bears, walruses, Indians, and other animals; and how the iceberg got adrift at last, and left all his paying subscribers behind, and as soon as the commonwealth floated out of the jurisdiction of Russia the people rose and threw off their allegiance and ran up the English flag, calculating to hook on and become an English colony as they drifted along down the British Possessions; but a land breeze and a crooked current carried them by, and they ran up the Stars and Stripes and steered for California, missed the connection again and swore allegiance to Mexico, but it wasn't any use; the anchors came home every time, and away they went with the northeast trades drifting off sideways toward the Sandwich Islands, whereupon they ran up the Cannibal flag and had a grand human barbecue in honor of it, in which it was noticed that the better a man liked a friend the better he enjoyed him; and as soon as they got fairly within the tropics the weather got so fearfully hot that the iceberg began to melt, and it got so sloppy under foot that it was almost impossible for ladies to get about at all; and at last, just as they came in sight of the islands, the melancholy remnant of the once majestic iceberg canted first to one side and then to the other, and then plunged under forever, carrying the national archives along with it--and not only the archives and the populace, but some eligible town lots which had increased in value as fast as they diminished in size in the tropics, and which Riley could have sold at thirty cents a pound and made himself rich if he could have kept the province afloat ten hours longer and got her into port.
+
+Riley is very methodical, untiringly accommodating, never forgets anything that is to be attended to, is a good son, a stanch friend, and a permanent reliable enemy.  He will put himself to any amount of trouble to oblige a body, and therefore always has his hands full of things to be done for the helpless and the shiftless.  And he knows how to do nearly everything, too.  He is a man whose native benevolence is a well-spring that never goes dry.  He stands always ready to help whoever needs help, as far as he is able--and not simply with his money, for that is a cheap and common charity, but with hand and brain, and fatigue of limb and sacrifice of time.  This sort of men is rare.
+
+Riley has a ready wit, a quickness and aptness at selecting and applying quotations, and a countenance that is as solemn and as blank as the back side of a tombstone when he is delivering a particularly exasperating joke.  One night a negro woman was burned to death in a house next door to us, and Riley said that our landlady would be oppressively emotional at breakfast, because she generally made use of such opportunities as offered, being of a morbidly sentimental turn, and so we should find it best to let her talk along and say nothing back--it was the only way to keep her tears out of the gravy.  Riley said there never was a funeral in the neighborhood but that the gravy was watery for a week.
+
+And, sure enough, at breakfast the landlady was down in the very sloughs of woe--entirely brokenhearted.  Everything she looked at reminded her of that poor old negro woman, and so the buckwheat cakes made her sob, the coffee forced a groan, and when the beefsteak came on she fetched a wail that made our hair rise.  Then she got to talking about deceased, and kept up a steady drizzle till both of us were soaked through and through. Presently she took a fresh breath and said, with a world of sobs:
+
+“Ah, to think of it, only to think of it!--the poor old faithful creature.  For she was so faithful.  Would you believe it, she had been a servant in that selfsame house and that selfsame family for twenty seven years come Christmas, and never a cross word and never a lick!  And, oh, to think she should meet such a death at last!--a-sitting over the red hot stove at three o'clock in the morning and went to sleep and fell on it and was actually roasted!  Not just frizzled up a bit, but literally roasted to a crisp!  Poor faithful creature, how she was cooked!  I am but a poor woman, but even if I have to scrimp to do it, I will put up a tombstone over that lone sufferer's grave--and Mr. Riley if you would have the goodness to think up a little epitaph to put on it which would sort of describe the awful way in which she met her--”
+
+“Put it, 'Well done, good and faithful servant,'” said Riley, and never smiled.
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+Shekhar—The Lucknow Reporter
+
+======================================================================
+ADAPTED STORY
+======================================================================
+Shekhar is one of the most respected men in Lucknow—or anywhere else for that matter—correspondent for one of the leading dailies in Delhi.
+
+Shekhar has a sharp wit and a bottomless supply of irony, making his conversation endlessly entertaining—so long as the jokes aren’t about you. Yet despite these gifts, which should make for lively, engaging reportage, his newspaper letters are often marked by a solemnity so deep and a devotion to dry facts so rigid that colleagues and friends who know him off-duty are left baffled and pained. He explains it simply: his editors sent him to Lucknow to write news, not stories. More than once, he says, he nearly lost his job for slipping in a clever remark—something the office in Delhi didn’t expect, didn’t get, and mistook for coded messages to underground revolutionaries or some such nonsense. Those lines were promptly scratched out with a shudder, a muttered “Bhagwan bhalā kare,” and tossed into the office shredder.
+
+Shekhar says there are times when the urge to write something vivid and alive becomes unbearable. Then he retreats to his room and lets loose, pen flying, crafting pieces so brilliant and biting that even he laughs at them. But then, with the grief of a man burying his own child, he tears it up and rewrites it in the flat, safe tone the paper demands. “I had to write it or go mad,” he says. “But I’ve got to kill it or lose my job. They’d never allow it, you know.”
+
+I can vouch for this. I’ve shared rooms with Shekhar across Lucknow during the winter months, moving from one modest guesthouse to another, drawing attention only by paying our rent on time—a rare habit in these parts. Shekhar would recount his early days: how he came to Delhi via Gorakhpur, teaching Urdu in a private school, baking bread at a dhaba near the railway station, setting up a paan stall, arguing cases in the lower courts, selling second-hand books at Daryaganj, giving coaching in English, running a small-time travel agency, and even interpreting for Nepali workers in court—work that paid well until people complained his translations were “too creative.” He’d shrug and say he couldn’t be blamed—he didn’t know a word of Nepali. He’d just picked it up by listening, and took the job to earn an honest living. Through the scheming of rivals, he was replaced by someone who actually knew Nepali but couldn’t speak Hindi, which, Shekhar said, made things worse.
+
+He’d also tell of launching a newspaper in what is now Uttarakhand but was then just a forested hillside with a population of leopards, goatherds, and sadhus. He’d report on local panchayat meetings, the weather, and the annual fair at Kausani. But one monsoon, the hillside gave way, and the entire settlement slid down into the valley, leaving subscribers stranded and the printing press buried under mud. By the time the displaced community regrouped near Almora, they declared independence from the district administration, raised the green flag of a new cooperative, and elected Shekhar editor-in-chief. But the dream didn’t last. A sudden landslide diverted their path, they drifted into a disputed zone, and in desperation raised the Indian flag. Too late—they missed the jurisdictional boundary, and the local tahsildar slapped them with a notice for illegal assembly. When they finally reached Haridwar, the heat, the crowds, and the competition from bigger papers drowned them out. The last issue, printed on damp paper, read: “All that remains of truth in these parts is this ink, still wet.” The archives? Lost in a flooded storeroom.
+
+Shekhar is meticulous, endlessly patient, never forgets a promise, and is a devoted son, a loyal friend, and a quiet but unyielding opponent. He’ll go to any length to help someone, which is why his days are always packed with errands for the helpless and the hopeless. He can fix a fuse, draft a property dispute letter, recite shayari at a wedding, or negotiate with a meter reader. His kindness isn’t a trickle—it’s a steady flow from a deep well. He helps not just with money—that’s easy—but with time, effort, and thought, often at great personal cost. Men like him are rare.
+
+He has a ready tongue, a gift for quoting Ghalib at just the right moment, and a face so utterly blank when delivering a cutting remark that you’d think he was reciting a train timetable. Once, a widow in the next house died in a fire that broke out in her chulha at night. Shekhar warned me that our landlady would be in full flood at breakfast—she was given to dramatic mourning, and any local tragedy meant a week of weepy commentary. “Best to let her speak,” he said. “Otherwise, her tears will drip into the dal.”
+
+Sure enough, at breakfast, she was deep in sorrow. The parathas reminded her of the widow’s last meal, the tea brought on a groan, and when the aloo sabzi arrived, she let out a cry that made the neighbours peek in. She spoke of the departed soul without pause, her voice a steady drizzle until we were both soaked. Finally, catching her breath, she said through sobs:
+
+“Ah, to think—only to think! That poor, devoted soul. She served that family, same house, same room, for twenty-seven years, come Diwali. Not a harsh word, not a single complaint. And to meet such a fate—sleeping by the chulha at two in the morning, and the embers flaring up, catching her sari—burned not just a little, but completely, from head to toe! Roasted like a kachori on a tawa! Poor soul, how she suffered. I am but a simple woman, but even if I must eat only roti for a month, I will raise a tombstone over her grave. And Mr. Shekhar, if you could just think of a line, something for the stone, to mark how terribly she—”
+
+“Put it,” said Shekhar, without blinking, “‘Well done, good and faithful servant.’”

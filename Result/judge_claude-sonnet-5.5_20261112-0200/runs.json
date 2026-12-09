@@ -1,0 +1,16 @@
+{
+ "test": {
+  "zero_shot": "zero_shot_qwen_test_20261104-1218",
+  "few_shot": "few_shot_qwen_test_20261104-1241",
+  "few_shot_rules": "few_shot_rules_qwen_test_20261104-1301",
+  "pipeline": "pipeline_qwen_test_20261104-1434",
+  "pipeline_critic": "pipeline_critic_qwen_test_20261104-1440"
+ },
+ "dev_heldout": {
+  "zero_shot": "zero_shot_qwen_dev_heldout_20261111-1602",
+  "few_shot": "few_shot_qwen_dev_heldout_20261111-1610",
+  "few_shot_rules": "few_shot_rules_qwen_dev_heldout_20261111-1618",
+  "pipeline": "pipeline_qwen_dev_heldout_20261111-0817",
+  "pipeline_critic": "pipeline_critic_qwen_dev_heldout_20261111-0854"
+ }
+}

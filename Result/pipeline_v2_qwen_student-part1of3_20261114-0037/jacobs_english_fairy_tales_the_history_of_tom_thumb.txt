@@ -1,0 +1,129 @@
+STORY: jacobs_english_fairy_tales_the_history_of_tom_thumb
+
+== SKELETON ==
+CHARACTERS:
+- Merlin (C1): a powerful magician
+- the ploughman (C2): a farmer; husband of the ploughman's wife; father of Tom Thumb
+- the ploughman's wife (C3): a kind-hearted woman; wife of the ploughman; mother of Tom Thumb. Arc: gains joy from having a child, then suffers fear and relief through his dangers
+- Tom Thumb (C4): the smallest son; son of the ploughman; son of the ploughman's wife. Arc: grows from a miraculous child into a celebrated court figure, then dies heroically
+- the queen of the fairies (C5): a magical ruler; godmother of Tom Thumb
+- King Arthur (C6): a great king; husband of the queen. Arc: grows fond of Tom, mourns his death
+- the queen (C7): the king's wife; wife of King Arthur. Arc: acts out of jealousy, then anger, but is ultimately overruled
+EVENTS:
+- E1 [jacobs_english_fairy_tales_the_history_of_tom_thumb_01] a powerful magician visits a ploughman's cottage in disguise and hears the couple wish for a son no bigger than a man's thumb
+- E2 [jacobs_english_fairy_tales_the_history_of_tom_thumb_01] the magician grants the wish, and the ploughman's wife gives birth to a son no bigger than a man's thumb (because of E1)
+- E3 [jacobs_english_fairy_tales_the_history_of_tom_thumb_01] the queen of the fairies names the child and has magical clothes made for him (because of E2)
+- E4 [jacobs_english_fairy_tales_the_history_of_tom_thumb_02] the smallest son steals cherry-stones from a boy's bag and is caught and punished (because of E3)
+- E5 [jacobs_english_fairy_tales_the_history_of_tom_thumb_02] the smallest son falls into a batter-pudding, is boiled inside, and his mother throws the pudding out, thinking it is bewitched (because of E4)
+- E6 [jacobs_english_fairy_tales_the_history_of_tom_thumb_03] a tinker takes the pudding, is frightened by the cry from inside, drops it, and the smallest son escapes (because of E5)
+- E7 [jacobs_english_fairy_tales_the_history_of_tom_thumb_03] the smallest son is tied to a thistle by his mother and is eaten by a cow (because of E6)
+- E8 [jacobs_english_fairy_tales_the_history_of_tom_thumb_03] the cow hears the smallest son cry and opens her mouth, letting him drop out safely (because of E7)
+- E9 [jacobs_english_fairy_tales_the_history_of_tom_thumb_04] the ploughman gives the smallest son a whip made of a barley straw (because of E8)
+- E10 [jacobs_english_fairy_tales_the_history_of_tom_thumb_04] a raven picks up the smallest son while flying over the sea and drops him into the water (because of E9)
+- E11 [jacobs_english_fairy_tales_the_history_of_tom_thumb_04] a large fish swallows the smallest son (because of E10)
+- E12 [jacobs_english_fairy_tales_the_history_of_tom_thumb_04] the fish is caught and brought to the king's kitchen, where the kitchen staff find the smallest son inside and carry him to the king (because of E11)
+- E13 [jacobs_english_fairy_tales_the_history_of_tom_thumb_05] the king gives the smallest son a silver coin to carry home to his parents (because of E12)
+- E14 [jacobs_english_fairy_tales_the_history_of_tom_thumb_05] the smallest son carries the silver coin home in a purse made of a water-bubble (because of E13)
+- E15 [jacobs_english_fairy_tales_the_history_of_tom_thumb_06] the king gives the smallest son fine clothes, a golden palace, a chair, and a mouse-drawn coach (because of E14)
+- E16 [jacobs_english_fairy_tales_the_history_of_tom_thumb_06] the queen lies about the smallest son being saucy to her (because of E15)
+- E17 [jacobs_english_fairy_tales_the_history_of_tom_thumb_06] the smallest son hides in a snail shell and escapes on a butterfly to avoid punishment (because of E16)
+- E18 [jacobs_english_fairy_tales_the_history_of_tom_thumb_06] the smallest son falls into a watering-pot and is nearly drowned (because of E17)
+- E19 [jacobs_english_fairy_tales_the_history_of_tom_thumb_07] the queen orders the smallest son to be beheaded, and he is placed in a mouse trap awaiting execution (because of E18)
+- E20 [jacobs_english_fairy_tales_the_history_of_tom_thumb_07] a cat breaks the trap and frees the smallest son (because of E19)
+- E21 [jacobs_english_fairy_tales_the_history_of_tom_thumb_07] a spider attacks the smallest son, and he fights it with his sword but dies from its poisonous breath (because of E20)
+- E22 [jacobs_english_fairy_tales_the_history_of_tom_thumb_07] the king and court mourn the smallest son and build a marble monument for him (because of E21)
+CONFLICT: The smallest son faces repeated dangers due to his size and the hostility of others, especially the queen, who falsely accuses him to bring about his downfall.
+RESOLUTION: After surviving many perils and being freed from imprisonment, the smallest son dies in a brave fight with a spider, and is honored with a monument by the king and court.
+THEME: Even the smallest person can achieve greatness and earn respect through courage and wit, but not escape mortality.
+TONE: Whimsical and adventurous, with moments of peril and pathos, ending in solemn tribute.
+
+== CSIs (40) ==
+scene | span | category | foreignness
+01 | Prince Arthur | names | 2
+01 | Merlin | names | 2
+01 | ploughman | social_culture | 2
+01 | wooden bowl | material_culture | 2
+01 | platter | material_culture | 3
+01 | queen of the fairies | institutions | 3
+02 | cherry-stones | material_culture | 3
+02 | batter-pudding | material_culture | 3
+02 | pudding-bag | material_culture | 3
+02 | pot | material_culture | 2
+02 | budget | material_culture | 3
+02 | teacup | material_culture | 2
+03 | meadow | ecology | 3
+03 | thistle | ecology | 3
+03 | oak-leaf hat | material_culture | 3
+03 | apron | material_culture | 2
+04 | barley straw | ecology | 2
+04 | furrow | ecology | 2
+04 | raven | ecology | 3
+04 | King Arthur | names | 2
+04 | dwarf | social_culture | 2
+04 | Knights of the Round Table | institutions | 2
+04 | waistcoat-pocket | material_culture | 3
+05 | treasury | institutions | 2
+05 | water-bubble | material_culture | 3
+05 | silver threepenny-piece | currency_units | 3
+06 | Butterfly's wings | material_culture | 3
+06 | chicken's hide | material_culture | 2
+06 | needle | material_culture | 1
+06 | mouse | ecology | 2
+06 | span high | currency_units | 3
+06 | inch | currency_units | 2
+06 | coach | material_culture | 2
+06 | snail-shell | material_culture | 2
+06 | watering-pot | material_culture | 3
+07 | mouse trap | material_culture | 2
+07 | spider | ecology | 2
+07 | sword | material_culture | 1
+07 | white marble monument | material_culture | 3
+07 | epitaph | institutions | 3
+
+== PLAN ==
+- Prince Arthur (Prince Arthur) -> Maharaja Vikramaditya [localization] (job: famous king; gives legitimacy and grandeur to the court setting)
+- Merlin (Merlin) -> Rishi Parashara [localization] (job: powerful magician who grants the wish in disguise)
+- ploughman: keep
+- wooden bowl (wooden bowl) -> katora [localization] (job: container for milk; shows simplicity of cottage life)
+- platter (platter) -> thali [localization] (job: holds bread; shows rustic household items)
+- queen of the fairies (queen of the fairies) -> Apsara Menaka [transformation] (job: magical godmother who names and clothes Tom)
+- cherry-stones (cherry-stones) -> tamarind seeds [localization] (job: small objects for children's games; Tom steals them)
+- batter-pudding (batter-pudding) -> petha [localization] (job: dough mixture Tom falls into and gets cooked in)
+- pudding-bag (pudding-bag) -> muslin cloth [localization] (job: container for batter; Tom is stirred into it)
+- pot (pot) -> handi [localization] (job: cooking vessel for boiling the pudding)
+- budget: leave out
+- teacup: leave out
+- meadow (meadow) -> gauchar [localization] (job: open field where mother milks cow)
+- thistle (thistle) -> burr weed [localization] (job: plant Tom is tied to; eaten by cow)
+- oak-leaf hat (oak-leaf hat) -> pipal leaf [localization] (job: hat Tom wears; seen by cow before being eaten)
+- apron: leave out
+- barley straw (barley straw) -> bajra stalk [localization] (job: material for whip to drive cattle)
+- furrow: keep
+- raven (raven) -> kite [localization] (job: bird that carries Tom and drops him in sea)
+- King Arthur (King Arthur) -> Maharaja Vikramaditya [localization] (job: king who finds Tom in fish and takes him to court)
+- dwarf (dwarf) -> court jester [transformation] (job: Tom's role at court; source of amusement)
+- Knights of the Round Table (Knights of the Round Table) -> royal ministers and courtiers [localization] (job: courtiers amused by Tom's tricks)
+- waistcoat-pocket (waistcoat-pocket) -> angarkha pocket [localization] (job: hiding place for Tom during rain)
+- treasury: keep
+- water-bubble: keep
+- threepenny-piece (silver threepenny-piece) -> copper coin [localization] (job: small coin given to Tom)
+- Butterfly's wings (Butterfly's wings) -> peacock feather [localization] (job: material for Tom's magical shirt)
+- chicken's hide (chicken's hide) -> lizard skin [localization] (job: material for Tom's boots)
+- needle: keep
+- mouse: keep
+- span (span high) -> hath [localization] (job: unit of height for Tom's palace)
+- inch (inch) -> angul [localization] (job: unit of width for palace door)
+- coach (coach) -> ratha [localization] (job: vehicle drawn by mice for Tom)
+- snail-shell: keep
+- watering-pot (watering-pot) -> lota [localization] (job: container where Tom nearly drowns)
+- mouse trap (mouse trap) -> bamboo trap [localization] (job: prison for Tom awaiting execution)
+- spider: keep
+- sword: keep
+- marble monument (white marble monument) -> white marble chhatri [localization] (job: honouring Tom after death)
+- epitaph: keep
+- Court (Court) -> darbar [localization] (job: royal setting where Tom is presented)
+- Tann: leave out
+- Thomas (Thomas) -> Tomar [localization] (job: formal name used in later scenes)
+- Thumb (Thumb) -> Angusta [localization] (job: part of name indicating size)
+- Tom (Tom) -> Tomar [localization] (job: main name of protagonist)
+- Tommy (Tommy) -> Tomlu [localization] (job: affectionate form of Tom)

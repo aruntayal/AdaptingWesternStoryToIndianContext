@@ -1,0 +1,18 @@
+{
+ "variant": "few_shot_rules_v2",
+ "rule": {
+  "fit_min": 3,
+  "plot_min": 4,
+  "length_min": 0.8,
+  "not_offensive": true
+ },
+ "examples": 102,
+ "teacher_runs": {
+  "few_shot_rules_v2": "few_shot_rules_v2_teacher_train_20261118-1730",
+  "hybrid_v2": "hybrid_v2_teacher_train_20261118-1749"
+ },
+ "by_teacher": {
+  "few_shot_rules_v2": 102,
+  "hybrid_v2": 0
+ }
+}

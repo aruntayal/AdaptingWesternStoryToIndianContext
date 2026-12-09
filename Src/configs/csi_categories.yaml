@@ -1,0 +1,63 @@
+# CSI categories and foreignness levels. Shared by the annotation guidelines, the detector prompt and the scorer.
+# The first nine follow Singh et al. (CoNLL 2024, Sec. 4); the last four are the spec's extensions (FR-2.1).
+# Where two categories fit, the more specific one wins, in this order:
+#   names > festivals_rituals > currency_units > social_norms > the Singh categories.
+version: csi-cat/v1
+categories:
+  ecology:
+    label: Ecology
+    define: Plants, animals, weather, seasons and landscape, when they belong to the source world.
+    examples: [snow, robin, moor, maple, blizzard, oak forest]
+  material_culture:
+    label: Material culture
+    define: Things people make or use - food, drink, clothing, houses, furniture, towns, transport, tools.
+    examples: [pudding, ale, bonnet, cottage, sleigh, garage, lemonade]
+  social_culture:
+    label: Social culture
+    define: Work and leisure - jobs, sports, games, pastimes, everyday activities.
+    examples: [baseball, fox hunting, garage sale, parson's round, tea party]
+  institutions:
+    label: Institutions, organisations and ideas
+    define: Political, legal, religious, educational, administrative or commercial bodies, and abstract ideas tied to them.
+    examples: [parish, workhouse, Parliament, Sunday school, the Church, county court]
+  gestures_habits:
+    label: Gestures and habits
+    define: Recurring physical or verbal habits - how people greet, touch, call out, celebrate with the body.
+    examples: [shaking hands, tipping a hat, kissing on the cheek, toasting]
+  slang_idiom:
+    label: Slang or figure of speech
+    define: Idioms, colloquialisms and set phrases whose meaning or image depends on the source culture.
+    examples: [kick the bucket, as American as apple pie, by Jove]
+  offensive:
+    label: Offensive content
+    define: Words or content that would offend a reader in the target setting.
+    examples: [ethnic slurs, insults about religion]
+  taboo:
+    label: Socially sensitive or taboo topics
+    define: Topics that are sensitive or taboo for the target reader - sex, nudity, some kinds of drinking, some foods.
+    examples: [eating beef, unmarried couple living together, nudity]
+  humour:
+    label: Humour
+    define: Jokes, puns and comic set-ups that only work in the source culture or language.
+    examples: [a pun on an English word, a joke about a local custom]
+  names:
+    label: Names
+    define: Names of people (including nicknames and titles fused to a name) and named places (towns, streets, rivers, countries).
+    examples: [Mrs. Higgins, Old Tom, London, Main Street, the Thames]
+  currency_units:
+    label: Currency and units
+    define: Money and measures.
+    examples: [shilling, dollar, farthing, mile, pint, pound (weight)]
+  festivals_rituals:
+    label: Festivals and rituals
+    define: Festivals, holidays and religious or life-cycle ceremonies - weddings, funerals, christenings, prayers.
+    examples: [Christmas, Thanksgiving, christening, Easter, wake]
+  social_norms:
+    label: Social norms
+    define: Expectations about how people should behave - family roles, courtship, who may speak to whom, forms of address, hospitality.
+    examples: [a girl going alone on a date, calling a father by his first name, calling a non-relative Aunt, dating before marriage]
+foreignness:
+  1: Common and well integrated for the target reader; can be kept. (pizza, cricket, doctor, Sunday, chocolate)
+  2: Recognised by the target reader, but its use or meaning is less familiar. (beer at a family meal, church, Christmas tree, sandwich)
+  3: Largely unfamiliar or clearly foreign to the target reader; must be adapted. (Thanksgiving, sleigh, garage sale, farthing, moor)
+target_reader: A present-day reader from the Hindi-speaking belt of northern India (Uttar Pradesh, Bihar, Madhya Pradesh, Rajasthan, Delhi).

@@ -1,0 +1,182 @@
+STORY: o_henry_voice_city_the_rathskeller_and_the_rose
+
+== SKELETON ==
+CHARACTERS:
+- Highsmith (C1): a character actor. Arc: begins as an ambitious performer, ends disillusioned after his successful performance fails to secure the role
+- Miss Posie Carrington (C2): a famous actress. Arc: begins as a fame-drunken star detached from her roots, ends by returning to her family home, emotionally moved by a fabricated memory
+- Herr Timothy Goldstein (C3): a theatrical manager
+- a newspaper man (C4): a journalist
+- a youth with parted hair (C5): a young socialite
+EVENTS:
+- E1 [01] The manager tells the actor that the actress has rejected many performers and he must win her approval to play the lead male role.
+- E2 [02] The actor travels to a small town to study the history and life of the actress's family. (because of E1)
+- E3 [02] The actor gathers detailed knowledge of the town and its people to prepare for his performance. (because of E2)
+- E4 [02] The actor returns to the city to confront the actress in her usual haunt. (because of E3)
+- E5 [02] The actress, the manager, a newspaper man, and a youth with parted hair are seated at a table in a basement tavern.
+- E6 [03] The actor enters the tavern in disguise as a country visitor, drawing attention with his awkward manner. (because of E4)
+- E7 [03] The actor approaches the actress and pretends to recognize her from their shared hometown. (because of E6)
+- E8 [04] The actress invites the actor to a separate table to hear news from their hometown. (because of E7)
+- E9 [05] The actor tells the actress a fabricated story about her mother preserving her belongings and watching the road for her return. (because of E8)
+- E10 [05] The actress orders a drink and instructs the waiter to charge it to the manager, signaling a shift in her mood. (because of E9)
+- E11 [06] The actor gives the actress a rose he claims to have picked from her family home. (because of E9)
+- E12 [06] The actress laughs and says she would be horrified to return to her hometown, but invites the actor to visit her at her hotel. (because of E11)
+- E13 [06] The actor and the manager celebrate, believing the performance has secured the role. (because of E12)
+- E14 [07] The manager praises the actor's make-up and performance but does not guarantee the role. (because of E13)
+- E15 [07] The actor visits the actress's apartment the next day in formal attire to formally request the role. (because of E14)
+- E16 [07] The actress's maid informs the actor that the actress has canceled all stage engagements and returned to her hometown. (because of E15)
+CONFLICT: An actor must convince a skeptical actress that he embodies the authentic rural character she demands, but his success in moving her emotionally leads to an outcome he did not anticipate.
+RESOLUTION: The actress, deeply affected by the actor's fabricated story and the rose from her home, abandons her stage career and returns to her family, leaving the actor's efforts futile.
+THEME: Authentic emotion can be evoked by artifice, but it may lead to consequences beyond control.
+TONE: Ironically humorous with a touch of melancholy beneath the surface.
+
+== CSIs (78) ==
+scene | span | category | foreignness
+01 | Miss Posie Carrington | names | 1
+01 | Boggs | names | 1
+01 | Cranberry Corners | names | 3
+01 | eighteen | names | 1
+01 | chorus | social_culture | 2
+01 | metropolitan burlesque company | social_culture | 3
+01 | broiler | social_culture | 3
+01 | Dickey-bird octette | names | 3
+01 | Fudge and Fellows | names | 3
+01 | potato-bug dance | social_culture | 3
+01 | The King's Bath-Robe | names | 3
+01 | Herr Timothy Goldstein | names | 1
+01 | Herr | social_norms | 2
+01 | Dyde Rich | names | 1
+01 | Paresis by Gaslight | names | 3
+01 | Highsmith | names | 1
+01 | Sol Haytosser | names | 3
+01 | Denman Thompson | names | 3
+01 | John Drew | names | 3
+01 | Jim Corbett | names | 3
+02 | Cranberry Corners | names | 3
+02 | Boggs | names | 1
+02 | Thespis | institutions | 3
+02 | rathskeller | material_culture | 3
+02 | Miss Posie Carrington | names | 1
+02 | Herr Goldstein | names | 1
+02 | à la Newburg | material_culture | 3
+02 | supper check | material_culture | 2
+02 | nine feet below the level of the sidewalk | material_culture | 2
+03 | rathskeller | material_culture | 3
+03 | lager beer | material_culture | 2
+03 | Bill Summers | names | 1
+03 | blacksmith shop | material_culture | 2
+03 | 'Liza Perry | names | 1
+03 | Benny Stanfield | names | 1
+04 | Miss Posie | names | 1
+04 | Lize Perry | names | 1
+04 | Tatum Place | names | 3
+04 | Ham Riley | names | 1
+04 | Cap'n Spooner | names | 1
+04 | Cap'n | social_norms | 2
+04 | music teacher | social_culture | 2
+04 | court-house | material_culture | 2
+04 | uncle Wiley | names | 1
+04 | constable | institutions | 2
+04 | Matilda Hoskins | names | 1
+04 | Tom Beedle | names | 1
+04 | Sallie Lathrop | names | 1
+04 | settin' on their porch | social_culture | 2
+04 | Mr. Summers | names | 1
+04 | Mr. Goldstein | names | 1
+04 | Mr. Ricketts | names | 1
+04 | Johnny | names | 1
+05 | Miss Posie | names | 1
+05 | lamp-mat | material_culture | 3
+05 | willow rocker | material_culture | 3
+05 | apron | material_culture | 2
+05 | pint | currency_units | 2
+05 | extra dry | material_culture | 3
+05 | Goldstein | names | 1
+05 | palin's | slang_idiom | 3
+06 | rathskeller | material_culture | 3
+06 | Bluebells | names | 3
+06 | poky places | slang_idiom | 2
+06 | the horrors | slang_idiom | 2
+06 | beauty sleep | social_culture | 2
+06 | bosom | taboo | 2
+06 | au revoirs | gestures_habits | 2
+06 | cab | material_culture | 2
+06 | Highsmith | names | 1
+06 | Herr Goldstein | names | 1
+06 | café booth | material_culture | 2
+07 | Highsmith | names | 1
+07 | fuchsia | ecology | 2
+07 | Mlle. Hortense | names | 1
+07 | Mlle. | social_norms | 2
+07 | French maid | social_culture | 2
+07 | Cranberry Cornaire | names | 3
+
+== PLAN ==
+- Posie Carrington (Miss Posie Carrington; Miss Posie) -> Padmini Devi [localization] (job: famous actress with a stage name masking humble origins)
+- Boggs (Boggs) -> Gupta [localization] (job: embarrassing original surname from rural past)
+- Cranberry Corners (Cranberry Corners; Cranberry Cornaire) -> Kakori Khera [localization] (job: ridiculous rural hometown name symbolizing obscurity)
+- eighteen: keep
+- chorus (chorus) -> item:1138 [localization] (job: entry-level stage role in entertainment)
+- burlesque company (metropolitan burlesque company) -> item:7017 [localization] (job: lowbrow theatrical troupe, starting point of fame)
+- broiler (broiler) -> item:7017 [transformation] (job: stage role with risqué or comic appeal)
+- Dickey-bird octette (Dickey-bird octette) -> Banaras Bajao Quartet [localization] (job: named musical group in a comedy)
+- Fudge and Fellows (Fudge and Fellows) -> Gulal and Genteel [localization] (job: title of a light musical comedy)
+- potato-bug dance (potato-bug dance) -> item:1648 [localization] (job: absurd, memorable stage dance number)
+- The King's Bath-Robe (The King's Bath-Robe) -> The Maharaja's Dhoti [localization] (job: absurdly titled play marking career rise)
+- Timothy Goldstein (Herr Timothy Goldstein; Herr Goldstein) -> Trilok Verma [localization] (job: astute theatrical manager)
+- Herr (Herr) -> Shri [transformation] (job: title showing foreign flair in theatrical world)
+- Dyde Rich (Dyde Rich) -> Dinesh Rai [localization] (job: famous playwright)
+- Paresis by Gaslight (Paresis by Gaslight) -> Paraya Nasha [localization] (job: melodramatic play title requiring authentic rural actor)
+- Highsmith (Highsmith) -> Hari Shankar [localization] (job: character actor seeking lead role)
+- Sol Haytosser (Sol Haytosser) -> Suresh Yadav [localization] (job: rejected actor candidate)
+- Denman Thompson (Denman Thompson) -> Nana Patekar [localization] (job: famous actor known for rural roles)
+- John Drew (John Drew) -> Shah Rukh Khan [localization] (job: famous stage actor of urban polish)
+- Jim Corbett (Jim Corbett) -> Bear Grylls [localization] (job: famous man not actor, symbolizing outsider)
+- Thespis (Thespis) -> Bharata Muni [localization] (job: symbol of ancient theater tradition)
+- rathskeller (rathskeller) -> item:466 [localization] (job: basement tavern, bohemian artist haunt)
+- à la Newburg (à la Newburg) -> shahi paneer [localization] (job: fancy dish eaten in elite silence)
+- supper check (supper check) -> item:6779 [localization] (job: item showing youth's social status)
+- basement dining (nine feet below the level of the sidewalk) -> item:7136 [localization] (job: underground, nine feet below street level)
+- lager beer (lager beer) -> item:1957 [localization] (job: drink ordered by disguised actor)
+- Bill Summers (Bill Summers; Mr. Summers) -> Babloo Tiwari [localization] (job: disguised actor's assumed name)
+- blacksmith shop (blacksmith shop) -> item:486 [localization] (job: landmark in rural hometown)
+- Liza Perry ('Liza Perry; Lize Perry) -> Leela Prasad [localization] (job: village gossip character in fabricated story)
+- Benny Stanfield (Benny Stanfield) -> Baccha Singh [localization] (job: village man who married gossip)
+- Tatum Place (Tatum Place) -> Thakur Haveli [localization] (job: renovated house in village)
+- Ham Riley (Ham Riley) -> Hari Das [localization] (job: villager who found religion)
+- Captain Spooner (Cap'n Spooner) -> Subedar Verma [transformation] (job: villager with naval title)
+- Captain (Cap'n) -> Subedar [transformation] (job: shortened title of respect)
+- music teacher (music teacher) -> item:6862 [localization] (job: urban professional eloping with village girl)
+- court-house (court-house) -> item:514 [localization] (job: public building that burned down)
+- Wiley (uncle Wiley) -> Vijay [localization] (job: villager elected constable)
+- constable (constable) -> chowki in-charge [localization] (job: local law officer position)
+- Matilda Hoskins (Matilda Hoskins) -> Meera Devi [localization] (job: villager who died in accident)
+- Tom Beedle (Tom Beedle) -> Tinku Patel [localization] (job: villager courting someone)
+- Sallie Lathrop (Sallie Lathrop) -> Suman Kumari [localization] (job: villager being courted)
+- porch courtship (settin' on their porch) -> item:6906 [localization] (job: traditional evening courting ritual)
+- Ricketts (Mr. Ricketts) -> Raju [localization] (job: waiter or servant)
+- Johnny (Johnny) -> Babloo [localization] (job: name used to call actor)
+- lamp-mat (lamp-mat) -> item:6836 [localization] (job: handmade domestic item preserving memory)
+- willow rocker (willow rocker) -> item:410 [localization] (job: preserved heirloom chair)
+- apron (apron) -> item:384 [localization] (job: preserved garment with unfinished work)
+- pint (pint) -> glass [localization] (job: unit of drink ordered)
+- extra dry (extra dry) -> item:3642 [localization] (job: type of beer ordered)
+- Bluebells (Bluebells) -> Rasiya [localization] (job: orchestra song title)
+- poky places (poky places) -> mofussil towns [localization] (job: derogatory term for boring villages)
+- the horrors (the horrors) -> dar lagta hai [localization] (job: expression of dread)
+- beauty sleep (beauty sleep) -> item:7126 [localization] (job: reason for leaving late-night venue)
+- bosom (bosom) -> between blouse and petticoat [transformation] (job: place where rose is placed, slightly risqué)
+- au revoir (au revoirs) -> phir milenge [localization] (job: flirtatious farewell gesture)
+- cab (cab) -> auto-rickshaw [localization] (job: vehicle taking actress home)
+- café booth (café booth) -> item:466 [localization] (job: private table for celebration)
+- fuchsia (fuchsia) -> marigold [localization] (job: flower in actor's buttonhole)
+- Hortense (Mlle. Hortense) -> Hema [localization] (job: French maid's name)
+- Mademoiselle (Mlle.) -> Didi [transformation] (job: formal address to maid)
+- French maid (French maid) -> city-trained maid [transformation] (job: foreign-style servant indicating actress's pretension)
+- Broadway (Broadway) -> Mumbai film industry [localization] (job: symbol of urban theater world)
+- Fol (Fol) -> Fol [localization] (job: part of absurd stage show title)
+- Rol (Rol) -> Rol [localization] (job: part of absurd stage show title)
+- Roman (Roman) -> Ram [localization] (job: part of actor's assumed name)
+- Summerses (Summerses) -> Tiwari ghar [localization] (job: family name in fabricated story)
+- Toinette (Toinette) -> Chhutki [localization] (job: maid character in play)
+- William (William) -> Babloo [localization] (job: name used by mother in story)
+- palin's: keep

@@ -1,0 +1,98 @@
+STORY: saki_beasts_the_romancers
+
+== SKELETON ==
+CHARACTERS:
+- Morton Crosby (C1): a man in a park. Arc: maintains his playful deception throughout the encounter and remains in control of the interaction
+- C2 (C2): a man seeking money. Arc: shifts from cautious approach to frustrated anger after failing to obtain help
+EVENTS:
+- E1 [saki_beasts_the_romancers_01] A man sits on a park bench and notices another person repeatedly passing by.
+- E2 [saki_beasts_the_romancers_01] The second man sits down nearby, preparing to start a conversation. (because of E1)
+- E3 [saki_beasts_the_romancers_02] The second man begins speaking, trying to engage the first in conversation about the strangeness of life. (because of E2)
+- E4 [saki_beasts_the_romancers_02] The first man responds with indifference and dismisses stories of real-life marvels. (because of E3)
+- E5 [saki_beasts_the_romancers_02] The second man shifts the topic, asking if the first man is a Christian. (because of E4)
+- E6 [saki_beasts_the_romancers_03] The first man fabricates an identity, claiming to be from a distant region. (because of E5)
+- E7 [saki_beasts_the_romancers_03] The second man expresses surprise but continues the conversation, adjusting to the claimed background. (because of E6)
+- E8 [saki_beasts_the_romancers_03] The second man reveals he is in financial distress and implies he needs money. (because of E7)
+- E9 [saki_beasts_the_romancers_03] The first man responds by describing a fictional place where strangers help each other freely. (because of E8)
+- E10 [saki_beasts_the_romancers_04] The second man becomes interested and asks if such help would be given to someone in his situation. (because of E9)
+- E11 [saki_beasts_the_romancers_04] The first man describes a ceremonial way of giving aid in the fictional town. (because of E10)
+- E12 [saki_beasts_the_romancers_05] The second man prepares to ask for a loan, encouraged by the story. (because of E11)
+- E13 [saki_beasts_the_romancers_05] The first man says giving loans is forbidden during a certain time of year. (because of E12)
+- E14 [saki_beasts_the_romancers_05] The second man protests that the time restriction does not yet apply. (because of E13)
+- E15 [saki_beasts_the_romancers_05] The first man insists the restriction is already in effect and stands to leave. (because of E14)
+- E16 [saki_beasts_the_romancers_05] The first man walks away, ending the encounter. (because of E15)
+- E17 [saki_beasts_the_romancers_05] The second man mutters angrily, disbelieving the other's story and feeling deceived. (because of E16)
+CONFLICT: One man tries to obtain money by appealing to generosity, while the other resists by inventing cultural rules to avoid giving it.
+RESOLUTION: The man seeking money fails and is left frustrated, while the other successfully avoids giving anything and ends the interaction on his own terms.
+THEME: The power of storytelling and invention in deflecting demands and maintaining personal boundaries.
+TONE: Wry and ironic, with subtle humor in the exchange of deceptions.
+
+== CSIs (33) ==
+scene | span | category | foreignness
+01 | London | names | 1
+01 | autumn | ecology | 2
+01 | Hyde Park | names | 2
+01 | cigarette | material_culture | 2
+01 | snow-geese | ecology | 3
+01 | russet-hued | ecology | 3
+01 | crow | ecology | 1
+01 | cadger | social_culture | 3
+01 | tale-spinning | social_culture | 2
+01 | decent work | social_norms | 2
+02 | Mussulman | institutions | 2
+02 | Aberdeens | ecology | 3
+02 | chows | ecology | 1
+02 | borzois | ecology | 3
+02 | The Hound of the Baskervilles | names | 1
+02 | Persia | names | 1
+02 | Afghan | names | 1
+02 | Afghanistan | names | 1
+03 | farthing | currency_units | 3
+03 | Yom | names | 3
+03 | Southern Afghanistan | names | 1
+03 | Chinese philosopher | institutions | 2
+04 | wine-shop | material_culture | 2
+04 | measure of wine | material_culture | 2
+04 | high-flown conversation | social_culture | 2
+04 | five shillings | currency_units | 3
+05 | November | festivals_rituals | 2
+05 | December | festivals_rituals | 2
+05 | Afghan November | festivals_rituals | 3
+05 | loans or gifts | social_norms | 2
+05 | wants eight days to the end of the month | slang_idiom | 3
+05 | two of a trade never agree | humour | 2
+05 | snorts and snarls | gestures_habits | 2
+
+== PLAN ==
+- London (London) -> Varanasi [localization]
+- autumn (autumn) -> post-monsoon season [localization]
+- Hyde Park (Hyde Park) -> Sankat Mochan Park [localization]
+- cigarette (cigarette) -> hookah [localization]
+- snow-geese (snow-geese) -> bar-headed geese [localization]
+- russet-hued (russet-hued) -> ochre-robed sadhus [transformation]
+- crow: keep
+- cadger (cadger) -> mangta hua vyakti [localization]
+- tale-spinning (tale-spinning) -> kissa-goi [localization]
+- decent work (decent work) -> izzat ki naukri [localization]
+- Mussulman (Mussulman) -> Muslim [localization]
+- Aberdeens (Aberdeens) -> Punjab cattle [localization]
+- chows (chows) -> desi kutta [localization]
+- borzois (borzois) -> police dogs [localization]
+- The Hound of the Baskervilles (The Hound of the Baskervilles) -> Jungle Book stories [localization]
+- Persia (Persia) -> Iran [localization]
+- Afghan (Afghan) -> Afghani [localization]
+- Afghanistan: keep
+- farthing (farthing) -> paisa [localization]
+- Yom (Yom) -> Amavasya [localization]
+- Chinese philosopher (Chinese philosopher) -> Chanakya [localization]
+- wine-shop (wine-shop) -> tharra stall [localization]
+- wine (measure of wine) -> tharra [localization]
+- high-flown conversation (high-flown conversation) -> adda [localization]
+- shilling (five shillings) -> rupee [localization]
+- November: keep
+- December: leave out
+- Afghan November (Afghan November) -> Diwali month [transformation]
+- loans or gifts (loans or gifts) -> karz ya daan [localization]
+- wants eight days (wants eight days to the end of the month) -> saat din baaki hain mahine mein [localization]
+- two of a trade (two of a trade never agree) -> ek jaisa kaam, do nazar [localization]
+- snorts and snarls (snorts and snarls) -> hukka se dhuaan nikala [transformation]

@@ -1,0 +1,77 @@
+STORY: grimm_briar_rose
+
+== SKELETON ==
+CHARACTERS:
+- Briar Rose (C1): the king's daughter; parent of the king; parent of the queen; romantic partner of the prince. Arc: She transforms from an innocent child under a curse to an awakened adult who takes her place in the world and forms a new life.
+- the king (C2): ruler and father; parent of Briar Rose; spouse of the queen. Arc: He moves from grief over childlessness to joy, then fear for his daughter, and finally relief and wonder at her awakening.
+- the queen (C3): ruler and mother; parent of Briar Rose; spouse of the king. Arc: She transitions from sorrow over infertility to joy, then anxiety, and finally reunion and restoration.
+- a magical being who grants wishes (C4): a magical being who grants wishes
+- a wronged magical being (C5): a wronged magical being
+- a protective magical being (C6): a protective magical being
+- the prince (C7): a seeker and rescuer; romantic partner of Briar Rose. Arc: He changes from a determined outsider to a hero who breaks a curse and begins a new life.
+- an elderly informant (C8): an elderly informant
+EVENTS:
+- E1 [grimm_briar_rose_01] The queen has no children and feels deep sadness.
+- E2 [grimm_briar_rose_01] The queen saves a small creature from dying on the riverbank. (because of E1)
+- E3 [grimm_briar_rose_01] The creature predicts the queen will have a daughter as a reward for her kindness. (because of E2)
+- E4 [grimm_briar_rose_01] The queen gives birth to a daughter, bringing great joy to the king and queen. (because of E3)
+- E5 [grimm_briar_rose_01] The king invites twelve of thirteen magical beings to a celebration for the child, leaving one out due to limited resources. (because of E4)
+- E6 [grimm_briar_rose_01] Twelve magical beings give gifts of positive traits to the child. (because of E5)
+- E7 [grimm_briar_rose_02] The uninvited magical being arrives and curses the child to be wounded by a spindle and fall dead in her fifteenth year. (because of E5)
+- E8 [grimm_briar_rose_02] Another magical being softens the curse so the child will only sleep for a hundred years instead of dying. (because of E7)
+- E9 [grimm_briar_rose_02] The king orders all spindles in the kingdom to be destroyed to prevent the curse. (because of E8)
+- E10 [grimm_briar_rose_03] On her fifteenth birthday, the princess finds an old woman spinning with a spindle in a hidden room. (because of E9)
+- E11 [grimm_briar_rose_03] The princess touches the spindle, is wounded, and falls into a deep sleep. (because of E10)
+- E12 [grimm_briar_rose_03] Everyone and everything in the palace and its surroundings also fall into a deep sleep. (because of E11)
+- E13 [grimm_briar_rose_03] A thick hedge of thorns grows around the palace, hiding it completely. (because of E12)
+- E14 [grimm_briar_rose_04] Many princes try and fail to reach the palace, dying in the thorny hedge. (because of E13)
+- E15 [grimm_briar_rose_04] An old man tells a young prince about the sleeping princess and the failed attempts to reach her. (because of E13)
+- E16 [grimm_briar_rose_04] The prince decides to attempt to reach the princess despite the warnings. (because of E15)
+- E17 [grimm_briar_rose_05] On the hundredth year, the thorns turn into blooming shrubs, allowing the prince to pass through safely. (because of E16)
+- E18 [grimm_briar_rose_05] The prince finds the sleeping princess and kisses her, breaking the curse. (because of E17)
+- E19 [grimm_briar_rose_05] The princess awakens, and everyone and everything in the palace wakes up as before. (because of E18)
+- E20 [grimm_briar_rose_05] The prince and princess marry and live together happily. (because of E19)
+CONFLICT: A curse placed on a princess causes her to fall into a deep sleep, isolating her and her entire household from the world for a century.
+RESOLUTION: A determined outsider breaks the curse by reaching the princess at the end of the hundred years and awakening her with a gesture of care.
+THEME: Fate, patience, and the power of action can overcome even the deepest slumber and longest isolation.
+TONE: Wonder-filled, timeless, and gently hopeful, with moments of tension and magic.
+
+== CSIs (18) ==
+scene | span | category | foreignness
+01 | fairies | institutions | 3
+01 | coach | material_culture | 2
+01 | golden dishes | material_culture | 2
+01 | red shoes with high heels | material_culture | 2
+01 | white wand | material_culture | 3
+02 | black cap | material_culture | 3
+02 | broomstick | material_culture | 3
+03 | spindle | material_culture | 2
+03 | golden key | material_culture | 2
+03 | hearth | material_culture | 3
+03 | jack | material_culture | 3
+03 | spit | material_culture | 3
+03 | ale | material_culture | 3
+03 | kitchen-boy | social_culture | 3
+03 | butler | social_culture | 2
+04 | Briar Rose | names | 2
+05 | Briar Rose | names | 2
+05 | couch | material_culture | 2
+
+== PLAN ==
+- fairies (fairies) -> apsaras [localization]
+- coach (coach) -> ratha (ornate chariot) [localization]
+- golden dishes (golden dishes) -> swarna patra (gold-plated brassware) [localization]
+- high heels (red shoes with high heels) -> mojari with raised sole [localization]
+- wand (white wand) -> danda (ritual bamboo staff) [localization]
+- black cap (black cap) -> kesariya safa (orange turban) [localization]
+- broomstick (broomstick) -> jhadoo (bamboo broom) [localization]
+- spindle (spindle) -> takli (brass spinning tool) [localization]
+- golden key (golden key) -> swarna chabi (brass key with gold finish) [localization]
+- hearth (hearth) -> chulha (clay cooking stove) [localization]
+- jack (jack) -> ghiran (iron spit for roasting) [localization]
+- spit (spit) -> paan daan (brass spittoon) [localization]
+- ale (ale) -> sura (fermented grain drink) [localization]
+- kitchen-boy (kitchen-boy) -> bhojan sevak (kitchen attendant) [localization]
+- butler (butler) -> pradhan purohit (chief steward) [localization]
+- Briar Rose (Briar Rose) -> Kumari Shailputri [localization]
+- couch (couch) -> manch (wooden cot with cotton weave) [localization]

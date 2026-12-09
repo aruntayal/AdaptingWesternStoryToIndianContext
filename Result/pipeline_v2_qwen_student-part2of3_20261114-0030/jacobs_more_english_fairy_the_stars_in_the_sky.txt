@@ -1,0 +1,77 @@
+STORY: jacobs_more_english_fairy_the_stars_in_the_sky
+
+== SKELETON ==
+CHARACTERS:
+- tiny lassie (C1): a young girl who longs for the stars. Arc: learns the stars are beyond reach through futile effort and returns home, changed by disillusionment
+- mill-dam (C2): a body of water
+- brooklet (C3): a small stream
+- Good Folk (C4): supernatural beings
+- saddled horse (C5): a horse bound to serve the Good Folk
+- fish (C6): a creature of the sea
+EVENTS:
+- E1 [jacobs_more_english_fairy_the_stars_in_the_sky_01] the tiny lassie weeps every day for the stars in the sky and decides to go find them
+- E2 [jacobs_more_english_fairy_the_stars_in_the_sky_01] the tiny lassie asks the mill-dam if it has seen the stars, and the mill-dam tells her to jump in and look (because of E1)
+- E3 [jacobs_more_english_fairy_the_stars_in_the_sky_01] the tiny lassie jumps into the mill-dam and swims but finds no stars (because of E2)
+- E4 [jacobs_more_english_fairy_the_stars_in_the_sky_01] the tiny lassie asks the brooklet if it has seen the stars, and the brooklet tells her to paddle and look (because of E3)
+- E5 [jacobs_more_english_fairy_the_stars_in_the_sky_01] the tiny lassie paddles in the brooklet but finds no stars (because of E4)
+- E6 [jacobs_more_english_fairy_the_stars_in_the_sky_02] the tiny lassie asks the Good Folk if they have seen the stars, and they tell her to dance with them (because of E5)
+- E7 [jacobs_more_english_fairy_the_stars_in_the_sky_02] the tiny lassie dances with the Good Folk but sees no stars (because of E6)
+- E8 [jacobs_more_english_fairy_the_stars_in_the_sky_02] the tiny lassie weeps in despair, and the Good Folk give her cryptic instructions: ask Four Feet to carry her to No Feet at all, who will take her to the stair without steps (because of E7)
+- E9 [jacobs_more_english_fairy_the_stars_in_the_sky_03] the tiny lassie finds a saddled horse tied to a tree and asks for a ride (because of E8)
+- E10 [jacobs_more_english_fairy_the_stars_in_the_sky_03] the saddled horse refuses at first but agrees when the tiny lassie says she comes from the Good Folk and gives the correct message (because of E9)
+- E11 [jacobs_more_english_fairy_the_stars_in_the_sky_03] the saddled horse carries the tiny lassie to the edge of the sea and refuses to go further, stating his duty ends at the land's edge (because of E10)
+- E12 [jacobs_more_english_fairy_the_stars_in_the_sky_03] the tiny lassie sees a glistening path on the water leading directly to a rainbow, which is revealed as the stair without steps (because of E11)
+- E13 [jacobs_more_english_fairy_the_stars_in_the_sky_04] a fish appears and agrees to carry the tiny lassie after she repeats the message from the Good Folk (because of E12)
+- E14 [jacobs_more_english_fairy_the_stars_in_the_sky_04] the fish carries the tiny lassie along the glistening path toward the rainbow stair (because of E13)
+- E15 [jacobs_more_english_fairy_the_stars_in_the_sky_04] the fish tells the tiny lassie to climb the stair without steps but warns her it was never meant for lassies' feet (because of E14)
+- E16 [jacobs_more_english_fairy_the_stars_in_the_sky_04] the tiny lassie climbs the stair without steps but makes no progress, being forced down by the elements despite her struggle (because of E15)
+- E17 [jacobs_more_english_fairy_the_stars_in_the_sky_04] the tiny lassie becomes dazed from light, cold, and fear, and lets go of the stair (because of E16)
+- E18 [jacobs_more_english_fairy_the_stars_in_the_sky_04] the tiny lassie sinks down through the water after letting go (because of E17)
+- E19 [jacobs_more_english_fairy_the_stars_in_the_sky_04] the tiny lassie wakes to find herself back at home, sitting by her bedside, weeping (because of E18)
+CONFLICT: the tiny lassie's desire to reach the stars conflicts with the impossibility of her quest and the indifferent forces that guide her toward failure
+RESOLUTION: the tiny lassie fails to reach the stars, sinks back into the water, and awakens at home, her longing unfulfilled
+THEME: some desires are unreachable not because of lack of effort, but because they lie beyond the boundaries meant for mortals
+TONE: melancholy and dreamlike, with a quiet sense of inevitability and loss
+
+== CSIs (22) ==
+scene | span | category | foreignness
+01 | Goode'en to ye | gestures_habits | 2
+01 | mill-dam | material_culture | 3
+01 | bonnie lassie | slang_idiom | 2
+01 | Brooklet | names | 2
+01 | Good Folk | names | 3
+02 | Good Folk | names | 3
+02 | Four Feet | names | 3
+02 | No Feet at all | names | 3
+03 | saddled horse | material_culture | 2
+03 | Beast | names | 2
+03 | Goode'en to ye | gestures_habits | 2
+03 | Four Feet | names | 3
+03 | No Feet at all | names | 3
+03 | stairs without steps | names | 3
+03 | sea | ecology | 2
+03 | glistening path | ecology | 3
+03 | beautiful thing that rose out of the water and went up into the sky | ecology | 3
+04 | big Fish | names | 2
+04 | Goode'en to ye | gestures_habits | 2
+04 | silver path | ecology | 3
+04 | bright arch | ecology | 3
+04 | wee shining things | ecology | 3
+
+== PLAN ==
+- Goode'en (Goode'en to ye) -> Namaste [localization] (job: greeting ritual showing folk respect)
+- mill-dam (mill-dam) -> jhil [localization] (job: body of water that misleads the girl)
+- bonnie lassie (bonnie lassie) -> beti [localization] (job: term of endearment from non-human)
+- Brooklet (Brooklet) -> nala [localization] (job: small stream that misleads the girl)
+- Good Folk (Good Folk) -> Devtas [localization] (job: supernatural beings who give cryptic guidance)
+- Four Feet: keep
+- No Feet at all (No Feet at all) -> Bina Paon [localization] (job: code name for the fish, part of riddle)
+- saddled horse (saddled horse) -> ghoda [localization] (job: supernatural steed bound to serve)
+- Beast (Beast) -> janwar [localization] (job: title for the horse, adds mystery)
+- sea (sea) -> Ganga [transformation] (job: boundary of land, edge of the known)
+- glistening path (glistening path; silver path) -> chamakta raasta [localization] (job: visual guide to the rainbow stair)
+- rainbow (beautiful thing that rose out of the water and went up into the sky; bright arch) -> indradhanush [localization] (job: the stair without steps, visual climax)
+- big Fish (big Fish) -> matsya [localization] (job: creature that carries girl to stair)
+- stars (wee shining things) -> tare [localization] (job: unreachable desire, object of longing)
+- Kerplash (Kerplash) -> Chhap! [localization] (job: sound of entry into water, comic effect)
+- stairs without steps: keep

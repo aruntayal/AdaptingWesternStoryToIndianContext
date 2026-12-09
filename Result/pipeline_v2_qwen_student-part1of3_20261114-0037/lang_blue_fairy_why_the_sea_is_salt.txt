@@ -1,0 +1,80 @@
+STORY: lang_blue_fairy_why_the_sea_is_salt
+
+== SKELETON ==
+CHARACTERS:
+- the poor brother (C1): the younger brother; brother of the rich brother. Arc: rises from poverty to wealth and security through the mill, but ultimately loses it; learns caution too late
+- the rich brother (C2): the older brother; brother of the poor brother. Arc: driven by greed, suffers humiliation and loss; learns nothing
+- the old wood-cutter (C3): a mysterious old man
+- the skipper (C4): a sea captain. Arc: driven by desire to avoid danger, acts in haste and causes disaster
+EVENTS:
+- E1 [lang_blue_fairy_why_the_sea_is_salt_01] the poor brother asks the rich brother for food for a family harvest feast
+- E2 [lang_blue_fairy_why_the_sea_is_salt_01] the rich brother sends the poor brother on a dangerous errand to Dead Man’s Hall in exchange for a ham (because of E1)
+- E3 [lang_blue_fairy_why_the_sea_is_salt_02] the poor brother meets the old wood-cutter outside Dead Man’s Hall (because of E2)
+- E4 [lang_blue_fairy_why_the_sea_is_salt_02] the poor brother trades the ham for a magical hand-mill (because of E3)
+- E5 [lang_blue_fairy_why_the_sea_is_salt_02] the old wood-cutter teaches the poor brother how to stop the hand-mill (because of E4)
+- E6 [lang_blue_fairy_why_the_sea_is_salt_03] the poor brother uses the mill to produce light, a tablecloth, and items for a Christmas feast (because of E5)
+- E7 [lang_blue_fairy_why_the_sea_is_salt_03] the poor brother hosts a feast that draws attention to his sudden wealth (because of E6)
+- E8 [lang_blue_fairy_why_the_sea_is_salt_04] the poor brother reveals the mill's power during a Christmas feast after being pressured by the rich brother (because of E7)
+- E9 [lang_blue_fairy_why_the_sea_is_salt_04] the rich brother pays 300 dollars to buy the mill (because of E8)
+- E10 [lang_blue_fairy_why_the_sea_is_salt_04] the poor brother keeps the mill until haymaking is over (because of E9)
+- E11 [lang_blue_fairy_why_the_sea_is_salt_05] the rich brother uses the mill to grind food for the first time (because of E10)
+- E12 [lang_blue_fairy_why_the_sea_is_salt_05] the mill overflows with food, creating a flood that covers farm and field (because of E11)
+- E13 [lang_blue_fairy_why_the_sea_is_salt_05] the rich brother flees to the poor brother's house and begs to return the mill (because of E12)
+- E14 [lang_blue_fairy_why_the_sea_is_salt_05] the rich brother pays another 300 dollars to return the mill (because of E13)
+- E15 [lang_blue_fairy_why_the_sea_is_salt_06] the poor brother covers his farmhouse with gold plates (because of E14)
+- E16 [lang_blue_fairy_why_the_sea_is_salt_06] many people come to see the golden house and the mill, spreading its fame (because of E15)
+- E17 [lang_blue_fairy_why_the_sea_is_salt_06] the skipper buys the mill to avoid dangerous sea voyages (because of E16)
+- E18 [lang_blue_fairy_why_the_sea_is_salt_06] the skipper leaves without learning how to stop the mill (because of E17)
+- E19 [lang_blue_fairy_why_the_sea_is_salt_07] the skipper uses the mill to grind salt at sea (because of E18)
+- E20 [lang_blue_fairy_why_the_sea_is_salt_07] the mill cannot be stopped and sinks the ship, continuing to grind salt at the bottom of the sea (because of E19)
+CONFLICT: greed and curiosity lead characters to misuse a magical object they do not understand, causing escalating disasters
+RESOLUTION: the mill ends up at the bottom of the sea, grinding salt endlessly, explaining the sea's salinity
+THEME: the consequences of greed, haste, and the misuse of power without wisdom
+TONE: folksy and cautionary, with a touch of dark humor
+
+== CSIs (21) ==
+scene | span | category | foreignness
+01 | Christmas Eve | festivals_rituals | 2
+01 | in God’s name | slang_idiom | 2
+01 | ham | material_culture | 3
+01 | Dead Man’s Hall | names | 3
+01 | Yule logs | material_culture | 3
+01 | Good-evening | gestures_habits | 2
+02 | hand-mill | material_culture | 2
+02 | wood-cutter | social_culture | 2
+03 | Christmas porridge-pot | material_culture | 3
+03 | beer | material_culture | 2
+03 | Christmas-tide | festivals_rituals | 2
+04 | a drop too much | slang_idiom | 3
+04 | haymaking | social_culture | 3
+04 | three hundred dollars | currency_units | 2
+05 | herrings | material_culture | 3
+05 | milk pottage | material_culture | 3
+05 | parlor | material_culture | 3
+05 | Mischief | names | 3
+06 | skipper | names | 2
+06 | many, many thousand dollars | currency_units | 2
+07 | deck | material_culture | 2
+
+== PLAN ==
+- Christmas (Christmas Eve; Christmas-tide) -> Diwali [localization] (job: marks the time of the feast and family gathering)
+- in God’s name (in God’s name) -> in Ram's name [localization] (job: emphasizes sincerity and moral appeal in begging)
+- ham (ham) -> saffron-scented mutton biryani [localization] (job: food item offered as reward for dangerous errand)
+- Dead Man’s Hall (Dead Man’s Hall) -> Bhoot ka Kotha [localization] (job: fearsome location tied to spirits and danger)
+- Yule logs: leave out
+- Good-evening: keep
+- hand-mill (hand-mill) -> chakki [localization] (job: magical object that grinds requested items)
+- wood-cutter (wood-cutter) -> lumberman [localization] (job: mysterious guide who gives crucial knowledge)
+- beer (beer) -> thandai [localization] (job: festive drink produced by the mill)
+- a drop too much (a drop too much) -> had a bit too much sharbat [localization] (job: excuse for revealing secret under influence)
+- haymaking (haymaking) -> paddy threshing [transformation] (job: seasonal work delaying transfer of the mill)
+- dollar (three hundred dollars; many, many thousand dollars) -> rupees [localization] (job: unit of currency showing high value)
+- herrings (herrings) -> fried fish [localization] (job: food that floods the house in excess)
+- milk pottage (milk pottage) -> kheer [localization] (job: flood-causing food from the mill)
+- parlor (parlor) -> aangan [localization] (job: room flooded by mill’s output)
+- Mischief (Mischief) -> Bhoot! [localization] (job: exclamation showing panic and pursuit)
+- skipper (skipper) -> boatman [localization] (job: seafarer who buys the mill for travel)
+- deck (deck) -> boat's prow [localization] (job: place on vessel where mill is used)
+- Asbjornsen: leave out
+- Moe: leave out
+- Christmas porridge: keep

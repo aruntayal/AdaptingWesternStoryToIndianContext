@@ -1,0 +1,81 @@
+STORY: lawson_billy_boils_the_shearing_of_the_cook_s_dog
+
+== SKELETON ==
+CHARACTERS:
+- Cook (C1): the cook who cares for the dog; employs of Assistant. Arc: moves from quiet endurance to open anger, then to amused relief
+- Assistant (C2): the cook's assistant; works under of Cook
+- Geordie (C3): a shearer who initiates the prank. Arc: shifts from instigator to remorseful, then embarrassed
+- Dog (C4): the cook's dog; owned by of Cook. Arc: goes from neglected and sullen to physically altered, then becomes the source of humor
+EVENTS:
+- E1 [S1] The dog, a scruffy and unfriendly animal, regularly follows the workers to the work shed each morning without clear reason.
+- E2 [S1] The cook, a small, round man with a calm demeanor, works long hours preparing meals for the laborers.
+- E3 [S1] The workers sometimes complain about the food, and the cook responds by lamenting his hard work and low pay. (because of E2)
+- E4 [S2] During a break, a worker named Geordie gets the idea to shear the cook's dog using a shearing machine. (because of E1)
+- E5 [S2] Geordie shares the idea with the other workers, who all agree to go along with the prank. (because of E4)
+- E6 [S2] The workers use the shearing machine to remove most of the dog's fur, leaving only a mustache and tail tuft. (because of E5)
+- E7 [S2] The dog runs back to the cook's quarters in a shorn state. (because of E6)
+- E8 [S3] The cook sees the dog and becomes angry, believing the workers have mistreated his only companion. (because of E7)
+- E9 [S3] At mealtime, the cook confronts the workers, expressing his outrage and exhaustion from being unappreciated. (because of E8)
+- E10 [S3] Geordie pretends to defend the cook, criticizing the prank and shaming the others. (because of E9)
+- E11 [S3] The workers remain silent, hiding their amusement while appearing ashamed. (because of E10)
+- E12 [S4] Geordie sees the dog again and suddenly laughs, revealing his true feelings. (because of E7, E10)
+- E13 [S4] The workers are confused by the cook's prolonged anger and begin to feel unfairly blamed. (because of E9, E12)
+- E14 [S4] The cook remains upset for several days, which surprises and worries the workers. (because of E8)
+- E15 [S4] The cook finally reveals that his real concern is being mocked in town for the dog's odd appearance. (because of E14)
+- E16 [S4] The workers realize the cook's anger was not about cruelty but about embarrassment. (because of E15)
+CONFLICT: The workers play a prank on the cook by shearing his dog, not realizing how deeply it will affect him.
+RESOLUTION: The cook reveals his true concern is not the harm to the dog but the embarrassment he will face when seen in town with the oddly shorn animal.
+THEME: Actions meant as humor can cause unintended emotional harm, and people's reactions often stem from deeper worries than they first appear.
+TONE: Dryly humorous with an undercurrent of empathy and quiet sadness.
+
+== CSIs (24) ==
+scene | span | category | foreignness
+01 | poodle | ecology | 3
+01 | Sheep-Ho | slang_idiom | 3
+01 | my darg | slang_idiom | 3
+01 | Curry and Rice | names | 2
+01 | ship's cook | social_culture | 2
+01 | cuddy | material_culture | 3
+01 | galley | material_culture | 3
+01 | rouseabouts | social_culture | 3
+01 | scrub | ecology | 3
+02 | chyacked | slang_idiom | 3
+02 | tucker | material_culture | 3
+02 | smoke-ho | social_culture | 3
+02 | Geordie | names | 2
+02 | lamb comb | material_culture | 3
+02 | Tar! | slang_idiom | 3
+02 | Wool away! | slang_idiom | 3
+02 | picker-up | social_culture | 3
+02 | wool-roller | social_culture | 3
+02 | five-pound note | currency_units | 3
+03 | rouseabout | social_culture | 3
+03 | convicted push | slang_idiom | 3
+03 | wool-wash | material_culture | 3
+04 | Bourke | names | 3
+04 | flash man | slang_idiom | 3
+
+== PLAN ==
+- poodle (poodle) -> pariah dog [localization]
+- Sheep-Ho: leave out
+- my darg: leave out
+- Curry and Rice (Curry and Rice) -> dal-chawal [localization]
+- ship's cook (ship's cook) -> laborer cook [localization]
+- cuddy: leave out
+- galley (galley) -> bawarchikhana [localization]
+- rouseabouts (rouseabouts; rouseabout) -> mazdoors [localization]
+- scrub (scrub) -> khar [localization]
+- chyacked: leave out
+- tucker (tucker) -> khana [localization]
+- smoke-ho (smoke-ho) -> hookah break [transformation]
+- Geordie (Geordie) -> Ramesh [localization]
+- lamb comb (lamb comb) -> goat shearing tool [localization]
+- Tar!: leave out
+- Wool away!: leave out
+- picker-up (picker-up) -> safai karmchari [localization]
+- wool-roller (wool-roller) -> sufi [localization]
+- pound (five-pound note) -> rupee [localization]
+- convicted push: leave out
+- wool-wash (wool-wash) -> wool cleaning [localization]
+- Bourke: leave out
+- flash man: leave out

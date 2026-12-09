@@ -1,0 +1,73 @@
+STORY: twain_running_for_governor
+
+== SKELETON ==
+CHARACTERS:
+- Mark Twain (C1): the candidate. Arc: transforms from a confident contender to a broken man, publicly humiliated and defeated
+- Grandmother (C2): the elder advisor; grandmother of Mark Twain
+- Mr. John T. Smith (C3): opposing candidate
+- Blank J. Blank (C4): opposing candidate
+- C5 (C5): the public
+- C6 (C6): the editors and party leaders
+EVENTS:
+- E1 [twain_running_for_governor_01] The candidate is nominated for governor, believing his good character gives him an advantage over his opponents.
+- E2 [twain_running_for_governor_01] The candidate feels discomfort at being associated with disreputable opponents and writes to his grandmother for advice. (because of E1)
+- E3 [twain_running_for_governor_01] The grandmother urges the candidate not to lower himself by running with such people. (because of E2)
+- E4 [twain_running_for_governor_02] A newspaper accuses the candidate of perjury in a foreign land, a charge he knows is false. (because of E1)
+- E5 [twain_running_for_governor_02] The newspaper mocks the candidate's silence and labels him 'the infamous perjurer'. (because of E4)
+- E6 [twain_running_for_governor_03] Another newspaper accuses the candidate of theft and being tarred and feathered in a place he has never visited. (because of E5)
+- E7 [twain_running_for_governor_03] A third newspaper accuses the candidate of lying about an opponent's grandfather, calling it a slanderous attack on the dead. (because of E6)
+- E8 [twain_running_for_governor_03] An angry mob attacks the candidate's home, driven by the false accusation. (because of E7)
+- E9 [twain_running_for_governor_04] A newspaper claims the candidate faked an injury and was actually drunk, undermining his credibility. (because of E8)
+- E10 [twain_running_for_governor_05] The candidate begins receiving anonymous letters demanding money in exchange for silence. (because of E9)
+- E11 [twain_running_for_governor_05] Major newspapers accuse the candidate of bribery and blackmail, adding to his growing list of false crimes. (because of E10)
+- E12 [twain_running_for_governor_05] Party leaders urge the candidate to respond to the accusations, warning that silence means political ruin. (because of E11)
+- E13 [twain_running_for_governor_05] A newspaper declares the candidate guilty by silence and lists all his slandered titles. (because of E12)
+- E14 [twain_running_for_governor_06] The candidate attempts to write a public defense against the false charges. (because of E13)
+- E15 [twain_running_for_governor_06] A new accusation claims the candidate burned down an asylum for personal convenience. (because of E14)
+- E16 [twain_running_for_governor_06] The candidate is accused of poisoning a relative to inherit property, with a demand to exhume the grave. (because of E15)
+- E17 [twain_running_for_governor_06] The candidate is accused of endangering children by appointing unqualified relatives to care for them. (because of E16)
+- E18 [twain_running_for_governor_06] Children are brought to a public meeting to falsely claim the candidate as their father. (because of E17)
+- E19 [twain_running_for_governor_06] The candidate gives up the campaign, surrendering in public humiliation. (because of E18)
+CONFLICT: The candidate faces a relentless campaign of false accusations and public slander that erode his reputation despite his innocence.
+RESOLUTION: The candidate withdraws from the race, defeated not by wrongdoing but by the overwhelming weight of fabricated crimes.
+THEME: Political slander can destroy a person's reputation regardless of truth, especially when the public believes the noise over the facts.
+TONE: Satirical and bitter, exposing the absurdity and cruelty of political character assassination.
+
+== CSIs (33) ==
+scene | span | category | foreignness
+01 | New York | names | 2
+01 | Mr. John T. Smith | names | 1
+01 | Mr. Blank J. Blank | names | 1
+01 | independent ticket | institutions | 2
+02 | Cochin China | names | 3
+02 | Wakawak | names | 3
+02 | plantain-patch | ecology | 2
+02 | kangaroo | ecology | 3
+02 | perjury | institutions | 2
+03 | Montana | names | 2
+03 | tarred and feathered | social_culture | 3
+03 | rode him on a rail | social_culture | 3
+03 | Michael O'Flanagan, Esq. | names | 2
+03 | Five Points | names | 3
+03 | Water Street | names | 3
+03 | highway robbery | institutions | 2
+03 | outraged and insulted public | gestures_habits | 2
+04 | mass-meeting | social_culture | 2
+04 | runaway team | material_culture | 3
+04 | ale, beer, wine or liquor | material_culture | 2
+04 | Delirium Tremens | slang_idiom | 3
+05 | POL. PRY | names | 3
+05 | HANDY ANDY | names | 3
+05 | Republican | institutions | 2
+05 | Democratic | institutions | 2
+05 | Filthy Corruptionist | slang_idiom | 3
+05 | Loathsome Embracer | slang_idiom | 3
+06 | lunatic asylum | institutions | 3
+06 | poisoning my uncle | taboo | 3
+06 | foundling hospital | institutions | 3
+06 | warden | institutions | 2
+06 | PA | gestures_habits | 2
+06 | I.P., M.T., B.S., D.T., F.C., and L.E. | slang_idiom | 3
+
+== PLAN ==
+

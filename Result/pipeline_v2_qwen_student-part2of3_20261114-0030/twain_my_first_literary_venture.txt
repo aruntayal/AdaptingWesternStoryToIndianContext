@@ -1,0 +1,77 @@
+STORY: twain_my_first_literary_venture
+
+== SKELETON ==
+CHARACTERS:
+- the narrator (C1): a thirteen-year-old printer's apprentice; nephew of the uncle. Arc: gains pride from causing a sensation, then learns the consequences of satire
+- the uncle (C2): publisher of the Weekly Journal; uncle of the narrator. Arc: shifts from fury to acceptance upon seeing increased subscriptions
+- Higgins (C3): editor of the rival paper. Arc: moves from public humiliation to departure from town
+- Mr. J. Gordon Runnels (C4): a journeyman tailor. Arc: goes from local celebrity to public ridicule and leaves town
+- the country editor (C5): editor of a neighboring country paper. Arc: arrives seeking revenge but ends in reconciliation
+- C6 (C6): a friend of Higgins; friend of Higgins
+EVENTS:
+- E1 [twain_my_first_literary_venture_01] the narrator is left in charge of the newspaper for a week while the uncle is away
+- E2 [twain_my_first_literary_venture_01] Higgins leaves a note declaring his intent to end his life and walks into Bear Creek
+- E3 [twain_my_first_literary_venture_01] the friend finds Higgins wading back to shore, having changed his mind (because of E2)
+- E4 [twain_my_first_literary_venture_01] the narrator writes a satirical account of Higgins's failed attempt (because of E3)
+- E5 [twain_my_first_literary_venture_01] the narrator carves crude illustrations on wooden type blocks with a jackknife (because of E4)
+- E6 [twain_my_first_literary_venture_01] the narrator writes a parody modeled after a famous poem to mock the country editor (because of E1)
+- E7 [twain_my_first_literary_venture_01] the narrator mocks two prominent citizens without cause (because of E1)
+- E8 [twain_my_first_literary_venture_02] the tailor submits a poem addressed to a woman in the town
+- E9 [twain_my_first_literary_venture_02] the narrator sets the tailor's poem in type and adds a footnote mocking him by name (because of E8)
+- E10 [twain_my_first_literary_venture_02] the newspaper is published with all the satirical content (because of E4, E5, E6, E7, E9)
+- E11 [twain_my_first_literary_venture_03] the newspaper becomes widely popular due to the satire (because of E10)
+- E12 [twain_my_first_literary_venture_03] Higgins arrives with a shotgun but only pulls the narrator's ears before quitting and leaving town (because of E10)
+- E13 [twain_my_first_literary_venture_03] the tailor arrives with shears and a goose but departs for the South after being ridiculed (because of E10)
+- E14 [twain_my_first_literary_venture_03] the two lampooned citizens threaten legal action but leave angry at the narrator's youth (because of E10)
+- E15 [twain_my_first_literary_venture_03] the country editor prances in with a war-whoop seeking revenge (because of E10)
+- E16 [twain_my_first_literary_venture_03] the country editor forgives the narrator and shares a drink of vermifuge (because of E15)
+- E17 [twain_my_first_literary_venture_03] the uncle returns and reacts with unreasonable anger, narrowly avoiding being targeted (because of E10)
+- E18 [twain_my_first_literary_venture_03] the uncle softens upon seeing a large increase in subscribers and goods received (because of E11, E17)
+CONFLICT: a young printer's satire unintentionally offends multiple townspeople, risking backlash and professional consequences
+RESOLUTION: the offended parties react with varying degrees of anger but ultimately forgive or leave, while the newspaper gains popularity and the publisher accepts the outcome for its benefits
+THEME: the power and consequences of satire, especially when wielded without understanding its impact
+TONE: humorous and ironic, with a reflective, slightly boastful narration
+
+== CSIs (19) ==
+scene | span | category | foreignness
+01 | Hannibal | names | 3
+01 | Weekly Hannibal Journal | names | 3
+01 | two dollars a year | currency_units | 2
+01 | cordwood | material_culture | 3
+01 | Bear Creek | names | 3
+01 | printer's “devil” | social_culture | 3
+01 | jackknife | material_culture | 2
+02 | Higgins | names | 3
+02 | Burial of Sir John Moore | festival_rituals | 3
+02 | Quincy | names | 3
+02 | journeyman tailor | social_culture | 3
+02 | J. Gordon Runnels | names | 3
+03 | double-barreled shotgun | material_culture | 3
+03 | goose | material_culture | 2
+03 | shears | material_culture | 2
+03 | war-whoop | gestures_habits | 3
+03 | Fahnestock's Vermifuge | material_culture | 3
+03 | bumper | material_culture | 3
+03 | tomahawking | slang_idiom | 3
+
+== PLAN ==
+- Hannibal (Hannibal) -> Bareilly [localization] (job: part of newspaper's name, implies a grandiose tone)
+- Weekly Hannibal Journal (Weekly Hannibal Journal) -> Bareilly Weekly Chronicle [localization] (job: name of the newspaper, sounds pompous)
+- dollar (two dollars a year) -> rupee [localization] (job: unit of currency for subscription price)
+- cordwood (cordwood) -> firewood bundles [localization] (job: non-cash payment from subscribers)
+- Bear Creek (Bear Creek) -> Nala Bypass [localization] (job: body of water for suicide attempt)
+- printer's devil (printer's “devil”) -> press assistant [transformation] (job: term for apprentice printer)
+- jackknife: keep
+- Higgins (Higgins) -> Rahul Mehra [localization] (job: rival editor who fakes suicide)
+- Burial of Sir John Moore (Burial of Sir John Moore) -> Sarojini Naidu's war elegy [localization] (job: poem model for parody)
+- Quincy (Quincy) -> Moradabad [localization] (job: distant town marking tailor as outsider)
+- journeyman tailor (journeyman tailor) -> master tailor [localization] (job: skilled worker new to town)
+- J. Gordon Runnels (J. Gordon Runnels) -> Mr. Arvind Malhotra [localization] (job: name mocked in footnote)
+- shotgun (double-barreled shotgun) -> katta [localization] (job: threatening weapon, not used violently)
+- goose (goose) -> live chicken [transformation] (job: absurd weapon or symbol of ridicule)
+- shears: keep
+- war-whoop (war-whoop) -> loud film dialogue quote [transformation] (job: dramatic entrance showing mock fury)
+- Fahnestock's Vermifuge (Fahnestock's Vermifuge) -> digestive syrup [localization] (job: patent medicine used as drink for toast)
+- bumper (bumper) -> glass [transformation] (job: glassful of drink for shared toast)
+- Mary (Mary) -> Meera [localization] (job: name in poem title, hint of mockery)
+- tomahawking: keep

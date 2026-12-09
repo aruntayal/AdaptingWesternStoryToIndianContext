@@ -1,0 +1,64 @@
+STORY: saki_beasts_down_pens
+
+== SKELETON ==
+CHARACTERS:
+- Egbert (C1): one of the two people handling holiday correspondence; co-responder on letters, likely partner or close companion of Janetta. Arc: moves from resignation to taking initiative to propose a systemic change in holiday letter-writing
+- Janetta (C2): the other person handling holiday correspondence; co-responder on letters, likely partner or close companion of Egbert. Arc: moves from exhaustion and resistance to cautious hope about a better system
+EVENTS:
+- E1 [saki_beasts_down_pens_01] Egbert asks Janetta if she has written a thank-you letter to the Froplinsons.
+- E2 [saki_beasts_down_pens_01] Janetta says she has not written the letter and is too tired to express gratitude after writing many similar letters. (because of E1)
+- E3 [saki_beasts_down_pens_01] Egbert acknowledges the burden but insists someone must write the letter. (because of E2)
+- E4 [saki_beasts_down_pens_01] They recall the gift from the Froplinsons was a calendar with daily quotations from a famous person named William. (because of E3)
+- E5 [saki_beasts_down_pens_02] Egbert suggests they collaborate on a thank-you letter using a standard polite phrase. (because of E4)
+- E6 [saki_beasts_down_pens_02] Janetta refuses to write a false expression of gratitude, pointing out the gift exchange was obligatory, not thoughtful. (because of E5)
+- E7 [saki_beasts_down_pens_02] They realize their own gift to the Froplinsons was inappropriate because the recipients do not play the game it relates to. (because of E6)
+- E8 [saki_beasts_down_pens_02] Egbert tries to continue dictating the letter by claiming the calendar reflects their favorite poet. (because of E7)
+- E9 [saki_beasts_down_pens_02] Janetta objects again, fearing this lie will lead to more unwanted gifts and letters in future years. (because of E8)
+- E10 [saki_beasts_down_pens_03] They consider changing the subject in the letter to avoid discussing the gift altogether. (because of E9)
+- E11 [saki_beasts_down_pens_03] Janetta remembers another unacknowledged gift and feels overwhelmed again. (because of E10)
+- E12 [saki_beasts_down_pens_03] Egbert decides to stop writing personal thank-you letters and instead proposes a public reform. (because of E11)
+- E13 [saki_beasts_down_pens_03] Egbert announces a plan for a holiday truce on unnecessary correspondence. (because of E12)
+- E14 [saki_beasts_down_pens_04] Janetta raises a concern that gifts need some form of acknowledgment. (because of E13)
+- E15 [saki_beasts_down_pens_04] Egbert proposes a standardized system using detachable counterfoils for simple, honest acknowledgment. (because of E14)
+- E16 [saki_beasts_down_pens_04] Egbert argues that current thank-you letters are already insincere and conventional, so his system would be equally honest but less burdensome. (because of E15)
+- E17 [saki_beasts_down_pens_05] Janetta acknowledges the plan would improve the holiday experience despite some loss of personal comments. (because of E16)
+- E18 [saki_beasts_down_pens_05] Egbert concedes that rare honest letters would be missed but are outweighed by the benefits. (because of E17)
+- E19 [saki_beasts_down_pens_05] Janetta returns to the immediate problem, asking what she should say to the Froplinsons now. (because of E18)
+CONFLICT: The characters are overwhelmed by the social obligation to write insincere thank-you letters for unwanted holiday gifts, which feels emotionally and mentally draining.
+RESOLUTION: One character proposes a systemic solution—a temporary ban on non-essential holiday correspondence with a simple, standardized acknowledgment system—to reduce the burden and increase honesty.
+THEME: Social rituals can become meaningless and exhausting when they prioritize form over authenticity, and reform is possible through practical, honest alternatives.
+TONE: Wry and satirical, with undertones of exhaustion and quiet rebellion against meaningless social expectations.
+
+== CSIs (15) ==
+scene | span | category | foreignness
+01 | Froplinsons | names | 2
+01 | William the Conqueror | names | 2
+01 | William Wordsworth | names | 2
+02 | bridge-markers | material_culture | 3
+02 | Ninepence | currency_units | 3
+02 | tenpence or elevenpence | currency_units | 3
+03 | New Year Honours List | institutions | 3
+03 | Stephen Ludberry | names | 2
+03 | Kingdom | institutions | 2
+03 | Christmas | festivals_rituals | 2
+03 | New Year | festivals_rituals | 1
+04 | Colonel Chuttle | names | 2
+04 | Stilton | material_culture | 3
+05 | Aunt Susan | names | 1
+05 | ham | taboo | 3
+
+== PLAN ==
+- Froplinsons (Froplinsons) -> Shukla family [localization]
+- William the Conqueror (William the Conqueror) -> Subhas Chandra Bose [localization]
+- William Wordsworth (William Wordsworth) -> Premchand [localization]
+- bridge-markers: leave out
+- pence (Ninepence; tenpence or elevenpence) -> rupees [localization]
+- New Year Honours List (New Year Honours List) -> Republic Day civilian awards list [transformation]
+- Stephen Ludberry (Stephen Ludberry) -> Amit Khanna [localization]
+- Kingdom (Kingdom) -> Republic [transformation]
+- Christmas (Christmas) -> Diwali [localization]
+- New Year (New Year) -> New Year [localization]
+- Colonel Chuttle (Colonel Chuttle) -> Colonel Mehta [localization]
+- Stilton (Stilton) -> paneer [localization]
+- Aunt Susan (Aunt Susan) -> Bua Shanti [localization]
+- ham: leave out

@@ -1,0 +1,67 @@
+STORY: grimm_the_twelve_huntsmen
+
+== SKELETON ==
+CHARACTERS:
+- the king's son (C1): a prince who becomes king; betrothed lover of the king's daughter. Arc: learns to honor true love over a forced promise, and regains his lost love
+- the king's daughter (C2): the prince's first betrothed; betrothed lover of the king's son. Arc: transforms from a heartbroken woman into a determined and resourceful leader who wins back her love
+- the king's father (C3): the king's father; father of the king's son
+- a servant loyal to the huntsmen (C4): a servant loyal to the huntsmen
+- a magical lion (C5): a magical lion
+- the king's bride (C6): the king's bride; arranged fiancée of the king's son
+- the king's daughter's father (C7): the king's daughter's father; father of the king's daughter
+- one of eleven look-alike girls (C8): one of eleven look-alike girls
+- one of eleven look-alike girls (C9): one of eleven look-alike girls
+- one of eleven look-alike girls (C10): one of eleven look-alike girls
+- one of eleven look-alike girls (C11): one of eleven look-alike girls
+- one of eleven look-alike girls (C12): one of eleven look-alike girls
+- one of eleven look-alike girls (C13): one of eleven look-alike girls
+- one of eleven look-alike girls (C14): one of eleven look-alike girls
+- one of eleven look-alike girls (C15): one of eleven look-alike girls
+- one of eleven look-alike girls (C16): one of eleven look-alike girls
+- one of eleven look-alike girls (C17): one of eleven look-alike girls
+- one of eleven look-alike girls (C18): one of eleven look-alike girls
+EVENTS:
+- E1 [grimm_the_twelve_huntsmen_01] The prince is summoned to his dying father and promises to marry a certain king's daughter.
+- E2 [grimm_the_twelve_huntsmen_01] The prince's father dies after receiving the promise. (because of E1)
+- E3 [grimm_the_twelve_huntsmen_01] The prince becomes king and is bound by his promise to marry the arranged bride. (because of E2)
+- E4 [grimm_the_twelve_huntsmen_01] The prince's first betrothed learns of his new engagement and is heartbroken. (because of E3)
+- E5 [grimm_the_twelve_huntsmen_01] The king's daughter asks her father for eleven look-alike girls. (because of E4)
+- E6 [grimm_the_twelve_huntsmen_01] The father finds eleven girls who resemble his daughter exactly. (because of E5)
+- E7 [grimm_the_twelve_huntsmen_02] The king's daughter and the eleven girls dress as huntsmen and leave to join the king's court. (because of E6)
+- E8 [grimm_the_twelve_huntsmen_02] The king hires the twelve disguised women as huntsmen, not recognizing his former bride. (because of E7)
+- E9 [grimm_the_twelve_huntsmen_02] The lion claims the twelve huntsmen are actually girls. (because of E8)
+- E10 [grimm_the_twelve_huntsmen_02] The king tests the huntsmen by scattering peas in the hallway. (because of E9)
+- E11 [grimm_the_twelve_huntsmen_03] A loyal servant warns the huntsmen about the pea test. (because of E10)
+- E12 [grimm_the_twelve_huntsmen_03] The huntsmen pass the pea test by walking firmly. (because of E11)
+- E13 [grimm_the_twelve_huntsmen_03] The lion proposes a second test with spinning-wheels to reveal the women's nature. (because of E12)
+- E14 [grimm_the_twelve_huntsmen_03] The servant warns the huntsmen about the spinning-wheel test. (because of E13)
+- E15 [grimm_the_twelve_huntsmen_03] The huntsmen pass the spinning-wheel test by ignoring the wheels. (because of E14)
+- E16 [grimm_the_twelve_huntsmen_04] The king's bride arrives, and the true bride faints upon hearing the news.
+- E17 [grimm_the_twelve_huntsmen_04] The king rushes to help the fainting huntsman and discovers the ring and her identity. (because of E16)
+- E18 [grimm_the_twelve_huntsmen_04] The king recognizes his true love and rejects the arranged marriage. (because of E17)
+- E19 [grimm_the_twelve_huntsmen_04] The king marries his true bride and restores the lion's favor. (because of E18)
+CONFLICT: The king must choose between a promise made under duress and his true love, while the true bride must hide her identity to stay near him.
+RESOLUTION: The king discovers the truth, honors his true feelings, and marries the woman he truly loves.
+THEME: True love and honesty ultimately prevail over obligation and deception.
+TONE: Fairy tale with elements of tension, loyalty, and emotional revelation.
+
+== CSIs (8) ==
+scene | span | category | foreignness
+01 | king’s son | social_norms | 2
+01 | king | institutions | 1
+01 | king’s daughter | social_norms | 2
+02 | huntsmen’s clothes | material_culture | 3
+02 | ante-chamber | material_culture | 3
+02 | peas | ecology | 2
+03 | spinning-wheels | material_culture | 2
+04 | glove | material_culture | 2
+
+== PLAN ==
+- king’s son: keep
+- king: keep
+- king’s daughter: keep
+- huntsmen’s clothes (huntsmen’s clothes) -> dhoti-kurta with khaki angarkha [localization]
+- ante-chamber (ante-chamber) -> barahdari [localization]
+- peas (peas) -> moong dal [localization]
+- spinning-wheels (spinning-wheels) -> charkha [localization]
+- glove (glove) -> mehendi-stained cotton mitt [localization]

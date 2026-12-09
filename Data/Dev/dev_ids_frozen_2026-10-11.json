@@ -1,0 +1,36 @@
+{
+ "dev_tune": [
+  "andersen_the_happy_family",
+  "grimm_clever_hans",
+  "grimm_the_golden_goose",
+  "grimm_the_miser_in_the_bush",
+  "grimm_the_twelve_huntsmen",
+  "grimm_the_wolf_and_the_seven_little_kids",
+  "lawson_billy_boils_hungerford",
+  "lawson_billy_boils_rats",
+  "lawson_billy_boils_shooting_the_moon",
+  "mansfield_bliss_the_wind_blows",
+  "o_henry_after_twenty_years",
+  "o_henry_from_the_cabbys_seat",
+  "o_henry_sixes_sevens_makes_the_whole_world_kin",
+  "o_henry_sixes_sevens_october_and_june",
+  "o_henry_sixes_sevens_the_pride_of_the_cities",
+  "o_henry_the_romance_of_a_busy_broker",
+  "saki_beasts_fur",
+  "saki_beasts_the_blind_spot",
+  "saki_beasts_the_yarkand_manner",
+  "scott_viger_the_pedler"
+ ],
+ "dev_heldout": [
+  "barrie_auld_licht_the_schoolhouse",
+  "grimm_king_grisly_beard",
+  "grimm_sweetheart_roland",
+  "grimm_the_turnip",
+  "lawson_billy_boils_an_old_mate_of_your_father_s",
+  "o_henry_the_love_philtre_of_ikey_schoenstein",
+  "o_henry_trimmed_lamp_the_pendulum",
+  "o_henry_voice_city_the_easter_of_the_soul",
+  "saki_beasts_laura",
+  "saki_beasts_the_quince_tree"
+ ]
+}

@@ -1,0 +1,89 @@
+STORY: grimm_the_turnip
+
+== SKELETON ==
+CHARACTERS:
+- Gardener (C1): the poor brother who becomes a gardener; older brother of Soldier. Arc: goes from poor and forgotten to rich and respected, then survives an attempt on his life
+- Soldier (C2): the rich brother who is a soldier; younger brother of Gardener. Arc: goes from rich and envious to humiliated and vengeful, then attempts murder but fails
+- King (C3): the ruler who rewards the gardener
+- Student (C4): a traveler who helps the trapped man. Arc: goes from curious and eager to deceived and punished
+- the group of hired attackers (C5): the group of hired attackers
+EVENTS:
+- E1 [grimm_the_turnip_01] The poor brother decides to leave soldiering and become a gardener to improve his life.
+- E2 [grimm_the_turnip_01] The gardener grows a turnip so large it fills a cart and cannot be drawn easily by two oxen. (because of E1)
+- E3 [grimm_the_turnip_01] The gardener decides to give the giant turnip to the king as a gift. (because of E2)
+- E4 [grimm_the_turnip_01] The king is amazed by the turnip and learns the gardener’s story. (because of E3)
+- E5 [grimm_the_turnip_01] The king pities the gardener and rewards him with wealth beyond his brother’s. (because of E4)
+- E6 [grimm_the_turnip_02] The rich brother hears of his brother’s fortune and becomes envious. (because of E5)
+- E7 [grimm_the_turnip_02] The rich brother gives a valuable gift to the king hoping for greater rewards. (because of E6)
+- E8 [grimm_the_turnip_02] The king gives the rich brother the giant turnip in return. (because of E7)
+- E9 [grimm_the_turnip_02] The rich brother, enraged by the turnip, decides to have his brother killed. (because of E8)
+- E10 [grimm_the_turnip_02] The rich brother hires men to ambush and kill the gardener. (because of E9)
+- E11 [grimm_the_turnip_02] The rich brother tricks the gardener into going to a hidden treasure. (because of E10)
+- E12 [grimm_the_turnip_03] The hired men attack the gardener, bind him, and put him in a sack. (because of E11)
+- E13 [grimm_the_turnip_03] The attackers flee when they hear a horse approaching, leaving the gardener hanging in the sack. (because of E12)
+- E14 [grimm_the_turnip_03] The gardener makes a hole in the sack and calls out to a passing student. (because of E13)
+- E15 [grimm_the_turnip_03] The gardener pretends the sack is a place of great wisdom and learning. (because of E14)
+- E16 [grimm_the_turnip_04] The student asks to enter the sack to gain wisdom. (because of E15)
+- E17 [grimm_the_turnip_04] The gardener tricks the student into letting him down and then pushes him into the sack. (because of E16)
+- E18 [grimm_the_turnip_04] The gardener swings the student up in the sack and rides away on the student’s horse. (because of E17)
+CONFLICT: The poor brother’s rise in fortune causes envy and violence from his richer brother, leading to betrayal and danger.
+RESOLUTION: The gardener survives the attack, outwits his captors, and turns the tables on a gullible traveler.
+THEME: Wisdom and cleverness can overcome both poverty and violence.
+TONE: Moralistic and slightly ironic, with moments of suspense and humor.
+
+== CSIs (26) ==
+scene | span | category | foreignness
+01 | soldiers | social_culture | 2
+01 | red coat | material_culture | 3
+01 | turnips | ecology | 3
+01 | oxen | ecology | 2
+01 | cart | material_culture | 2
+01 | king | institutions | 2
+01 | your majesty | gestures_habits | 2
+02 | gold | currency_units | 2
+02 | lands | material_culture | 2
+02 | flocks | material_culture | 2
+02 | villains | social_culture | 2
+02 | hang him on a tree | taboo | 3
+03 | student | social_culture | 2
+03 | nag | material_culture | 3
+03 | sack of wisdom | slang_idiom | 3
+03 | signs and motions of the heavens | social_culture | 3
+03 | virtues of all simples | social_culture | 3
+04 | Blessed be the day | slang_idiom | 3
+04 | tarry | slang_idiom | 3
+04 | thou | slang_idiom | 3
+04 | thee | slang_idiom | 3
+04 | thy | slang_idiom | 3
+04 | thine | slang_idiom | 3
+04 | dost thou | slang_idiom | 3
+04 | wert thou | slang_idiom | 3
+04 | trotted off | gestures_habits | 2
+
+== PLAN ==
+- soldier (soldiers) -> sepoy [localization]
+- red coat (red coat) -> saffron turban [localization]
+- turnip (turnips) -> pumpkin [localization]
+- oxen: keep
+- cart (cart) -> bullock cart [localization]
+- king (king) -> raja [localization]
+- your majesty (your majesty) -> maharaj [localization]
+- gold: keep
+- lands: keep
+- flocks (flocks) -> goats [localization]
+- villains (villains) -> dacoits [localization]
+- public hanging (hang him on a tree) -> tied to banyan tree [transformation]
+- student (student) -> chela [localization]
+- nag (nag) -> pony [localization]
+- sack of wisdom (sack of wisdom) -> sack of mantras [localization]
+- astrology (signs and motions of the heavens) -> panchang [localization]
+- herbal medicine (virtues of all simples) -> vaidya [localization]
+- Blessed be (Blessed be the day) -> Dhanyavaad [localization]
+- tarry (tarry) -> ruko [localization]
+- thou (thou) -> tum [localization]
+- thee (thee) -> tujhe [localization]
+- thy (thy) -> tera [localization]
+- thine (thine) -> tinka [localization]
+- dost thou (dost thou) -> kya tu [localization]
+- wert thou (wert thou) -> agar tu [localization]
+- trotted off (trotted off) -> chala gaya [localization]

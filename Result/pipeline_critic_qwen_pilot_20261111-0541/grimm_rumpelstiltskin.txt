@@ -1,0 +1,97 @@
+STORY: grimm_rumpelstiltskin
+
+== SKELETON ==
+CHARACTERS:
+- the miller's daughter (C1): the miller's daughter, later queen. Arc: She begins as a helpless young woman under pressure, uses her wits to survive, and grows into a confident ruler who outsmarts a magical being.
+- the miller (C2): the father of the daughter; father of the miller's daughter
+- the king (C3): the ruler of the land. Arc: His greed drives the plot but he does not change.
+- the little man (C4): a magical being who spins straw into gold. Arc: He starts in control, using his power to make bargains, but loses power when his name is discovered and is defeated by the queen's cleverness.
+- the baby (C5): the queen's child; child of the miller's daughter
+EVENTS:
+- E1 [grimm_rumpelstiltskin_01] The miller tells the king that his daughter can spin straw into gold.
+- E2 [grimm_rumpelstiltskin_01] The king takes the miller's daughter to a chamber with straw and demands she spin it into gold by morning. (because of E1)
+- E3 [grimm_rumpelstiltskin_01] The miller's daughter weeps in despair, unable to complete the task. (because of E2)
+- E4 [grimm_rumpelstiltskin_01] A little man appears and offers to spin the straw into gold in exchange for her necklace. (because of E3)
+- E5 [grimm_rumpelstiltskin_01] The little man spins all the straw into gold before morning. (because of E4)
+- E6 [grimm_rumpelstiltskin_02] The king sees the gold and demands the daughter spin more straw into gold, locking her in another chamber. (because of E5)
+- E7 [grimm_rumpelstiltskin_02] The daughter weeps again, fearing for her life. (because of E6)
+- E8 [grimm_rumpelstiltskin_02] The little man returns and spins the second heap of straw into gold in exchange for her ring. (because of E7)
+- E9 [grimm_rumpelstiltskin_02] The king demands one final task: spin a large heap of straw into gold, promising to make her queen if she succeeds. (because of E8)
+- E10 [grimm_rumpelstiltskin_02] The little man appears again and offers to help, but the daughter has nothing left to give. (because of E9)
+- E11 [grimm_rumpelstiltskin_02] The little man demands the first child she bears as payment, and she agrees, not expecting it to happen. (because of E10)
+- E12 [grimm_rumpelstiltskin_02] The little man spins the final heap into gold, and the king marries the daughter, making her queen. (because of E11)
+- E13 [grimm_rumpelstiltskin_03] The queen gives birth to a child and forgets her promise to the little man. (because of E12)
+- E14 [grimm_rumpelstiltskin_03] The little man appears and demands the child, but offers a chance to keep it by guessing his name in three days. (because of E13)
+- E15 [grimm_rumpelstiltskin_03] The queen sends messengers to gather unusual names and spends nights thinking of possible names. (because of E14)
+- E16 [grimm_rumpelstiltskin_04] On the third day, a messenger returns with the name after overhearing the little man singing it near a fire. (because of E15)
+- E17 [grimm_rumpelstiltskin_04] The queen correctly guesses the little man's name in front of the court. (because of E16)
+- E18 [grimm_rumpelstiltskin_04] The little man, enraged, storms away after failing to claim the child. (because of E17)
+CONFLICT: The queen must save her child from a magical being who helped her in exchange for the child, but she can only keep the child if she discovers his secret name.
+RESOLUTION: The queen learns the little man's name through a messenger's discovery and guesses it correctly, causing him to flee and relinquish his claim.
+THEME: Cleverness and persistence can overcome seemingly impossible magical bargains.
+TONE: Tense and suspenseful, with a triumphant ending.
+
+== CSIs (30) ==
+scene | span | category | foreignness
+01 | a country a long way off | names | 3
+01 | stream | ecology | 2
+01 | wood | ecology | 2
+01 | miller | social_culture | 3
+01 | spinning-wheel | material_culture | 3
+01 | Good morrow | gestures_habits | 3
+01 | my good lass | gestures_habits | 3
+02 | hobgoblin | slang_idiom | 3
+02 | dwarf | social_culture | 3
+02 | manikin | slang_idiom | 3
+03 | TIMOTHY | names | 2
+03 | ICHABOD | names | 3
+03 | BENJAMIN | names | 2
+03 | JEREMIAH | names | 3
+03 | BANDY-LEGS | names | 3
+03 | HUNCHBACK | names | 2
+03 | CROOK-SHANKS | names | 3
+03 | fox and the hare bid each other good night | slang_idiom | 3
+04 | Rumpelstiltskin | names | 3
+04 | throne | material_culture | 2
+04 | court | institutions | 2
+04 | nurse | social_culture | 2
+04 | merrily the feast I’ll make | festivals_rituals | 3
+04 | brew | material_culture | 3
+04 | bake | material_culture | 2
+04 | stranger | social_norms | 2
+04 | lady | gestures_habits | 2
+04 | chuckle | gestures_habits | 2
+04 | jeered | gestures_habits | 2
+04 | very good morning | gestures_habits | 2
+
+== PLAN ==
+- distant country (a country a long way off) -> a far-off janapada beyond the Vindhyas [localization]
+- stream: keep
+- wood: keep
+- miller (miller) -> grain grinder using chakki [localization]
+- spinning-wheel (spinning-wheel) -> charkha [localization]
+- Good morrow (Good morrow) -> Namaste [localization]
+- my good lass (my good lass) -> meri beti [localization]
+- hobgoblin (hobgoblin) -> preta [localization]
+- dwarf (dwarf) -> lambardar spirit [localization]
+- manikin (manikin) -> chota devta [localization]
+- TIMOTHY (TIMOTHY) -> Trilok [localization]
+- ICHABOD (ICHABOD) -> Ishtaraam [localization]
+- BENJAMIN (BENJAMIN) -> Balan [localization]
+- JEREMIAH (JEREMIAH) -> Jagannath [localization]
+- BANDY-LEGS (BANDY-LEGS) -> Kancha [localization]
+- HUNCHBACK (HUNCHBACK) -> Kubda [localization]
+- CROOK-SHANKS (CROOK-SHANKS) -> Tikla [localization]
+- fox and hare parting (fox and the hare bid each other good night) -> jackal and hare trading tricks [transformation]
+- Rumpelstiltskin (Rumpelstiltskin) -> Rumjhum Pawanputra [localization]
+- throne (throne) -> simhasan [localization]
+- court: keep
+- nurse (nurse) -> dai [localization]
+- feast making (merrily the feast I’ll make) -> bhandara [localization]
+- brew (brew) -> kadha [localization]
+- bake (bake) -> banao roti [localization]
+- stranger: keep
+- lady (lady) -> sriyut rani [localization]
+- chuckle (chuckle) -> hasi [localization]
+- jeered (jeered) -> tana-bana [localization]
+- very good morning (very good morning) -> subh prabhat [localization]

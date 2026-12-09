@@ -1,0 +1,81 @@
+STORY: o_henry_the_romance_of_a_busy_broker
+
+== SKELETON ==
+CHARACTERS:
+- Harvey Maxwell (C1): a busy broker; employer and employee, later revealed to be spouse of Miss Leslie. Arc: realizes he has forgotten his recent marriage due to work stress, then remembers after attempting to propose again
+- Miss Leslie (C2): the stenographer; employee and employer, later revealed to be spouse of Harvey Maxwell. Arc: reacts with confusion and emotion when her husband forgets their marriage, then gently reminds him of the truth
+- Pitcher (C3): confidential clerk; subordinate of Harvey Maxwell
+EVENTS:
+- E1 [o_henry_the_romance_of_a_busy_broker_01] Maxwell arrives at work with his stenographer and immediately begins working.
+- E2 [o_henry_the_romance_of_a_busy_broker_01] The stenographer hesitates in the outer office instead of going directly to her desk.
+- E3 [o_henry_the_romance_of_a_busy_broker_01] The stenographer asks the clerk if Maxwell requested a new stenographer. (because of E2)
+- E4 [o_henry_the_romance_of_a_busy_broker_01] The clerk confirms that Maxwell had ordered a replacement stenographer the previous day. (because of E3)
+- E5 [o_henry_the_romance_of_a_busy_broker_03] A woman arrives from the stenographer agency for the open position. (because of E4)
+- E6 [o_henry_the_romance_of_a_busy_broker_03] Maxwell denies having ordered a replacement and insists the current stenographer keeps her job. (because of E5)
+- E7 [o_henry_the_romance_of_a_busy_broker_04] Business activity intensifies, consuming Maxwell’s full attention. (because of E6)
+- E8 [o_henry_the_romance_of_a_busy_broker_04] A scent reminds Maxwell of the stenographer, interrupting his focus on work. (because of E7)
+- E9 [o_henry_the_romance_of_a_busy_broker_04] Maxwell decides to propose marriage to the stenographer during a brief pause. (because of E8)
+- E10 [o_henry_the_romance_of_a_busy_broker_05] Maxwell rushes to the stenographer and asks her to marry him. (because of E9)
+- E11 [o_henry_the_romance_of_a_busy_broker_05] The stenographer reacts with shock and confusion to the proposal. (because of E10)
+- E12 [o_henry_the_romance_of_a_busy_broker_05] The stenographer begins to cry, then smiles as she realizes Maxwell has forgotten their marriage. (because of E11)
+- E13 [o_henry_the_romance_of_a_busy_broker_05] The stenographer reminds Maxwell that they were married the previous evening. (because of E12)
+CONFLICT: The broker is so consumed by his work that he forgets his recent marriage and attempts to propose to his wife again.
+RESOLUTION: The stenographer gently reminds him of their marriage, restoring his memory and resolving the misunderstanding.
+THEME: The danger of allowing work to overshadow personal relationships and memory.
+TONE: Humorous and ironic, with a touch of warmth and humanity beneath the satire.
+
+== CSIs (28) ==
+scene | span | category | foreignness
+01 | Pitcher | names | 3
+01 | Harvey Maxwell | names | 3
+01 | stenographer | social_culture | 2
+01 | Good-morning | gestures_habits | 1
+01 | pompadour | material_culture | 3
+01 | turban hat | material_culture | 2
+01 | macaw | ecology | 3
+02 | Pitcher | names | 3
+02 | Mr. Pitcher | names | 3
+02 | Mr. Maxwell | names | 3
+02 | agency | institutions | 2
+02 | picture hat | material_culture | 2
+02 | pineapple chewing gum | material_culture | 2
+03 | Pitcher | names | 3
+03 | Stenographer’s Agency | institutions | 2
+03 | velvet | material_culture | 2
+03 | ostrich tips | material_culture | 2
+03 | imitation sealskin sacque | material_culture | 2
+03 | hickory nuts | ecology | 2
+03 | silver heart | material_culture | 2
+03 | Pitcher | names | 3
+03 | old man | slang_idiom | 2
+04 | luncheon | material_culture | 2
+04 | janitress Spring | fetivals_rituals | 2
+04 | registers of the earth | material_culture | 2
+04 | lilac | ecology | 2
+05 | By George | slang_idiom | 2
+05 | Little Church Around the Corner | fetivals_rituals | 2
+
+== PLAN ==
+- Pitcher (Pitcher; Mr. Pitcher) -> Ramesh [localization]
+- Harvey Maxwell (Harvey Maxwell; Mr. Maxwell) -> Amitabh Verma [localization]
+- stenographer (stenographer) -> office assistant [localization]
+- Good-morning (Good-morning) -> Namaste [localization]
+- pompadour (pompadour) -> churidar pajama [localization]
+- turban hat (turban hat) -> safa [localization]
+- macaw: leave out
+- agency (agency) -> job placement office [localization]
+- picture hat (picture hat) -> paag [localization]
+- pineapple chewing gum (pineapple chewing gum) -> paan [localization]
+- Stenographer’s Agency (Stenographer’s Agency) -> Job Placement Office [localization]
+- velvet (velvet) -> tussar silk [localization]
+- ostrich tips: leave out
+- imitation sealskin sacque (imitation sealskin sacque) -> dupatta [localization]
+- hickory nuts: leave out
+- silver heart (silver heart) -> dhokra pendant [localization]
+- old man (old man) -> sahab [localization]
+- luncheon (luncheon) -> dopahar ka khana [localization]
+- janitress Spring: leave out
+- registers (registers of the earth) -> terracotta account ledgers [localization]
+- lilac (lilac) -> mogra [localization]
+- By George (By George) -> Arre bhai [localization]
+- Little Church Around the Corner: leave out

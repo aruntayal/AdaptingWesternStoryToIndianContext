@@ -1,0 +1,73 @@
+STORY: jacobs_english_fairy_tales_the_story_of_the_three_bears
+
+== SKELETON ==
+CHARACTERS:
+- the little old Woman (C1): an intruder. Arc: flees after being discovered and does not return
+- the Great, Huge Bear (C2): the largest bear; companion of the Middle Bear; companion of the Little, Small, Wee Bear
+- the Middle Bear (C3): the middle-sized bear; companion of the Great, Huge Bear; companion of the Little, Small, Wee Bear
+- the Little, Small, Wee Bear (C4): the smallest bear; companion of the Great, Huge Bear; companion of the Middle Bear
+EVENTS:
+- E1 [jacobs_english_fairy_tales_the_story_of_the_three_bears_01] the intruder enters the house after seeing no one is home
+- E2 [jacobs_english_fairy_tales_the_story_of_the_three_bears_02] the intruder tastes the largest bear's porridge and says it is too hot (because of E1)
+- E3 [jacobs_english_fairy_tales_the_story_of_the_three_bears_02] the intruder tastes the middle bear's porridge and says it is too cold (because of E2)
+- E4 [jacobs_english_fairy_tales_the_story_of_the_three_bears_02] the intruder eats all of the smallest bear's porridge because it is just right (because of E3)
+- E5 [jacobs_english_fairy_tales_the_story_of_the_three_bears_02] the intruder sits in the largest bear's chair and says it is too hard (because of E4)
+- E6 [jacobs_english_fairy_tales_the_story_of_the_three_bears_02] the intruder sits in the middle bear's chair and says it is too soft (because of E5)
+- E7 [jacobs_english_fairy_tales_the_story_of_the_three_bears_02] the intruder sits in the smallest bear's chair, which is just right, and breaks it (because of E6)
+- E8 [jacobs_english_fairy_tales_the_story_of_the_three_bears_02] the intruder arranges the largest bear's bed improperly by moving the pillow (because of E7)
+- E9 [jacobs_english_fairy_tales_the_story_of_the_three_bears_02] the intruder arranges the middle bear's bed improperly by moving the bolster (because of E8)
+- E10 [jacobs_english_fairy_tales_the_story_of_the_three_bears_02] the intruder lies in the smallest bear's bed, which is just right, and falls asleep (because of E9)
+- E11 [jacobs_english_fairy_tales_the_story_of_the_three_bears_03] the largest bear discovers his porridge has been tasted and the spoon left in it
+- E12 [jacobs_english_fairy_tales_the_story_of_the_three_bears_03] the middle bear discovers his porridge has been tasted and the spoon left in it (because of E11)
+- E13 [jacobs_english_fairy_tales_the_story_of_the_three_bears_03] the smallest bear discovers his porridge has been eaten entirely (because of E12)
+- E14 [jacobs_english_fairy_tales_the_story_of_the_three_bears_03] the largest bear discovers his chair has been sat in and is out of place (because of E13)
+- E15 [jacobs_english_fairy_tales_the_story_of_the_three_bears_03] the middle bear discovers his chair has been sat in and is out of place (because of E14)
+- E16 [jacobs_english_fairy_tales_the_story_of_the_three_bears_04] the smallest bear discovers his chair has been broken (because of E15)
+- E17 [jacobs_english_fairy_tales_the_story_of_the_three_bears_04] the largest bear discovers his bed has been disturbed (because of E16)
+- E18 [jacobs_english_fairy_tales_the_story_of_the_three_bears_04] the middle bear discovers his bed has been disturbed (because of E17)
+- E19 [jacobs_english_fairy_tales_the_story_of_the_three_bears_04] the smallest bear discovers the intruder sleeping in his bed (because of E18)
+- E20 [jacobs_english_fairy_tales_the_story_of_the_three_bears_05] the intruder wakes, sees the bears, and flees through the window (because of E19)
+CONFLICT: an intruder violates the home of three bears by using their belongings without permission, disrupting their order and safety
+RESOLUTION: the bears return and discover the intruder, who flees and is never seen again
+THEME: the importance of boundaries, respect for others' property, and consequences of intrusion
+TONE: playful and rhythmic, with escalating tension and a cautionary ending
+
+== CSIs (17) ==
+scene | span | category | foreignness
+01 | porridge | material_culture | 2
+01 | wood | ecology | 2
+01 | keyhole | material_culture | 2
+01 | lifted the latch | material_culture | 3
+01 | The door was not fastened | social_norms | 2
+02 | sate | slang_idiom | 3
+02 | plump upon the ground | slang_idiom | 3
+02 | bed-chamber | material_culture | 3
+03 | wooden spoons | material_culture | 2
+03 | silver ones | material_culture | 2
+03 | put them in her pocket | social_culture | 2
+04 | bolster | material_culture | 2
+05 | constable | institutions | 2
+05 | House of Correction | institutions | 3
+05 | vagrant | institutions | 3
+05 | open | material_culture | 2
+05 | jumped | gestures_habits | 2
+
+== PLAN ==
+- porridge (porridge) -> poha [localization] (job: food that is too hot, too cold, just right)
+- wood: keep
+- keyhole (keyhole) -> leather door flap [localization] (job: lets intruder peek before entering)
+- latch (lifted the latch) -> wooden latch [localization] (job: simple door fastener lifted to enter)
+- unlocked door: keep
+- sate (sate) -> sat [transformation] (job: archaic for sat, used in rhythmic tone)
+- plump upon the ground (plump upon the ground) -> thud on the floor [transformation] (job: humorous fall after chair breaks)
+- bed-chamber (bed-chamber) -> sleeping room [localization] (job: room where bears sleep, discovered last)
+- wooden spoon (wooden spoons) -> wooden chammach [localization] (job: evidence of porridge tasting, not stolen)
+- silver spoon (silver ones) -> brass chammach [localization] (job: contrast with wooden, implies theft risk)
+- pocket theft (put them in her pocket) -> would have slipped it into her odhni [transformation] (job: shows intruder's dishonesty)
+- bolster (bolster) -> gadda [localization] (job: bed item moved, shows disturbance)
+- constable (constable) -> chowkidar [localization] (job: authority figure who might arrest)
+- House of Correction (House of Correction) -> lock-up at the chowki [localization] (job: institution for vagrants, threat of punishment)
+- vagrant (vagrant) -> wandering woman with no home [localization] (job: legal label for intruder if caught)
+- open window (open) -> open jharokha [localization] (job: allows escape route, shows bears' habits)
+- jump from window (jumped) -> leapt from the jharokha [transformation] (job: dramatic escape when discovered)
+- Bears (Bears) -> Rikshaj [localization] (job: names for three bear characters)

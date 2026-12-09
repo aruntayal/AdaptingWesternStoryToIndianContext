@@ -1,0 +1,61 @@
+set,system,story_id,setting_id,run,length_ratio,repeat_rate,plot_kept,plot_missing,gold_left,silver_left,names_left,western_markers,kb_items,hindi_belt,cost_usd,plot_changed,gold_items,silver_items,_gold_left_spans,_silver_left_spans,_names
+dev_tune,few_shot_rules,andersen_the_happy_family,S2,few_shot_rules_qwen_dev_tune_20261112-0731,0.911,0.0017,,,0.1579,,0,2,1,1.0,0.00169,,19,0,great white snails; inheritance; white snails,,
+dev_tune,pipeline_v3,andersen_the_happy_family,S2,pipeline_qwen_w3_dev_tune_20261112-0231,1.049,0.0,,,0.0526,,0,0,2,1.0,0.00781,,19,0,apron,,
+dev_tune,hybrid,andersen_the_happy_family,S2,hybrid_qwen_dev_tune_20261112-0747,1.075,0.0,,,0.0526,,0,0,4,0.75,0.00462,,19,0,Dame,,
+dev_tune,few_shot_rules,grimm_clever_hans,S3,few_shot_rules_qwen_dev_tune_20261112-0731,0.882,0.3822,,,0.0,,0,0,1,1.0,0.00233,,3,0,,,
+dev_tune,pipeline_v3,grimm_clever_hans,S3,pipeline_qwen_w3_dev_tune_20261112-0231,0.968,0.227,,,0.0,,0,0,2,0.0,0.00674,,3,0,,,
+dev_tune,hybrid,grimm_clever_hans,S3,hybrid_qwen_dev_tune_20261112-0747,1.147,0.3554,,,0.3333,,0,0,4,0.75,0.00436,,3,0,rack,,
+dev_tune,few_shot_rules,grimm_the_golden_goose,S3,few_shot_rules_qwen_dev_tune_20261112-0731,0.822,0.0008,,,0.0,,0,0,4,0.5,0.00151,,9,0,,,
+dev_tune,pipeline_v3,grimm_the_golden_goose,S3,pipeline_qwen_w3_dev_tune_20261112-0231,1.165,0.0,,,0.0,,0,0,5,1.0,0.01305,,9,0,,,
+dev_tune,hybrid,grimm_the_golden_goose,S3,hybrid_qwen_dev_tune_20261112-0747,1.187,0.0005,,,0.3333,,0,1,6,0.833,0.00689,,9,0,inn; parson; sexton,,
+dev_tune,few_shot_rules,grimm_the_miser_in_the_bush,S3,few_shot_rules_qwen_dev_tune_20261112-0731,0.828,0.0,,,0.0,,0,0,2,0.5,0.00126,,7,0,,,
+dev_tune,pipeline_v3,grimm_the_miser_in_the_bush,S3,pipeline_qwen_w3_dev_tune_20261112-0231,0.931,0.0,,,0.0,,0,0,2,1.0,0.00677,,7,0,,,
+dev_tune,hybrid,grimm_the_miser_in_the_bush,S3,hybrid_qwen_dev_tune_20261112-0747,1.109,0.0,,,0.5714,,0,1,3,0.667,0.00407,,7,0,dwarf; fiddle; gallows; hangman,,
+dev_tune,few_shot_rules,grimm_the_twelve_huntsmen,S1,few_shot_rules_qwen_dev_tune_20261112-0731,0.796,0.0012,,,0.0,,0,0,1,0.0,0.00173,,2,0,,,
+dev_tune,pipeline_v3,grimm_the_twelve_huntsmen,S1,pipeline_qwen_w3_dev_tune_20261112-0231,1.093,0.0,,,0.5,,0,0,5,1.0,0.00743,,2,0,huntsmen,,
+dev_tune,hybrid,grimm_the_twelve_huntsmen,S1,hybrid_qwen_dev_tune_20261112-0747,1.052,0.0,,,0.0,,0,0,2,0.0,0.00465,,2,0,,,
+dev_tune,few_shot_rules,grimm_the_wolf_and_the_seven_little_kids,S3,few_shot_rules_qwen_dev_tune_20261112-0731,0.828,0.0043,,,0.0,,0,0,1,1.0,0.00181,,5,0,,,
+dev_tune,pipeline_v3,grimm_the_wolf_and_the_seven_little_kids,S3,pipeline_qwen_w3_dev_tune_20261112-0231,1.0,0.0,,,0.2,,0,0,1,0.0,0.00778,,5,0,dough,,
+dev_tune,hybrid,grimm_the_wolf_and_the_seven_little_kids,S3,hybrid_qwen_dev_tune_20261112-0747,1.234,0.0,,,0.4,,0,0,0,,0.00505,,5,0,dough; quilts,,
+dev_tune,few_shot_rules,lawson_billy_boils_hungerford,S6,few_shot_rules_qwen_dev_tune_20261112-0731,0.867,0.0,,,0.0465,,0,3,2,0.0,0.00134,,43,0,scrub; tank,,
+dev_tune,pipeline_v3,lawson_billy_boils_hungerford,S6,pipeline_qwen_w3_dev_tune_20261112-0231,1.019,0.0,,,0.1163,,3,1,1,0.0,0.01001,,43,0,Clancy; Hungerthirst; Paroo; scrub; tank,,Clancy; Government; Paroo
+dev_tune,hybrid,lawson_billy_boils_hungerford,S6,hybrid_qwen_dev_tune_20261112-0747,1.173,0.0,,,0.0465,,1,0,3,0.333,0.00425,,43,0,scrub; tank,,Government
+dev_tune,few_shot_rules,lawson_billy_boils_rats,S7,few_shot_rules_qwen_dev_tune_20261112-0731,1.045,0.0,,,0.0435,,0,1,5,0.8,0.00216,,23,0,Rats,,
+dev_tune,pipeline_v3,lawson_billy_boils_rats,S7,pipeline_qwen_w3_dev_tune_20261112-0231,0.995,0.0,,,0.0,,0,0,2,1.0,0.00733,,23,0,,,
+dev_tune,hybrid,lawson_billy_boils_rats,S7,hybrid_qwen_dev_tune_20261112-0747,1.146,0.0,,,0.087,,0,0,5,1.0,0.00371,,23,0,Rats; swag,,
+dev_tune,few_shot_rules,lawson_billy_boils_shooting_the_moon,S6,few_shot_rules_qwen_dev_tune_20261112-0731,0.895,0.0,,,0.0667,,0,1,2,1.0,0.00191,,15,0,scrub,,
+dev_tune,pipeline_v3,lawson_billy_boils_shooting_the_moon,S6,pipeline_qwen_w3_dev_tune_20261112-0231,0.953,0.0,,,0.1333,,3,1,3,1.0,0.00625,,15,0,Jack Mitchell; Tom,,Jack; Mitchell; Tom
+dev_tune,hybrid,lawson_billy_boils_shooting_the_moon,S6,hybrid_qwen_dev_tune_20261112-0747,0.984,0.0,,,0.0667,,0,0,2,0.0,0.00298,,15,0,scrub,,
+dev_tune,few_shot_rules,mansfield_bliss_the_wind_blows,S5,few_shot_rules_qwen_dev_tune_20261112-0731,0.948,0.0,,,0.0769,,0,0,6,1.0,0.00234,,26,0,Go to hell; quilt,,
+dev_tune,pipeline_v3,mansfield_bliss_the_wind_blows,S5,pipeline_qwen_w3_dev_tune_20261112-0231,1.037,0.0,,,0.0385,,0,0,7,0.857,0.01148,,26,0,Right-o,,
+dev_tune,hybrid,mansfield_bliss_the_wind_blows,S5,hybrid_qwen_dev_tune_20261112-0747,1.014,0.0,,,0.1154,,0,0,6,0.833,0.0053,,26,0,autumn; Go to hell; quilt,,
+dev_tune,few_shot_rules,o_henry_after_twenty_years,S5,few_shot_rules_qwen_dev_tune_20261112-0731,0.737,0.0,,,0.1176,,2,0,0,,0.00147,,17,0,Jimmy Wells; Patrolman Wells,,Jimmy; Wells
+dev_tune,pipeline_v3,o_henry_after_twenty_years,S5,pipeline_qwen_w3_dev_tune_20261112-0231,0.911,0.0,,,0.5294,,3,2,4,0.75,0.00748,,17,0,a thousand miles; Bless my heart; Bob; Bully; Jimmy Wells; Patrolman Wells; 'Silky' Bob; So long; You bet,,Bob; Jimmy; Wells
+dev_tune,hybrid,o_henry_after_twenty_years,S5,hybrid_qwen_dev_tune_20261112-0747,0.837,0.0,,,0.0588,,1,0,2,0.5,0.00379,,17,0,Jimmy Wells,,Jimmy
+dev_tune,few_shot_rules,o_henry_from_the_cabbys_seat,S5,few_shot_rules_qwen_dev_tune_20261112-0731,0.921,0.0,,,0.0,,0,1,7,1.0,0.00239,,20,0,,,
+dev_tune,pipeline_v3,o_henry_from_the_cabbys_seat,S5,pipeline_qwen_w3_dev_tune_20261112-0231,1.023,0.0,,,0.0,,0,1,9,0.778,0.0127,,20,0,,,
+dev_tune,hybrid,o_henry_from_the_cabbys_seat,S5,hybrid_qwen_dev_tune_20261112-0747,1.074,0.0,,,0.05,,0,1,5,1.0,0.00521,,20,0,Night-hawk,,
+dev_tune,few_shot_rules,o_henry_sixes_sevens_makes_the_whole_world_kin,S5,few_shot_rules_qwen_dev_tune_20261112-0731,0.882,0.0,,,0.0769,,2,0,8,0.875,0.00194,,26,0,buckeye; opodeldoc,,Gilead; Thomas
+dev_tune,pipeline_v3,o_henry_sixes_sevens_makes_the_whole_world_kin,S5,pipeline_qwen_w3_dev_tune_20261112-0231,0.969,0.0,,,0.0,,1,0,6,1.0,0.01113,,26,0,,,Thomas
+dev_tune,hybrid,o_henry_sixes_sevens_makes_the_whole_world_kin,S5,hybrid_qwen_dev_tune_20261112-0747,1.073,0.0,,,0.0,,1,0,3,0.667,0.00486,,26,0,,,Thomas
+dev_tune,few_shot_rules,o_henry_sixes_sevens_october_and_june,S6,few_shot_rules_qwen_dev_tune_20261112-0731,0.942,0.0,,,0.0,,0,0,2,0.5,0.00126,,12,0,,,
+dev_tune,pipeline_v3,o_henry_sixes_sevens_october_and_june,S6,pipeline_qwen_w3_dev_tune_20261112-0231,0.992,0.0,,,0.0,,1,0,3,1.0,0.00551,,12,0,,,North
+dev_tune,hybrid,o_henry_sixes_sevens_october_and_june,S6,hybrid_qwen_dev_tune_20261112-0747,1.2,0.0,,,0.0,,0,0,4,0.75,0.00351,,12,0,,,
+dev_tune,few_shot_rules,o_henry_sixes_sevens_the_pride_of_the_cities,S5,few_shot_rules_qwen_dev_tune_20261112-0731,0.874,0.0,,,0.0,,1,0,5,1.0,0.00251,,31,0,,,Street
+dev_tune,pipeline_v3,o_henry_sixes_sevens_the_pride_of_the_cities,S5,pipeline_qwen_w3_dev_tune_20261112-0231,1.074,0.0,,,0.0323,,0,1,7,0.714,0.01461,,31,0,after-dinner speakers,,
+dev_tune,hybrid,o_henry_sixes_sevens_the_pride_of_the_cities,S5,hybrid_qwen_dev_tune_20261112-0747,1.067,0.0,,,0.0,,0,1,7,0.714,0.00553,,31,0,,,
+dev_tune,few_shot_rules,o_henry_the_romance_of_a_busy_broker,S5,few_shot_rules_qwen_dev_tune_20261112-0731,0.747,0.0,,,0.2353,,1,1,7,0.857,0.00138,,17,0,crowded hour of glorious life; Mr. Pitcher; stenographer; ticker,,Pitcher
+dev_tune,pipeline_v3,o_henry_the_romance_of_a_busy_broker,S5,pipeline_qwen_w3_dev_tune_20261112-0231,1.009,0.0,,,0.0588,,0,0,4,1.0,0.00892,,17,0,crowded hour of glorious life,,
+dev_tune,hybrid,o_henry_the_romance_of_a_busy_broker,S5,hybrid_qwen_dev_tune_20261112-0747,0.953,0.0,,,0.1765,,1,1,3,1.0,0.00344,,17,0,Mr. Pitcher; stenographer; ticker,,Pitcher
+dev_tune,few_shot_rules,saki_beasts_fur,S8,few_shot_rules_qwen_dev_tune_20261112-0731,0.709,0.0,,,0.08,,0,0,3,0.667,0.002,,25,0,club; furs,,
+dev_tune,pipeline_v3,saki_beasts_fur,S8,pipeline_qwen_w3_dev_tune_20261112-0231,0.95,0.0,,,0.16,,2,0,5,0.4,0.01047,,25,0,Bertram Kneyght; club; Cousin Bertram; no can do,,Bertram; Suzanne
+dev_tune,hybrid,saki_beasts_fur,S8,hybrid_qwen_dev_tune_20261112-0747,0.948,0.0,,,0.28,,2,0,3,0.667,0.00518,,25,0,club; fur; furs; Harry Scarisbrooke; no can do; silver-fox; silver-fox stole,,Harry; Skiing
+dev_tune,few_shot_rules,saki_beasts_the_blind_spot,S9,few_shot_rules_qwen_dev_tune_20261112-0731,0.755,0.0,,,0.1111,,0,0,5,0.6,0.00153,,18,0,executor; inquest,,
+dev_tune,pipeline_v3,saki_beasts_the_blind_spot,S9,pipeline_qwen_w3_dev_tune_20261112-0231,0.898,0.0,,,0.0556,,1,0,5,0.6,0.00922,,18,0,executor,,Aunt
+dev_tune,hybrid,saki_beasts_the_blind_spot,S9,hybrid_qwen_dev_tune_20261112-0747,0.919,0.0,,,0.0556,,0,0,9,0.778,0.00495,,18,0,inquest,,
+dev_tune,few_shot_rules,saki_beasts_the_yarkand_manner,S8,few_shot_rules_qwen_dev_tune_20261112-0731,0.695,0.0,,,0.2692,,8,0,2,0.5,0.00164,,26,0,Baku; Daily Intelligencer; Eastern Turkestan; Khokand; The Damsels' Own Paper; Tigris Valley; Yarkand,,Baku; Central; East; Government; Khokand; North; Turkestan; Yarkand
+dev_tune,pipeline_v3,saki_beasts_the_yarkand_manner,S8,pipeline_qwen_w3_dev_tune_20261112-0231,0.984,0.0,,,0.3462,,8,0,1,1.0,0.01291,,26,0,Cobdenism; Eastern Turkestan; Foreign Secretary; Gobi Desert; office-boy; Sporting Bluff; The Damsels' Own Paper; Tigris Valley; Voyagers' Club,,Cobdenism; Damsels; Desert; East; Government; Scrutator; Secretary; Valley
+dev_tune,hybrid,saki_beasts_the_yarkand_manner,S8,hybrid_qwen_dev_tune_20261112-0747,1.072,0.0,,,0.3846,,11,1,4,0.5,0.0071,,26,0,Eastern Turkestan; Free Trade; Gobi Desert; Khokand; office-boy; Orenburg steppe; The Damsels' Own Paper; Tigris Valley; Voyagers' Club; Yarkand,,Central; Desert; Gobi; Government; Khokand; Secretary; Tibetan; Turkestan; Valley; Yarkand; Zoological
+dev_tune,few_shot_rules,scott_viger_the_pedler,S7,few_shot_rules_qwen_dev_tune_20261112-0731,0.908,0.0,,,0.0,,0,0,0,,0.0018,,14,0,,,
+dev_tune,pipeline_v3,scott_viger_the_pedler,S7,pipeline_qwen_w3_dev_tune_20261112-0231,1.08,0.0,,,0.0714,,0,0,2,1.0,0.01075,,14,0,pedler,,
+dev_tune,hybrid,scott_viger_the_pedler,S7,hybrid_qwen_dev_tune_20261112-0747,1.235,0.0,,,0.1429,,1,0,0,,0.0048,,14,0,Henri Lamoureux; Widow Laroque,,Henri

@@ -1,0 +1,11 @@
+{
+ "label": "qwen",
+ "set": "dev_heldout",
+ "model": "openrouter/qwen/qwen3-235b-a22b-2507",
+ "prompt": "b0/v2",
+ "items": 10,
+ "cost_usd": 0.0164,
+ "mean_length_ratio": 0.823,
+ "title_missing": 0,
+ "hit_token_cap": 0
+}

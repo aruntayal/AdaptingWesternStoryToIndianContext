@@ -1,0 +1,100 @@
+STORY: o_henry_voice_city_a_comedy_in_rubber
+
+== SKELETON ==
+CHARACTERS:
+- William Pry (C1): a man who enjoys watching unusual events; romantic partner of Violet Seymour. Arc: falls in love with someone who shares his obsession, but remains unchanged in his core behavior
+- Violet Seymour (C2): a woman who enjoys watching unusual events; romantic partner of William Pry. Arc: falls in love with someone who shares her obsession, but remains unchanged in her core behavior
+EVENTS:
+- E1 [S1] A man is run over by a brewery wagon, drawing a crowd of onlookers.
+- E2 [S2] William Pry arrives early at the accident scene and observes the victim with intense interest. (because of E1)
+- E3 [S2] Violet Seymour forces her way through the crowd to reach the front row. (because of E1)
+- E4 [S2] William and Violet notice each other and silently stare at each other's physical traits. (because of E2, E3)
+- E5 [S2] The ambulance takes the victim away, but William and Violet stay behind to continue observing the scene. (because of E1)
+- E6 [S3] William and Violet independently go to a crowded billboard where a man is painting an advertisement.
+- E7 [S3] William and Violet fight their way into the crowd and stand together watching the painter. (because of E6)
+- E8 [S3] William invites Violet to see a bootblack with an unusual physical feature. (because of E7)
+- E9 [S3] William and Violet spend time observing the bootblack together. (because of E8)
+- E10 [S3] A window-cleaner falls from a building, and William and Violet react with excitement. (because of E9)
+- E11 [S4] William and Violet sit for days watching a house where a woman is to be served a legal notice.
+- E12 [S4] A detective serves the notice using a device, ending the spectacle. (because of E11)
+- E13 [S4] A policeman drives William and Violet away, and they declare their love. (because of E12)
+- E14 [S5] Preparations are made for William and Violet's wedding at a large church. (because of E13)
+- E15 [S5] A large crowd gathers outside the church to watch the wedding. (because of E14)
+- E16 [S6] The wedding time passes, but the bride and groom do not appear. (because of E14, E15)
+- E17 [S6] A search begins, and the crowd grows restless. (because of E16)
+- E18 [S6] William and Violet are found in the crowd, having joined the onlookers instead of entering the church. (because of E17)
+CONFLICT: The couple's deep obsession with watching public spectacles conflicts with their own life events, including their wedding.
+RESOLUTION: William and Violet are discovered in the crowd of onlookers, having prioritized watching the wedding over participating in it.
+THEME: Obsessive behaviors can override even the most personal and significant moments in life.
+TONE: Satirical and humorous, with a detached, ironic narration.
+
+== CSIs (33) ==
+scene | span | category | foreignness
+01 | New York | names | 1
+01 | Caoutchouc City | names | 3
+01 | Martians | names | 1
+01 | North Tarrytown | names | 3
+01 | lisle thread | material_culture | 3
+01 | Ibsen Society | names | 3
+01 | Senator Depew | names | 3
+01 | Mr. Chuck Connors | names | 3
+02 | William Pry | names | 1
+02 | Violet Seymour | names | 1
+02 | brewery wagon | material_culture | 2
+02 | ambulance | material_culture | 1
+03 | silver half-dollar | currency_units | 3
+03 | Broadway | names | 1
+03 | Kokomo, Ind. | names | 3
+03 | ex-Mayor Low | names | 3
+03 | banana peels | ecology | 1
+03 | Eat Bricklets --They Fill Your Face | slang_idiom | 3
+04 | bootblack | social_culture | 2
+04 | Adam's apple | social_culture | 1
+04 | Eliza Jane | names | 1
+04 | colored woman | offensive | 3
+04 | subpoena | institutions | 2
+04 | beer kegs | material_culture | 2
+04 | kinetoscope | material_culture | 3
+05 | Big Church in the Middle of the Block | names | 3
+05 | grosgrain carpet | material_culture | 3
+05 | asphalt | material_culture | 1
+05 | broadcloth suit | material_culture | 2
+05 | Laura Jane Libbey | names | 3
+05 | cops with clubs | institutions | 2
+06 | wedding ring | material_culture | 2
+06 | rose-decked church | material_culture | 2
+
+== PLAN ==
+- New York: leave out
+- Caoutchouc City: leave out
+- Martians: leave out
+- North Tarrytown: leave out
+- lisle thread: leave out
+- Ibsen Society: leave out
+- Senator Depew: leave out
+- Mr. Chuck Connors: leave out
+- William Pry (William Pry) -> Arvind Mehra [localization]
+- Violet Seymour (Violet Seymour) -> Kavita Sharma [localization]
+- brewery wagon (brewery wagon) -> handia cart [localization]
+- ambulance: keep
+- half-dollar: leave out
+- Broadway: leave out
+- Kokomo: leave out
+- ex-Mayor Low: leave out
+- banana peels (banana peels) -> betel nut residue [transformation]
+- Bricklets: leave out
+- bootblack (bootblack) -> shoe polisher [localization]
+- Adam's apple: keep
+- Eliza Jane: leave out
+- colored woman: leave out
+- subpoena (subpoena) -> legal notice [localization]
+- beer kegs (beer kegs) -> handia pots [localization]
+- kinetoscope (kinetoscope) -> mobile phone video [transformation]
+- Big Church (Big Church in the Middle of the Block) -> large temple [localization]
+- grosgrain carpet (grosgrain carpet) -> dhurrie [localization]
+- asphalt: keep
+- broadcloth suit (broadcloth suit) -> kurta-pajama [localization]
+- Laura Jane Libbey: leave out
+- cops (cops with clubs) -> policemen [localization]
+- wedding ring (wedding ring) -> engagement bangles [localization]
+- rose-decked church (rose-decked church) -> marigold-decorated temple [localization]

@@ -1,0 +1,112 @@
+STORY: grimm_the_twelve_dancing_princesses
+
+== SKELETON ==
+CHARACTERS:
+- the king (C1): a king; father of the eldest princess; father of the second princess; father of the third princess; father of the fourth princess; father of the fifth princess; father of the sixth princess; father of the seventh princess; father of the eighth princess; father of the ninth princess; father of the tenth princess; father of the youngest princess
+- the eldest princess (C2): the eldest daughter; daughter of the king; sister of the second princess; sister of the third princess; sister of the fourth princess; sister of the fifth princess; sister of the sixth princess; sister of the seventh princess; sister of the eighth princess; sister of the ninth princess; sister of the tenth princess; sister of the youngest princess
+- the second princess (C3): a daughter; daughter of the king; sister of the eldest princess; sister of the third princess; sister of the fourth princess; sister of the fifth princess; sister of the sixth princess; sister of the seventh princess; sister of the eighth princess; sister of the ninth princess; sister of the tenth princess; sister of the youngest princess
+- the third princess (C4): a daughter; daughter of the king; sister of the eldest princess; sister of the second princess; sister of the fourth princess; sister of the fifth princess; sister of the sixth princess; sister of the seventh princess; sister of the eighth princess; sister of the ninth princess; sister of the tenth princess; sister of the youngest princess
+- the fourth princess (C5): a daughter; daughter of the king; sister of the eldest princess; sister of the second princess; sister of the third princess; sister of the fifth princess; sister of the sixth princess; sister of the seventh princess; sister of the eighth princess; sister of the ninth princess; sister of the tenth princess; sister of the youngest princess
+- the fifth princess (C6): a daughter; daughter of the king; sister of the eldest princess; sister of the second princess; sister of the third princess; sister of the fourth princess; sister of the sixth princess; sister of the seventh princess; sister of the eighth princess; sister of the ninth princess; sister of the tenth princess; sister of the youngest princess
+- the sixth princess (C7): a daughter; daughter of the king; sister of the eldest princess; sister of the second princess; sister of the third princess; sister of the fourth princess; sister of the fifth princess; sister of the seventh princess; sister of the eighth princess; sister of the ninth princess; sister of the tenth princess; sister of the youngest princess
+- the seventh princess (C8): a daughter; daughter of the king; sister of the eldest princess; sister of the second princess; sister of the third princess; sister of the fourth princess; sister of the fifth princess; sister of the sixth princess; sister of the eighth princess; sister of the ninth princess; sister of the tenth princess; sister of the youngest princess
+- the eighth princess (C9): a daughter; daughter of the king; sister of the eldest princess; sister of the second princess; sister of the third princess; sister of the fourth princess; sister of the fifth princess; sister of the sixth princess; sister of the seventh princess; sister of the ninth princess; sister of the tenth princess; sister of the youngest princess
+- the ninth princess (C10): a daughter; daughter of the king; sister of the eldest princess; sister of the second princess; sister of the third princess; sister of the fourth princess; sister of the fifth princess; sister of the sixth princess; sister of the seventh princess; sister of the eighth princess; sister of the tenth princess; sister of the youngest princess
+- the tenth princess (C11): a daughter; daughter of the king; sister of the eldest princess; sister of the second princess; sister of the third princess; sister of the fourth princess; sister of the fifth princess; sister of the sixth princess; sister of the seventh princess; sister of the eighth princess; sister of the ninth princess; sister of the youngest princess
+- the youngest princess (C12): the youngest daughter; daughter of the king; sister of the eldest princess; sister of the second princess; sister of the third princess; sister of the fourth princess; sister of the fifth princess; sister of the sixth princess; sister of the seventh princess; sister of the eighth princess; sister of the ninth princess; sister of the tenth princess. Arc: from fearful to exposed
+- the soldier (C13): a wounded soldier. Arc: from wanderer to heir
+- the old woman (C14): an old woman
+- the princes (C15): twelve princes
+EVENTS:
+- E1 [grimm_the_twelve_dancing_princesses_01] the king's twelve daughters wear out their shoes every night despite being locked in their room.
+- E2 [grimm_the_twelve_dancing_princesses_01] the king offers his throne and the hand of one daughter to anyone who discovers the secret, but execution for failure after three nights. (because of E1)
+- E3 [grimm_the_twelve_dancing_princesses_01] a king's son tries to watch the princesses but falls asleep and is executed after failing. (because of E2)
+- E4 [grimm_the_twelve_dancing_princesses_01] several other suitors try and fail the same way, all executed. (because of E3)
+- E5 [grimm_the_twelve_dancing_princesses_02] a wounded soldier meets an old woman in a wood who gives him advice and a magic cloak.
+- E6 [grimm_the_twelve_dancing_princesses_02] the soldier decides to attempt the challenge. (because of E5)
+- E7 [grimm_the_twelve_dancing_princesses_03] the eldest princess offers the soldier a drink to make him sleep, but he pretends to drink and feigns sleep. (because of E6)
+- E8 [grimm_the_twelve_dancing_princesses_03] the princesses dress up and prepare to leave, doubting safety but dismissing the youngest's fears. (because of E7)
+- E9 [grimm_the_twelve_dancing_princesses_04] the eldest princess opens a secret passage through a trapdoor in her bed, and the princesses descend. (because of E8)
+- E10 [grimm_the_twelve_dancing_princesses_04] the soldier puts on the magic cloak, follows the princesses, and steps on the youngest's gown. (because of E9)
+- E11 [grimm_the_twelve_dancing_princesses_04] the soldier breaks branches from three magical trees, each making a noise that alarms the youngest princess. (because of E10)
+- E12 [grimm_the_twelve_dancing_princesses_04] the princesses cross a lake in twelve boats to meet twelve princes. (because of E11)
+- E13 [grimm_the_twelve_dancing_princesses_05] the soldier rides in the boat with the youngest princess and the prince notices the extra weight. (because of E12)
+- E14 [grimm_the_twelve_dancing_princesses_05] the princesses and the invisible soldier dance in an underground castle until their shoes wear out. (because of E13)
+- E15 [grimm_the_twelve_dancing_princesses_05] the soldier drinks wine from the cups meant for the princesses, alarming the youngest. (because of E14)
+- E16 [grimm_the_twelve_dancing_princesses_06] the soldier returns before the princesses and pretends to have been asleep the whole time. (because of E15)
+- E17 [grimm_the_twelve_dancing_princesses_06] the soldier repeats the journey for three nights and takes a golden cup on the last night. (because of E16)
+- E18 [grimm_the_twelve_dancing_princesses_06] the soldier presents the three branches and the golden cup as proof of the secret. (because of E17)
+- E19 [grimm_the_twelve_dancing_princesses_06] the princesses confess when confronted with the evidence. (because of E18)
+- E20 [grimm_the_twelve_dancing_princesses_06] the soldier chooses the eldest princess as his bride and is named heir. (because of E19)
+CONFLICT: The king must discover where his twelve daughters go each night, but all who try to watch them fail and are executed.
+RESOLUTION: A soldier uses a magic cloak to follow the princesses secretly, uncovers their nightly dances with twelve princes underground, and reveals the truth.
+THEME: Secrets revealed through perseverance and cleverness lead to justice and reward.
+TONE: Mysterious and suspenseful, with a fairy-tale sense of wonder and moral clarity.
+
+== CSIs (32) ==
+scene | span | category | foreignness
+01 | king | institutions | 1
+01 | shoes | material_culture | 2
+01 | beds | material_culture | 2
+01 | locked up | social_norms | 2
+01 | king’s son | names | 1
+01 | chamber | material_culture | 2
+02 | soldier | social_culture | 1
+02 | battle | social_culture | 1
+02 | wood | ecology | 2
+02 | old dame | names | 2
+02 | cloak | material_culture | 2
+02 | invisible | slang_idiom | 2
+03 | wine | material_culture | 3
+03 | royal robes | material_culture | 2
+03 | drawers and boxes | material_culture | 2
+03 | glass | material_culture | 2
+04 | trap-door | material_culture | 3
+04 | grove of trees | ecology | 2
+04 | leaves were all of silver | ecology | 3
+04 | leaves were of gold | ecology | 3
+04 | leaves were all glittering diamonds | ecology | 3
+04 | great lake | ecology | 2
+04 | little boats | material_culture | 3
+04 | handsome princes | names | 1
+05 | rowed | social_culture | 3
+05 | illuminated castle | material_culture | 3
+05 | horns and trumpets | material_culture | 2
+05 | danced with his princess | social_culture | 3
+05 | cup of wine | material_culture | 3
+06 | golden cup | material_culture | 3
+06 | three branches | material_culture | 3
+06 | king’s heir | institutions | 2
+
+== PLAN ==
+- king: keep
+- shoes (shoes) -> mojari [localization] (job: show evidence of nightly dancing)
+- beds (beds) -> charpais [localization] (job: sleeping place for twelve princesses)
+- locking daughters' room: keep
+- king’s son (king’s son) -> rajkumar [localization] (job: first suitor who fails and is executed)
+- chamber (chamber) -> antarala [localization] (job: room next to princesses for watcher)
+- soldier (soldier) -> sepoy [localization] (job: protagonist, wounded warrior seeking fortune)
+- battle (battle) -> fighting in a regional war [transformation] (job: source of soldier's injury and status)
+- wood (wood) -> kandhar forest [localization] (job: setting for meeting old woman)
+- old dame (old dame) -> dai-maa [localization] (job: giver of magical aid and advice)
+- cloak (cloak) -> jhoola-chadar [localization] (job: makes soldier invisible)
+- invisible: keep
+- wine (wine; cup of wine) -> thandai [localization] (job: sleep-inducing drink to foil watcher)
+- royal robes (royal robes) -> angavastram and dhoti [localization] (job: honour given to suitor)
+- drawers and boxes (drawers and boxes) -> almirahs and petaris [localization] (job: store princesses' secret clothes)
+- glass (glass) -> aina [localization] (job: mirror for dressing)
+- trap-door (trap-door) -> chhupan-darwaza [localization] (job: secret passage under eldest princess's bed)
+- grove (grove of trees) -> jungle thikana [localization] (job: magical trees on the way)
+- metallic trees (leaves were all of silver) -> silver-leafed ashoka tree [transformation] (job: magical trees with silver leaves)
+- golden leaves (leaves were of gold) -> golden-leafed amaltas [transformation] (job: magical trees with gold leaves)
+- diamond leaves (leaves were all glittering diamonds) -> crystal-leafed ber [transformation] (job: magical trees with diamond leaves)
+- lake (great lake) -> sarovar [localization] (job: body of water crossed by boats)
+- boats (little boats) -> nahi [localization] (job: transport across lake)
+- princes (handsome princes) -> rajkumars [localization] (job: dancing partners of princesses)
+- rowing: keep
+- castle (illuminated castle) -> rajwada antarik [transformation] (job: underground dancing hall)
+- horns and trumpets (horns and trumpets) -> shehnai and nagada [localization] (job: music at dance)
+- prince dancing with princess (danced with his princess) -> kathak dance [localization] (job: dance as romantic ritual)
+- golden cup (golden cup) -> sona pyala [localization] (job: proof taken from underground)
+- branches (three branches) -> twigs from ashoka, amaltas, ber [localization] (job: proof from magical trees)
+- heir: keep

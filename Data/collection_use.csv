@@ -1,0 +1,13 @@
+collection,use,note
+aesop,control_only,Fables where little or no change is right; excluded from pilot and training
+chekhov_darling,not_in_test_a_b,Translation; keep out of Test-A (b)
+chekhov_horse_stealers,not_in_test_a_b,Translation; keep out of Test-A (b)
+tolstoy_stories_children,not_in_test_a_b,Translation; keep out of Test-A (b). Low cultural-density score
+dunbar_folks_dixie,review_first,Sensitivity review before adapting
+dunbar_strength_gideon,review_first,Sensitivity review before adapting
+chopin_bayou,review_first,Creole/Cajun setting; sensitivity review before adapting
+chopin_acadie,review_first,Creole/Cajun setting; sensitivity review before adapting
+lang_blue_fairy,check_translators,Tales translated by several hands; check before use
+gale_friendship_village,note,"Episodic chapters, not all standalone"
+gale_love_stories,note,"Episodic chapters, not all standalone"
+twain,note,Essays and speeches (39) excluded from candidates

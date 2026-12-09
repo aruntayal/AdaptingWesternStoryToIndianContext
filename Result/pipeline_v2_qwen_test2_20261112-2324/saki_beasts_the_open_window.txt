@@ -1,0 +1,133 @@
+STORY: saki_beasts_the_open_window
+
+== SKELETON ==
+CHARACTERS:
+- Framton Nuttel (C1): a nervous visitor. Arc: becomes more anxious and flees in panic
+- Vera (C2): the self-possessed young niece; niece of Mrs. Sappleton. Arc: remains in control and amused by the deception
+- Mrs. Sappleton (C3): the aunt expecting her family; aunt of Vera. Arc: remains unaware of the visitor's distress
+- the husband (C4): the returning family member; husband of Mrs. Sappleton
+- the youngest brother (C5): a returning family member; brother of Mrs. Sappleton
+- a small boy (C6): a returning family member; brother of Mrs. Sappleton
+- a cyclist (C7): a passerby
+EVENTS:
+- E1 [saki_beasts_the_open_window_01] the niece greets the nervous visitor and offers to entertain him until her aunt arrives
+- E2 [saki_beasts_the_open_window_02] the niece tells the visitor a story about a family tragedy involving three men and a dog who supposedly died three years ago (because of E1)
+- E3 [saki_beasts_the_open_window_02] the niece describes how the aunt keeps the window open in hope that the dead will return (because of E2)
+- E4 [saki_beasts_the_open_window_03] the aunt enters and explains that her husband and brothers are out shooting and will return through the window (because of E3)
+- E5 [saki_beasts_the_open_window_03] the visitor reveals his nervous condition and need for rest and quiet (because of E4)
+- E6 [saki_beasts_the_open_window_04] the aunt announces the return of her husband and brothers (because of E5)
+- E7 [saki_beasts_the_open_window_04] the visitor sees three figures approaching the window with guns and a dog, one carrying a coat and singing a mocking song (because of E6)
+- E8 [saki_beasts_the_open_window_04] the visitor flees the house in terror without explanation (because of E7)
+- E9 [saki_beasts_the_open_window_04] the husband and brothers enter through the window as expected, alive and unharmed (because of E8)
+- E10 [saki_beasts_the_open_window_04] the niece invents a false explanation for the visitor’s flight, claiming he has a fear of dogs due to a past trauma (because of E9)
+- E11 [saki_beasts_the_open_window_04] a passerby narrowly avoids colliding with the fleeing visitor (because of E8)
+CONFLICT: a visitor is deceived into believing a family tragedy has occurred, causing him to panic when the 'dead' return.
+RESOLUTION: the visitor flees in terror, and the niece fabricates a second lie to explain his behavior.
+THEME: the power of storytelling to manipulate perception and emotion.
+TONE: ironic and subtly humorous, with a chilling undertone
+
+== CSIs (52) ==
+scene | span | category | foreignness
+01 | Mr. Nuttel | names | 1
+01 | aunt | social_norms | 2
+01 | put up with me | slang_idiom | 2
+01 | niece of the moment | slang_idiom | 3
+01 | nerves | institutions | 2
+01 | nerve cure | institutions | 3
+01 | migrate | slang_idiom | 2
+01 | rural retreat | material_culture | 2
+01 | rectory | institutions | 3
+01 | letters of introduction | social_culture | 3
+02 | Mrs. Sappleton | names | 1
+02 | October | festivals_rituals | 2
+02 | French window | material_culture | 2
+02 | lawn | material_culture | 2
+02 | shooting | social_culture | 3
+02 | moor | ecology | 3
+02 | snipe-shooting | social_culture | 3
+02 | bog | ecology | 3
+02 | dusk | ecology | 2
+02 | spaniel | ecology | 2
+02 | white waterproof coat | material_culture | 2
+02 | Ronnie | names | 1
+02 | Bertie, why do you bound? | slang_idiom | 3
+03 | aunt bustled | names | 1
+03 | tea | material_culture | 2
+03 | shooting | social_culture | 3
+03 | snipe in the marshes | social_culture | 3
+03 | carpets | material_culture | 2
+03 | duck | ecology | 2
+03 | complete rest | institutions | 2
+03 | mental excitement | institutions | 2
+03 | violent physical exercise | institutions | 2
+04 | twilight | ecology | 2
+04 | lawn | material_culture | 2
+04 | guns | material_culture | 3
+04 | white mackintosh | material_culture | 2
+04 | spaniel | ecology | 2
+04 | hoarse young voice | gestures_habits | 2
+04 | Bertie, why do you bound? | slang_idiom | 3
+04 | stick | material_culture | 2
+04 | hall-door | material_culture | 2
+04 | gravel-drive | material_culture | 2
+04 | front gate | material_culture | 2
+04 | cyclist | material_culture | 2
+04 | hedge | material_culture | 2
+04 | ghost | offensive | 2
+04 | Ganges | names | 1
+04 | pariah dogs | ecology | 1
+04 | cemetery | institutions | 2
+04 | newly dug grave | taboo | 2
+04 | snarling and grinning and foaming | taboo | 2
+04 | lose their nerve | slang_idiom | 2
+
+== PLAN ==
+- Mr. Nuttel (Mr. Nuttel) -> Mr. Verma [localization] (job: nervous visitor seeking rest)
+- aunt: keep
+- put up with (put up with me) -> manage with [localization] (job: idiom for temporary tolerance)
+- niece of the moment (niece of the moment) -> this young girl [transformation] (job: highlight visitor's social discomfort)
+- nerves: keep
+- nerve cure (nerve cure) -> doctor's advice for rest [localization] (job: motivate rest-seeking behavior)
+- migrate (migrate) -> go away to [localization] (job: emphasize dramatic relocation)
+- rural retreat (rural retreat) -> village haveli [localization] (job: describe isolated countryside location)
+- rectory (rectory) -> her friend's haveli [localization] (job: establish prior connection)
+- letters of introduction (letters of introduction) -> introduction note [localization] (job: justify social visit)
+- Mrs. Sappleton (Mrs. Sappleton) -> Mrs. Chauhan [localization] (job: aunt's name)
+- October: keep
+- French window (French window) -> jharokha-style glass doors [localization] (job: large opening to lawn)
+- lawn (lawn) -> courtyard lawn [localization] (job: open space near house)
+- shooting (shooting) -> hunting with katta [localization] (job: men's outdoor activity)
+- moor (moor) -> flooded fields [localization] (job: dangerous open land)
+- snipe-shooting (snipe-shooting) -> hunting snipe in marshes [localization] (job: specific hunting activity)
+- bog (bog) -> sinking mud in marsh [localization] (job: cause of tragic death)
+- dusk: keep
+- spaniel (spaniel) -> brown pariah dog [localization] (job: lost pet, emotional detail)
+- Ronnie (Ronnie) -> Rohan [localization] (job: young brother's name)
+- tea (tea) -> chai [localization] (job: domestic refreshment)
+- snipe in the marshes (snipe in the marshes) -> birds in the marshes [localization] (job: justification for hunting)
+- carpets (carpets) -> rugs from Bhadohi [localization] (job: domestic item to be soiled)
+- complete rest: keep
+- mental excitement: keep
+- violent physical exercise: keep
+- twilight: keep
+- guns (guns) -> kattas [localization] (job: hunting tools, visual threat)
+- mackintosh (white mackintosh) -> white duster coat [localization] (job: coat carried over shoulder)
+- stick (stick) -> bamboo stick [localization] (job: walking aid, grabbed in panic)
+- hall-door (hall-door) -> main door [localization] (job: exit point in flight)
+- front gate (front gate) -> iron gate [localization] (job: final exit point)
+- cyclist: keep
+- hedge (hedge) -> thorny shrub hedge [localization] (job: obstacle to avoid collision)
+- ghost: keep
+- Ganges: keep
+- pariah dogs: keep
+- cemetery (cemetery) -> cremation ground [localization] (job: fearful location)
+- newly dug grave (newly dug grave) -> freshly dug pit near cremation ground [transformation] (job: hiding place in trauma story)
+- Framton (Framton) -> Mr. Verma [localization] (job: first name of visitor)
+- Vera (Vera) -> Vidushi [localization] (job: niece's name)
+- gravel drive: keep
+- chanting greeting: keep
+- Bertie why do you bound: keep
+- duck: keep
+- lose nerve: keep
+- waterproof coat: keep
+- dogs snarling at grave: keep

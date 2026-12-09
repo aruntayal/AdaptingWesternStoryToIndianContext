@@ -1,0 +1,121 @@
+STORY: o_henry_memoirs_of_a_yellow_dog
+
+== SKELETON ==
+CHARACTERS:
+- Yellow Dog (C1): the narrator and main animal character; owner of Man; fellow pet in the building of Black-and-Tan Terrier. Arc: gains freedom and a new identity, moving from a life of confinement and affectionate abuse to one of companionship and mutual respect with his owner
+- Man (C2): the husband and dog's owner; owner of Yellow Dog; spouse of Woman. Arc: transforms from a subdued, oppressed man into someone who asserts independence and chooses companionship over obligation
+- Black-and-Tan Terrier (C3): another dog in the building; acquaintance of Yellow Dog
+- Woman (C4): the wife and primary caregiver of the dog; spouse of Man
+EVENTS:
+- E1 [S1] The yellow dog is sold on the street by an old woman to a large woman who treats him affectionately but smotheringly.
+- E2 [S2] The dog grows up in a small apartment with the woman and her quiet, submissive husband. (because of E1)
+- E3 [S3] The dog observes the husband's unhappiness and begins to sympathize with him. (because of E2)
+- E4 [S4] The dog speaks to the black-and-tan terrier and learns that the terrier's owner drinks alcohol during walks to cope with the embarrassment. (because of E3)
+- E5 [S5] The dog leads his owner into a bar, mimicking a desire to go inside, prompting the man to have a drink. (because of E4)
+- E6 [S5] The man drinks several alcoholic beverages while the dog enjoys food and attention at the bar. (because of E5)
+- E7 [S6] After drinking, the man removes the dog's collar and tells him he is free to leave and be happy. (because of E6)
+- E8 [S6] The dog refuses to leave and expresses loyalty to the man, suggesting they escape their oppressive home together. (because of E7)
+- E9 [S6] The man decides to leave the apartment and start a new life, taking the dog with him. (because of E8)
+- E10 [S6] The man and the dog walk to a ferry and cross the river, beginning their journey away from the city. (because of E9)
+- E11 [S6] The man names the dog 'Pete', giving him a new identity and marking the start of their new life together. (because of E10)
+CONFLICT: The dog and his owner both suffer under the oppressive domestic environment created by the woman, and must find a way to escape emotional confinement and reclaim their autonomy.
+RESOLUTION: The dog and the man bond over their shared unhappiness, leading the man to abandon his old life and begin a new journey with the dog as an equal companion.
+THEME: Freedom and companionship can emerge from shared suffering and mutual understanding, even between species.
+TONE: Wry, observant, and subtly hopeful, with a touch of irony and warmth.
+
+== CSIs (46) ==
+scene | span | category | foreignness
+01 | Mr. Kipling | names | 1
+01 | Bryan | names | 3
+01 | Mont Pélee | names | 3
+01 | Bearoo | names | 3
+01 | Snakoo | names | 3
+01 | Tammanoo | names | 3
+01 | jungle books | festival_rituals | 2
+01 | Pomeranian-Hambletonian-Red-Irish-Cochin-China-Stoke-Pogis | slang_idiom | 3
+01 | port wine | material_culture | 2
+01 | Lady Longshoremen’s banquet | institutions | 3
+01 | gros grain flannelette | material_culture | 3
+01 | Camembert cheese | material_culture | 2
+01 | Peau d’Espagne | material_culture | 3
+01 | Emma Eames | names | 3
+02 | Madison Square Garden | names | 2
+02 | Parian marble | material_culture | 3
+02 | 1903 antique unholstered parlour set | material_culture | 2
+02 | oil chromo of geishas | material_culture | 2
+02 | geishas | social_culture | 2
+02 | Harlem tea house | names | 3
+02 | rubber plant | material_culture | 2
+02 | By Sirius! | slang_idiom | 3
+02 | toucans | ecology | 3
+02 | flamingoes | ecology | 1
+02 | pelicans | ecology | 2
+02 | iceman | social_culture | 3
+03 | Morgan’s cab | names | 3
+03 | St. Bernard | material_culture | 2
+03 | Mendelssohn’s wedding-march | festival_rituals | 2
+04 | Nature’s Own Remedy | slang_idiom | 3
+04 | spifflicated | slang_idiom | 3
+04 | pedro | social_culture | 3
+04 | egg trick | social_culture | 3
+05 | ozone act | slang_idiom | 3
+05 | seltzer lemonade | material_culture | 3
+05 | Hot Scotches | material_culture | 2
+05 | Campbells | slang_idiom | 3
+05 | free lunch | social_culture | 3
+05 | delicatessen store | material_culture | 2
+05 | rye bread | material_culture | 2
+05 | street car | material_culture | 2
+06 | Westward Ho | names | 3
+06 | Twenty-third street ferry | names | 3
+06 | Jersey | names | 3
+06 | currant bun | material_culture | 2
+06 | Rocky Mountains | names | 1
+
+== PLAN ==
+- Mr. Kipling: leave out
+- Bryan (Bryan) -> Amit [localization]
+- Mont Pélee: leave out
+- Bearoo: leave out
+- Snakoo: leave out
+- Tammanoo: leave out
+- jungle books (jungle books) -> Ramayana comics [transformation]
+- Pomeranian-Hambletonian-Red-Irish-Cochin-China-Stoke-Pogis (Pomeranian-Hambletonian-Red-Irish-Cochin-China-Stoke-Pogis) -> desi kutta mix [transformation]
+- port wine (port wine) -> solan no.1 whisky [localization]
+- Lady Longshoremen’s banquet: leave out
+- gros grain flannelette (gros grain flannelette) -> gamcha [localization]
+- Camembert cheese (Camembert cheese) -> paneer [localization]
+- Peau d’Espagne (Peau d’Espagne) -> ittar [localization]
+- Emma Eames: leave out
+- Madison Square Garden (Madison Square Garden) -> Ramleela Maidan [localization]
+- Parian marble (Parian marble) -> marble artwork [localization]
+- oil chromo of geishas (oil chromo of geishas) -> calendar with banarasi silk weavers [localization]
+- geishas (geishas) -> saris [localization]
+- Harlem tea house (Harlem tea house) -> chai tapri [localization]
+- rubber plant (rubber plant) -> tulsi plant [localization]
+- By Sirius! (By Sirius!) -> Arre yaar! [transformation]
+- toucans (toucans) -> parrots [localization]
+- flamingoes: keep
+- pelicans (pelicans) -> cormorants [localization]
+- iceman (iceman) -> tharra seller [localization]
+- Morgan’s cab (Morgan’s cab) -> auto rickshaw [localization]
+- St. Bernard (St. Bernard) -> local street dog [localization]
+- Mendelssohn’s wedding-march (Mendelssohn’s wedding-march) -> bidaai song [localization]
+- Nature’s Own Remedy (Nature’s Own Remedy) -> gur and amla [transformation]
+- spifflicated (spifflicated) -> nasha me [localization]
+- pedro: leave out
+- egg trick: leave out
+- ozone act: leave out
+- seltzer lemonade (seltzer lemonade) -> nimbu pani [localization]
+- Hot Scotches (Hot Scotches) -> solan no.1 whisky [localization]
+- Campbells: leave out
+- free lunch (free lunch) -> free snacks with drinks [transformation]
+- delicatessen store (delicatessen store) -> kirana store [localization]
+- rye bread (rye bread) -> litti [localization]
+- street car (street car) -> cycle rickshaw [localization]
+- Westward Ho (Westward Ho) -> towards allahabad [localization]
+- Twenty-third street ferry (Twenty-third street ferry) -> asshi ghat ferry [localization]
+- Jersey (Jersey) -> woolen sweater [localization]
+- currant bun (currant bun) -> jalebi [localization]
+- Rocky Mountains (Rocky Mountains) -> himalayas [localization]
+- parlour set: keep

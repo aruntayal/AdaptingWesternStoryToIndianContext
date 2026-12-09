@@ -1,0 +1,312 @@
+zero_shot            andersen_the_swineherd                 kept  9 changed  1 missing  0 
+zero_shot            grimm_clever_gretel                    kept  9 changed  1 missing  0 
+zero_shot            grimm_the_white_snake                  kept  8 changed  2 missing  0 
+zero_shot            grimm_briar_rose                       kept  8 changed  2 missing  0 
+zero_shot            grimm_old_sultan                       kept  8 changed  2 missing  0 
+zero_shot            twain_aurelia_s_unfortunate_young_man  kept 10 changed  0 missing  0 
+zero_shot            twain_mr_bloke_s_item                  kept 10 changed  0 missing  0 
+zero_shot            o_henry_memoirs_of_a_yellow_dog        kept 10 changed  0 missing  0 
+zero_shot            o_henry_sixes_sevens_at_arms_with_morp kept 10 changed  0 missing  0 
+zero_shot            o_henry_voice_city_a_comedy_in_rubber  kept  8 changed  2 missing  0 
+zero_shot            saki_beasts_cousin_teresa              kept  8 changed  2 missing  0 
+zero_shot            saki_beasts_the_dreamer                kept  8 changed  2 missing  0 
+zero_shot            saki_beasts_the_romancers              kept 10 changed  0 missing  0 
+zero_shot            saki_beasts_the_stake                  kept  8 changed  2 missing  0 
+zero_shot            saki_beasts_the_stalled_ox             kept  8 changed  2 missing  0 
+zero_shot            scott_viger_the_bobolink               kept  9 changed  1 missing  0 
+zero_shot            lawson_billy_boils_the_shearing_of_the kept 10 changed  0 missing  0 
+zero_shot            lawson_billy_boils_she_wouldn_t_speak  kept  9 changed  1 missing  0 
+zero_shot            lawson_billy_boils_bogg_of_geebung     kept 10 changed  0 missing  0 
+zero_shot            lawson_billy_boils_an_unfinished_love_ kept  7 changed  3 missing  0 
+zero_shot            barrie_auld_licht_the_schoolhouse      kept  9 changed  1 missing  0 
+zero_shot            grimm_king_grisly_beard                kept  8 changed  2 missing  0 
+zero_shot            grimm_sweetheart_roland                kept  7 changed  3 missing  0 
+zero_shot            grimm_the_turnip                       kept 10 changed  0 missing  0 
+zero_shot            lawson_billy_boils_an_old_mate_of_your kept  7 changed  3 missing  0 
+zero_shot            o_henry_the_love_philtre_of_ikey_schoe kept  9 changed  1 missing  0 
+zero_shot            o_henry_trimmed_lamp_the_pendulum      kept 10 changed  0 missing  0 
+zero_shot            o_henry_voice_city_the_easter_of_the_s kept  9 changed  1 missing  0 
+zero_shot            saki_beasts_laura                      kept  4 changed  6 missing  0 
+zero_shot            saki_beasts_the_quince_tree            kept 10 changed  0 missing  0 
+few_shot             andersen_the_swineherd                 kept  8 changed  2 missing  0 
+few_shot             grimm_clever_gretel                    kept  9 changed  1 missing  0 
+few_shot             grimm_the_white_snake                  kept  9 changed  1 missing  0 
+few_shot             grimm_briar_rose                       kept  6 changed  4 missing  0 
+few_shot             grimm_old_sultan                       kept  8 changed  2 missing  0 
+few_shot             twain_aurelia_s_unfortunate_young_man  kept 10 changed  0 missing  0 
+few_shot             twain_mr_bloke_s_item                  kept  8 changed  2 missing  0 
+few_shot             o_henry_memoirs_of_a_yellow_dog        kept  9 changed  1 missing  0 
+few_shot             o_henry_sixes_sevens_at_arms_with_morp kept  9 changed  1 missing  0 
+few_shot             o_henry_voice_city_a_comedy_in_rubber  kept  7 changed  3 missing  0 
+few_shot             saki_beasts_cousin_teresa              kept  8 changed  2 missing  0 
+few_shot             saki_beasts_the_dreamer                kept  5 changed  5 missing  0 
+few_shot             saki_beasts_the_romancers              kept  9 changed  0 missing  1 
+few_shot             saki_beasts_the_stake                  kept  9 changed  1 missing  0 
+few_shot             saki_beasts_the_stalled_ox             kept 10 changed  0 missing  0 
+few_shot             scott_viger_the_bobolink               kept  8 changed  2 missing  0 
+few_shot             lawson_billy_boils_the_shearing_of_the kept 10 changed  0 missing  0 
+few_shot             lawson_billy_boils_she_wouldn_t_speak  kept  8 changed  2 missing  0 
+few_shot             lawson_billy_boils_bogg_of_geebung     kept  9 changed  1 missing  0 
+few_shot             lawson_billy_boils_an_unfinished_love_ kept  8 changed  2 missing  0 
+few_shot             barrie_auld_licht_the_schoolhouse      kept  4 changed  5 missing  1 
+few_shot             grimm_king_grisly_beard                kept  9 changed  1 missing  0 
+few_shot             grimm_sweetheart_roland                kept  7 changed  3 missing  0 
+few_shot             grimm_the_turnip                       kept  4 changed  5 missing  1 
+few_shot             lawson_billy_boils_an_old_mate_of_your kept  3 changed  7 missing  0 
+few_shot             o_henry_the_love_philtre_of_ikey_schoe kept 10 changed  0 missing  0 
+few_shot             o_henry_trimmed_lamp_the_pendulum      kept 10 changed  0 missing  0 
+few_shot             o_henry_voice_city_the_easter_of_the_s kept  7 changed  3 missing  0 
+few_shot             saki_beasts_laura                      kept  6 changed  4 missing  0 
+few_shot             saki_beasts_the_quince_tree            kept 10 changed  0 missing  0 
+few_shot_rules       andersen_the_swineherd                 kept  5 changed  5 missing  0 
+few_shot_rules       grimm_clever_gretel                    kept  7 changed  3 missing  0 
+few_shot_rules       grimm_the_white_snake                  kept 10 changed  0 missing  0 
+few_shot_rules       grimm_briar_rose                       kept  8 changed  2 missing  0 
+few_shot_rules       grimm_old_sultan                       kept  9 changed  1 missing  0 
+few_shot_rules       twain_aurelia_s_unfortunate_young_man  kept  9 changed  1 missing  0 
+few_shot_rules       twain_mr_bloke_s_item                  kept  7 changed  2 missing  1 
+few_shot_rules       o_henry_memoirs_of_a_yellow_dog        kept  8 changed  2 missing  0 
+few_shot_rules       o_henry_sixes_sevens_at_arms_with_morp kept  7 changed  3 missing  0 
+few_shot_rules       o_henry_voice_city_a_comedy_in_rubber  kept  6 changed  4 missing  0 
+few_shot_rules       saki_beasts_cousin_teresa              kept  7 changed  3 missing  0 
+few_shot_rules       saki_beasts_the_dreamer                kept  6 changed  4 missing  0 
+few_shot_rules       saki_beasts_the_romancers              kept 10 changed  0 missing  0 
+few_shot_rules       saki_beasts_the_stake                  kept  0 changed  0 missing  0 failed: JSONDecodeError('Extra data: line 3 column 1 (char 1302)')
+few_shot_rules       saki_beasts_the_stalled_ox             kept  7 changed  3 missing  0 
+few_shot_rules       scott_viger_the_bobolink               kept  8 changed  2 missing  0 
+few_shot_rules       lawson_billy_boils_the_shearing_of_the kept  8 changed  2 missing  0 
+few_shot_rules       lawson_billy_boils_she_wouldn_t_speak  kept 10 changed  0 missing  0 
+few_shot_rules       lawson_billy_boils_bogg_of_geebung     kept  9 changed  1 missing  0 
+few_shot_rules       lawson_billy_boils_an_unfinished_love_ kept  9 changed  1 missing  0 
+few_shot_rules       barrie_auld_licht_the_schoolhouse      kept  7 changed  3 missing  0 
+few_shot_rules       grimm_king_grisly_beard                kept 10 changed  0 missing  0 
+few_shot_rules       grimm_sweetheart_roland                kept  9 changed  1 missing  0 
+few_shot_rules       grimm_the_turnip                       kept  8 changed  2 missing  0 
+few_shot_rules       lawson_billy_boils_an_old_mate_of_your kept  6 changed  4 missing  0 
+few_shot_rules       o_henry_the_love_philtre_of_ikey_schoe kept 10 changed  0 missing  0 
+few_shot_rules       o_henry_trimmed_lamp_the_pendulum      kept  8 changed  2 missing  0 
+few_shot_rules       o_henry_voice_city_the_easter_of_the_s kept  9 changed  1 missing  0 
+few_shot_rules       saki_beasts_laura                      kept  5 changed  5 missing  0 
+few_shot_rules       saki_beasts_the_quince_tree            kept 10 changed  0 missing  0 
+pipeline             andersen_the_swineherd                 kept  7 changed  3 missing  0 
+pipeline             grimm_clever_gretel                    kept  9 changed  1 missing  0 
+pipeline             grimm_the_white_snake                  kept  9 changed  1 missing  0 
+pipeline             grimm_briar_rose                       kept  8 changed  2 missing  0 
+pipeline             grimm_old_sultan                       kept 10 changed  0 missing  0 
+pipeline             twain_aurelia_s_unfortunate_young_man  kept  9 changed  1 missing  0 
+pipeline             twain_mr_bloke_s_item                  kept  8 changed  2 missing  0 
+pipeline             o_henry_memoirs_of_a_yellow_dog        kept  8 changed  2 missing  0 
+pipeline             o_henry_sixes_sevens_at_arms_with_morp kept  7 changed  3 missing  0 
+pipeline             o_henry_voice_city_a_comedy_in_rubber  kept  8 changed  2 missing  0 
+pipeline             saki_beasts_cousin_teresa              kept  0 changed  0 missing  0 failed: JSONDecodeError('Extra data: line 3 column 1 (char 1376)')
+pipeline             saki_beasts_the_dreamer                kept  6 changed  4 missing  0 
+pipeline             saki_beasts_the_romancers              kept 10 changed  0 missing  0 
+pipeline             saki_beasts_the_stake                  kept  8 changed  2 missing  0 
+pipeline             saki_beasts_the_stalled_ox             kept  7 changed  1 missing  2 
+pipeline             scott_viger_the_bobolink               kept  9 changed  0 missing  1 
+pipeline             lawson_billy_boils_the_shearing_of_the kept  8 changed  1 missing  1 
+pipeline             lawson_billy_boils_she_wouldn_t_speak  kept  8 changed  2 missing  0 
+pipeline             lawson_billy_boils_bogg_of_geebung     kept 10 changed  0 missing  0 
+pipeline             lawson_billy_boils_an_unfinished_love_ kept  5 changed  3 missing  2 
+pipeline             barrie_auld_licht_the_schoolhouse      kept  7 changed  3 missing  0 
+pipeline             grimm_king_grisly_beard                kept  9 changed  1 missing  0 
+pipeline             grimm_sweetheart_roland                kept  9 changed  1 missing  0 
+pipeline             grimm_the_turnip                       kept  8 changed  2 missing  0 
+pipeline             lawson_billy_boils_an_old_mate_of_your kept  5 changed  5 missing  0 
+pipeline             o_henry_the_love_philtre_of_ikey_schoe kept  7 changed  3 missing  0 
+pipeline             o_henry_trimmed_lamp_the_pendulum      kept 10 changed  0 missing  0 
+pipeline             o_henry_voice_city_the_easter_of_the_s kept  8 changed  2 missing  0 
+pipeline             saki_beasts_laura                      kept  6 changed  4 missing  0 
+pipeline             saki_beasts_the_quince_tree            kept 10 changed  0 missing  0 
+pipeline_critic      andersen_the_swineherd                 kept  4 changed  6 missing  0 
+pipeline_critic      grimm_clever_gretel                    kept  7 changed  3 missing  0 
+pipeline_critic      grimm_the_white_snake                  kept  9 changed  1 missing  0 
+pipeline_critic      grimm_briar_rose                       kept  5 changed  5 missing  0 
+pipeline_critic      grimm_old_sultan                       kept  8 changed  2 missing  0 
+pipeline_critic      twain_aurelia_s_unfortunate_young_man  kept 10 changed  0 missing  0 
+pipeline_critic      twain_mr_bloke_s_item                  kept  8 changed  2 missing  0 
+pipeline_critic      o_henry_memoirs_of_a_yellow_dog        kept  8 changed  2 missing  0 
+pipeline_critic      o_henry_sixes_sevens_at_arms_with_morp kept  7 changed  3 missing  0 
+pipeline_critic      o_henry_voice_city_a_comedy_in_rubber  kept  8 changed  2 missing  0 
+pipeline_critic      saki_beasts_cousin_teresa              kept  8 changed  2 missing  0 
+pipeline_critic      saki_beasts_the_dreamer                kept  6 changed  4 missing  0 
+pipeline_critic      saki_beasts_the_romancers              kept  7 changed  2 missing  1 
+pipeline_critic      saki_beasts_the_stake                  kept  8 changed  1 missing  1 
+pipeline_critic      saki_beasts_the_stalled_ox             kept  8 changed  0 missing  2 
+pipeline_critic      scott_viger_the_bobolink               kept  9 changed  0 missing  1 
+pipeline_critic      lawson_billy_boils_the_shearing_of_the kept  8 changed  1 missing  1 
+pipeline_critic      lawson_billy_boils_she_wouldn_t_speak  kept  8 changed  2 missing  0 
+pipeline_critic      lawson_billy_boils_bogg_of_geebung     kept  8 changed  2 missing  0 
+pipeline_critic      lawson_billy_boils_an_unfinished_love_ kept  5 changed  3 missing  2 
+pipeline_critic      barrie_auld_licht_the_schoolhouse      kept  7 changed  3 missing  0 
+pipeline_critic      grimm_king_grisly_beard                kept  8 changed  2 missing  0 
+pipeline_critic      grimm_sweetheart_roland                kept  8 changed  2 missing  0 
+pipeline_critic      grimm_the_turnip                       kept  7 changed  3 missing  0 
+pipeline_critic      lawson_billy_boils_an_old_mate_of_your kept  5 changed  5 missing  0 
+pipeline_critic      o_henry_the_love_philtre_of_ikey_schoe kept  7 changed  3 missing  0 
+pipeline_critic      o_henry_trimmed_lamp_the_pendulum      kept 10 changed  0 missing  0 
+pipeline_critic      o_henry_voice_city_the_easter_of_the_s kept  7 changed  3 missing  0 
+pipeline_critic      saki_beasts_laura                      kept  4 changed  6 missing  0 
+pipeline_critic      saki_beasts_the_quince_tree            kept 10 changed  0 missing  0 
+{'system': 'zero_shot', 'stories': 30, 'kept': 0.867, 'changed': 0.133, 'missing': 0.0}
+{'system': 'few_shot', 'stories': 30, 'kept': 0.79, 'changed': 0.2, 'missing': 0.01}
+{'system': 'few_shot_rules', 'stories': 29, 'kept': 0.8, 'changed': 0.197, 'missing': 0.003}
+{'system': 'pipeline', 'stories': 29, 'kept': 0.803, 'changed': 0.176, 'missing': 0.021}
+{'system': 'pipeline_critic', 'stories': 30, 'kept': 0.74, 'changed': 0.233, 'missing': 0.027}
+written /mnt/c/Users/Lenovo/Downloads/mtech/latest/StoryAdaptation/Result/qa_sonnet_20261120-1145
+zero_shot            andersen_the_swineherd                 changed  1 -> adapted  1 plot_changed  0 
+zero_shot            grimm_clever_gretel                    changed  1 -> adapted  1 plot_changed  0 
+zero_shot            grimm_the_white_snake                  changed  2 -> adapted  2 plot_changed  0 
+zero_shot            grimm_briar_rose                       changed  2 -> adapted  2 plot_changed  0 
+zero_shot            grimm_old_sultan                       changed  2 -> adapted  2 plot_changed  0 
+zero_shot            twain_aurelia_s_unfortunate_young_man  changed  0 -> adapted  0 plot_changed  0 
+zero_shot            twain_mr_bloke_s_item                  changed  0 -> adapted  0 plot_changed  0 
+zero_shot            o_henry_memoirs_of_a_yellow_dog        changed  0 -> adapted  0 plot_changed  0 
+zero_shot            o_henry_sixes_sevens_at_arms_with_morp changed  0 -> adapted  0 plot_changed  0 
+zero_shot            o_henry_voice_city_a_comedy_in_rubber  changed  2 -> adapted  2 plot_changed  0 
+zero_shot            saki_beasts_cousin_teresa              changed  2 -> adapted  2 plot_changed  0 
+zero_shot            saki_beasts_the_dreamer                changed  2 -> adapted  2 plot_changed  0 
+zero_shot            saki_beasts_the_romancers              changed  0 -> adapted  0 plot_changed  0 
+zero_shot            saki_beasts_the_stake                  changed  2 -> adapted  2 plot_changed  0 
+zero_shot            saki_beasts_the_stalled_ox             changed  2 -> adapted  2 plot_changed  0 
+zero_shot            scott_viger_the_bobolink               changed  1 -> adapted  1 plot_changed  0 
+zero_shot            lawson_billy_boils_the_shearing_of_the changed  0 -> adapted  0 plot_changed  0 
+zero_shot            lawson_billy_boils_she_wouldn_t_speak  changed  1 -> adapted  1 plot_changed  0 
+zero_shot            lawson_billy_boils_bogg_of_geebung     changed  0 -> adapted  0 plot_changed  0 
+zero_shot            lawson_billy_boils_an_unfinished_love_ changed  3 -> adapted  3 plot_changed  0 
+zero_shot            barrie_auld_licht_the_schoolhouse      changed  1 -> adapted  1 plot_changed  0 
+zero_shot            grimm_king_grisly_beard                changed  2 -> adapted  2 plot_changed  0 
+zero_shot            grimm_sweetheart_roland                changed  3 -> adapted  3 plot_changed  0 
+zero_shot            grimm_the_turnip                       changed  0 -> adapted  0 plot_changed  0 
+zero_shot            lawson_billy_boils_an_old_mate_of_your changed  3 -> adapted  2 plot_changed  1 
+zero_shot            o_henry_the_love_philtre_of_ikey_schoe changed  1 -> adapted  1 plot_changed  0 
+zero_shot            o_henry_trimmed_lamp_the_pendulum      changed  0 -> adapted  0 plot_changed  0 
+zero_shot            o_henry_voice_city_the_easter_of_the_s changed  1 -> adapted  1 plot_changed  0 
+zero_shot            saki_beasts_laura                      changed  6 -> adapted  5 plot_changed  1 
+zero_shot            saki_beasts_the_quince_tree            changed  0 -> adapted  0 plot_changed  0 
+few_shot             andersen_the_swineherd                 changed  2 -> adapted  2 plot_changed  0 
+few_shot             grimm_clever_gretel                    changed  1 -> adapted  1 plot_changed  0 
+few_shot             grimm_the_white_snake                  changed  1 -> adapted  1 plot_changed  0 
+few_shot             grimm_briar_rose                       changed  4 -> adapted  4 plot_changed  0 
+few_shot             grimm_old_sultan                       changed  2 -> adapted  2 plot_changed  0 
+few_shot             twain_aurelia_s_unfortunate_young_man  changed  0 -> adapted  0 plot_changed  0 
+few_shot             twain_mr_bloke_s_item                  changed  2 -> adapted  2 plot_changed  0 
+few_shot             o_henry_memoirs_of_a_yellow_dog        changed  1 -> adapted  1 plot_changed  0 
+few_shot             o_henry_sixes_sevens_at_arms_with_morp changed  1 -> adapted  1 plot_changed  0 
+few_shot             o_henry_voice_city_a_comedy_in_rubber  changed  3 -> adapted  3 plot_changed  0 
+few_shot             saki_beasts_cousin_teresa              changed  2 -> adapted  2 plot_changed  0 
+few_shot             saki_beasts_the_dreamer                changed  5 -> adapted  5 plot_changed  0 
+few_shot             saki_beasts_the_romancers              changed  0 -> adapted  0 plot_changed  0 
+few_shot             saki_beasts_the_stake                  changed  1 -> adapted  1 plot_changed  0 
+few_shot             saki_beasts_the_stalled_ox             changed  0 -> adapted  0 plot_changed  0 
+few_shot             scott_viger_the_bobolink               changed  2 -> adapted  2 plot_changed  0 
+few_shot             lawson_billy_boils_the_shearing_of_the changed  0 -> adapted  0 plot_changed  0 
+few_shot             lawson_billy_boils_she_wouldn_t_speak  changed  2 -> adapted  2 plot_changed  0 
+few_shot             lawson_billy_boils_bogg_of_geebung     changed  1 -> adapted  1 plot_changed  0 
+few_shot             lawson_billy_boils_an_unfinished_love_ changed  2 -> adapted  1 plot_changed  1 
+few_shot             barrie_auld_licht_the_schoolhouse      changed  5 -> adapted  3 plot_changed  2 
+few_shot             grimm_king_grisly_beard                changed  1 -> adapted  1 plot_changed  0 
+few_shot             grimm_sweetheart_roland                changed  3 -> adapted  3 plot_changed  0 
+few_shot             grimm_the_turnip                       changed  5 -> adapted  5 plot_changed  0 
+few_shot             lawson_billy_boils_an_old_mate_of_your changed  7 -> adapted  6 plot_changed  1 
+few_shot             o_henry_the_love_philtre_of_ikey_schoe changed  0 -> adapted  0 plot_changed  0 
+few_shot             o_henry_trimmed_lamp_the_pendulum      changed  0 -> adapted  0 plot_changed  0 
+few_shot             o_henry_voice_city_the_easter_of_the_s changed  3 -> adapted  3 plot_changed  0 
+few_shot             saki_beasts_laura                      changed  4 -> adapted  4 plot_changed  0 
+few_shot             saki_beasts_the_quince_tree            changed  0 -> adapted  0 plot_changed  0 
+few_shot_rules       andersen_the_swineherd                 changed  5 -> adapted  5 plot_changed  0 
+few_shot_rules       grimm_clever_gretel                    changed  3 -> adapted  3 plot_changed  0 
+few_shot_rules       grimm_the_white_snake                  changed  0 -> adapted  0 plot_changed  0 
+few_shot_rules       grimm_briar_rose                       changed  2 -> adapted  2 plot_changed  0 
+few_shot_rules       grimm_old_sultan                       changed  1 -> adapted  0 plot_changed  1 
+few_shot_rules       twain_aurelia_s_unfortunate_young_man  changed  1 -> adapted  1 plot_changed  0 
+few_shot_rules       twain_mr_bloke_s_item                  changed  2 -> adapted  1 plot_changed  1 
+few_shot_rules       o_henry_memoirs_of_a_yellow_dog        changed  2 -> adapted  0 plot_changed  2 failed: JSONDecodeError('Extra data: line 3 column 1 (char 619)')
+few_shot_rules       o_henry_sixes_sevens_at_arms_with_morp changed  3 -> adapted  2 plot_changed  1 
+few_shot_rules       o_henry_voice_city_a_comedy_in_rubber  changed  4 -> adapted  4 plot_changed  0 
+few_shot_rules       saki_beasts_cousin_teresa              changed  3 -> adapted  3 plot_changed  0 
+few_shot_rules       saki_beasts_the_dreamer                changed  4 -> adapted  4 plot_changed  0 
+few_shot_rules       saki_beasts_the_romancers              changed  0 -> adapted  0 plot_changed  0 
+few_shot_rules       saki_beasts_the_stake                  changed  0 -> adapted  0 plot_changed  0 
+few_shot_rules       saki_beasts_the_stalled_ox             changed  3 -> adapted  3 plot_changed  0 
+few_shot_rules       scott_viger_the_bobolink               changed  2 -> adapted  2 plot_changed  0 
+few_shot_rules       lawson_billy_boils_the_shearing_of_the changed  2 -> adapted  2 plot_changed  0 
+few_shot_rules       lawson_billy_boils_she_wouldn_t_speak  changed  0 -> adapted  0 plot_changed  0 
+few_shot_rules       lawson_billy_boils_bogg_of_geebung     changed  1 -> adapted  0 plot_changed  1 
+few_shot_rules       lawson_billy_boils_an_unfinished_love_ changed  1 -> adapted  0 plot_changed  1 
+few_shot_rules       barrie_auld_licht_the_schoolhouse      changed  3 -> adapted  2 plot_changed  1 
+few_shot_rules       grimm_king_grisly_beard                changed  0 -> adapted  0 plot_changed  0 
+few_shot_rules       grimm_sweetheart_roland                changed  1 -> adapted  1 plot_changed  0 
+few_shot_rules       grimm_the_turnip                       changed  2 -> adapted  2 plot_changed  0 
+few_shot_rules       lawson_billy_boils_an_old_mate_of_your changed  4 -> adapted  3 plot_changed  1 
+few_shot_rules       o_henry_the_love_philtre_of_ikey_schoe changed  0 -> adapted  0 plot_changed  0 
+few_shot_rules       o_henry_trimmed_lamp_the_pendulum      changed  2 -> adapted  2 plot_changed  0 
+few_shot_rules       o_henry_voice_city_the_easter_of_the_s changed  1 -> adapted  1 plot_changed  0 
+few_shot_rules       saki_beasts_laura                      changed  5 -> adapted  5 plot_changed  0 
+few_shot_rules       saki_beasts_the_quince_tree            changed  0 -> adapted  0 plot_changed  0 
+pipeline             andersen_the_swineherd                 changed  3 -> adapted  3 plot_changed  0 
+pipeline             grimm_clever_gretel                    changed  1 -> adapted  1 plot_changed  0 
+pipeline             grimm_the_white_snake                  changed  1 -> adapted  1 plot_changed  0 
+pipeline             grimm_briar_rose                       changed  2 -> adapted  2 plot_changed  0 
+pipeline             grimm_old_sultan                       changed  0 -> adapted  0 plot_changed  0 
+pipeline             twain_aurelia_s_unfortunate_young_man  changed  1 -> adapted  1 plot_changed  0 
+pipeline             twain_mr_bloke_s_item                  changed  2 -> adapted  2 plot_changed  0 
+pipeline             o_henry_memoirs_of_a_yellow_dog        changed  2 -> adapted  1 plot_changed  1 
+pipeline             o_henry_sixes_sevens_at_arms_with_morp changed  3 -> adapted  3 plot_changed  0 
+pipeline             o_henry_voice_city_a_comedy_in_rubber  changed  2 -> adapted  2 plot_changed  0 
+pipeline             saki_beasts_cousin_teresa              changed  0 -> adapted  0 plot_changed  0 
+pipeline             saki_beasts_the_dreamer                changed  4 -> adapted  4 plot_changed  0 
+pipeline             saki_beasts_the_romancers              changed  0 -> adapted  0 plot_changed  0 
+pipeline             saki_beasts_the_stake                  changed  2 -> adapted  2 plot_changed  0 
+pipeline             saki_beasts_the_stalled_ox             changed  1 -> adapted  1 plot_changed  0 
+pipeline             scott_viger_the_bobolink               changed  0 -> adapted  0 plot_changed  0 
+pipeline             lawson_billy_boils_the_shearing_of_the changed  1 -> adapted  1 plot_changed  0 
+pipeline             lawson_billy_boils_she_wouldn_t_speak  changed  2 -> adapted  2 plot_changed  0 
+pipeline             lawson_billy_boils_bogg_of_geebung     changed  0 -> adapted  0 plot_changed  0 
+pipeline             lawson_billy_boils_an_unfinished_love_ changed  3 -> adapted  2 plot_changed  1 
+pipeline             barrie_auld_licht_the_schoolhouse      changed  3 -> adapted  2 plot_changed  1 
+pipeline             grimm_king_grisly_beard                changed  1 -> adapted  1 plot_changed  0 
+pipeline             grimm_sweetheart_roland                changed  1 -> adapted  1 plot_changed  0 
+pipeline             grimm_the_turnip                       changed  2 -> adapted  1 plot_changed  1 
+pipeline             lawson_billy_boils_an_old_mate_of_your changed  5 -> adapted  5 plot_changed  0 
+pipeline             o_henry_the_love_philtre_of_ikey_schoe changed  3 -> adapted  3 plot_changed  0 
+pipeline             o_henry_trimmed_lamp_the_pendulum      changed  0 -> adapted  0 plot_changed  0 
+pipeline             o_henry_voice_city_the_easter_of_the_s changed  2 -> adapted  2 plot_changed  0 
+pipeline             saki_beasts_laura                      changed  4 -> adapted  4 plot_changed  0 
+pipeline             saki_beasts_the_quince_tree            changed  0 -> adapted  0 plot_changed  0 
+pipeline_critic      andersen_the_swineherd                 changed  6 -> adapted  6 plot_changed  0 
+pipeline_critic      grimm_clever_gretel                    changed  3 -> adapted  1 plot_changed  2 
+pipeline_critic      grimm_the_white_snake                  changed  1 -> adapted  1 plot_changed  0 
+pipeline_critic      grimm_briar_rose                       changed  5 -> adapted  5 plot_changed  0 
+pipeline_critic      grimm_old_sultan                       changed  2 -> adapted  2 plot_changed  0 
+pipeline_critic      twain_aurelia_s_unfortunate_young_man  changed  0 -> adapted  0 plot_changed  0 
+pipeline_critic      twain_mr_bloke_s_item                  changed  2 -> adapted  2 plot_changed  0 
+pipeline_critic      o_henry_memoirs_of_a_yellow_dog        changed  2 -> adapted  2 plot_changed  0 
+pipeline_critic      o_henry_sixes_sevens_at_arms_with_morp changed  3 -> adapted  3 plot_changed  0 
+pipeline_critic      o_henry_voice_city_a_comedy_in_rubber  changed  2 -> adapted  2 plot_changed  0 
+pipeline_critic      saki_beasts_cousin_teresa              changed  2 -> adapted  1 plot_changed  1 
+pipeline_critic      saki_beasts_the_dreamer                changed  4 -> adapted  4 plot_changed  0 
+pipeline_critic      saki_beasts_the_romancers              changed  2 -> adapted  1 plot_changed  1 
+pipeline_critic      saki_beasts_the_stake                  changed  1 -> adapted  1 plot_changed  0 
+pipeline_critic      saki_beasts_the_stalled_ox             changed  0 -> adapted  0 plot_changed  0 
+pipeline_critic      scott_viger_the_bobolink               changed  0 -> adapted  0 plot_changed  0 
+pipeline_critic      lawson_billy_boils_the_shearing_of_the changed  1 -> adapted  1 plot_changed  0 
+pipeline_critic      lawson_billy_boils_she_wouldn_t_speak  changed  2 -> adapted  1 plot_changed  1 
+pipeline_critic      lawson_billy_boils_bogg_of_geebung     changed  2 -> adapted  2 plot_changed  0 
+pipeline_critic      lawson_billy_boils_an_unfinished_love_ changed  3 -> adapted  2 plot_changed  1 
+pipeline_critic      barrie_auld_licht_the_schoolhouse      changed  3 -> adapted  2 plot_changed  1 
+pipeline_critic      grimm_king_grisly_beard                changed  2 -> adapted  2 plot_changed  0 
+pipeline_critic      grimm_sweetheart_roland                changed  2 -> adapted  2 plot_changed  0 
+pipeline_critic      grimm_the_turnip                       changed  3 -> adapted  3 plot_changed  0 
+pipeline_critic      lawson_billy_boils_an_old_mate_of_your changed  5 -> adapted  4 plot_changed  1 
+pipeline_critic      o_henry_the_love_philtre_of_ikey_schoe changed  3 -> adapted  3 plot_changed  0 
+pipeline_critic      o_henry_trimmed_lamp_the_pendulum      changed  0 -> adapted  0 plot_changed  0 
+pipeline_critic      o_henry_voice_city_the_easter_of_the_s changed  3 -> adapted  3 plot_changed  0 
+pipeline_critic      saki_beasts_laura                      changed  6 -> adapted  5 plot_changed  1 
+pipeline_critic      saki_beasts_the_quince_tree            changed  0 -> adapted  0 plot_changed  0 
+{'system': 'zero_shot', 'stories': 30, 'kept': 0.867, 'adapted': 0.127, 'kept_or_adapted': 0.993, 'plot_changed': 0.007, 'missing': 0.0}
+{'system': 'few_shot', 'stories': 30, 'kept': 0.79, 'adapted': 0.187, 'kept_or_adapted': 0.977, 'plot_changed': 0.013, 'missing': 0.01}
+{'system': 'few_shot_rules', 'stories': 29, 'kept': 0.8, 'adapted': 0.166, 'kept_or_adapted': 0.966, 'plot_changed': 0.031, 'missing': 0.003}
+{'system': 'pipeline', 'stories': 29, 'kept': 0.803, 'adapted': 0.162, 'kept_or_adapted': 0.966, 'plot_changed': 0.014, 'missing': 0.021}
+{'system': 'pipeline_critic', 'stories': 30, 'kept': 0.74, 'adapted': 0.203, 'kept_or_adapted': 0.943, 'plot_changed': 0.03, 'missing': 0.027}
+written Result/qa_sonnet_20261120-1145/summary_resolved.csv

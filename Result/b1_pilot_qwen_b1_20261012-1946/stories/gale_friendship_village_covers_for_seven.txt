@@ -1,0 +1,297 @@
+STORY: gale_friendship_village_covers_for_seven
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b1
+SETTING: S7 · a village in Uttar Pradesh · present-day
+WORDS: source 1595, adapted 1240   COST: $0.0000
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Here are 4 worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+EXAMPLE 1
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: THE OLD MAN AND HIS GRANDSON
+
+ORIGINAL STORY:
+There was once a very old man, whose eyes had become dim, his ears dull of hearing, his knees trembled, and when he sat at table he could hardly hold the spoon, and spilt the broth upon the table-cloth or let it run out of his mouth. His son and his son’s wife were disgusted at this, so the old grandfather at last had to sit in the corner behind the stove, and they gave him his food in an earthenware bowl, and not even enough of it. And he used to look towards the table with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they brought him a wooden bowl for a few half-pence, out of which he had to eat.
+
+They were once sitting thus when the little grandson of four years old began to gather together some bits of wood upon the ground. ‘What are you doing there?’ asked the father. ‘I am making a little trough,’ answered the child, ‘for father and mother to eat out of when I am big.’
+
+The man and his wife looked at each other for a while, and presently began to cry. Then they took the old grandfather to the table, and henceforth always let him eat with them, and likewise said nothing if he did spill a little of anything.
+
+ADAPTATION:
+TITLE: Dadaji and His Grandson
+
+There was once a very old man in a village in Uttar Pradesh, and everyone called him Dadaji. His eyes had grown dim, his ears dull of hearing, and his knees trembled. When he sat down to eat he could hardly hold the spoon, and he spilt the dal on the mat or let it run out of his mouth. His son and his son's wife were disgusted at this, so at last Dadaji had to sit in a corner near the chulha, and they gave him his food in an old clay bowl, and not even enough of it. He used to look towards the others with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they bought him a battered tin bowl for a few rupees, and he had to eat out of that.
+
+They were sitting like this one day when their little grandson, four years old, began to gather bits of wood and a little mud together on the ground. ‘What are you doing there?’ asked his father. ‘I am making a little trough,’ answered the child, ‘like the one for our buffalo. Papa and Mummy can eat from it when I am big.’
+
+The man and his wife looked at each other for a while, and then they began to cry. They took Dadaji to the mat and seated him between them, and from that day he always ate with them, and nobody said a word if he spilt a little.
+
+EXAMPLE 2
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Real Princess
+
+ORIGINAL STORY:
+There was once a Prince who wished to marry a Princess; but then she must be a real Princess. He travelled all over the world in hopes of finding such a lady; but there was always something wrong. Princesses he found in plenty; but whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a real Princess for his wife.
+
+One evening a fearful tempest arose, it thundered and lightened, and the rain poured down from the sky in torrents: besides, it was as dark as pitch. All at once there was heard a violent knocking at the door, and the old King, the Prince's father, went out himself to open it.
+
+It was a Princess who was standing outside the door. What with the rain and the wind, she was in a sad condition; the water trickled down from her hair, and her clothes clung to her body. She said she was a real Princess.
+
+“Ah! we shall soon see that!” thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead. She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+Upon this bed the Princess was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!”
+
+Now it was plain that the lady must be a real Princess, since she had been able to feel the three little peas through the twenty mattresses and twenty feather beds. None but a real Princess could have had such a delicate sense of feeling.
+
+The Prince accordingly made her his wife; being now convinced that he had found a real Princess. The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+Wasn't this a lady of real delicacy?
+
+ADAPTATION:
+TITLE: The True Rajkumari
+
+There was once a Rajkumar who wished to marry a rajkumari, but she must be a true rajkumari. He travelled through all the kingdoms of the land in the hope of finding such a lady, but there was always something wrong. Rajkumaris he found in plenty, but whether they were true rajkumaris he could not decide, for now one thing and now another seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a true rajkumari for his wife.
+
+One evening a fearful storm broke over the kingdom. It thundered and lightened, the monsoon rain poured down in torrents, and it was as dark as pitch. All at once there was a violent knocking at the palace gate, and the old Raja, the Rajkumar’s father, went out himself to open it.
+
+A young woman was standing outside. What with the rain and the wind she was in a sad condition: the water trickled down from her hair, and her dupatta and her clothes clung to her body. She said she was a true rajkumari.
+
+“Ah! we shall soon see that!” thought the old Rajmata. But she said not a word of what she meant to do. She went quietly into the guest chamber, took all the bedding off the bed, and laid three little peas on the bedstead. Over the peas she piled twenty gaddas, one upon another, and over the gaddas she spread twenty soft razais.
+
+On this bed the young woman was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night. I do not know what was in my bed, but there was something hard under me, and I am black and blue all over. It has hurt me so much!”
+
+Now it was plain that she must be a true rajkumari, since she had felt the three little peas through twenty gaddas and twenty razais. None but a true rajkumari could have such delicate skin.
+
+The Rajkumar accordingly made her his wife, being now sure that he had found a true rajkumari. The three peas were put away in the palace toshakhana, where they can still be seen, unless somebody has lost them.
+
+Was she not a lady of truly delicate feeling?
+
+EXAMPLE 3
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Garage Sale
+
+ORIGINAL STORY:
+Ellie Brooks had been planning the garage sale for two weeks. On Saturday morning she dragged a folding table to the end of the driveway, covered it with a checked cloth, and laid out everything her mother had agreed she could sell: three stuffed bears, a box of paperbacks, a lamp with a crooked shade, and a jar of pencils. She wrote a price on each thing in her neatest handwriting and put a pitcher of lemonade at the end for anyone who stopped. She needed twenty dollars. Her grandfather’s birthday was on Tuesday, and she wanted to buy him the book of bird pictures he had been admiring in the window of the bookshop on Main Street.
+
+By ten o’clock the neighbours were wandering past. Mrs. Pratt bought a bear for a dollar and said the lemonade was a bit sour. A boy from down the street haggled over the paperbacks until Ellie gave in at two dollars. By noon she had fifteen dollars and the cloth was nearly bare.
+
+Then her mother came out of the garage carrying an old record player in a worn brown case. “This was in the wrong box,” she said. “Let’s get it out of the way. Put five dollars on it.”
+
+Ellie did not look at it closely. A man walked up, Mr. Hollis from the corner house, who never smiled and always complained about the leaves from her family’s tree landing on his lawn. He paid the five dollars without a word, tucked the case under his arm, and went home.
+
+That evening Ellie counted her money and found twenty dollars. She did a little dance in the kitchen. Then her mother went pale. “That record player was your grandfather’s,” she said. “He has been looking for it for years.”
+
+The next morning, before breakfast, there was a knock at the door. Mr. Hollis stood on the porch holding the brown case. “I saw a name scratched inside the lid,” he said gruffly. “Thought someone would want it back.” Ellie held out the five dollars, but he would not take them. He left before she could thank him.
+
+ADAPTATION:
+TITLE: Pinki and Nanaji’s Gramophone
+
+Pinki Gupta had been waiting two weeks for the Diwali safai. Every year the storeroom was emptied, and every year Mummy let the children keep the raddi money. This year Pinki needed one hundred and fifty rupees. Nanaji’s birthday fell on Tuesday, and his eyes had grown too weak for the small print of his old Ramcharitmanas. She wanted to buy him the big-print one from the Gita Press shop near the clock tower.
+
+On Saturday she tied the old newspapers into bundles, collected the empty bottles, a broken pressure-cooker lid and a bent table lamp, and stacked her outgrown comics on top. Then she sat on the step to wait.
+
+The kabadiwala came down the lane at eleven, calling “Raddi-wala! Purana saaman!” from his cycle. Rafiq chacha was a thin, unsmiling man who had bought the Guptas’ newspapers for twelve years and complained every time about the stairs. He hung his scale from the verandah hook. “Twelve rupees a kilo,” he said. “Fourteen,” said Pinki, watching the needle as Mummy had taught her. He grunted and wrote six kilos in his notebook. When the bottles and the iron were weighed too, she had seventy rupees.
+
+Then Mummy came out of the storeroom with an old gramophone in a cracked brown case. “This is only taking up space,” she said. “Put it with the iron.” Rafiq chacha turned it over once, weighed it with the rest, counted out eighty rupees without a word, tied the case onto his carrier and pedalled away.
+
+That evening Pinki counted her money twice: exactly one hundred and fifty rupees. She was dancing round the kitchen when Mummy stopped, the rolling pin still in her hand. “That gramophone was Nanaji’s,” she said. “From his wedding. He asked about it only last Holi.”
+
+Next morning, before anyone had had tea, there was a knock. Rafiq chacha stood at the door with the brown case. “There is a name written inside the lid,” he said. “This is not kabad.” Pinki held out his eighty rupees. He would not take them. Mummy would not let him leave empty-handed either, and pressed a box of Diwali mithai into his hands. He took it, grumbled that the stairs got worse every year, and was gone before Pinki could say thank you.
+
+EXAMPLE 4
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Carving Knife
+
+ORIGINAL STORY:
+Every November, Margaret Cole wrote her son the same short letter: dinner at four, the usual table, the usual pie. For three years Daniel had not answered. He had walked out of the family hardware store in Ohio the day his father called his music “a hobby for children,” and he had been playing in a bar band in Chicago ever since.
+
+This year the letter was different. “Your father fell off the ladder in September,” his mother wrote. “He is all right, but his hands shake now. He says he will carve the turkey anyway. He won’t let anyone else do it.”
+
+Daniel read it twice and put it in a drawer.
+
+On Thanksgiving morning the snow came early. The highway was slow, and by the time he turned into the gravel drive the windows were lit and the family was already sitting down. Through the glass he saw his father stand, pick up the carving knife, and set it down again because his hand would not keep still.
+
+His sister Amy saw Daniel first. She did not say anything; she just got up and opened the door. The room went quiet. His mother put her napkin to her mouth.
+
+His father looked at him for a long moment. Then he held out the knife, handle first.
+
+Daniel carved. He made a mess of the first slices, the way his father always said he would, and nobody mentioned it.
+
+When the pie came out they went round the table, as they always did, each saying what they were thankful for. Amy was thankful for her new job. His mother could not finish her sentence. Daniel said he was thankful for the drive.
+
+His father went last. He cleared his throat and looked at his plate.
+
+“I’m thankful the roads were clear,” he said.
+
+The roads had not been clear. Everyone at the table knew exactly what he meant.
+
+ADAPTATION:
+TITLE: Papa’s Daura
+
+Every year, a week before Chhath, Maa sent Manish the same short message: the ghat, the dates, the thekua she would make. For three years Manish had not answered. He had walked out of the family hardware shop in Ballia the day Papa called his singing “naach-gaana for idle boys,” and he had been singing at weddings and stage shows in Delhi ever since.
+
+This year the message was different. “Your Papa fell from the ladder in the shop in Bhado,” Maa said. “He is all right, but his back is weak now. He says he will carry the daura to the ghat anyway. He won’t let anyone else touch it.”
+
+Manish listened to it twice and put the phone face down.
+
+On the day of the evening arghya the Chhath trains were packed to the doors. He stood most of the way from Delhi, and by the time he reached the Ganga ghat the sun was low and the family was already at the water. Through the crowd he saw Papa bend to lift the bamboo daura, heavy with sugarcane, fruit and thekua, and set it down again because his back would not straighten.
+
+His sister Rinki saw Manish first. She did not say anything; she just took his bag. Maa stood in the river with her hands folded and the end of her sari to her mouth.
+
+Papa looked at him for a long moment. Then he stepped back from the daura and nodded at it.
+
+Manish lifted it onto his head. He held it crooked at first, the sugarcane tipping, the way Papa always said he would, and nobody mentioned it.
+
+Next morning, after the dawn arghya, the family sat on the ghat steps sharing thekua, and the relatives asked each of them their news. Rinki had a new job at the bank. Maa could not finish her sentence. Manish said the train had been very crowded.
+
+Papa was asked last. He broke a thekua in half and looked at the river.
+
+“Train was on time this year,” he said.
+
+No train is on time at Chhath. Everyone on the steps knew exactly what he meant.
+
+Now the story to adapt.
+
+Adapt the story below for this cultural setting.
+
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: Covers for Seven
+
+STORY:
+"We'll set the table for seven folks," said Calliope, at my house on Thanksgiving morning.
+
+"Seven!" I echoed. "But where in the world did you ever find seven, Calliope?"
+
+"I found 'em," she answered. "I knew I could find hungry folks to do for if I tried, an' I found 'em. You'll see. I sha'n't say another word. They'll be here by twelve, sharp. Did the turkey come?"
+
+Yes, the turkey had come, and almost as she spoke the dear Liberty sisters arrived to dress and stuff it, and to make ready the pan of custard, and to "stir up" the sunshine cake. I could guess how the pleasant bustle in my kitchen would hurt them by its holiday air, and I carried them off to see my Cloth-o'-Gold rose which had opened in the night, to the very crimson heart of it. And I told them of the seven guests whom, after all, Calliope had actually contrived to marshal to her dinner. And in the midst of our almost gay speculation on this, they went at their share of the task.
+
+The three moved about their offices gravely at first, Libbie Liberty keeping her back to us as she worked, Miss Viny scrupulously intent on the delicate clatter of the egg-beater, Miss Lucy with eyes downcast on the sage she rolled. I noted how Calliope made little excuses to pass near each of them, with now a touch of the hand and now a pat on a shoulder, and all the while she talked briskly of ways and means and recipes, and should there be onions in the dressing or should there not be? We took a vote on this and were about to chop the onions in when Mis' Holcomb's little maid arrived at my kitchen door with a bowl of oysters which Mis' Holcomb had had left from the 'scallop, an' wouldn't we like 'em in the stuffin'? Roast turkey stuffed with oysters! I saw Libbie Liberty's eyes brighten so delightedly that I brought out a jar of seedless raisins and another of preserved cherries to add to the custard, and then a bag of sweet almonds to be blanched and split for the cake o' sunshine. Surely, one of us said, the seven guests could be preparing for their Thanksgiving dinner with no more zest than we were putting into that dinner for their sakes.
+
+"Seven guests!" we said over and again. "Calliope, how did you do it? When everybody says there's nobody in Friendship that's either sick or poor?"
+
+"Nobody sick, nobody poor!" Calliope exclaimed, piling a dish with watermelon pickles. "Land, you might think that was the town motto. Well, the town don't know everything. Don't you ask me so many questions."
+
+Before eleven o'clock Mis' Mayor Uppers tapped at my back door, with two deep-dish cherry pies in a basket, and a row of her delicate, feathery sponge cakes and a jar of pineapple and pie-plant preserves "to chink in." She drew a deep breath and stood looking about the kitchen.
+
+"Throw off your things an' help, Mis' Uppers," Calliope admonished her, one hand on the cellar door. "I'm just goin' down for some sweet potatoes Mis' Holcomb sent over this morning, an' you might get 'em ready, if you will. We ain't goin' to let you off now, spite of what you've done for us."
+
+So Mis' Mayor Uppers hung up her shawl and washed the sweet potatoes. And my kitchen was fragrant with spices and flavourings and an odorous oven, and there was no end of savoury business to be at. I found myself glad of the interest of these others in the day and glad of the stirring in my lonely house. Even if their bustle could not lessen my own loneliness, it was pleasant, I said to myself, to see them quicken with interest; and the whole affair entertained my infinite leisure. After all, I was not required to be thankful. I merely loaned my house, cosey in its glittering drifts of turkey feathers, and the day was no more and no less to me than before, though I own that I did feel more than an amused interest in Calliope's guests. Whom, in Friendship, had she found "to do for," I detected myself speculating with real interest as in the dining room, with one and another to help me, I made ready my table. My prettiest dishes and silver, the Cloth-o'-Gold rose, and my yellow-shaded candles made little auxiliary welcomes. Whoever Calliope's guests were, we would do them honour and give them the best we had. And in the midst of all came from the City the box with my gift of hothouse fruit and a rosebud for every plate.
+
+"Calliope!" I cried, as I went back to the kitchen, "Calliope, it's nearly twelve now. Tell us who the guests are, or we won't finish dinner!"
+
+Calliope laughed and shook her head and opened the door for Mis' Holcomb-that-was-Mame-Bliss, who entered, followed by her little maid, both laden with good things.
+
+"I prepared for seven," Mis' Holcomb said. "That was the word you sent me--but where you got your seven sick an' poor in Friendship beats me. I'll stay an' help for a while--but to me it all seems like so much monkey work."
+
+We worked with a will that last half-hour, and the spirit of the kitchen came upon them all. I watched them, amused and pleased at Mis' Mayor Uppers's flushed anxiety over the sweet potatoes, at Libbie Liberty furiously basting the turkey, and at Miss Lucy exclaiming with delight as she unwrapped the rosebuds from their moss. But I think that Mis' Holcomb pleased me most, for with the utensils of housewifery in her hands she seemed utterly to have forgotten that there is no use in anything at all. This was not wonderful in the presence of such a feathery cream of mashed potatoes and such aromatic coffee as she made. _There_ was something to tie to. Those were real, at any rate, and beyond all seeming.
+
+Just before twelve Calliope caught off her apron and pulled down her sleeves.
+
+"Now," she said, "I'm going to welcome the guests. I can--can't I?" she begged me. "Everything's all ready but putting on. I won't need to come out here again; when I ring the bell on the sideboard, dish it up an' bring it in, all together--turkey ahead an' vegetables followin'. Mis' Holcomb, you help 'em, won't you? An' then you can leave if you want. Talk about an old-fashion' Thanksgivin'. My!"
+
+"Who _has_ she got?" Libbie Liberty burst out, basting the turkey. "I declare, I'm nervous as a witch, I'm so curious!"
+
+And then the clock struck twelve, and a minute after we heard Calliope tinkle a silvery summons on the call-bell.
+
+I remember that it was Mis' Holcomb herself--to whom nothing mattered--who rather lost her head as we served our feast, and who was about putting in dishes both her oysters and her macaroni instead of carrying in the fair, brown, smoking bake pans. But at last we were ready--Mis' Holcomb at our head with the turkey, the others following with both hands filled, and I with the coffee-pot. As they gave the signal to start, something--it may have been the mystery before us, or the good things about us, or the mere look of the Thanksgiving snow on the window-sills--seemed to catch at the hearts of them all, and they laughed a little, almost joyously, those five for whom joy had seemed done, and I found myself laughing too.
+
+So we six filed into the dining room to serve whomever Calliope had found "to do for." I wonder that I had not guessed before. There stood Calliope at the foot of the table, with its lighted candles and its Cloth-o'-Gold rose, and the other six chairs were quite vacant.
+
+"Sit down!" Calliope cried to us, with tears and laughter in her voice. "Sit down, all six of you. Don't you see? Didn't you know? Ain't we soul-sick an' soul-hungry, all of us? An' I tell you, this is goin' to do our souls good--an' our stomachs too!"
+
+Nobody dropped anything, even in the flood of our amazement. We managed to get our savoury burden on the table, and some way we found ourselves in the chairs--I at the head of my table where Calliope led me. And we all talked at once, exclaiming and questioning, with sudden thanksgiving in our hearts that in the world such things may be.
+
+"I was hungry an' sick," Calliope was telling, "for an old-fashion' Thanksgivin'--or anything that'd smooth life out some. But I says to myself, 'It looks like God had afflicted us by not givin' us anybody to do for.' An' then I started out to find some poor an' some sick--an' each one o' you knows what I found. An' I ask' myself before I got home that day, 'Why not them an' me?' There's lots o' kinds o' things to do on Thanksgivin' Day. Are you ever goin' to forgive me?"
+
+I think that we all answered at once. But what we all meant was what Mis' Holcomb-that-was-Mame-Bliss said, as she sat flushed and smiling behind the coffee-cups:--
+
+"I declare, I feel something like I ain't felt since I don't know when!"
+
+And Calliope nodded at her.
+
+"I guess that's your soul, Mame Bliss," she said. "You can always feel it if you go to work an' act as if you got one. I'll take my coffee clear."
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+Seven Plates for Seven
+
+======================================================================
+ADAPTED STORY
+======================================================================
+"We'll set the table for seven," said Champa Didi, at my house on Diwali morning.
+
+"Seven!" I echoed. "But where in the world did you find seven people, Didi?"
+
+"I found them," she answered. "I knew I could find hungry folks to feed if I tried, and I did. You'll see. I won’t say another word. They’ll be here by twelve, sharp. Did the mutton come?"
+
+Yes, the mutton had come, and almost as she spoke, the three widows from the temple lane arrived to help—Bauni, Murti Maa, and Lalita Maa—to marinate the meat, knead the atta for pooris, and stir the kheer on low flame. I could guess how the festive bustle in my kitchen might stir sorrow in their hearts, and so I took them to see the one golden champa bloom that had opened overnight, its petals soft as silk. I told them about the seven guests Champa Didi had somehow gathered for Diwali dinner. As we spoke, their hands moved with quiet care, and the mood lifted.
+
+At first they worked in silence—Bauni grinding spices with her back turned, Murti Maa beating the curds just so, Lalita Maa folding pooris with downcast eyes. I noticed how Champa Didi kept passing near each one—adjusting a pallu, touching a hand, smoothing hair—and all the while she chattered about recipes: should there be ginger in the mutton? Should the kheer have cardamom or not? We debated, and just as we were about to add saffron, old Mrs. Saxena’s maid arrived at the door with a bowl of homemade paneer. “From yesterday’s Diwali sweets,” she said. “Thought you might use it in the korma.” Mutton with paneer! I saw Bauni’s eyes light up, so I brought out a packet of dry figs, a jar of soaked almonds, and a box of rose petals to mix into the kheer. Surely, one of us said, the seven guests couldn’t be preparing for Diwali with more joy than we were putting into this meal.
+
+"Seven guests!" we kept saying. "Champa Didi, how did you do it? Everyone says no one in our mohalla is hungry or alone on Diwali."
+
+"Nobody hungry, nobody alone!" Champa Didi exclaimed, arranging a plate of achar. "Ha! Sounds like the mohalla slogan. Well, the mohalla doesn’t know everything. Don’t keep asking."
+
+By eleven, Mrs. Mehra from the first floor knocked with two large mithai boxes—gulab jamun, rasgulla, and a tray of besan laddoo—"to fill the gaps." She stood in the doorway, breathing deep.
+
+"Take off your shawl and help, Mrs. Mehra," Champa Didi said, hand on the storeroom door. "I’m just going in for the ghee Mrs. Saxena sent, and you can warm it if you will. We’re not letting you off easy, not after all this."
+
+So Mrs. Mehra rolled up her sleeves and began warming ghee. My kitchen filled with the scent of cumin, cloves, and caramelizing sugar. There was no end to the work, and I found myself glad for their company. Even if their presence couldn’t erase my own quiet sadness, it was good to see them move with purpose. The day had given them something to do, and I, in my idle hours, felt stirred. After all, I wasn’t expected to be joyful. I only lent my house—clean, bright with diyas, and smelling of sandalwood—and the day meant little more to me than before. Yet, I admit, I grew truly curious about Champa Didi’s guests. Who in the mohalla needed feeding? I wondered as I set the dining table with my best crockery, the golden champa in a brass bowl, and diyas in each corner. Whoever they were, we would welcome them with honour. Then came the delivery from the city—the Diwali basket with apples, dates, and a marigold for each plate.
+
+"Champa Didi!" I called, rushing back. "It’s nearly twelve. Tell us who’s coming, or we’ll never finish serving!"
+
+She laughed, shook her head, and opened the door for Mrs. Saxena, who entered with her maid, both carrying sweets and ladoos.
+
+"I prepared for seven," Mrs. Saxena said. "That’s what you told me—but where you found seven poor souls in this mohalla, I can’t imagine. I’ll help a bit—but to me, it all seems like wasteful fuss."
+
+We worked hard those last minutes, and the spirit of the kitchen caught them all. I watched—amused, touched—Mrs. Mehra’s anxious stirring of the kheer, Bauni fiercely basting the mutton, Lalita Maa laughing as she arranged the marigolds. But Mrs. Saxena pleased me most. Once so sharp-tongued, so certain that nothing mattered, now with a ladle in hand, she seemed to forget her bitterness. How could she not? The kheer was rich, the pooris golden, the air thick with warmth. These were real things. They mattered.
+
+Just before twelve, Champa Didi took off her apron and smoothed her sari.
+
+"Now," she said, "I’ll go welcome the guests. Can I? Please?" she asked me. "Everything’s ready. Just ring the bell when it’s time to serve—mutton first, then sides. Mrs. Saxena, you’ll help carry, won’t you? Then you can leave if you wish. Talk about a real Diwali. My!"
+
+"Who _are_ they?" Bauni burst out, basting the mutton. "I’m so nervous, I feel like a bride!"
+
+Then the clock struck twelve, and a minute later we heard Champa Didi’s silver bell tinkle.
+
+I remember it was Mrs. Saxena—she who once said nothing was worth doing—who nearly dropped the tray, rushing to bring both kheer and halwa instead of the mutton. But at last we were ready—Mrs. Saxena leading with the biryani handi, the others behind with bowls full, and me with the thanda doodh. As we moved, something—perhaps the mystery, or the scent of food, or the sight of diyas flickering in the Diwali light—caught in our throats. We laughed, almost joyfully, those five for whom joy had long gone silent. And I found myself laughing too.
+
+So we six entered the dining room to serve the seven Champa Didi had found "to feed." I should have guessed. There she stood at the foot of the table, lit by diyas, the golden champa glowing, and the other six chairs empty.
+
+"Sit down!" Champa Didi cried, tears in her eyes, laughter in her voice. "All six of you—sit! Don’t you see? Didn’t you know? Aren’t we all hungry—inside and out? And I tell you, this will feed our souls as much as our stomachs!"
+
+No one dropped a plate, though we were stunned. We managed to set the food down, somehow found our seats—I at the head, where Champa Didi gently pushed me. And we all spoke at once, asking, exclaiming, our hearts suddenly full of thanks that such things could be.
+
+"I was hungry," Champa Didi said, "for a real Diwali—something to make life feel right again. But I thought, 'God hasn’t given us anyone to care for.' Then I went looking for the poor, the lonely—and each of you knows what I found. And I asked myself, 'Why not us?' There are many ways to celebrate Diwali. Will you ever forgive me?"
+
+I think we all answered at once. But what we truly meant was what Mrs. Saxena said, sitting flushed and smiling behind the glasses of thanda doodh:
+
+"I haven’t felt like this—like I’m alive—since I don’t know when."
+
+Champa Didi nodded.
+
+"That’s your soul, Mame," she said. "You can always feel it—if you start acting like you have one. I’ll take my thanda doodh plain."

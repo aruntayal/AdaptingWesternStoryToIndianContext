@@ -1,0 +1,70 @@
+STORY: lawson_billy_boils_an_unfinished_love_story
+
+== SKELETON ==
+CHARACTERS:
+- Brook (C1): a man returning to his childhood home after many years; romantic interest of Lizzie. Arc: begins emotionally detached and nostalgic, becomes emotionally involved with another person, and ends with a sense of regret and unresolved longing
+- Lizzie (C2): a young woman living and working on a rural property; romantic interest of Brook. Arc: begins emotionally reserved and uncertain, gradually opens up to affection, and ends heartbroken and emotionally overwhelmed
+EVENTS:
+- E1 [S1] Brook returns to his family's former rural property after many years away.
+- E2 [S1] Brook opens a gate to let cattle through, an action that triggers memories of his past. (because of E1)
+- E3 [S2] Lizzie observes Brook struggling with the gate and asks if he is hurt. (because of E2)
+- E4 [S3] Brook and Lizzie sit together in silence, then talk about his upcoming departure. (because of E3)
+- E5 [S4] Brook questions Lizzie about love and kisses her, initiating a romantic connection. (because of E4)
+- E6 [S4] Lizzie agrees to meet Brook again after being pressured by him. (because of E5)
+- E7 [S5] Brook helps Lizzie with farm chores the next morning, and they grow closer through small physical gestures. (because of E6)
+- E8 [S6] Brook continues helping with daily tasks and spends time with Lizzie each evening. (because of E7)
+- E9 [S6] Brook delays his departure for two extra days due to his growing attachment to Lizzie. (because of E8)
+- E10 [S6] Brook and Lizzie say goodbye in private before he leaves. (because of E9)
+- E11 [S6] As the coach departs, Brook sees Lizzie wave and then hide her face in sorrow. (because of E10)
+- E12 [S6] Brook arrives in the city and returns to his usual environment. (because of E11)
+CONFLICT: A man reconnects with a simpler past and forms a sudden emotional bond with a young woman, but must choose between staying and leaving, while she faces the consequences of his decision.
+RESOLUTION: The man leaves, and the woman is left heartbroken, with no resolution to their brief relationship.
+THEME: The fleeting nature of human connection and the lasting impact of unresolved emotions.
+TONE: Melancholic and reflective, with a sense of quiet longing and emotional restraint
+
+== CSIs (21) ==
+scene | span | category | foreignness
+01 | sliprails | material_culture | 3
+01 | native apple-trees | ecology | 3
+01 | stringy-bark | ecology | 3
+01 | selection | institutions | 3
+01 | selector | institutions | 3
+02 | print frock | material_culture | 2
+02 | 'lastic-sides | material_culture | 3
+02 | studying for a school-teacher | social_culture | 2
+03 | homestead | material_culture | 2
+03 | sidling | ecology | 3
+04 | tea | material_culture | 2
+04 | Mis-ter Br-o-o-k-er | names | 1
+04 | Li-i-z-zee-e-e | names | 1
+05 | bails | material_culture | 3
+05 | bark dairy | material_culture | 3
+06 | slop-buckets | material_culture | 3
+06 | pigsty | material_culture | 2
+06 | poddy | material_culture | 3
+06 | oil-drum | material_culture | 2
+06 | coach | material_culture | 2
+06 | private bar | material_culture | 3
+
+== PLAN ==
+- sliprails (sliprails) -> bamboo cattle gate [localization]
+- native apple-trees (native apple-trees) -> mango trees [localization]
+- stringy-bark (stringy-bark) -> peepal tree bark [localization]
+- selection (selection) -> landholding [localization]
+- selector (selector) -> farmer [localization]
+- print frock (print frock) -> cotton salwar kameez [localization]
+- elastic-side boots ('lastic-sides) -> rubber chappals [localization]
+- studying to be school-teacher (studying for a school-teacher) -> B.Ed. student at local college [localization]
+- homestead (homestead) -> walled courtyard house [localization]
+- sidling (sidling) -> muddy footpath [localization]
+- tea (tea) -> kadak chai [localization]
+- Brooker (Mis-ter Br-o-o-k-er) -> Mr. Verma [localization]
+- Lizzie (Li-i-z-zee-e-e) -> Lalita [localization]
+- bails (bails) -> hay bundles [localization]
+- bark dairy (bark dairy) -> clay milk pots [localization]
+- slop-buckets (slop-buckets) -> brass animal feed pails [localization]
+- pigsty: leave out
+- poddy (poddy) -> calf pen [localization]
+- oil-drum (oil-drum) -> repurposed metal drum [localization]
+- coach (coach) -> state transport bus [localization]
+- private bar: leave out

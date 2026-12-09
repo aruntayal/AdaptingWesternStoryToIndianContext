@@ -1,0 +1,35 @@
+collection,stories,warnings
+aesop,82,
+andersen,18,
+grimm,62,
+o_henry,25,
+twain,59,"fuzzy heading match (0.98): 'The Judges “Spirited Woman”' -> ""THE JUDGE'S “SPIRITED WOMAN”"" | title not found, left out: 'Science Vs. Luck'"
+saki_beasts,36,
+chopin_bayou,23,
+london_love,8,
+mansfield_garden,15,
+chekhov_darling,10,
+saki_clovis,28,fuzzy heading match (0.97): 'ACKNOWLEDGMENT' -> 'ACKNOWLEDGEMENT'
+o_henry_trimmed_lamp,25,
+o_henry_voice_city,25,
+o_henry_heart_west,19,
+mansfield_bliss,14,
+jacobs_english_fairy_tales,43,
+jacobs_more_english_fairy,44,"fuzzy heading match (0.92): 'THE BLACK BULL OF NORROWAY' -> 'Black Bull of Norroway' | fuzzy heading match (0.95): ""THE KING 'O THE CATS"" -> ""The King o' the Cats"" | fuzzy heading match (0.98): 'PUDDOCK, MOUSIE AND RATTON' -> 'Puddock, Mousie, and Ratton' | fuzzy heading match (0.92): 'THE PRINCESS OF CANTERBURY' -> 'Princess of Canterbury'"
+wilde_happy_prince,5,
+anderson_winesburg,22,
+chekhov_horse_stealers,22,
+jewett_strangers,11,"body_until not found, nothing cut: 'End of Project Gutenberg'"
+jewett_old_friends,7,"body_until not found, nothing cut: 'End of Project Gutenberg'"
+gale_friendship_village,20,"fuzzy heading match (0.89): 'The Début' -> 'THE DEBUT' | fuzzy heading match (0.96): 'Not as the World Giveth' -> '""NOT AS THE WORLD GIVETH""'"
+gale_love_stories,19,
+lang_blue_fairy,26,
+chopin_acadie,21,
+lawson_billy_boils,52,"fuzzy heading match (0.98): 'His Country--After All' -> 'HIS COUNTRY-AFTER ALL' | fuzzy heading match (0.95): 'That There Dog of Mine' -> ""THAT THERE DOG O' MINE"" | fuzzy heading match (0.89): 'Some Day' -> '“SOME DAY”' | fuzzy heading match (0.92): 'Brummy Usen' -> '“BRUMMY USEN”' | very short story, check the heading match: 'SECOND SERIES' (0 words)"
+o_henry_sixes_sevens,25,
+o_henry_strictly_business,23,
+scott_viger,10,
+barrie_auld_licht,12,
+tolstoy_stories_children,30,"very short story, check the heading match: 'Fables for Children' (4 words) | very short story, check the heading match: 'Stories for Children' (4 words) | very short story, check the heading match: 'Texts for Chapbook' (6 words)"
+dunbar_folks_dixie,12,
+dunbar_strength_gideon,20,"fuzzy heading match (0.98): ""The Case of 'Ca'line"" -> ""THE CASE OF 'CA'LINE'"""

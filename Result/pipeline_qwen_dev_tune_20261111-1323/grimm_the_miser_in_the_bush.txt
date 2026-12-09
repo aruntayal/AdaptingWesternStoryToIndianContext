@@ -1,0 +1,65 @@
+STORY: grimm_the_miser_in_the_bush
+
+== SKELETON ==
+CHARACTERS:
+- servant (C1): a faithful and diligent worker; employer of farmer. Arc: goes from being naive and trusting to using his gifts wisely and gaining confidence and justice
+- farmer (C2): a stingy employer; employee of servant
+- dwarf (C3): a magical being who grants wishes
+- miser (C4): a greedy man who cheats others. Arc: goes from feeling powerful through wealth to being exposed and punished
+- judge (C5): a legal authority. Arc: goes from enforcing unjust judgment to being forced to correct it
+EVENTS:
+- E1 [grimm_the_miser_in_the_bush_01] The servant asks his employer for payment after three years of work.
+- E2 [grimm_the_miser_in_the_bush_01] The employer gives the servant only a small amount of money as payment. (because of E1)
+- E3 [grimm_the_miser_in_the_bush_01] The servant meets a dwarf and gives him all his money out of pity. (because of E2)
+- E4 [grimm_the_miser_in_the_bush_01] The dwarf rewards the servant with three magical wishes. (because of E3)
+- E5 [grimm_the_miser_in_the_bush_01] The servant uses his wishes to receive a magical bow, fiddle, and the power to have his requests granted. (because of E4)
+- E6 [grimm_the_miser_in_the_bush_02] The servant uses the bow to shoot down a bird for the miser. (because of E5)
+- E7 [grimm_the_miser_in_the_bush_02] The servant uses the fiddle to force the miser to dance in a thorny bush, damaging his clothes and body. (because of E6)
+- E8 [grimm_the_miser_in_the_bush_02] The miser offers money to stop dancing, and the servant accepts a large sum in exchange for stopping. (because of E7)
+- E9 [grimm_the_miser_in_the_bush_03] The miser reports the servant to the judge, falsely claiming he was robbed and beaten. (because of E8)
+- E10 [grimm_the_miser_in_the_bush_03] The judge orders the servant to be executed without fair trial. (because of E9)
+- E11 [grimm_the_miser_in_the_bush_03] The servant asks to play the fiddle one last time before execution. (because of E10)
+- E12 [grimm_the_miser_in_the_bush_03] The miser begs the judge not to allow the fiddle to be played. (because of E11)
+- E13 [grimm_the_miser_in_the_bush_04] The servant plays the fiddle, causing everyone present to start dancing uncontrollably. (because of E11)
+- E14 [grimm_the_miser_in_the_bush_04] The judge promises the servant his life and the return of the money to stop the dancing. (because of E13)
+- E15 [grimm_the_miser_in_the_bush_04] The servant demands the miser confess the truth about the money. (because of E14)
+- E16 [grimm_the_miser_in_the_bush_04] The miser admits in public that he stole the money and that the servant earned it. (because of E15)
+- E17 [grimm_the_miser_in_the_bush_04] The servant stops playing, freeing everyone from dancing. (because of E16)
+- E18 [grimm_the_miser_in_the_bush_04] The miser is left to face punishment while the servant goes free. (because of E17)
+CONFLICT: A kind but naive man is cheated and then falsely accused by a greedy man who seeks revenge after being humiliated.
+RESOLUTION: The man uses his magical gifts to expose the truth, secure his freedom, and ensure the greedy man is punished.
+THEME: Justice and honesty ultimately prevail over greed and deceit.
+TONE: Moralistic and slightly humorous, with a focus on poetic justice.
+
+== CSIs (14) ==
+scene | span | category | foreignness
+01 | threepence | currency_units | 3
+01 | penny | currency_units | 3
+01 | countryman | social_culture | 2
+01 | dwarf | ecology | 2
+01 | fiddle | material_culture | 3
+01 | bow | material_culture | 2
+02 | thrush | ecology | 3
+02 | florins | currency_units | 3
+03 | judge | institutions | 1
+03 | gallows | institutions | 3
+03 | My Lord Judge | social_norms | 2
+04 | clerks | institutions | 2
+04 | jailer | institutions | 2
+04 | hangman | institutions | 3
+
+== PLAN ==
+- threepence (threepence) -> paise [localization]
+- penny (penny) -> paise [localization]
+- countryman: keep
+- dwarf (dwarf) -> yaksha [transformation]
+- fiddle (fiddle) -> been [localization]
+- bow (bow) -> dhanush [localization]
+- thrush (thrush) -> maina [localization]
+- florin (florins) -> rupees [localization]
+- judge: keep
+- gallows (gallows) -> kuchal [transformation]
+- My Lord Judge (My Lord Judge) -> Huzoor Qazi Sahib [localization]
+- clerks (clerks) -> munshis [localization]
+- jailer (jailer) -> phaujdar [localization]
+- hangman: leave out

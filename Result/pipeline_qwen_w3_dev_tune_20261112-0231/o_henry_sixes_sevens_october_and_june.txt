@@ -1,0 +1,61 @@
+STORY: o_henry_sixes_sevens_october_and_june
+
+== SKELETON ==
+CHARACTERS:
+- The Captain (C1): a young man who believes he is older and more experienced; romantic interest of Theodora Deming. Arc: learns the truth about his own age and realizes his misconception about maturity and love
+- Theodora Deming (C2): a woman who receives a marriage proposal; object of affection of The Captain
+EVENTS:
+- E1 [o_henry_sixes_sevens_october_and_june_01] The Captain reads a letter in which the woman declines his marriage proposal due to their age difference.
+- E2 [o_henry_sixes_sevens_october_and_june_01] The Captain reflects on his strength, status, and love, believing these outweigh the age gap. (because of E1)
+- E3 [o_henry_sixes_sevens_october_and_june_02] The Captain decides to travel to see the woman in person to persuade her to reconsider. (because of E2)
+- E4 [o_henry_sixes_sevens_october_and_june_02] The Captain arrives at the woman's home and meets her outside in the evening. (because of E3)
+- E5 [o_henry_sixes_sevens_october_and_june_02] The Captain asks the woman to reconsider her decision to reject his proposal. (because of E4)
+- E6 [o_henry_sixes_sevens_october_and_june_02] The woman politely but firmly refuses, citing their age difference as a barrier to long-term happiness. (because of E5)
+- E7 [o_henry_sixes_sevens_october_and_june_03] The woman comforts the Captain, expressing affection but maintaining her decision. (because of E6)
+- E8 [o_henry_sixes_sevens_october_and_june_03] The Captain accepts defeat and prepares to leave. (because of E7)
+- E9 [o_henry_sixes_sevens_october_and_june_03] The Captain returns home and begins dressing for dinner. (because of E8)
+- E10 [o_henry_sixes_sevens_october_and_june_03] The Captain reflects on the woman's words and begins to agree with her reasoning. (because of E9)
+- E11 [o_henry_sixes_sevens_october_and_june_03] The Captain realizes he is only nineteen and has mistaken his youth for maturity. (because of E10)
+CONFLICT: A young man believes he is older and mature enough to marry a woman who rejects him due to their age difference, not realizing he is actually much younger than he thinks.
+RESOLUTION: The man comes to understand that he is only nineteen and that his perception of himself was mistaken, leading him to accept the woman's decision.
+THEME: Self-perception and maturity are not always aligned with age, and honest reflection can lead to personal growth.
+TONE: Gentle irony with a touch of humor and melancholy
+
+== CSIs (17) ==
+scene | span | category | foreignness
+01 | The Captain | names | 2
+01 | his sword | material_culture | 3
+01 | uniform | material_culture | 2
+01 | war’s alarms | social_culture | 3
+02 | Theodora Deming | names | 1
+02 | Southern town in Tennessee | names | 2
+02 | porticoed old mansion | material_culture | 3
+02 | gravelled walk | material_culture | 3
+02 | Theo | names | 1
+02 | boys in blue | names | 3
+02 | Fate and Father Time | slang_idiom | 3
+03 | neuralgia or rheumatism | material_culture | 2
+03 | balls and theatres and late suppers | social_culture | 3
+03 | January and May | slang_idiom | 3
+03 | October and pretty early in June | slang_idiom | 3
+03 | Spanish-American War | institutions | 3
+03 | Chattanooga | names | 3
+
+== PLAN ==
+- The Captain (The Captain) -> Amitabh Rai [localization]
+- sword (his sword) -> panja [localization]
+- uniform (uniform) -> sherwani with insignia [localization]
+- war’s alarms (war’s alarms) -> military recruitment rally [transformation]
+- Theodora Deming (Theodora Deming) -> Tanvi Shukla [localization]
+- Tennessee: leave out
+- mansion (porticoed old mansion) -> haveli [localization]
+- gravelled walk (gravelled walk) -> terracotta pathway [localization]
+- Theo (Theo) -> Tanu [localization]
+- boys in blue: leave out
+- Father Time (Fate and Father Time) -> karma and time [transformation]
+- neuralgia: leave out
+- balls (balls and theatres and late suppers) -> sangeet and mehndi [localization]
+- January and May (January and May) -> seasons of life [transformation]
+- October and June (October and pretty early in June) -> autumn and summer hearts [transformation]
+- Spanish-American War: leave out
+- Chattanooga: leave out

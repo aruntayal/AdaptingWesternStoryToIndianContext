@@ -1,0 +1,60 @@
+STORY: grimm_old_sultan
+
+== SKELETON ==
+CHARACTERS:
+- Sultan (C1): an old loyal dog; master of the shepherd; friend of the wolf. Arc: goes from fearing abandonment to being valued and secure, then stands by his principles and gains respect
+- the shepherd (C2): the dog's master; owner of Sultan; spouse of the shepherd's wife. Arc: changes from wanting to discard the dog to appreciating and protecting him
+- the wolf (C3): a wild animal and friend to the dog; friend and later enemy of Sultan. Arc: goes from helpful ally to vengeful foe, then to humbled peacemaker
+- the shepherd's wife (C4): the dog's defender; spouse of the shepherd
+- the boar (C5): the wolf's ally; ally of the wolf
+- the cat (C6): an old three-legged cat; ally of Sultan. Arc: remains the same, but is mistaken for a warrior
+EVENTS:
+- E1 [grimm_old_sultan_01] The shepherd decides to kill his old dog because the dog can no longer work.
+- E2 [grimm_old_sultan_01] The shepherd's wife argues to spare the dog due to his long service. (because of E1)
+- E3 [grimm_old_sultan_01] The dog overhears the plan to kill him and becomes afraid. (because of E1)
+- E4 [grimm_old_sultan_02] The dog seeks help from his friend the wolf. (because of E3)
+- E5 [grimm_old_sultan_02] The wolf suggests a plan for the dog to appear heroic by 'rescuing' the child. (because of E4)
+- E6 [grimm_old_sultan_02] The wolf pretends to steal the child, and the dog 'rescues' it. (because of E5)
+- E7 [grimm_old_sultan_02] The shepherd and his wife thank the dog and decide to care for him. (because of E6)
+- E8 [grimm_old_sultan_03] The wolf asks the dog to allow him to steal sheep in the future. (because of E7)
+- E9 [grimm_old_sultan_03] The dog refuses to betray his master and warns him of the wolf's plan. (because of E8)
+- E10 [grimm_old_sultan_03] The shepherd ambushes the wolf when he tries to steal a sheep. (because of E9)
+- E11 [grimm_old_sultan_03] The wolf becomes angry and vows revenge on the dog. (because of E10)
+- E12 [grimm_old_sultan_03] The wolf sends the boar to challenge the dog to a fight. (because of E11)
+- E13 [grimm_old_sultan_03] The dog brings the old cat as his second in the fight. (because of E12)
+- E14 [grimm_old_sultan_04] The wolf and boar mistake the cat's tail and movements for weapons. (because of E13)
+- E15 [grimm_old_sultan_04] The cat attacks the boar's ear, thinking it is a mouse. (because of E13)
+- E16 [grimm_old_sultan_04] The boar flees and reveals the wolf's location in the tree. (because of E15)
+- E17 [grimm_old_sultan_04] The dog and cat confront the wolf and call him a coward. (because of E16)
+- E18 [grimm_old_sultan_04] The wolf is forced to apologize and agree to peace. (because of E17)
+CONFLICT: The old dog must save himself from being killed by proving his worth, then faces betrayal and conflict from a former ally when he chooses loyalty over compromise.
+RESOLUTION: The dog remains loyal, exposes the wolf's threats, and wins both safety and respect through courage and integrity.
+THEME: Loyalty and honesty are rewarded, even in old age and weakness.
+TONE: Folktale-like, with moral clarity and simple justice.
+
+== CSIs (11) ==
+scene | span | category | foreignness
+01 | shepherd | social_culture | 2
+01 | Sultan | names | 1
+02 | wolf | ecology | 2
+02 | wood | ecology | 2
+02 | hedge | material_culture | 3
+02 | cushion | material_culture | 2
+03 | boar | ecology | 3
+03 | cudgel | material_culture | 2
+03 | three-legged cat | material_culture | 2
+04 | bush | ecology | 2
+04 | tree | ecology | 1
+
+== PLAN ==
+- shepherd (shepherd) -> gochara (herder) from Gurjar community [localization]
+- Sultan (Sultan) -> Sultan -> Moti [localization]
+- wolf: keep
+- wood (wood) -> babul wood [localization]
+- hedge (hedge) -> babul thorn hedge [localization]
+- cushion (cushion) -> dabba (cloth bundle) [localization]
+- boar (boar) -> wild boar (locally suar) [localization]
+- cudgel (cudgel) -> lathi [localization]
+- three-legged cat: keep
+- bush (bush) -> karakat bush [localization]
+- tree (tree) -> peepal tree [localization]

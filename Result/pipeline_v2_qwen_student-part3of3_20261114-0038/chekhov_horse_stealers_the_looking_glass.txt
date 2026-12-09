@@ -1,0 +1,86 @@
+STORY: chekhov_horse_stealers_the_looking_glass
+
+== SKELETON ==
+CHARACTERS:
+- Nellie (C1): the youngest daughter of a landowner. Arc: moves from dreamy romantic idealism to confronting harsh reality
+- Stepan Lukitch (C2): the district doctor. Arc: revealed as physically broken and emotionally detached, fails to act despite duty
+EVENTS:
+- E1 [chekhov_horse_stealers_the_looking_glass_01] the youngest daughter gazes into a looking-glass and falls into a trance-like vision of her future
+- E2 [chekhov_horse_stealers_the_looking_glass_02] the youngest daughter sees herself rushing to the district doctor for help with her husband's illness (because of E1)
+- E3 [chekhov_horse_stealers_the_looking_glass_03] the district doctor refuses to come, claiming he is ill and exhausted (because of E2)
+- E4 [chekhov_horse_stealers_the_looking_glass_04] the youngest daughter pleads desperately and threatens the district doctor to force him to come (because of E3)
+- E5 [chekhov_horse_stealers_the_looking_glass_04] the district doctor reluctantly agrees to go but collapses repeatedly during preparation (because of E4)
+- E6 [chekhov_horse_stealers_the_looking_glass_05] the youngest daughter and the district doctor travel through the night to her home (because of E5)
+- E7 [chekhov_horse_stealers_the_looking_glass_05] the youngest daughter leaves the district doctor in the dining room while she checks on her husband (because of E6)
+- E8 [chekhov_horse_stealers_the_looking_glass_05] the youngest daughter discovers the district doctor has fallen into delirium and is unable to help (because of E7)
+- E9 [chekhov_horse_stealers_the_looking_glass_05] the youngest daughter realizes she must go for another doctor (because of E8)
+- E10 [chekhov_horse_stealers_the_looking_glass_06] the youngest daughter envisions a future of financial strain and marital suffering (because of E1)
+- E11 [chekhov_horse_stealers_the_looking_glass_06] the youngest daughter envisions the illness and death of her children (because of E10)
+- E12 [chekhov_horse_stealers_the_looking_glass_06] the youngest daughter sees the death of her husband in vivid detail (because of E11)
+- E13 [chekhov_horse_stealers_the_looking_glass_06] the youngest daughter questions the meaning of life as she sees death as its inevitable end (because of E12)
+- E14 [chekhov_horse_stealers_the_looking_glass_06] an object falls, breaking the trance, and the youngest daughter wakes from her vision (because of E13)
+- E15 [chekhov_horse_stealers_the_looking_glass_06] the youngest daughter looks into the looking-glass and sees her real, tear-stained face (because of E14)
+- E16 [chekhov_horse_stealers_the_looking_glass_06] the youngest daughter realizes she had been asleep and the entire future was a vision (because of E15)
+CONFLICT: the youngest daughter's romantic dreams of marriage and happiness clash with visions of suffering, duty, and death.
+RESOLUTION: she awakens from her trance, realizing the future she saw was a hallucination, not reality.
+THEME: the illusion of romantic idealism versus the harshness of real life.
+TONE: melancholic, introspective, and subtly ironic
+
+== CSIs (27) ==
+scene | span | category | foreignness
+01 | NEW YEAR'S EVE | festivals_rituals | 2
+01 | landowner | institutions | 2
+01 | general | institutions | 2
+01 | looking-glass | material_culture | 2
+02 | Stepan Lukitch | names | 3
+02 | district doctor | institutions | 3
+02 | His honour | social_norms | 3
+03 | clinical thermometer | material_culture | 2
+04 | Zemstvo doctor | institutions | 3
+04 | twenty miles | currency_units | 2
+04 | thirty miles | currency_units | 2
+04 | goloshes | material_culture | 3
+04 | overcoat | material_culture | 2
+04 | carriage | material_culture | 2
+04 | coachman | social_culture | 2
+05 | Domna | names | 3
+05 | meeting | institutions | 3
+05 | Vlassov | names | 3
+05 | mortgage | institutions | 2
+05 | bank | institutions | 2
+05 | clerk of the Court | institutions | 3
+06 | scarlet fever | ecology | 2
+06 | diphtheria | ecology | 2
+06 | coffin | material_culture | 2
+06 | candles | material_culture | 2
+06 | deacon | institutions | 3
+06 | undertaker | social_culture | 3
+
+== PLAN ==
+- New Year's Eve (NEW YEAR'S EVE) -> Makar Sankranti [localization] (job: marks time, implies transition and hope)
+- landowner: keep
+- general (general) -> retired civil servant [transformation] (job: adds prestige to family background)
+- looking-glass (looking-glass) -> mirror from Ferozabad glass industry [localization] (job: triggers vision of inner fears and dreams)
+- Stepan Lukitch (Stepan Lukitch) -> Dr. Arvind Trivedi [localization] (job: named district doctor, authority figure)
+- district doctor: keep
+- His honour (His honour) -> sahab [transformation] (job: shows deference to authority)
+- clinical thermometer: keep
+- Zemstvo doctor (Zemstvo doctor) -> rural health centre doctor [transformation] (job: distant alternative medical help)
+- goloshes (goloshes) -> rubber chappals [localization] (job: delays departure, shows physical frailty)
+- overcoat (overcoat) -> woollen shawl [localization] (job: part of dressing, shows effort and delay)
+- carriage (carriage) -> auto-rickshaw [localization] (job: vehicle for night journey)
+- coachman (coachman) -> rickshaw driver [localization] (job: driver who hesitates, adds tension)
+- Domna (Domna) -> Laxmi [localization] (job: servant name, shows class divide)
+- meeting (meeting) -> panchayat meeting [transformation] (job: excuse for inaction, bureaucratic delay)
+- Vlassov (Vlassov) -> Pandey ji [localization] (job: named authority figure in meeting)
+- mortgage: keep
+- bank: keep
+- clerk of the Court: keep
+- scarlet fever (scarlet fever) -> dengue [localization] (job: threat to children's health)
+- diphtheria (diphtheria) -> meningitis [localization] (job: threat to children's health)
+- coffin (coffin) -> funeral pyre [transformation] (job: symbol of death, visual in vision)
+- candles (candles) -> diyas [localization] (job: funeral atmosphere, visual detail)
+- deacon (deacon) -> pandit [transformation] (job: religious figure at funeral)
+- undertaker (undertaker) -> cremation ground worker [transformation] (job: handles death logistics)
+- Nellie (Nellie) -> Neha [localization] (job: young woman, central character)
+- mile: keep

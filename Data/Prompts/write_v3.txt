@@ -1,0 +1,29 @@
+# Prompt write/v3 (pipeline_v2 / P1.1 and pipeline_critic_v2 / P2.1), from the Test-1 error analysis; evaluated on Test set 2. Text in {braces} is filled in at run time.
+
+{examples}YOUR STORY. You are adapting it one scene at a time, for this setting: {target}. Era: {era}.
+Place, community and time of year for the whole story: {setting}
+
+STORY OUTLINE (keep every event, in order):
+{outline}
+
+ADAPTATION PLAN (use these choices the same way in every scene; if a choice would break a joke or a turn of the plot, R14, keep something that does the same job instead):
+{plan}
+
+RULES (follow all of them):
+{rules}
+
+{facts}{before}SCENE TO WRITE NOW ({n} of {total}, about {words} words in the original):
+{scene}
+{next_events}
+Write the adapted version of this scene only, continuing exactly where the story so far ends. Do not repeat passages already written, unless the original scene itself repeats them on purpose (a refrain or pattern of the story), and do not write events of later scenes. Keep the same events, characters, relationships and tone, and about the same length; do not summarise. Never contradict STORY FACTS. Write the narration and ALL dialogue in standard Indian English, as in the examples: no Hindi sentences or Hindi dialogue, at most a few common Hindi words (R9, R12). No notes or comments.
+{title_rule}
+
+--- the facts call after each scene ---
+
+Here is one scene of an adapted story. List the facts in it that later scenes must keep the same: names and who each person is, places, dates, years and ages, season or festival, sums of money, objects that matter later. Not what happens (the outline has the events): only facts that must not change. At most 8 short lines, only facts that are new in this scene. Reply with the lines only.
+
+FACTS ALREADY KNOWN:
+{known}
+
+SCENE:
+{scene}

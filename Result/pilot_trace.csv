@@ -1,0 +1,323 @@
+id,title,collection,words,group,density,decision
+andersen_the_bell,The Bell,andersen,2015,fairy_tale,,wrong_length
+andersen_the_dream_of_little_tuk,The Dream of Little Tuk,andersen,1891,fairy_tale,,wrong_length
+andersen_the_elderbush,The Elderbush,andersen,2997,fairy_tale,,wrong_length
+andersen_the_emperor_s_new_clothes,The Emperor's New Clothes,andersen,1869,fairy_tale,,wrong_length
+andersen_the_false_collar,The False Collar,andersen,890,fairy_tale,1.91,not_sampled
+andersen_the_fir_tree,The Fir Tree,andersen,3203,fairy_tale,,wrong_length
+andersen_the_happy_family,The Happy Family,andersen,1296,fairy_tale,1.47,not_sampled
+andersen_the_leap_frog,The Leap-Frog,andersen,667,fairy_tale,,wrong_length
+andersen_the_little_match_girl,The Little Match Girl,andersen,1014,fairy_tale,1.97,picked
+andersen_the_naughty_boy,The Naughty Boy,andersen,835,fairy_tale,1.32,not_sampled
+andersen_the_old_house,The Old House,andersen,3025,fairy_tale,,wrong_length
+andersen_the_real_princess,The Real Princess,andersen,411,fairy_tale,,reserved
+andersen_the_red_shoes,The Red Shoes,andersen,2233,fairy_tale,,wrong_length
+andersen_the_shadow,The Shadow,andersen,4964,fairy_tale,,wrong_length
+andersen_the_shoes_of_fortune,The Shoes of Fortune,andersen,12640,fairy_tale,,wrong_length
+andersen_the_snow_queen,The Snow Queen,andersen,11929,fairy_tale,,wrong_length
+andersen_the_story_of_a_mother,The Story of a Mother,andersen,1935,fairy_tale,,wrong_length
+andersen_the_swineherd,The Swineherd,andersen,1480,fairy_tale,2.1,not_sampled
+grimm_ashputtel,ASHPUTTEL,grimm,2563,fairy_tale,,wrong_length
+grimm_briar_rose,BRIAR ROSE,grimm,1510,fairy_tale,1.19,not_sampled
+grimm_cat_and_mouse_in_partnership,CAT AND MOUSE IN PARTNERSHIP,grimm,975,fairy_tale,1.19,not_sampled
+grimm_cat_skin,CAT-SKIN,grimm,2125,fairy_tale,,wrong_length
+grimm_clever_elsie,CLEVER ELSIE,grimm,1335,fairy_tale,0.95,low_density
+grimm_clever_gretel,CLEVER GRETEL,grimm,932,fairy_tale,1.04,low_density
+grimm_clever_hans,CLEVER HANS,grimm,895,fairy_tale,0.59,low_density
+grimm_doctor_knowall,DOCTOR KNOWALL,grimm,778,fairy_tale,1.76,picked
+grimm_frederick_and_catherine,FREDERICK AND CATHERINE,grimm,1902,fairy_tale,,wrong_length
+grimm_fundevogel,FUNDEVOGEL,grimm,938,fairy_tale,1.04,low_density
+grimm_hans_in_luck,HANS IN LUCK,grimm,2351,fairy_tale,,wrong_length
+grimm_hansel_and_gretel,HANSEL AND GRETEL,grimm,2929,fairy_tale,,wrong_length
+grimm_iron_hans,IRON HANS,grimm,3208,fairy_tale,,wrong_length
+grimm_jorinda_and_jorindel,JORINDA AND JORINDEL,grimm,1133,fairy_tale,1.05,low_density
+grimm_king_grisly_beard,KING GRISLY-BEARD,grimm,1469,fairy_tale,1.59,not_sampled
+grimm_lily_and_the_lion,LILY AND THE LION,grimm,2336,fairy_tale,,wrong_length
+grimm_little_red_cap_little_red_riding_hood,LITTLE RED-CAP [LITTLE RED RIDING HOOD],grimm,1378,fairy_tale,1.27,picked
+grimm_mother_holle,MOTHER HOLLE,grimm,1267,fairy_tale,1.01,low_density
+grimm_old_sultan,OLD SULTAN,grimm,870,fairy_tale,1.47,not_sampled
+grimm_rapunzel,RAPUNZEL,grimm,1401,fairy_tale,0.91,low_density
+grimm_rumpelstiltskin,RUMPELSTILTSKIN,grimm,1138,fairy_tale,2.91,picked
+grimm_snow_white_and_rose_red,SNOW-WHITE AND ROSE-RED,grimm,2607,fairy_tale,,wrong_length
+grimm_snowdrop,SNOWDROP,grimm,2380,fairy_tale,,wrong_length
+grimm_sweetheart_roland,SWEETHEART ROLAND,grimm,1473,fairy_tale,0.6,low_density
+grimm_the_adventures_of_chanticleer_and_partlet,THE ADVENTURES OF CHANTICLEER AND PARTLET,grimm,1871,fairy_tale,,wrong_length
+grimm_the_blue_light,THE BLUE LIGHT,grimm,1739,fairy_tale,0.9,low_density
+grimm_the_dog_and_the_sparrow,THE DOG AND THE SPARROW,grimm,1342,fairy_tale,1.58,not_sampled
+grimm_the_elves_and_the_shoemaker,THE ELVES AND THE SHOEMAKER,grimm,743,fairy_tale,1.34,not_sampled
+grimm_the_fisherman_and_his_wife,THE FISHERMAN AND HIS WIFE,grimm,2115,fairy_tale,,wrong_length
+grimm_the_four_clever_brothers,THE FOUR CLEVER BROTHERS,grimm,1698,fairy_tale,1.61,not_sampled
+grimm_the_fox_and_the_cat,THE FOX AND THE CAT,grimm,292,fairy_tale,,wrong_length
+grimm_the_fox_and_the_horse,THE FOX AND THE HORSE,grimm,490,fairy_tale,,wrong_length
+grimm_the_frog_prince,THE FROG-PRINCE,grimm,1192,fairy_tale,1.98,not_sampled
+grimm_the_golden_bird,THE GOLDEN BIRD,grimm,2527,fairy_tale,,wrong_length
+grimm_the_golden_goose,THE GOLDEN GOOSE,grimm,1582,fairy_tale,1.25,not_sampled
+grimm_the_goose_girl,THE GOOSE-GIRL,grimm,2220,fairy_tale,,wrong_length
+grimm_the_juniper_tree,THE JUNIPER-TREE,grimm,3077,fairy_tale,,wrong_length
+grimm_the_king_of_the_golden_mountain,THE KING OF THE GOLDEN MOUNTAIN,grimm,2468,fairy_tale,,wrong_length
+grimm_the_little_peasant,THE LITTLE PEASANT,grimm,2069,fairy_tale,,wrong_length
+grimm_the_miser_in_the_bush,THE MISER IN THE BUSH,grimm,1166,fairy_tale,1.17,not_sampled
+grimm_the_mouse_the_bird_and_the_sausage,"THE MOUSE, THE BIRD, AND THE SAUSAGE",grimm,704,fairy_tale,1.14,not_sampled
+grimm_the_old_man_and_his_grandson,THE OLD MAN AND HIS GRANDSON,grimm,249,fairy_tale,,reserved
+grimm_the_pink,THE PINK,grimm,1799,fairy_tale,1.26,picked
+grimm_the_queen_bee,THE QUEEN BEE,grimm,850,fairy_tale,1.29,not_sampled
+grimm_the_raven,THE RAVEN,grimm,2412,fairy_tale,,wrong_length
+grimm_the_robber_bridegroom,THE ROBBER BRIDEGROOM,grimm,1474,fairy_tale,1.13,not_sampled
+grimm_the_salad,THE SALAD,grimm,2189,fairy_tale,,wrong_length
+grimm_the_seven_ravens,THE SEVEN RAVENS,grimm,1008,fairy_tale,1.76,not_sampled
+grimm_the_story_of_the_youth_who_went_forth_to_learn_what_fear_was,THE STORY OF THE YOUTH WHO WENT FORTH TO LEARN WHAT FEAR WAS,grimm,3780,fairy_tale,,wrong_length
+grimm_the_straw_the_coal_and_the_bean,"THE STRAW, THE COAL, AND THE BEAN",grimm,503,fairy_tale,,reserved
+grimm_the_three_languages,THE THREE LANGUAGES,grimm,946,fairy_tale,1.35,not_sampled
+grimm_the_travelling_musicians,THE TRAVELLING MUSICIANS,grimm,1361,fairy_tale,1.44,not_sampled
+grimm_the_turnip,THE TURNIP,grimm,1153,fairy_tale,1.54,not_sampled
+grimm_the_twelve_dancing_princesses,THE TWELVE DANCING PRINCESSES,grimm,1601,fairy_tale,0.93,low_density
+grimm_the_twelve_huntsmen,THE TWELVE HUNTSMEN,grimm,1059,fairy_tale,0.65,low_density
+grimm_the_valiant_little_tailor,THE VALIANT LITTLE TAILOR,grimm,3336,fairy_tale,,wrong_length
+grimm_the_water_of_life,THE WATER OF LIFE,grimm,2822,fairy_tale,,wrong_length
+grimm_the_wedding_of_mrs_fox,THE WEDDING OF MRS FOX,grimm,785,fairy_tale,3.56,picked
+grimm_the_white_snake,THE WHITE SNAKE,grimm,1601,fairy_tale,0.93,low_density
+grimm_the_willow_wren_and_the_bear,THE WILLOW-WREN AND THE BEAR,grimm,908,fairy_tale,2.37,not_sampled
+grimm_the_wolf_and_the_seven_little_kids,THE WOLF AND THE SEVEN LITTLE KIDS,grimm,1099,fairy_tale,0.89,low_density
+grimm_tom_thumb,TOM THUMB,grimm,2501,fairy_tale,,wrong_length
+chopin_bayou_a_gentleman_of_bayou_teche,A GENTLEMAN OF BAYOU TÊCHE,chopin_bayou,2380,american,,wrong_length
+chopin_bayou_a_lady_of_bayou_st_john,A LADY OF BAYOU ST. JOHN,chopin_bayou,1731,american,1.56,low_density
+chopin_bayou_a_no_account_creole,A NO-ACCOUNT CREOLE,chopin_bayou,9965,american,,wrong_length
+chopin_bayou_a_rude_awakening,A RUDE AWAKENING,chopin_bayou,3108,american,,wrong_length
+chopin_bayou_a_turkey_hunt,A TURKEY HUNT,chopin_bayou,637,american,,wrong_length
+chopin_bayou_a_very_fine_fiddle,A VERY FINE FIDDLE,chopin_bayou,550,american,,wrong_length
+chopin_bayou_a_visit_to_avoyelles,A VISIT TO AVOYELLES,chopin_bayou,1325,american,2.71,not_sampled
+chopin_bayou_a_wizard_from_gettysburg,A WIZARD FROM GETTYSBURG,chopin_bayou,2615,american,,wrong_length
+chopin_bayou_at_cadian_wall,AT 'CADIAN WALL,chopin_bayou,3680,american,,wrong_length
+chopin_bayou_beyond_the_bayou,BEYOND THE BAYOU,chopin_bayou,2258,american,,wrong_length
+chopin_bayou_boulot_and_boulotte,BOULÔT AND BOULOTTE,chopin_bayou,437,american,,wrong_length
+chopin_bayou_desiree_s_baby,DÉSIRÉE'S BABY,chopin_bayou,2152,american,,wrong_length
+chopin_bayou_for_marse_chouchoute,FOR MARSE CHOUCHOUTE,chopin_bayou,2427,american,,wrong_length
+chopin_bayou_in_and_out_of_old_natchitoches,IN AND OUT OF OLD NATCHITOCHES,chopin_bayou,5013,american,,wrong_length
+chopin_bayou_in_sabine,IN SABINE,chopin_bayou,3400,american,,wrong_length
+chopin_bayou_la_belle_zoraide,LA BELLE ZORAÏDE,chopin_bayou,2135,american,,wrong_length
+chopin_bayou_loka,LOKA,chopin_bayou,2634,american,,wrong_length
+chopin_bayou_love_on_the_bon_dieu,LOVE ON THE BON-DIEU,chopin_bayou,4388,american,,wrong_length
+chopin_bayou_ma_ame_pelagie,MA'AME PÉLAGIE,chopin_bayou,3093,american,,wrong_length
+chopin_bayou_madame_celestin_s_divorce,MADAME CÉLESTIN'S DIVORCE,chopin_bayou,1295,american,2.31,picked
+chopin_bayou_old_aunt_peggy,OLD AUNT PEGGY,chopin_bayou,315,american,,wrong_length
+chopin_bayou_the_benitous_slave,THE BÊNITOUS' SLAVE,chopin_bayou,642,american,,wrong_length
+chopin_bayou_the_return_of_alcibiade,THE RETURN OF ALCIBIADE,chopin_bayou,2332,american,,wrong_length
+o_henry_a_cosmopolite_in_a_cafe,A COSMOPOLITE IN A CAFÉ,o_henry,1973,american,,wrong_length
+o_henry_a_service_of_love,A SERVICE OF LOVE,o_henry,2078,american,,wrong_length
+o_henry_after_twenty_years,AFTER TWENTY YEARS,o_henry,1261,american,1.58,low_density
+o_henry_an_adjustment_of_nature,AN ADJUSTMENT OF NATURE,o_henry,1864,american,,wrong_length
+o_henry_an_unfinished_story,AN UNFINISHED STORY,o_henry,2310,american,,wrong_length
+o_henry_between_rounds,BETWEEN ROUNDS,o_henry,2025,american,,wrong_length
+o_henry_by_courier,BY COURIER,o_henry,1415,american,2.25,picked
+o_henry_from_the_cabbys_seat,FROM THE CABBY’S SEAT,o_henry,1709,american,2.68,not_sampled
+o_henry_lost_on_dress_parade,LOST ON DRESS PARADE,o_henry,2331,american,,wrong_length
+o_henry_mammon_and_the_archer,MAMMON AND THE ARCHER,o_henry,2294,american,,wrong_length
+o_henry_man_about_town,MAN ABOUT TOWN,o_henry,1724,american,4.33,picked
+o_henry_memoirs_of_a_yellow_dog,MEMOIRS OF A YELLOW DOG,o_henry,1774,american,5.44,not_sampled
+o_henry_sisters_of_the_golden_circle,SISTERS OF THE GOLDEN CIRCLE,o_henry,2149,american,,wrong_length
+o_henry_springtime_a_la_carte,SPRINGTIME À LA CARTE,o_henry,2176,american,,wrong_length
+o_henry_the_brief_debut_of_tildy,THE BRIEF DÉBUT OF TILDY,o_henry,2167,american,,wrong_length
+o_henry_the_caliph_cupid_and_the_clock,"THE CALIPH, CUPID AND THE CLOCK",o_henry,2228,american,,wrong_length
+o_henry_the_coming_out_of_maggie,THE COMING-OUT OF MAGGIE,o_henry,2497,american,,wrong_length
+o_henry_the_cop_and_the_anthem,THE COP AND THE ANTHEM,o_henry,2264,american,,wrong_length
+o_henry_the_furnished_room,THE FURNISHED ROOM,o_henry,2451,american,,wrong_length
+o_henry_the_gift_of_the_magi,THE GIFT OF THE MAGI,o_henry,2061,american,,wrong_length
+o_henry_the_green_door,THE GREEN DOOR,o_henry,2733,american,,wrong_length
+o_henry_the_love_philtre_of_ikey_schoenstein,THE LOVE-PHILTRE OF IKEY SCHOENSTEIN,o_henry,1729,american,2.7,not_sampled
+o_henry_the_romance_of_a_busy_broker,THE ROMANCE OF A BUSY BROKER,o_henry,1368,american,2.69,not_sampled
+o_henry_the_skylight_room,THE SKYLIGHT ROOM,o_henry,2270,american,,wrong_length
+o_henry_tobins_palm,TOBIN’S PALM,o_henry,2876,american,,wrong_length
+twain_a_couple_of_poems_by_twain_and_moore,A Couple Of Poems By Twain And Moore,twain,175,american,,wrong_length
+twain_a_curious_dream,A Curious Dream,twain,3587,american,,wrong_length
+twain_a_curious_pleasure_excursion,A Curious Pleasure Excursion,twain,1566,american,,not_narrative
+twain_a_fashion_item,A Fashion Item,twain,261,american,,wrong_length
+twain_a_fine_old_man,A Fine Old Man,twain,1122,american,3.56,picked
+twain_a_ghost_story,A Ghost Story,twain,2423,american,,wrong_length
+twain_a_medieval_romance,A Medieval Romance,twain,2614,american,,wrong_length
+twain_a_mysterious_visit,A Mysterious Visit,twain,1797,american,,not_narrative
+twain_a_new_crime,A New Crime,twain,1660,american,,not_narrative
+twain_a_true_story,A True Story,twain,2123,american,,wrong_length
+twain_about_barbers,About Barbers,twain,1571,american,,not_narrative
+twain_after_dinner_speech,After-Dinner Speech,twain,885,american,,not_narrative
+twain_after_jenkins,“After” Jenkins,twain,307,american,,wrong_length
+twain_answers_to_correspondents,Answers To Correspondents,twain,3449,american,,wrong_length
+twain_aurelia_s_unfortunate_young_man,Aurelia's Unfortunate Young Man,twain,1089,american,2.02,low_density
+twain_cannibalism_in_the_cars,Cannibalism In The Cars,twain,3233,american,,wrong_length
+twain_concerning_chambermaids,Concerning Chambermaids,twain,770,american,,not_narrative
+twain_curing_a_cold,Curing A Cold,twain,1679,american,,not_narrative
+twain_disgraceful_persecution_of_a_boy,Disgraceful Persecution Of A Boy,twain,1303,american,,not_narrative
+twain_experience_of_the_mcwilliamses_with_membranous_croup,Experience Of The Mcwilliamses With Membranous Croup,twain,2421,american,,wrong_length
+twain_first_interview_with_artemus_ward,First Interview With Artemus Ward,twain,1224,american,,not_narrative
+twain_history_repeats_itself,History Repeats Itself,twain,399,american,,wrong_length
+twain_honored_as_a_curiosity,Honored As A Curiosity,twain,405,american,,wrong_length
+twain_how_i_edited_an_agricultural_paper,How I Edited An Agricultural Paper,twain,2191,american,,wrong_length
+twain_how_the_author_was_sold_in_newark,How The Author Was Sold In Newark,twain,563,american,,wrong_length
+twain_john_chinaman_in_new_york,John Chinaman In New York,twain,528,american,,wrong_length
+twain_johnny_greer,Johnny Greer,twain,192,american,,wrong_length
+twain_journalism_in_tennessee,Journalism In Tennessee,twain,2275,american,,wrong_length
+twain_lionizing_murderers,Lionizing Murderers,twain,1560,american,,not_narrative
+twain_mr_bloke_s_item,Mr. Bloke's Item,twain,1284,american,1.25,low_density
+twain_my_bloody_massacre,My Bloody Massacre,twain,1064,american,,not_narrative
+twain_my_first_literary_venture,My First Literary Venture,twain,820,american,,not_narrative
+twain_my_late_senatorial_secretaryship,My Late Senatorial Secretaryship,twain,1762,american,,not_narrative
+twain_my_watch,My Watch,twain,1206,american,1.41,low_density
+twain_niagara,Niagara,twain,2506,american,,wrong_length
+twain_party_cries_in_ireland,“Party Cries” In Ireland,twain,355,american,,wrong_length
+twain_petition_concerning_copyright,Petition Concerning Copyright,twain,256,american,,wrong_length
+twain_political_economy,Political Economy,twain,2329,american,,wrong_length
+twain_riley_newspaper_correspondent,Riley-Newspaper Correspondent,twain,1374,american,2.76,picked
+twain_running_for_governor,Running For Governor,twain,1770,american,,not_narrative
+twain_some_learned_fables_for_good_old_boys_and_girls,"Some Learned Fables, For Good Old Boys And Girls",twain,7297,american,,wrong_length
+twain_speech_at_the_scottish_banquet_in_london,Speech At The Scottish Banquet In London,twain,987,american,,not_narrative
+twain_speech_on_accident_insurance,Speech On Accident Insurance,twain,550,american,,wrong_length
+twain_the_capitoline_venus,The Capitoline Venus,twain,1755,american,4.71,not_sampled
+twain_the_case_of_george_fisher,The Case Of George Fisher,twain,2460,american,,wrong_length
+twain_the_facts_concerning_the_recent_resignation,The Facts Concerning The Recent Resignation,twain,2645,american,,wrong_length
+twain_the_facts_in_the_case_of_the_great_beef_contract,The Facts In The Case Of The Great Beef Contract,twain,2395,american,,wrong_length
+twain_the_judges_spirited_woman,The Judges “Spirited Woman”,twain,1360,american,,not_narrative
+twain_the_jumping_frog,The Jumping Frog,twain,7020,american,,wrong_length
+twain_the_killing_of_julius_caesar_localized,The Killing Of Julius Caesar “Localized”,twain,2140,american,,wrong_length
+twain_the_late_benjamin_franklin,The Late Benjamin Franklin,twain,1139,american,,not_narrative
+twain_the_office_bore,The Office Bore,twain,690,american,,wrong_length
+twain_the_petrified_man,The Petrified Man,twain,1135,american,2.11,low_density
+twain_the_scriptural_panoramist,The Scriptural Panoramist,twain,927,american,,not_narrative
+twain_the_siamese_twins,The Siamese Twins,twain,1477,american,,not_narrative
+twain_the_story_of_the_bad_little_boy,The Story Of The Bad Little Boy,twain,1347,american,2.15,picked
+twain_the_story_of_the_good_little_boy,The Story Of The Good Little Boy,twain,1884,american,,wrong_length
+twain_the_undertaker_s_chat,The Undertaker's Chat,twain,898,american,,not_narrative
+twain_to_raise_poultry,To Raise Poultry,twain,978,american,,not_narrative
+mansfield_garden_an_ideal_family,An Ideal Family,mansfield_garden,2405,british_nz,,wrong_length
+mansfield_garden_at_the_bay,At the Bay,mansfield_garden,13209,british_nz,,wrong_length
+mansfield_garden_bank_holiday,Bank Holiday,mansfield_garden,1223,british_nz,4.22,not_sampled
+mansfield_garden_her_first_ball,Her First Ball,mansfield_garden,2556,british_nz,,wrong_length
+mansfield_garden_life_of_ma_parker,Life of Ma Parker,mansfield_garden,2524,british_nz,,wrong_length
+mansfield_garden_marriage_a_la_mode,Marriage à la Mode,mansfield_garden,3771,british_nz,,wrong_length
+mansfield_garden_miss_brill,Miss Brill,mansfield_garden,1929,british_nz,,wrong_length
+mansfield_garden_mr_and_mrs_dove,Mr. and Mrs. Dove,mansfield_garden,3343,british_nz,,wrong_length
+mansfield_garden_the_daughters_of_the_late_colonel,The Daughters of the Late Colonel,mansfield_garden,6937,british_nz,,wrong_length
+mansfield_garden_the_garden_party,The Garden-Party,mansfield_garden,5303,british_nz,,wrong_length
+mansfield_garden_the_ladys_maid,The Lady’s Maid,mansfield_garden,2084,british_nz,,wrong_length
+mansfield_garden_the_singing_lesson,The Singing Lesson,mansfield_garden,2073,british_nz,,wrong_length
+mansfield_garden_the_stranger,The Stranger,mansfield_garden,4422,british_nz,,wrong_length
+mansfield_garden_the_voyage,The Voyage,mansfield_garden,3131,british_nz,,wrong_length
+mansfield_garden_the_young_girl,The Young Girl,mansfield_garden,2133,british_nz,,wrong_length
+saki_beasts_a_defensive_diamond,A DEFENSIVE DIAMOND,saki_beasts,1680,british_nz,3.8,picked
+saki_beasts_a_holiday_task,A HOLIDAY TASK,saki_beasts,1965,british_nz,,wrong_length
+saki_beasts_a_touch_of_realism,A TOUCH OF REALISM,saki_beasts,1930,british_nz,,wrong_length
+saki_beasts_clovis_on_parental_responsibilities,CLOVIS ON PARENTAL RESPONSIBILITIES,saki_beasts,1022,british_nz,2.14,low_density
+saki_beasts_cousin_teresa,COUSIN TERESA,saki_beasts,1542,british_nz,3.44,not_sampled
+saki_beasts_down_pens,“DOWN PENS”,saki_beasts,1408,british_nz,2.47,picked
+saki_beasts_dusk,DUSK,saki_beasts,1702,british_nz,1.94,low_density
+saki_beasts_fur,FUR,saki_beasts,1757,british_nz,2.04,low_density
+saki_beasts_laura,LAURA,saki_beasts,1655,british_nz,2.23,low_density
+saki_beasts_on_approval,ON APPROVAL,saki_beasts,1994,british_nz,,wrong_length
+saki_beasts_the_blind_spot,THE BLIND SPOT,saki_beasts,1632,british_nz,2.26,not_sampled
+saki_beasts_the_boar_pig,THE BOAR-PIG,saki_beasts,1744,british_nz,2.18,low_density
+saki_beasts_the_brogue,THE BROGUE,saki_beasts,1934,british_nz,,wrong_length
+saki_beasts_the_byzantine_omelette,THE BYZANTINE OMELETTE,saki_beasts,1516,british_nz,2.63,not_sampled
+saki_beasts_the_cobweb,THE COBWEB,saki_beasts,2110,british_nz,,wrong_length
+saki_beasts_the_dreamer,THE DREAMER,saki_beasts,1465,british_nz,2.18,low_density
+saki_beasts_the_elk,THE ELK,saki_beasts,1854,british_nz,,wrong_length
+saki_beasts_the_feast_of_nemesis,THE FEAST OF NEMESIS,saki_beasts,1500,british_nz,3.05,not_sampled
+saki_beasts_the_forbidden_buzzards,THE FORBIDDEN BUZZARDS,saki_beasts,1598,british_nz,3.07,picked
+saki_beasts_the_hen,THE HEN,saki_beasts,1836,british_nz,,wrong_length
+saki_beasts_the_lull,THE LULL,saki_beasts,1816,british_nz,,wrong_length
+saki_beasts_the_lumber_room,THE LUMBER ROOM,saki_beasts,2194,british_nz,,wrong_length
+saki_beasts_the_name_day,THE NAME-DAY,saki_beasts,2031,british_nz,,wrong_length
+saki_beasts_the_open_window,THE OPEN WINDOW,saki_beasts,1208,british_nz,2.15,low_density
+saki_beasts_the_philanthropist_and_the_happy_cat,THE PHILANTHROPIST AND THE HAPPY CAT,saki_beasts,1805,british_nz,,wrong_length
+saki_beasts_the_quince_tree,THE QUINCE TREE,saki_beasts,1339,british_nz,2.24,not_sampled
+saki_beasts_the_romancers,THE ROMANCERS,saki_beasts,1354,british_nz,2.51,not_sampled
+saki_beasts_the_schartz_metterklume_method,THE SCHARTZ-METTERKLUME METHOD,saki_beasts,1785,british_nz,2.41,not_sampled
+saki_beasts_the_seventh_pullet,THE SEVENTH PULLET,saki_beasts,2242,british_nz,,wrong_length
+saki_beasts_the_she_wolf,THE SHE-WOLF,saki_beasts,2246,british_nz,,wrong_length
+saki_beasts_the_stake,THE STAKE,saki_beasts,1453,british_nz,3.09,not_sampled
+saki_beasts_the_stalled_ox,THE STALLED OX,saki_beasts,1783,british_nz,4.26,not_sampled
+saki_beasts_the_story_teller,THE STORY-TELLER,saki_beasts,1961,british_nz,,wrong_length
+saki_beasts_the_treasure_ship,THE TREASURE SHIP,saki_beasts,1306,british_nz,2.9,picked
+saki_beasts_the_unkindest_blow,THE UNKINDEST BLOW,saki_beasts,1502,british_nz,3.65,not_sampled
+saki_beasts_the_yarkand_manner,THE YARKAND MANNER,saki_beasts,1711,british_nz,4.83,not_sampled
+barrie_auld_licht_a_literary_club,A Literary Club,barrie_auld_licht,3666,village,,wrong_length
+barrie_auld_licht_a_very_old_family,A Very Old Family,barrie_auld_licht,1924,village,,wrong_length
+barrie_auld_licht_cree_queery_and_mysy_drolly,Cree Queery and Mysy Drolly,barrie_auld_licht,2007,village,,wrong_length
+barrie_auld_licht_davit_lunan_s_political_reminiscences,Davit Lunan's Political Reminiscences,barrie_auld_licht,1792,village,2.23,picked
+barrie_auld_licht_lads_and_lasses,Lads and Lasses,barrie_auld_licht,3372,village,,wrong_length
+barrie_auld_licht_little_rathie_s_bural,"Little Rathie's ""Bural""",barrie_auld_licht,2329,village,,wrong_length
+barrie_auld_licht_the_auld_licht_kirk,The Auld Licht Kirk,barrie_auld_licht,6189,village,,wrong_length
+barrie_auld_licht_the_auld_lichts_in_arms,The Auld Lichts in Arms,barrie_auld_licht,2737,village,,wrong_length
+barrie_auld_licht_the_courting_of_t_nowhead_s_bell,The Courting of T'Nowhead's Bell,barrie_auld_licht,6414,village,,wrong_length
+barrie_auld_licht_the_old_dominie,The Old Dominie,barrie_auld_licht,2569,village,,wrong_length
+barrie_auld_licht_the_schoolhouse,The Schoolhouse,barrie_auld_licht,1514,village,5.65,not_sampled
+barrie_auld_licht_thrums,Thrums,barrie_auld_licht,9218,village,,wrong_length
+gale_friendship_village_an_epilogue,An Epilogue,gale_friendship_village,1225,village,2.12,not_sampled
+gale_friendship_village_covers_for_seven,Covers for Seven,gale_friendship_village,1595,village,2.75,picked
+gale_friendship_village_herself,Herself,gale_friendship_village,2977,village,,wrong_length
+gale_friendship_village_in_the_wilderness_a_cedar,In the Wilderness a Cedar,gale_friendship_village,3947,village,,wrong_length
+gale_friendship_village_lonesomei,Lonesome—I,gale_friendship_village,3493,village,,wrong_length
+gale_friendship_village_lonesomeii,Lonesome—II,gale_friendship_village,3011,village,,wrong_length
+gale_friendship_village_nobody_sick_nobody_poor,"Nobody Sick, Nobody Poor",gale_friendship_village,3203,village,,wrong_length
+gale_friendship_village_not_as_the_world_giveth,Not as the World Giveth,gale_friendship_village,3414,village,,wrong_length
+gale_friendship_village_of_the_sky_and_some_rosemary,Of the Sky and Some Rosemary,gale_friendship_village,4385,village,,wrong_length
+gale_friendship_village_put_on_thy_beautiful_garments,Put on thy Beautiful Garments,gale_friendship_village,5293,village,,wrong_length
+gale_friendship_village_stock,Stock,gale_friendship_village,2451,village,,wrong_length
+gale_friendship_village_the_big_wind,The Big Wind,gale_friendship_village,6642,village,,wrong_length
+gale_friendship_village_the_debut,The Début,gale_friendship_village,3902,village,,wrong_length
+gale_friendship_village_the_grandma_ladies,The Grandma Ladies,gale_friendship_village,3425,village,,wrong_length
+gale_friendship_village_the_hidings_of_power,The Hidings of Power,gale_friendship_village,4505,village,,wrong_length
+gale_friendship_village_the_shadow_of_good_things_to_come,The Shadow of Good Things to Come,gale_friendship_village,3981,village,,wrong_length
+gale_friendship_village_the_side_door,The Side Door,gale_friendship_village,1876,village,,wrong_length
+gale_friendship_village_the_tea_party,The Tea Party,gale_friendship_village,4455,village,,wrong_length
+gale_friendship_village_top_floor_back,Top Floor Back,gale_friendship_village,6134,village,,wrong_length
+gale_friendship_village_what_is_that_in_thine_hand,What is That in thine Hand?,gale_friendship_village,5103,village,,wrong_length
+lawson_billy_boils_a_camp_fire_yarn,A Camp-fire Yarn,lawson_billy_boils,1370,village,2.02,low_density
+lawson_billy_boils_a_day_on_a_selection,A Day on a Selection,lawson_billy_boils,2163,village,,wrong_length
+lawson_billy_boils_a_visit_of_condolence,A Visit of Condolence,lawson_billy_boils,1503,village,1.99,low_density
+lawson_billy_boils_across_the_straits,Across the Straits,lawson_billy_boils,2064,village,,wrong_length
+lawson_billy_boils_an_echo_from_the_old_bark_school,An Echo from the Old Bark School,lawson_billy_boils,388,village,,wrong_length
+lawson_billy_boils_an_old_mate_of_your_father_s,An Old Mate of Your Father's,lawson_billy_boils,1605,village,5.67,not_sampled
+lawson_billy_boils_an_unfinished_love_story,An Unfinished Love Story,lawson_billy_boils,1702,village,1.76,low_density
+lawson_billy_boils_another_of_mitchell_s_plans,Another of Mitchell's Plans,lawson_billy_boils,704,village,1.1,low_density
+lawson_billy_boils_arvie_aspinall_s_alarm_clock,Arvie Aspinall's Alarm Clock,lawson_billy_boils,1226,village,2.85,not_sampled
+lawson_billy_boils_baldy_thompson,Baldy Thompson,lawson_billy_boils,1011,village,2.86,picked
+lawson_billy_boils_board_and_residence,Board and Residence,lawson_billy_boils,2065,village,,wrong_length
+lawson_billy_boils_bogg_of_geebung,Bogg of Geebung,lawson_billy_boils,1036,village,2.8,not_sampled
+lawson_billy_boils_brummy_usen,Brummy Usen,lawson_billy_boils,1440,village,2.15,not_sampled
+lawson_billy_boils_coming_across,Coming Across,lawson_billy_boils,4594,village,,wrong_length
+lawson_billy_boils_dossing_out_and_camping,“Dossing Out” and “Camping”,lawson_billy_boils,1350,village,2.67,not_sampled
+lawson_billy_boils_drifted_back,Drifted Back,lawson_billy_boils,759,village,2.76,not_sampled
+lawson_billy_boils_enter_mitchell,Enter Mitchell,lawson_billy_boils,672,village,,wrong_length
+lawson_billy_boils_for_auld_lang_syne,For Auld Lang Syne,lawson_billy_boils,2916,village,,wrong_length
+lawson_billy_boils_going_blind,Going Blind,lawson_billy_boils,2140,village,,wrong_length
+lawson_billy_boils_he_s_come_back,He's Come Back,lawson_billy_boils,781,village,3.05,not_sampled
+lawson_billy_boils_his_colonial_oath,His Colonial Oath,lawson_billy_boils,360,village,,wrong_length
+lawson_billy_boils_his_country_after_all,His Country--After All,lawson_billy_boils,1609,village,2.42,not_sampled
+lawson_billy_boils_his_father_s_mate,His Father's Mate,lawson_billy_boils,3745,village,,wrong_length
+lawson_billy_boils_hungerford,Hungerford,lawson_billy_boils,1285,village,3.35,not_sampled
+lawson_billy_boils_in_a_dry_season,In a Dry Season,lawson_billy_boils,1166,village,4.29,not_sampled
+lawson_billy_boils_in_a_wet_season,In a Wet Season,lawson_billy_boils,1410,village,3.47,not_sampled
+lawson_billy_boils_jones_s_alley,Jones's Alley,lawson_billy_boils,4185,village,,wrong_length
+lawson_billy_boils_macquarie_s_mate,Macquarie's Mate,lawson_billy_boils,1501,village,1.73,low_density
+lawson_billy_boils_mitchell_a_character_sketch,Mitchell: A Character Sketch,lawson_billy_boils,549,village,,wrong_length
+lawson_billy_boils_mitchell_doesn_t_believe_in_the_sack,Mitchell Doesn't Believe in the Sack,lawson_billy_boils,536,village,,wrong_length
+lawson_billy_boils_on_the_edge_of_a_plain,On the Edge of a Plain,lawson_billy_boils,501,village,,wrong_length
+lawson_billy_boils_our_pipes,Our Pipes,lawson_billy_boils,1186,village,1.93,low_density
+lawson_billy_boils_rats,“Rats”,lawson_billy_boils,992,village,2.22,not_sampled
+lawson_billy_boils_remailed,Remailed,lawson_billy_boils,1487,village,3.09,not_sampled
+lawson_billy_boils_settling_on_the_land,Settling on the Land,lawson_billy_boils,2140,village,,wrong_length
+lawson_billy_boils_she_wouldn_t_speak,She Wouldn't Speak,lawson_billy_boils,964,village,2.28,not_sampled
+lawson_billy_boils_shooting_the_moon,Shooting the Moon,lawson_billy_boils,996,village,1.19,low_density
+lawson_billy_boils_some_day,Some Day,lawson_billy_boils,990,village,2.41,not_sampled
+lawson_billy_boils_steelman,Steelman,lawson_billy_boils,1029,village,1.36,low_density
+lawson_billy_boils_steelman_s_pupil,Steelman's Pupil,lawson_billy_boils,1695,village,2.59,picked
+lawson_billy_boils_stiffner_and_jim_thirdly_bill,"Stiffner and Jim (Thirdly, Bill)",lawson_billy_boils,2660,village,,wrong_length
+lawson_billy_boils_stragglers,Stragglers,lawson_billy_boils,2145,village,,wrong_length
+lawson_billy_boils_that_there_dog_of_mine,That There Dog of Mine,lawson_billy_boils,854,village,1.76,low_density
+lawson_billy_boils_the_bush_undertaker,The Bush Undertaker,lawson_billy_boils,2976,village,,wrong_length
+lawson_billy_boils_the_drover_s_wife,The Drover's Wife,lawson_billy_boils,3189,village,,wrong_length
+lawson_billy_boils_the_geological_spieler,The Geological Spieler,lawson_billy_boils,2935,village,,wrong_length
+lawson_billy_boils_the_man_who_forgot,The Man who Forgot,lawson_billy_boils,1915,village,,wrong_length
+lawson_billy_boils_the_shearing_of_the_cook_s_dog,The Shearing of the Cook's Dog,lawson_billy_boils,1243,village,2.01,low_density
+lawson_billy_boils_the_story_of_malachi,The Story of Malachi,lawson_billy_boils,1815,village,,wrong_length
+lawson_billy_boils_the_union_buries_its_dead,The Union Buries its Dead,lawson_billy_boils,1694,village,2.95,not_sampled
+lawson_billy_boils_two_dogs_and_a_fence,Two Dogs and a Fence,lawson_billy_boils,655,village,,wrong_length
+lawson_billy_boils_when_the_sun_went_down,When the Sun Went Down,lawson_billy_boils,961,village,2.08,low_density

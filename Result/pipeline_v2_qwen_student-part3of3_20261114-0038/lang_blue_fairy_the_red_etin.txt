@@ -1,0 +1,164 @@
+STORY: lang_blue_fairy_the_red_etin
+
+== SKELETON ==
+CHARACTERS:
+- the third son (C1): the youngest son of a widow; son of the mother of the sons. Arc: grows from a dutiful son into a hero who fulfills a prophecy and saves others
+- the eldest son (C2): the eldest son of a widow; son of the mother of the sons
+- the mother of the sons (C3): a widow and mother of two sons; mother of the third son; mother of the eldest son
+- the second son (C4): the second son of a widow; son of the mother of the sons
+- the other widow (C5): a widow and mother of the third son; mother of the third son
+- the old woman (C6): an old woman in the castle. Arc: revealed to be a fairy who aids the hero and then vanishes
+- the Red Etin (C7): a monstrous being with three heads. Arc: defeated and killed, ending his reign of terror
+- the king's daughter (C8): a royal captive. Arc: rescued from imprisonment and restored to freedom
+- the first old man (C9): a herder of sheep
+- the second old man (C10): a herder of swine
+- the third old man (C11): a herder of goats
+- the raven (C12): a talking bird
+EVENTS:
+- E1 [lang_blue_fairy_the_red_etin_01] the eldest son takes a broken can to fetch water, and most of it leaks out before he returns
+- E2 [lang_blue_fairy_the_red_etin_01] the mother offers the eldest son a choice between half the cake with her blessing or the whole with her curse, and he chooses the whole with the curse (because of E1)
+- E3 [lang_blue_fairy_the_red_etin_01] the eldest son gives his brother a knife that will show his fate by its condition (because of E2)
+- E4 [lang_blue_fairy_the_red_etin_02] the eldest son hears a prophecy from three old men about a destined foe of a monstrous being (because of E3)
+- E5 [lang_blue_fairy_the_red_etin_03] the eldest son flees from two-headed beasts and hides in a castle (because of E4)
+- E6 [lang_blue_fairy_the_red_etin_03] the Red Etin discovers the eldest son and turns him to stone after he fails to answer three questions (because of E5)
+- E7 [lang_blue_fairy_the_red_etin_04] the second son sees the knife has rusted and decides to seek his fortune (because of E6)
+- E8 [lang_blue_fairy_the_red_etin_04] the second son repeats the eldest son's actions: he fetches water in the broken can, takes the whole cake with the curse, and hears the same prophecy (because of E7)
+- E9 [lang_blue_fairy_the_red_etin_04] the second son is also turned to stone by the Red Etin after failing the three questions (because of E8)
+- E10 [lang_blue_fairy_the_red_etin_05] the third son is warned by a raven that water is leaking from the broken can
+- E11 [lang_blue_fairy_the_red_etin_05] the third son patches the broken can with clay and brings back enough water to make a large cake (because of E10)
+- E12 [lang_blue_fairy_the_red_etin_05] the third son chooses half the cake with his mother's blessing over the whole with her curse (because of E11)
+- E13 [lang_blue_fairy_the_red_etin_05] the third son gives food to an old woman, who gives him a magical wand (because of E12)
+- E14 [lang_blue_fairy_the_red_etin_05] the old woman reveals herself as a fairy, gives the third son advice, and vanishes (because of E13)
+- E15 [lang_blue_fairy_the_red_etin_06] the third son hears from three old men that he is the heir to the Red Etin's land (because of E14)
+- E16 [lang_blue_fairy_the_red_etin_06] the third son walks boldly through the two-headed beasts, kills one that attacks him with the wand (because of E15)
+- E17 [lang_blue_fairy_the_red_etin_06] the third son knocks on the castle door and is admitted (because of E16)
+- E18 [lang_blue_fairy_the_red_etin_07] the third son answers the Red Etin's three questions correctly (because of E17)
+- E19 [lang_blue_fairy_the_red_etin_07] the third son takes an axe and cuts off the Red Etin's three heads, killing him (because of E18)
+- E20 [lang_blue_fairy_the_red_etin_07] the old woman leads the third son to the prisoners and the stone pillars, and he uses the wand to restore his two brothers to life (because of E19)
+CONFLICT: A monstrous being holds captives and turns intruders to stone, and only a destined hero can defeat him.
+RESOLUTION: The third son fulfills the prophecy by answering the questions, killing the monster, and freeing the captives.
+THEME: Wisdom, humility, and kindness are rewarded, while greed and fear lead to downfall.
+TONE: Folktale-like, with a mix of dread, wonder, and moral clarity.
+
+== CSIs (73) ==
+scene | span | category | foreignness
+01 | twae widows | names | 3
+01 | bit o’ ground | slang_idiom | 3
+01 | gaed | slang_idiom | 3
+01 | can | material_culture | 2
+01 | cake | material_culture | 2
+01 | hale | slang_idiom | 3
+01 | malison | slang_idiom | 3
+01 | brither | slang_idiom | 3
+01 | knife | material_culture | 1
+02 | shepherd | social_culture | 2
+02 | flock o’ sheep | ecology | 2
+02 | Red Etin | names | 3
+02 | Ireland | names | 1
+02 | Bellygan | names | 3
+02 | King Malcolm | names | 3
+02 | King of fair Scotland | institutions | 3
+02 | band | material_culture | 3
+02 | bright silver wand | material_culture | 2
+02 | Julian the Roman | names | 3
+02 | swine | ecology | 3
+02 | goats | ecology | 1
+03 | dreadfu’ beasts | ecology | 3
+03 | hillock | ecology | 2
+03 | castle | material_culture | 2
+03 | auld wife | names | 3
+03 | kitchen fire | material_culture | 2
+03 | Red Etin | names | 3
+03 | three heads | ecology | 3
+03 | Snouk but and snouk ben | slang_idiom | 3
+03 | earthly man | slang_idiom | 3
+03 | kitchen(1) my bread | slang_idiom | 3
+04 | mace | material_culture | 3
+04 | pillar of stone | material_culture | 2
+04 | brither | slang_idiom | 3
+04 | can | material_culture | 2
+04 | cake | material_culture | 2
+04 | hale cake | slang_idiom | 3
+04 | malison | slang_idiom | 3
+05 | fairy | institutions | 2
+05 | raven | ecology | 2
+05 | bannock | material_culture | 3
+05 | magical wand | material_culture | 2
+05 | auld woman | names | 3
+05 | fairy | institutions | 2
+06 | Red Etin | names | 3
+06 | Bellygan | names | 3
+06 | King Malcolm | names | 3
+06 | King of fair Scotland | institutions | 3
+06 | band | material_culture | 3
+06 | bright silver wand | material_culture | 2
+06 | Julian the Roman | names | 3
+06 | destiny at hand | slang_idiom | 2
+06 | heir of all his land | institutions | 3
+06 | swine | ecology | 3
+06 | goats | ecology | 1
+06 | monstrous beasts | ecology | 3
+06 | wand | material_culture | 2
+06 | Etin’s castle | material_culture | 2
+06 | auld woman | names | 3
+06 | Snouk but and snouk ben | slang_idiom | 3
+06 | earthly man | slang_idiom | 3
+06 | kitchen to my bread | slang_idiom | 3
+07 | axe | material_culture | 1
+07 | three heads | ecology | 3
+07 | auld woman | names | 3
+07 | King’s daughter | institutions | 3
+07 | stone pillars | material_culture | 2
+07 | wand | material_culture | 2
+07 | King’s Court | institutions | 3
+07 | gallant company | social_culture | 3
+07 | married his daughter | social_norms | 2
+07 | noble’s daughter | institutions | 3
+07 | lived happily a’ the rest o’ their days | slang_idiom | 2
+
+== PLAN ==
+- twae widows (twae widows) -> two widows [localization] (job: establish two poor widowed mothers living close by)
+- bit o’ ground (bit o’ ground) -> small field [localization] (job: a small rented plot of land the widows farm)
+- gaed (gaed) -> went [globalization] (job: movement verb for the son going to the well)
+- can (can) -> matka [localization] (job: vessel that leaks water, testing diligence)
+- cake (cake) -> roti [localization] (job: food made proportional to water brought, reward choice)
+- hale (hale; hale cake) -> whole [globalization] (job: emphasizes taking the whole portion)
+- malison (malison) -> shraap [localization] (job: curse as consequence of greedy choice)
+- brither (brither) -> brother [globalization] (job: refers to younger brother receiving the knife)
+- knife (knife) -> katar [localization] (job: magical object showing bearer's fate by rust)
+- shepherd (shepherd) -> goat herder [localization] (job: herder who delivers prophecy about the Etin)
+- sheep (flock o’ sheep) -> goats [localization] (job: herd belonging to the Red Etin)
+- Red Etin (Red Etin) -> Rakshas with three heads [transformation] (job: three-headed monster holding captives)
+- Ireland (Ireland) -> Dandakaranya [localization] (job: distant, mythical land of the monster)
+- Bellygan (Bellygan) -> a ruined fort in the jungle [localization] (job: castle or lair of the monster)
+- King Malcolm (King Malcolm) -> Raja of Kashi [localization] (job: royal father of the captive daughter)
+- King of Scotland (King of fair Scotland; King’s daughter) -> Raja of Kashi [localization] (job: symbol of distant royalty)
+- band (band) -> charpai [localization] (job: surface the princess is laid on)
+- silver wand (bright silver wand) -> silver rod [localization] (job: instrument of torture used daily)
+- Julian the Roman (Julian the Roman) -> Ravana [localization] (job: symbol of fearless tyrant)
+- swine: leave out
+- goats: keep
+- dreadfu’ beasts (dreadfu’ beasts; monstrous beasts) -> man-eating rakshasas with two heads [transformation] (job: fearsome two-headed creatures guarding the castle)
+- hillock (hillock) -> mound [localization] (job: elevated site where castle stands)
+- castle (castle; Etin’s castle) -> ruined haveli [localization] (job: lair of the monster, holds captives)
+- auld wife (auld wife; auld woman) -> old woman [localization] (job: disguised fairy who aids the hero)
+- kitchen fire (kitchen fire) -> chulha [localization] (job: domestic hearth where old woman sits)
+- three heads: keep
+- Snouk but and snouk ben (Snouk but and snouk ben) -> Suno andar, suno bahar [transformation] (job: catchphrase showing monster's detection of human)
+- earthly man (earthly man) -> mortal man [localization] (job: term for human intruder the monster smells)
+- kitchen (kitchen(1) my bread; kitchen to my bread) -> roast [transformation] (job: verb meaning to cook with the heart)
+- mace (mace) -> gada [localization] (job: weapon used to turn son to stone)
+- pillar of stone (pillar of stone; stone pillars) -> stone statue [localization] (job: fate of failed intruders, later restored)
+- fairy (fairy) -> yakshini [localization] (job: supernatural being who reveals events)
+- raven (raven) -> crow [localization] (job: talking bird that warns of leaking water)
+- bannock (bannock) -> roti [localization] (job: travel food shared with old woman)
+- magical wand (magical wand; wand) -> ringaal wand [localization] (job: gift for kindness, restores brothers)
+- auld woman (auld woman) -> old woman [localization] (job: beggar who rewards kindness)
+- destiny (destiny at hand) -> kismat [localization] (job: prophecy of the hero's fate)
+- heir (heir of all his land) -> heir [localization] (job: hero inherits the monster's land)
+- axe (axe) -> battle-axe [localization] (job: weapon to cut off the three heads)
+- gallant company (gallant company) -> noble procession [localization] (job: group returning in triumph)
+- arranged royal marriage (married his daughter) -> royal wedding [localization] (job: reward for hero, ends story happily)
+- noble (noble’s daughter) -> zamindar [localization] (job: high-status person whose daughter is given)
+- lived happily ever after (lived happily a’ the rest o’ their days) -> lived in peace and prosperity [localization] (job: final moral closure)
+- Ance (Ance) -> once [globalization] (job: archaic word for 'once')

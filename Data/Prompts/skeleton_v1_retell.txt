@@ -1,0 +1,6 @@
+# Prompt skeleton/v1 (frozen). Exported from Src/ for reading; the code is the source.
+# Text in {braces} is filled in at run time.
+
+Retell this story in plain prose, about {words} words, using only what the outline says.
+
+{outline}

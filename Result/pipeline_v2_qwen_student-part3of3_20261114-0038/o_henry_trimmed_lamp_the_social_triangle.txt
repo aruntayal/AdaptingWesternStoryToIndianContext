@@ -1,0 +1,113 @@
+STORY: o_henry_trimmed_lamp_the_social_triangle
+
+== SKELETON ==
+CHARACTERS:
+- Ikey Snigglefritz (C1): a tailor's apprentice; son of C2; brother of C3; brother of C4; brother of C5. Arc: gains momentary transcendence through social connection, remains materially unchanged
+- C2 (C2): the bibulous mother; mother of Ikey Snigglefritz
+- C3 (C3): a sister; sister of Ikey Snigglefritz
+- C4 (C4): a sister; sister of Ikey Snigglefritz
+- C5 (C5): a sister; sister of Ikey Snigglefritz
+- Billy McMahan (C6): a political leader; husband of C7. Arc: seeks validation from higher social class, achieves temporary triumph
+- C7 (C7): the leader's wife; wife of Billy McMahan. Arc: desires social acceptance, experiences fleeting pride
+- Cortlandt Van Duyckink (C8): a wealthy socialite; companion of Constance Schuyler. Arc: seeks moral purpose through connection with the poor, finds fulfillment in equality
+- Constance Schuyler (C9): a companion of the socialite; companion of Cortlandt Van Duyckink
+EVENTS:
+- E1 [o_henry_trimmed_lamp_the_social_triangle_01] the tailor's apprentice receives his weekly wages and prepares to go out.
+- E2 [o_henry_trimmed_lamp_the_social_triangle_02] the tailor's apprentice goes to a café to admire the political leader. (because of E1)
+- E3 [o_henry_trimmed_lamp_the_social_triangle_02] the political leader shakes the hand of the tailor's apprentice. (because of E2)
+- E4 [o_henry_trimmed_lamp_the_social_triangle_03] the tailor's apprentice offers a drink to the political leader and his friends. (because of E3)
+- E5 [o_henry_trimmed_lamp_the_social_triangle_03] the tailor's apprentice spends his week's wages on champagne for the group. (because of E4)
+- E6 [o_henry_trimmed_lamp_the_social_triangle_03] the tailor's apprentice returns home and is attacked by his family for losing his wages. (because of E5)
+- E7 [o_henry_trimmed_lamp_the_social_triangle_04] the political leader and his wife dine in a fashionable restaurant.
+- E8 [o_henry_trimmed_lamp_the_social_triangle_04] the wealthy socialite dines alone in the same restaurant.
+- E9 [o_henry_trimmed_lamp_the_social_triangle_05] the political leader approaches and shakes the hand of the wealthy socialite. (because of E7, E8)
+- E10 [o_henry_trimmed_lamp_the_social_triangle_05] the wealthy socialite welcomes the political leader's offer of help. (because of E9)
+- E11 [o_henry_trimmed_lamp_the_social_triangle_05] the political leader gains social recognition from others in the restaurant. (because of E10)
+- E12 [o_henry_trimmed_lamp_the_social_triangle_05] the political leader orders wine for other tables to celebrate. (because of E11)
+- E13 [o_henry_trimmed_lamp_the_social_triangle_06] the waiter advises the political leader against buying wine for strangers. (because of E12)
+- E14 [o_henry_trimmed_lamp_the_social_triangle_06] the political leader decides to host a celebration at a different venue. (because of E13)
+- E15 [o_henry_trimmed_lamp_the_social_triangle_06] the political leader feels fulfilled by the handshake with the wealthy socialite. (because of E10)
+- E16 [o_henry_trimmed_lamp_the_social_triangle_07] the wealthy socialite and his companion visit a poor neighborhood to plan improvements.
+- E17 [o_henry_trimmed_lamp_the_social_triangle_07] the wealthy socialite spontaneously shakes the hand of the tailor's apprentice. (because of E16)
+- E18 [o_henry_trimmed_lamp_the_social_triangle_07] the wealthy socialite feels a deep sense of connection and purpose. (because of E17)
+CONFLICT: Each man seeks validation and connection across social barriers, constrained by class but driven by shared human longing.
+RESOLUTION: Each achieves a fleeting moment of transcendence through a simple handshake, revealing the illusion of hierarchy.
+THEME: Social status is a fragile construct; human dignity and connection can bridge even the widest class divides.
+TONE: Ironically tender, with a blend of satire and compassion for human aspiration.
+
+== CSIs (34) ==
+scene | span | category | foreignness
+01 | Ikey Snigglefritz | names | 3
+01 | tailor’s apprentice | social_culture | 2
+01 | twelve begrimed and begrudged dollars | currency_units | 2
+01 | coat, hat and collar with its frazzled tie and chalcedony pin | material_culture | 3
+01 | roaring “El” | material_culture | 3
+01 | Café Maginnis | names | 3
+01 | Billy McMahan | names | 3
+01 | district leader | institutions | 3
+01 | the Tiger | institutions | 3
+01 | election | institutions | 2
+02 | white-coated bartenders | material_culture | 3
+02 | Havanas | material_culture | 3
+02 | Have a drink with me, Billy | gestures_habits | 3
+03 | champagne | material_culture | 2
+03 | twelve one-dollar notes | currency_units | 2
+03 | Hester street | names | 3
+03 | Chrystie | names | 3
+03 | Delancey | names | 3
+03 | Mrs. William Darragh McMahan | names | 3
+04 | visiting cards | material_culture | 3
+04 | noted hostelry | material_culture | 3
+04 | dining saloon | material_culture | 3
+04 | evening dress | material_culture | 3
+04 | filet mignon | material_culture | 3
+04 | apollinaris | material_culture | 3
+04 | Cortlandt Van Duyckink | names | 3
+05 | accolade bestowed by royalty | social_norms | 3
+06 | 2 A. M. | currency_units | 2
+06 | rubber boots for anybody | slang_idiom | 3
+06 | caffy | slang_idiom | 3
+06 | big pale-gray auto | material_culture | 3
+06 | Cortlandt Van Duyckink | names | 3
+06 | Miss Constance Schuyler | names | 3
+07 | soup kitchens | institutions | 2
+
+== PLAN ==
+- Ikey Snigglefritz (Ikey Snigglefritz) -> Arjun Vajpayee [localization] (job: name of protagonist, lower-class youth with aspirational longing)
+- tailor’s apprentice (tailor’s apprentice) -> tailor’s apprentice [localization] (job: defines protagonist's social status and daily labor)
+- dollar (twelve begrimed and begrudged dollars; twelve one-dollar notes) -> twelve hundred rupees [localization] (job: unit of earned wages, represents week's labor)
+- man's formal collar and tie (coat, hat and collar with its frazzled tie and chalcedony pin) -> starched cotton kurta with a printed Nehru collar [transformation] (job: symbol of upward mobility and self-respect in public)
+- El (roaring “El”) -> roaring diesel generator [transformation] (job: urban noise and setting marker, suggests industrial city life)
+- Café Maginnis (Café Maginnis) -> Ganga Sweets and Paan Corner [localization] (job: famous meeting place for political figures and admirers)
+- Billy McMahan (Billy McMahan) -> Rajiv Chaube [localization] (job: name of political leader, object of admiration across class)
+- district leader (district leader) -> municipal council leader [localization] (job: defines political power and local influence)
+- the Tiger (the Tiger) -> the Party [transformation] (job: symbol of political machine, source of patronage)
+- election: keep
+- bartender in white coat (white-coated bartenders) -> waiter in white kurta and apron [transformation] (job: server in café, part of urban spectacle)
+- inviting drink with first name (Have a drink with me, Billy) -> Have a chai with me, Rajiv [transformation] (job: gesture of false intimacy, class performance)
+- champagne (champagne) -> bottled soda and sharbat [localization] (job: luxury drink, symbol of extravagance and lost wages)
+- Hester Street (Hester street) -> Lal Bazar [localization] (job: urban route, conveys journey through poor neighborhood)
+- Chrystie Street (Chrystie) -> Godowlia [localization] (job: urban route, part of return journey home)
+- Delancey Street (Delancey) -> Sankat Mochan Road [localization] (job: final stretch home, poor neighborhood)
+- Mrs. William Darragh McMahan (Mrs. William Darragh McMahan) -> Sunita Chaube [localization] (job: name of political wife, upper-class figure)
+- visiting card (visiting cards) -> gold-edged invitation card [localization] (job: marker of elite status and social access)
+- hostelry (noted hostelry) -> heritage haveli restaurant [localization] (job: fashionable restaurant, site of elite display)
+- dining saloon (dining saloon) -> dining hall [localization] (job: interior space of elite dining)
+- evening dress (evening dress) -> cream silk sherwani [transformation] (job: formal attire of elite, contrast with protagonist's wear)
+- filet mignon (filet mignon) -> paneer tikka with brown rice [transformation] (job: luxury food, shows elite taste and restraint)
+- apollinaris (apollinaris) -> bottled nimbu pani [localization] (job: fancy bottled water, marks refined dining)
+- Cortlandt Van Duyckink (Cortlandt Van Duyckink) -> Vikramaditya Malhotra [localization] (job: name of wealthy socialite, symbol of inherited privilege)
+- handshake as royal accolade: keep
+- A.M.: keep
+- rubber boots as reward (rubber boots for anybody) -> chappal on the backside for anyone [transformation] (job: slang for punishment, threat of discipline)
+- caffy (caffy) -> sweet shop [transformation] (job: slang for café, site of celebration)
+- private automobile (big pale-gray auto) -> black SUV [localization] (job: symbol of elite mobility, contrast with poor area)
+- Constance Schuyler (Miss Constance Schuyler) -> Ananya Malhotra [localization] (job: name of socialite's companion, refined female figure)
+- soup kitchen (soup kitchens) -> community langar [localization] (job: site of charity, poor neighborhood aid)
+- Brannigan (Brannigan) -> Thakur [localization] (job: name of political fixer, local power broker)
+- Eleventh (Eleventh) -> Ward 14 [localization] (job: political district, site of manipulation)
+- Moses (Moses) -> a king gazing at a distant ghat [transformation] (job: biblical metaphor for distant admiration)
+- Newburg (Newburg) -> kheer with saffron and silver leaf [transformation] (job: exotic dish, symbol of unreachable luxury)
+- Obeying: keep
+- Olympus (Olympus) -> Kashi Vishwanath temple spire [transformation] (job: mythical place, symbol of unreachable ideal)
+- Havana: keep

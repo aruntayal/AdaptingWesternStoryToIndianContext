@@ -1,0 +1,125 @@
+STORY: o_henry_strictly_business_the_unknown_quantity
+
+== SKELETON ==
+CHARACTERS:
+- Dan (C1): the son; son of Septimus. Arc: moves from ignorance to moral responsibility, then to quiet resolution through personal action
+- Septimus (C2): the father; father of Dan
+- Kenwitz (C3): the friend and watchmaker. Arc: shifts from ideological certainty to stunned disbelief at the power of personal transformation
+- Mary (C4): the baker's daughter; daughter of Thomas. Arc: moves from poverty and resentment to hope and reconciliation
+- Thomas (C5): the baker; father of Mary
+EVENTS:
+- E1 [o_henry_strictly_business_the_unknown_quantity_02] the son visits his father briefly before the father's death and sees him in retirement
+- E2 [o_henry_strictly_business_the_unknown_quantity_02] the son returns from college after his father has died (because of E1)
+- E3 [o_henry_strictly_business_the_unknown_quantity_02] the son consults the family lawyer and learns the details of his inheritance (because of E2)
+- E4 [o_henry_strictly_business_the_unknown_quantity_02] the son visits the friend immediately after learning of his inheritance (because of E3)
+- E5 [o_henry_strictly_business_the_unknown_quantity_03] the friend explains that restitution is impossible due to the scale and consequences of the harm (because of E4)
+- E6 [o_henry_strictly_business_the_unknown_quantity_03] the son expresses a desire to repay those harmed, an idea that develops during the conversation (because of E5)
+- E7 [o_henry_strictly_business_the_unknown_quantity_05] the friend presents the baker as an example of irreversible harm (because of E5)
+- E8 [o_henry_strictly_business_the_unknown_quantity_05] the son insists on repaying the baker after hearing the example (because of E7)
+- E9 [o_henry_strictly_business_the_unknown_quantity_05] the friend reveals the baker went insane, caused property damage, died in an asylum, and his son faced legal charges (because of E8)
+- E10 [o_henry_strictly_business_the_unknown_quantity_06] the friend takes the son to meet the baker's daughter (because of E9)
+- E11 [o_henry_strictly_business_the_unknown_quantity_06] the baker's daughter reacts with anger and points the son toward the door (because of E10)
+- E12 [o_henry_strictly_business_the_unknown_quantity_07] the friend mocks the son's attempt at restitution, expressing ideological contempt for wealth (because of E11)
+- E13 [o_henry_strictly_business_the_unknown_quantity_07] the son thanks the friend warmly, showing quiet determination (because of E12)
+- E14 [o_henry_strictly_business_the_unknown_quantity_08] the son marries the baker's daughter (because of E13)
+- E15 [o_henry_strictly_business_the_unknown_quantity_08] the friend encounters the baker's daughter, now married to the son, in a bakery (because of E14)
+CONFLICT: the son wants to make moral restitution for his father's exploitation, but his friend argues that the damage is too vast and irreversible to repair
+RESOLUTION: the son silently fulfills restitution not through money but by marrying the baker's daughter and integrating himself into the life of those harmed
+THEME: true reparation requires personal transformation and connection, not just financial payment
+TONE: ironic, philosophical, and quietly hopeful
+
+== CSIs (39) ==
+scene | span | category | foreignness
+01 | Longfellow | names | 2
+01 | Confucius | names | 2
+01 | Two-and-Two-Makes-Four | slang_idiom | 3
+01 | the war | institutions | 3
+01 | Southerners | social_norms | 3
+01 | five-cent loaf | currency_units | 2
+02 | $2,000,000 | currency_units | 2
+02 | red dressing-gown | material_culture | 2
+02 | Little Dorrit | names | 3
+02 | Washington Square | names | 2
+02 | Greenwood | names | 3
+02 | B. A. | institutions | 2
+02 | Sixth Avenue | names | 2
+03 | eminent legal lights | slang_idiom | 3
+03 | bonds and boodle | slang_idiom | 3
+03 | magnifying glass | material_culture | 2
+03 | jewelry store | material_culture | 2
+03 | mainsprings | material_culture | 3
+04 | pumped it out | slang_idiom | 3
+04 | duffers | slang_idiom | 3
+04 | lighting his pipe | gestures_habits | 2
+04 | toasted cracker with the Roquefort | material_culture | 3
+04 | broiled lobsters | material_culture | 3
+04 | deviled crabs | material_culture | 3
+04 | asparagus bed | material_culture | 3
+05 | Varick Street | names | 2
+06 | squalid brick tenement | material_culture | 2
+06 | sewing at a machine | social_culture | 2
+06 | ancient Tuscan’s shield | slang_idiom | 3
+07 | nearly thirty dozen | currency_units | 2
+07 | almost $4 | currency_units | 2
+07 | Mein Gott | slang_idiom | 3
+07 | gold-rimmed eyeglasses | material_culture | 2
+08 | lower Broadway | names | 2
+08 | ten cents | currency_units | 2
+08 | eight cents | currency_units | 2
+08 | fur boa | material_culture | 3
+08 | carriage | material_culture | 2
+08 | Mrs. Kinsolving | names | 1
+
+== PLAN ==
+- Longfellow (Longfellow) -> Tulsidas [localization] (job: famous poet quoted to lend wisdom)
+- Confucius (Confucius) -> Chanakya [localization] (job: famous philosopher misattributed for wit)
+- Two-and-Two-Makes-Four (Two-and-Two-Makes-Four) -> kanoon ka rule [localization] (job: symbol of rigid moral math)
+- the war (the war) -> demonetisation [transformation] (job: historical event justifying price rise)
+- Southerners: leave out
+- cent (five-cent loaf; ten cents) -> rupee [localization] (job: unit of small currency in bread pricing)
+- dollar ($2,000,000; almost $4) -> crore [localization] (job: large sum of money showing wealth)
+- dressing-gown (red dressing-gown) -> kurta-pyjama [localization] (job: garment showing retirement and comfort)
+- Little Dorrit (Little Dorrit) -> Ramcharitmanas [localization] (job: book showing father's idle reading)
+- Washington Square (Washington Square) -> Luxa [localization] (job: prestigious urban residence)
+- Greenwood (Greenwood) -> Manikarnika Ghat [localization] (job: cemetery for father's tomb)
+- B. A.: keep
+- Sixth Avenue (Sixth Avenue) -> Godowlia [localization] (job: location of friend's shop)
+- eminent legal lights (eminent legal lights) -> senior advocates [localization] (job: mocking term for lawyers)
+- boodle (bonds and boodle) -> black money [localization] (job: slang for ill-gotten wealth)
+- magnifying glass (magnifying glass) -> loupe [localization] (job: tool of watchmaker's trade)
+- jewelry store (jewelry store) -> watch repair shop [localization] (job: friend's workplace as craftsman)
+- mainsprings (mainsprings) -> balance wheel [localization] (job: watch part symbolizing intricate work)
+- pumped it out (pumped it out) -> got it out [localization] (job: slang for extracting information)
+- duffers (duffers) -> aam aadmi [localization] (job: slang for ordinary people harmed)
+- lighting pipe (lighting his pipe) -> rolling cigarette [transformation] (job: habit showing contemplation)
+- Roquefort (toasted cracker with the Roquefort) -> paneer tikka [localization] (job: luxury food showing class)
+- lobsters (broiled lobsters) -> prawns [localization] (job: expensive food not missed in price rise)
+- deviled crabs (deviled crabs) -> spicy kebabs [localization] (job: gourmet food showing privilege)
+- asparagus (asparagus bed) -> mango orchard [localization] (job: exotic donation idea)
+- Varick Street (Varick Street) -> Thatheri Bazaar [localization] (job: location of baker's shop)
+- tenement (squalid brick tenement) -> chawl [localization] (job: poor housing for baker's daughter)
+- sewing machine work (sewing at a machine) -> stitching zari work [localization] (job: poor woman's labor)
+- Tuscan’s shield (ancient Tuscan’s shield) -> polished shankha [transformation] (job: poetic image for hair color)
+- dozen: keep
+- Mein Gott (Mein Gott) -> Arey Bhai [localization] (job: exclamation of shock)
+- eyeglasses (gold-rimmed eyeglasses) -> spectacles [localization] (job: item being repaired by watchmaker)
+- Broadway (lower Broadway) -> Dashashwamedh Road [localization] (job: location of bakery meeting)
+- fur boa (fur boa) -> silk shawl [transformation] (job: luxury wear showing wealth)
+- carriage (carriage) -> car [localization] (job: vehicle showing status)
+- Mrs. Kinsolving: leave out
+- Algebra: keep
+- Boyne (Boyne) -> Shukla [localization] (job: baker's surname)
+- Dan (Dan) -> Arjun [localization] (job: son's name)
+- Europe (Europe) -> Delhi [localization] (job: foreign study showing privilege)
+- Greenwich (Greenwich) -> Bhelupur [localization] (job: bohemian neighborhood)
+- Ken (Ken) -> Kenny [localization] (job: nickname for friend)
+- Kenwitz (Kenwitz) -> Khandelwal [localization] (job: friend's surname)
+- Mary (Mary) -> Meera [localization] (job: baker's daughter's name)
+- New: leave out
+- Octopus (Octopus) -> asur [localization] (job: metaphor for exploitative businessman)
+- Paraguay (Paraguay) -> Bhutan [localization] (job: distant country for debt comparison)
+- Paul (Paul) -> Ramesh [localization] (job: name in moral example)
+- Peter (Peter) -> Suresh [localization] (job: name in moral example)
+- Septimus (Septimus) -> Shankar [localization] (job: father's name)
+- Socialistic: keep
+- Yorker: leave out

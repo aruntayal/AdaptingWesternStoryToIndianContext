@@ -1,0 +1,99 @@
+STORY: o_henry_sixes_sevens_transformation_of_martin_burney
+
+== SKELETON ==
+CHARACTERS:
+- Martin Burney (C1): a labourer. Arc: transforms from a man consumed by craving and hatred into one who violently rejects violence and walks away in defiant, aggressive peace
+- Dennis Corrigan (C2): the foreman
+- Tony (C3): the kitchen worker. Arc: abandons his plot after being violently rejected and flees in fear
+EVENTS:
+- E1 [o_henry_sixes_sevens_transformation_of_martin_burney_01] the labourer works hard under the foreman's harsh rule and smokes heavily to endure the toil
+- E2 [o_henry_sixes_sevens_transformation_of_martin_burney_02] the foreman cuts off the labourer's credit for tobacco (because of E1)
+- E3 [o_henry_sixes_sevens_transformation_of_martin_burney_03] the labourer spends three days asking other workers for tobacco and is denied (because of E2)
+- E4 [o_henry_sixes_sevens_transformation_of_martin_burney_03] the labourer searches the ground where the men ate for tobacco crumbs (because of E3)
+- E5 [o_henry_sixes_sevens_transformation_of_martin_burney_03] the labourer smokes willow leaves and curses the foreman with a long, poetic curse that reveals deep hatred (because of E4)
+- E6 [o_henry_sixes_sevens_transformation_of_martin_burney_04] the kitchen worker approaches the labourer and asks about his feelings toward the foreman (because of E5)
+- E7 [o_henry_sixes_sevens_transformation_of_martin_burney_04] the labourer expresses a violent curse against the foreman, revealing his hatred (because of E6)
+- E8 [o_henry_sixes_sevens_transformation_of_martin_burney_05] the kitchen worker proposes a plot to cut the mooring ropes so the boat will overturn with the foreman inside (because of E7)
+- E9 [o_henry_sixes_sevens_transformation_of_martin_burney_05] the labourer agrees to the plot (because of E8)
+- E10 [o_henry_sixes_sevens_transformation_of_martin_burney_06] the kitchen worker offers the labourer a cigar while they wait (because of E9)
+- E11 [o_henry_sixes_sevens_transformation_of_martin_burney_06] the labourer smokes the cigar and becomes calm (because of E10)
+- E12 [o_henry_sixes_sevens_transformation_of_martin_burney_06] the kitchen worker says it is time to carry out the plot (because of E11)
+- E13 [o_henry_sixes_sevens_transformation_of_martin_burney_06] the labourer violently rejects the plot and attacks the kitchen worker (because of E12)
+- E14 [o_henry_sixes_sevens_transformation_of_martin_burney_06] the kitchen worker flees in fear (because of E13)
+- E15 [o_henry_sixes_sevens_transformation_of_martin_burney_06] the labourer walks away smoking aggressively, leaving a foul trail of smoke (because of E13)
+CONFLICT: a labourer driven to desperation by tobacco deprivation considers murder to get revenge on his oppressive foreman, but is morally transformed by a single act of kindness.
+RESOLUTION: the labourer rejects the murder plot mid-conversation, attacks the instigator, and walks away in aggressive, smoke-filled defiance.
+THEME: craving and hatred can be undone not by reason but by a small indulgence that restores moral clarity.
+TONE: darkly comic, ironic, and sharply observant of human weakness and transformation
+
+== CSIs (32) ==
+scene | span | category | foreignness
+01 | Sir Walter | names | 2
+01 | Speedway | material_culture | 3
+01 | Harlem River | names | 1
+01 | grub-boat | material_culture | 3
+01 | Dennis Corrigan | names | 2
+01 | little green island | ecology | 3
+01 | race of the Goths | slang_idiom | 3
+01 | exorbitant Corrigan | names | 2
+01 | Martin Burney | names | 2
+01 | steam shovel | material_culture | 2
+01 | mosquitoes | ecology | 1
+01 | twenty-three reeking pipes | material_culture | 2
+02 | tobacco counter | material_culture | 2
+02 | sack | material_culture | 2
+02 | tobaccy | slang_idiom | 3
+02 | Mr. Corrigan | names | 2
+03 | dudheen | material_culture | 3
+03 | Jordan | festivals_rituals | 2
+03 | trumpet of Gabriel | festivals_rituals | 2
+04 | Bronx Park | names | 1
+04 | Tony | names | 2
+04 | Dago | offensive | 3
+04 | Mr. Corrigan | names | 2
+04 | clabber | material_culture | 3
+05 | bunk | material_culture | 2
+05 | autocrat | social_culture | 2
+05 | cut the mooring ropes | situation | 3
+05 | swift current | ecology | 2
+06 | cigar | material_culture | 2
+06 | punkin-coloured | slang_idiom | 3
+06 | assassin | offensive | 2
+06 | reever | slang_idiom | 3
+
+== PLAN ==
+- Sir Walter (Sir Walter) -> Charminar [localization] (job: brand name evoking tobacco as soothing relief)
+- Speedway (Speedway) -> riverfront development [localization] (job: infrastructure project causing hard labour)
+- Harlem River (Harlem River) -> Ganges [localization] (job: river where work happens, defines location)
+- grub-boat (grub-boat) -> makeshift mess-shed on boat-shaped platform [transformation] (job: floating kitchen and foreman's base)
+- Dennis Corrigan (Dennis Corrigan) -> Brijesh Patel [localization] (job: oppressive foreman, named authority figure)
+- little green island (little green island) -> Bihar migrants [transformation] (job: origin of workers, implies foreignness and shared hardship)
+- race of the Goths (race of the Goths) -> Muslim worker from eastern UP [transformation] (job: marks kitchen worker as outsider with disdain)
+- exorbitant Corrigan (exorbitant Corrigan) -> Brijesh the Cutter [localization] (job: nickname showing foreman's tyranny)
+- Martin Burney (Martin Burney) -> Ramu Kevat [localization] (job: main character, oppressed labourer with deep resentment)
+- steam shovel (steam shovel) -> JCB machine [localization] (job: emphasizes physical strain beyond human capacity)
+- mosquitoes: keep
+- tobacco counter (tobacco counter) -> hookah stall at chowk [localization] (job: place where worker gets tobacco on credit)
+- sack (sack) -> two beedi bundles a day [transformation] (job: unit of tobacco credit, shows daily consumption)
+- tobaccy (tobaccy) -> beedi patti [localization] (job: slang for tobacco, cut off to show deprivation)
+- Mr. Corrigan (Mr. Corrigan) -> Babu Brijesh [localization] (job: formal address showing hierarchy)
+- dudheen (dudheen) -> hookah [localization] (job: personal pipe, symbol of comfort and identity)
+- Jordan (Jordan) -> Vaikuntha [localization] (job: afterlife hope, escape from toil)
+- trumpet of Gabriel (trumpet of Gabriel) -> conch of Vishnu [transformation] (job: eschatological image ending a curse)
+- Bronx Park (Bronx Park) -> Noida metro project [localization] (job: false hope of better work, distracts from plot)
+- Tony (Tony) -> Sohail [localization] (job: kitchen worker who incites violence)
+- Dago (Dago) -> Musalman [transformation] (job: ethnic slur showing racial tension)
+- clabber (clabber) -> curd turning sour in mouth [localization] (job: curse involving bodily disgust)
+- bunk (bunk) -> cot under tarpaulin [localization] (job: private sleeping space of the foreman)
+- autocrat (autocrat) -> malik [localization] (job: title showing foreman's absolute power)
+- swift current (swift current) -> flooded trench near site [transformation] (job: ensures death in sabotage plan)
+- cigar (cigar) -> filter cigarette [localization] (job: kindness that restores moral clarity and triggers rejection of violence)
+- punkin-coloured (punkin-coloured) -> kala choda [transformation] (job: racially charged insult in moment of rage)
+- assassin (assassin) -> qatil [localization] (job: accusation of murder plot, heightens drama)
+- reever (reever) -> narak [localization] (job: slang for hell, part of curse)
+- Adam (Adam) -> Shravan Kumar [transformation] (job: symbol of original human toil and curse)
+- Corrigans (Corrigans) -> Patels [localization] (job: family line cursed across generations)
+- Irishman (Irishman) -> Chamar [transformation] (job: ethnic identity explaining curse as cultural habit)
+- Speedways (Speedways) -> riverfront walls [localization] (job: symbol of endless toil in afterlife)
+- pipes: keep
+- cutting mooring ropes: keep

@@ -1,0 +1,86 @@
+STORY: saki_beasts_the_dreamer
+
+== SKELETON ==
+CHARACTERS:
+- Adela Chemping (C1): the aunt; aunt of Cyprian. Arc: She begins as a practical, status-conscious shopper who values appearances and social norms, but ends with a moment of shock and confusion when her nephew is mistaken for a shop employee, subtly challenging her assumptions about how people are perceived in public spaces.
+- Cyprian (C2): the youngest nephew; nephew of Adela Chemping. Arc: He starts as a quiet, dreamy observer detached from the purpose of shopping, and gradually becomes indistinguishable from the store staff due to his behavior and lack of a hat, embracing an accidental role that reflects his passive engagement with the world.
+EVENTS:
+- E1 [saki_beasts_the_dreamer_01] Adela Chemping decides to attend a store's reduction week sale, motivated by a desire to be where bargains are despite seeing herself as above ordinary shopping impulses.
+- E2 [saki_beasts_the_dreamer_01] Adela invites her nephew Cyprian to accompany her, offering entertainment and refreshment as incentives, hoping he will carry parcels. (because of E1)
+- E3 [saki_beasts_the_dreamer_02] Cyprian meets his aunt without a hat, explaining that it avoids the awkwardness of having to remove it while carrying parcels. (because of E2)
+- E4 [saki_beasts_the_dreamer_02] Adela expresses concern that Cyprian might be becoming unconventional, but is reassured when he gives a practical reason for not wearing a hat. (because of E3)
+- E5 [saki_beasts_the_dreamer_03] Adela shops for various items including decanters, a salad bowl, vases, sunshades, and writing paper, making purchases based on price and potential future usefulness. (because of E4)
+- E6 [saki_beasts_the_dreamer_03] Adela consults Cyprian on the color of writing paper to buy for someone he has never met, and he gives a simple preference. (because of E5)
+- E7 [saki_beasts_the_dreamer_04] Cyprian eats lunch with his aunt and refuses to buy a hat despite reduced prices, citing personal comfort and hairstyle concerns. (because of E6)
+- E8 [saki_beasts_the_dreamer_04] Cyprian leaves the purchased parcels in the cloakroom, reasoning that more will be bought later and it is more efficient to collect them all at once. (because of E7)
+- E9 [saki_beasts_the_dreamer_04] Adela decides to revisit the napkins and sends Cyprian to meet her later in the cutlery department while she goes alone. (because of E8)
+- E10 [saki_beasts_the_dreamer_04] Cyprian does not appear in the cutlery department when expected, and Adela fails to locate him in the crowded store. (because of E9)
+- E11 [saki_beasts_the_dreamer_05] Adela sees Cyprian in the leather goods department, surrounded by shoppers and mistaken by a customer for a store employee due to his hatless appearance and attentive stance. (because of E10)
+- E12 [saki_beasts_the_dreamer_05] Cyprian calmly provides pricing information and sells a handbag to the customer, accepting payment as if he were a shop assistant. (because of E11)
+- E13 [saki_beasts_the_dreamer_05] Adela faints from shock or the crowded conditions after witnessing her nephew being mistaken for and acting as a shop employee. (because of E12)
+- E14 [saki_beasts_the_dreamer_05] Several bystanders help Adela to the open air, attributing her collapse to the heat and crowd. (because of E13)
+- E15 [saki_beasts_the_dreamer_05] Adela finds Cyprian again in the book department, where he is selling books to customers, continuing his accidental role as a shop assistant. (because of E14)
+CONFLICT: A dreamy young boy, uninterested in shopping, becomes indistinguishable from store staff due to his behavior and appearance, creating tension with his practical aunt who values social roles and expectations.
+RESOLUTION: The aunt witnesses her nephew repeatedly mistaken for and functioning as a shop employee, culminating in her fainting and later finding him still in that role, with no direct confrontation or reversal.
+THEME: Perception and identity can be shaped more by behavior and context than by intention or status.
+TONE: Subtly ironic, with a detached and observant humor that highlights the absurdity of social assumptions.
+
+== CSIs (29) ==
+scene | span | category | foreignness
+01 | season of sales | social_culture | 2
+01 | Walpurgis and Nettlepink | names | 3
+01 | Arch-duchess | institutions | 3
+01 | cinematograph theatre | material_culture | 2
+01 | light refreshment | material_culture | 2
+01 | Adela Chemping | names | 3
+01 | Cyprian | names | 3
+02 | hat | material_culture | 2
+02 | Nut | slang_idiom | 3
+03 | decanters | material_culture | 2
+03 | salad bowl | material_culture | 2
+03 | chrysanthemum vases | material_culture | 2
+03 | Christmas | festivals_rituals | 2
+03 | sunshades | material_culture | 2
+03 | Malay States | names | 3
+03 | writing paper | material_culture | 2
+03 | portmanteau | material_culture | 3
+04 | fish cake | material_culture | 2
+04 | mince pie | material_culture | 2
+04 | coffee | material_culture | 1
+04 | men’s headwear | material_culture | 2
+04 | cloak-room attendant | material_culture | 2
+04 | cutlery department | material_culture | 2
+04 | corkscrew | material_culture | 2
+05 | thirty-four shillings | currency_units | 3
+05 | twenty-eight | currency_units | 3
+05 | twenty-six shillings | currency_units | 3
+05 | books of devotion | material_culture | 2
+05 | Canon | institutions | 3
+
+== PLAN ==
+- sales season (season of sales) -> Diwali sale season [localization]
+- Walpurgis and Nettlepink: leave out
+- Arch-duchess: leave out
+- cinematograph theatre (cinematograph theatre) -> movie theatre [localization]
+- light refreshment (light refreshment) -> nimbu pani and samosa [localization]
+- Adela Chemping (Adela Chemping) -> Aarti Chaturvedi [transformation]
+- Cyprian (Cyprian) -> Kartik [transformation]
+- hat (hat; men’s headwear) -> cap [localization]
+- Nut: leave out
+- decanter (decanters) -> brass water pitcher [localization]
+- salad bowl (salad bowl) -> metal serving dish [localization]
+- chrysanthemum vase (chrysanthemum vases) -> brass flower vase [localization]
+- Christmas (Christmas) -> Diwali [transformation]
+- sunshade (sunshades) -> foldable umbrella [localization]
+- Malay States: leave out
+- writing paper (writing paper) -> notebook paper [localization]
+- portmanteau (portmanteau) -> cloth carry-bag [localization]
+- fish cake (fish cake) -> fried fish snack [localization]
+- mince pie (mince pie) -> vegetable cutlet [localization]
+- coffee (coffee) -> tea [localization]
+- cloakroom (cloak-room attendant) -> baggage counter [localization]
+- cutlery (cutlery department) -> steel utensils [localization]
+- corkscrew (corkscrew) -> bottle opener [localization]
+- shilling (thirty-four shillings; twenty-eight) -> rupees [transformation]
+- devotional book (books of devotion) -> religious booklet [localization]
+- Canon: leave out

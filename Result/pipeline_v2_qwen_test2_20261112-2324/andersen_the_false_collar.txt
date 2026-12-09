@@ -1,0 +1,74 @@
+STORY: andersen_the_false_collar
+
+== SKELETON ==
+CHARACTERS:
+- the false collar (C1): a piece of clothing that boasts. Arc: from pride and deception to exposure and transformation
+- the garter (C2): a slender soft garment. Arc: remains silent and reserved
+- the box-iron (C3): a household ironing tool. Arc: asserts superiority and dominance
+- the scissors (C4): a cutting tool. Arc: reacts with anger and violence
+- the hair-comb (C5): a grooming tool; betrothed of the boot-jack. Arc: reveals loyalty to another
+- the boot-jack (C6): a tool for removing boots; betrothed of the hair-comb
+EVENTS:
+- E1 [andersen_the_false_collar_01] the false collar speaks to the garter during washing and praises her beauty
+- E2 [andersen_the_false_collar_01] the garter refuses to answer the collar's questions and asks not to be spoken to (because of E1)
+- E3 [andersen_the_false_collar_01] the false collar falsely claims to be a fine gentleman with a boot-jack and a hair-comb (because of E1)
+- E4 [andersen_the_false_collar_02] the false collar is starched and ironed, during which it flirts with the box-iron (because of E3)
+- E5 [andersen_the_false_collar_02] the box-iron insults the collar, calling it a rag (because of E4)
+- E6 [andersen_the_false_collar_02] the scissors cut the collar after it flatters them and asks for their hand (because of E5)
+- E7 [andersen_the_false_collar_02] the false collar asks the hair-comb to be betrothed, not knowing she is already engaged (because of E6)
+- E8 [andersen_the_false_collar_02] the hair-comb reveals she is already betrothed to the boot-jack (because of E7)
+- E9 [andersen_the_false_collar_02] the false collar despairs and gives up on love (because of E8)
+- E10 [andersen_the_false_collar_03] the false collar ends up in the rag chest at a paper mill (because of E9)
+- E11 [andersen_the_false_collar_03] the false collar boasts about many false romantic encounters (because of E10)
+- E12 [andersen_the_false_collar_03] the rags are turned into white paper (because of E11)
+- E13 [andersen_the_false_collar_03] the false collar becomes the paper on which its own story is printed (because of E12)
+CONFLICT: the false collar's pride and lies about its status and experiences clash with reality and lead to its exposure.
+RESOLUTION: the false collar is transformed into paper on which its true story is printed, revealing its deceptions to the world.
+THEME: deceit and vanity are ultimately exposed, and truth emerges through transformation and consequence.
+TONE: satirical and moralizing, with a tone of ironic justice
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | gentleman | social_norms | 2
+01 | moveables | material_culture | 3
+01 | boot-jack | material_culture | 3
+01 | hair-comb | material_culture | 2
+01 | false collars | material_culture | 3
+01 | garter | material_culture | 3
+01 | girdle | material_culture | 3
+02 | washing-tub | material_culture | 2
+02 | starched | material_culture | 3
+02 | ironing-blanket | material_culture | 3
+02 | box-iron | material_culture | 3
+02 | steam-engine | material_culture | 2
+02 | railroad | material_culture | 2
+02 | waggons | material_culture | 2
+02 | scissors | material_culture | 2
+02 | baroness | institutions | 3
+02 | barony | institutions | 3
+03 | rag chest | material_culture | 3
+03 | paper mill | material_culture | 2
+03 | white paper | material_culture | 2
+
+== PLAN ==
+- gentleman (gentleman) -> master weaver [localization] (job: social status reference for irony)
+- moveables (moveables) -> tools [localization] (job: possessions to highlight poverty)
+- boot-jack (boot-jack) -> chappal puller [localization] (job: owned item in false boast)
+- hair-comb (hair-comb) -> kanghi [localization] (job: grooming tool, betrothed)
+- false collar (false collars) -> neck drape [localization] (job: boasting garment with false status)
+- garter (garter) -> gamcha [localization] (job: silent, withdrawn garment)
+- girdle (girdle) -> waist thread [localization] (job: misidentified item in dialogue)
+- washing-tub (washing-tub) -> stone washbasin [localization] (job: location for first scene)
+- starching clothes: keep
+- ironing-blanket (ironing-blanket) -> cotton cloth pad [localization] (job: surface for ironing)
+- box-iron (box-iron) -> flat iron [localization] (job: ironing tool that insults)
+- steam-engine (steam-engine) -> rail engine [transformation] (job: boastful comparison)
+- railroad (railroad) -> railway line [localization] (job: symbol of progress and pride)
+- wagons (waggons) -> carriages [localization] (job: things pulled by engine)
+- scissors (scissors) -> tailor's shears [localization] (job: cutting tool that rejects)
+- baroness (baroness) -> dame of the haveli [localization] (job: title of false nobility)
+- barony (barony) -> mansion rights [localization] (job: false claim of estate)
+- rag chest (rag chest) -> rag sack [localization] (job: final destination before recycling)
+- paper mill (paper mill) -> paper factory [localization] (job: place where rags become paper)
+- white paper: keep
+- Prude (Prude) -> modest one [transformation] (job: insult during flirtation)

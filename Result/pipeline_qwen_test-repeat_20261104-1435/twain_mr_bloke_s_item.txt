@@ -1,0 +1,78 @@
+STORY: twain_mr_bloke_s_item
+
+== SKELETON ==
+CHARACTERS:
+- Mr. Bloke (C1): a man who submits a news item. Arc: He begins in deep emotional distress over an event involving a friend, but his emotional state is later revealed to stem from confusion rather than genuine tragedy.
+- Sub-editor (C2): the person in charge of the newspaper office temporarily. Arc: He starts as compassionate and trusting, then becomes frustrated and skeptical after realizing the item makes no sense.
+- Head editor (C3): the superior of the sub-editor. Arc: He reacts with anger and disbelief, but does not change; he serves as a catalyst for the sub-editor's reevaluation.
+- Mr. Schuyler (C4): a man mentioned in the news item
+EVENTS:
+- E1 [twain_mr_bloke_s_item_01] Mr. Bloke enters the newspaper office late at night looking deeply distressed.
+- E2 [twain_mr_bloke_s_item_01] Mr. Bloke places a written item on the desk and leaves without fully explaining it. (because of E1)
+- E3 [twain_mr_bloke_s_item_01] Mr. Bloke pauses at the door, refers to the item as being about a friend, and becomes emotional before leaving. (because of E2)
+- E4 [twain_mr_bloke_s_item_01] The sub-editor, moved by Mr. Bloke's emotion, decides to publish the item despite the late hour. (because of E3)
+- E5 [twain_mr_bloke_s_item_02] The newspaper prints a confusing news item about Mr. Schuyler and a supposed distressing accident. (because of E4)
+- E6 [twain_mr_bloke_s_item_03] The head editor returns and angrily criticizes the sub-editor for publishing the item. (because of E5)
+- E7 [twain_mr_bloke_s_item_03] The sub-editor regrets not reading the item carefully before publishing it. (because of E6)
+- E8 [twain_mr_bloke_s_item_03] The sub-editor decides to read the item to understand what went wrong. (because of E7)
+- E9 [twain_mr_bloke_s_item_04] The sub-editor reads the item again and finds it even more confusing. (because of E8)
+- E10 [twain_mr_bloke_s_item_05] After multiple readings, the sub-editor concludes the item is incomprehensible. (because of E9)
+- E11 [twain_mr_bloke_s_item_05] The sub-editor questions what the accident was, who was involved, and why the item was written. (because of E10)
+- E12 [twain_mr_bloke_s_item_05] The sub-editor wonders if Mr. Bloke was under the influence when writing the item. (because of E11)
+- E13 [twain_mr_bloke_s_item_06] The sub-editor becomes increasingly frustrated and feels mentally overwhelmed. (because of E10, E11)
+- E14 [twain_mr_bloke_s_item_06] The sub-editor decides that future submissions from Mr. Bloke must include clearer explanations. (because of E13)
+CONFLICT: The sub-editor is emotionally manipulated into publishing a news item that turns out to be completely incoherent, creating confusion and professional consequences.
+RESOLUTION: The sub-editor realizes the item is meaningless and resolves to demand clarity in future submissions.
+THEME: Emotional appeals can obscure truth, and clarity is essential in communication.
+TONE: Satirical and increasingly frustrated, with a tone of bewildered exasperation.
+
+== CSIs (23) ==
+scene | span | category | foreignness
+01 | Mr. John William Bloke | names | 2
+01 | Virginia City | names | 3
+01 | sub-editor | institutions | 2
+01 | the paper had already gone to press | social_culture | 2
+01 | stopped the press | social_culture | 2
+02 | Mr. William Schuyler | names | 2
+02 | South Park | names | 3
+02 | runaway horse | material_culture | 2
+02 | his wife's mother | social_norms | 2
+02 | reconnoitering | slang_idiom | 3
+02 | the fire of 1849 | institutions | 3
+02 | Let us place our hands upon our heart | gestures_habits | 2
+02 | the intoxicating bowl | slang_idiom | 3
+02 | 'First Edition of the Californian' | names | 3
+03 | kicking the furniture | gestures_habits | 2
+03 | abusing me like a pickpocket | slang_idiom | 3
+03 | infant or the first idiot | offensive | 2
+03 | snuffling distress | slang_idiom | 3
+03 | ornamental blasphemy | slang_idiom | 3
+05 | get my just deserts | slang_idiom | 3
+05 | breaking of Mr. Schuyler's leg | material_culture | 2
+06 | driveling ass | offensive | 2
+06 | cipher out | slang_idiom | 3
+
+== PLAN ==
+- John William Bloke (Mr. John William Bloke) -> Rajesh Kumar [localization]
+- Virginia City (Virginia City) -> Gorakhpur [localization]
+- sub-editor: keep
+- paper going to press (the paper had already gone to press) -> final digital upload for morning edition [transformation]
+- stopping the press (stopped the press) -> delayed WhatsApp broadcast to subscribers [transformation]
+- William Schuyler (Mr. William Schuyler) -> Sanjay Mishra [localization]
+- South Park: leave out
+- runaway horse (runaway horse) -> stray tractor [localization]
+- wife's mother present (his wife's mother) -> mother-in-law visiting [localization]
+- reconnoitering (reconnoitering) -> checking the market route [transformation]
+- fire of 1849 (the fire of 1849) -> 1994 Kumbh Mela stampede [localization]
+- hand on heart gesture (Let us place our hands upon our heart) -> placing hand on chest [localization]
+- intoxicating bowl (the intoxicating bowl) -> bhang thandai [localization]
+- First Edition of the Californian ('First Edition of the Californian') -> Evening Varanasi Times [localization]
+- kicking furniture in anger (kicking the furniture) -> slamming desk drawer [transformation]
+- abusing like a pickpocket (abusing me like a pickpocket) -> yelling like at a street vendor [transformation]
+- calling someone idiot (infant or the first idiot) -> calling 'bewakoof' [transformation]
+- snuffling: keep
+- ornamental blasphemy (ornamental blasphemy) -> exaggerated curses [transformation]
+- get my just deserts (get my just deserts) -> face the consequences [transformation]
+- breaking leg in accident (breaking of Mr. Schuyler's leg) -> fractured leg in tractor mishap [localization]
+- driveling ass (driveling ass) -> senseless fool [transformation]
+- cipher out (cipher out) -> make sense of [transformation]

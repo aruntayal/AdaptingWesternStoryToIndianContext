@@ -1,0 +1,35 @@
+STORY: twain_the_story_of_the_good_little_boy
+
+== SKELETON ==
+CHARACTERS:
+- Jacob Blivens (C1): the good little boy. Arc: He begins with unwavering faith in moral authority and a desire to be rewarded for goodness, but dies in absurd, unacknowledged tragedy, his efforts unrecognized and unrewarded.
+EVENTS:
+- E1 [twain_the_story_of_the_good_little_boy_01] The good little boy always obeys his parents, learns his lessons, and refuses to lie or play on the Sabbath, behaving unlike any other boy.
+- E2 [twain_the_story_of_the_good_little_boy_02] The good little boy reads Sunday-school books and believes in the lives and fates of the good children described in them. (because of E1)
+- E3 [twain_the_story_of_the_good_little_boy_03] The good little boy aspires to be featured in a Sunday-school book, imagining scenes of moral virtue and public admiration. (because of E2)
+- E4 [twain_the_story_of_the_good_little_boy_04] The good little boy tries to correct a bad boy stealing apples, but the bad boy falls from the tree and breaks the good little boy's arm instead. (because of E3)
+- E5 [twain_the_story_of_the_good_little_boy_04] The good little boy helps a blind man who has been pushed into the mud, but the blind man strikes him with a stick and accuses him of the assault. (because of E3)
+- E6 [twain_the_story_of_the_good_little_boy_04] The good little boy rescues a lame, hungry, and persecuted dog, but the dog attacks him and tears his clothes off. (because of E3)
+- E7 [twain_the_story_of_the_good_little_boy_05] The good little boy attempts to rescue boys sailing on the Sabbath, but falls into the river, nearly drowns, and becomes ill for nine weeks. (because of E3)
+- E8 [twain_the_story_of_the_good_little_boy_06] The good little boy consults his Sunday-school books and decides it is time to go to sea. (because of E7)
+- E9 [twain_the_story_of_the_good_little_boy_06] The good little boy applies to be a cabin-boy, but the ship-captain rejects him despite his teacher's written compliment. (because of E8)
+- E10 [twain_the_story_of_the_good_little_boy_07] The good little boy finds bad boys preparing to attach explosive cans to a line of dogs and sits on one of the cans to stop them. (because of E9)
+- E11 [twain_the_story_of_the_good_little_boy_07] An alderman arrives, ignores the good little boy's attempt to explain, and strikes him, triggering an explosion. (because of E10)
+- E12 [twain_the_story_of_the_good_little_boy_07] The good little boy is blown apart in an explosion, his body fragments scattered across multiple areas, and he soars toward the sun with dog remains trailing behind. (because of E11)
+CONFLICT: The good little boy strives to live according to the moral rules in Sunday-school books, but every virtuous act leads to misfortune rather than reward.
+RESOLUTION: The good little boy dies in a grotesque, absurd explosion, his body scattered and his final speech unspoken, leaving no legacy or recognition.
+THEME: Blind adherence to idealized moral systems can lead to ruin when reality does not conform to their promises.
+TONE: Satirical and darkly humorous, using exaggeration and irony to mock didactic children's literature.
+
+== CSIs (0) ==
+scene | span | category | foreignness
+
+== PLAN ==
+- Alderman (Alderman) -> ward councilor [localization] (job: authority figure who punishes without listening)
+- Blake (Blake) -> Yadav [localization] (job: last name of the bad boy stealing apples)
+- Blivens (Blivens) -> Jha [localization] (job: surname of the good little boy)
+- Jacob (Jacob) -> Anuj [localization] (job: first name of the good little boy)
+- Jim (Jim) -> Bunty [localization] (job: first name of the bad boy)
+- Jones (Jones) -> Pandey [localization] (job: last name of another bad boy)
+- Sabbath (Sabbath) -> Ekadashi [transformation] (job: day of religious rest, violation is moral failure)
+- Tom: keep

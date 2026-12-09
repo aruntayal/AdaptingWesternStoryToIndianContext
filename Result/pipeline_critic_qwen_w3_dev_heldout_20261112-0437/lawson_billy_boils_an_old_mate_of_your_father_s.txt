@@ -1,0 +1,184 @@
+STORY: lawson_billy_boils_an_old_mate_of_your_father_s
+
+== SKELETON ==
+CHARACTERS:
+- Tom (C1): the father; old friend of Bill; spouse of Mary; child of Johnny. Arc: reconnects with past memories and emotions through visits from an old friend, briefly reliving lost dreams before returning to quiet reflection
+- Bill (C2): an old friend of the father's; old friend of Tom. Arc: rekindles shared history and nostalgia, then departs, leaving behind a sense of fading legacy
+- Mary (C3): the mother; spouse of Tom. Arc: remains grounded in the present, curious about the past but not part of it, accepting of her husband's emotional distance
+- Johnny (C4): the child; parent of Tom. Arc: grows aware of a hidden depth in his father's past, beginning to reflect on generational change and emotional connection
+EVENTS:
+- E1 [S1] An old friend of the father arrives unexpectedly and is welcomed by the family.
+- E2 [S1] The visitor gives small gifts to the children and speaks familiarly to the father using his first name. (because of E1)
+- E3 [S2] The father and his friend walk through old mining areas, recalling past work and missed opportunities. (because of E1)
+- E4 [S3] The two men discuss farming life but show little interest, their thoughts drawn back to past gold rushes. (because of E3)
+- E5 [S3] They reminisce about specific mining locations and old companions from their youth. (because of E4)
+- E6 [S4] The men speak quietly about a past conflict, showing emotional intensity and avoiding eye contact. (because of E5)
+- E7 [S4] The mother overhears part of the conversation and asks a question, which the men deflect. (because of E6)
+- E8 [S5] The visitor tells a story about a wedding on the diggings involving gold and celebration. (because of E1)
+- E9 [S5] They recall a famous performer welcomed by miners with great admiration and generosity. (because of E8)
+- E10 [S6] The visitor asks the father if he still has a small keepsake, hinting at a shared secret past. (because of E9)
+- E11 [S6] The father reflects on the visit after the friend leaves, becoming quiet and thoughtful. (because of E10)
+- E12 [S6] The child observes the father's changed mood and begins to reflect on the nature of friendship and memory. (because of E11)
+CONFLICT: The father and his old friend grapple with the gap between their youthful dreams and their present realities, while the younger generation struggles to understand the depth of their shared past.
+RESOLUTION: The visit ends, the friend departs, and the father returns to silence, leaving the child to ponder the value of loyalty and memory across generations.
+THEME: The enduring power of shared history and the quiet sorrow of dreams unfulfilled across time.
+TONE: Nostalgic, reflective, and gently melancholic
+
+== CSIs (77) ==
+scene | span | category | foreignness
+01 | bush school | social_culture | 3
+01 | bearded apparition | slang_idiom | 2
+01 | raked off our hats | gestures_habits | 3
+01 | diggings | social_culture | 3
+01 | Christian name | social_norms | 2
+01 | lollies | material_culture | 2
+01 | shilluns | currency_units | 3
+01 | reach-me-downs | material_culture | 3
+01 | moleskins | material_culture | 3
+01 | Crimean shirt | material_culture | 3
+01 | blucher boots | material_culture | 3
+01 | soft felt hat | material_culture | 2
+02 | Sunday | festivals_rituals | 1
+02 | Sapling Gully | names | 3
+02 | Quartz Ridge | names | 3
+02 | second bottoms | social_culture | 3
+02 | feelers | social_culture | 3
+02 | dips | social_culture | 3
+02 | leads | social_culture | 3
+02 | outcrops | ecology | 3
+02 | quartz | ecology | 2
+02 | slate | ecology | 2
+02 | Hogan | names | 3
+02 | Macintosh | names | 3
+02 | Mac | names | 3
+02 | guv'nor | slang_idiom | 2
+02 | mooch round | slang_idiom | 2
+02 | mullock heaps | ecology | 3
+02 | fifty-niners | social_culture | 3
+03 | selection | institutions | 3
+03 | live stock | material_culture | 2
+03 | equine scenery | slang_idiom | 3
+03 | Western Australia | names | 2
+03 | Queensland | names | 2
+03 | Tambaroora | names | 3
+03 | Married Man's Creek | names | 3
+03 | Araluen | names | 3
+03 | Last Chance | names | 3
+03 | Nil Desperandum | names | 3
+03 | Brown Snake | names | 3
+03 | Golden Points | names | 3
+03 | Bakery Hill | names | 3
+03 | Deep Creeks | names | 3
+03 | Maitland Bars | names | 3
+03 | Specimen Flats | names | 3
+03 | Chinamen's Gullies | names | 3
+03 | Ballarat | names | 2
+03 | Bendigo | names | 2
+03 | Gulgong | names | 3
+03 | Lambing Flat | names | 3
+03 | Creswick | names | 3
+03 | The Turon | names | 3
+03 | The Lachlan | names | 3
+03 | The Home Rule | names | 3
+03 | The Canadian Lead | names | 3
+03 | Tom Brook | names | 3
+03 | Jack Henright | names | 3
+03 | Martin Ratcliffe | names | 3
+03 | Adelaide Adolphus | names | 3
+03 | Corney George | names | 3
+04 | Eureka Stockade | institutions | 3
+04 | gun accident | social_culture | 2
+04 | quartz-crushing machine | material_culture | 3
+04 | pick | material_culture | 2
+04 | shaft | material_culture | 3
+05 | queen of the diggings | social_culture | 3
+05 | wedding-ring made out of the gold | material_culture | 3
+05 | chamois-leather gold bags | material_culture | 3
+05 | golden hole | material_culture | 3
+05 | duffer | slang_idiom | 3
+05 | King | names | 3
+05 | Maggie Oliver | names | 3
+05 | G. V. Brooke | names | 3
+05 | coach | material_culture | 2
+05 | sailor hat | material_culture | 2
+05 | nuggets | material_culture | 2
+06 | bit of straw | slang_idiom | 3
+
+== PLAN ==
+- bush school: leave out
+- bearded apparition (bearded apparition) -> sadhu seen in dreams [transformation]
+- raked off hats (raked off our hats) -> touched feet in respect [transformation]
+- diggings (diggings) -> abandoned well site [localization]
+- Christian name (Christian name) -> childhood nickname [localization]
+- lollies (lollies) -> mithai [localization]
+- shilling (shilluns) -> old coin [globalization]
+- reach-me-downs (reach-me-downs) -> hand-me-down dhoti [localization]
+- moleskins (moleskins) -> khadi cotton trousers [localization]
+- Crimean shirt (Crimean shirt) -> kurta [localization]
+- blucher boots (blucher boots) -> chappals [localization]
+- soft felt hat (soft felt hat) -> gamcha on head [localization]
+- Sunday (Sunday) -> Sunday [localization]
+- Sapling Gully (Sapling Gully) -> Kachnar Nala [localization]
+- Quartz Ridge (Quartz Ridge) -> Bansi Pahadi [localization]
+- second bottoms: leave out
+- feelers (feelers) -> asking indirectly through elders [transformation]
+- dips (dips) -> bowing slightly in greeting [transformation]
+- leads (leads) -> water channels [localization]
+- outcrops (outcrops) -> rocky patches in fields [localization]
+- quartz (quartz) -> white stones [localization]
+- slate (slate) -> flat stone slabs [localization]
+- Hogan (Hogan) -> Yadav [localization]
+- Macintosh (Macintosh) -> Shukla [localization]
+- Mac (Mac) -> Shukla [localization]
+- guv'nor (guv'nor) -> sahab [localization]
+- mooch round (mooch round) -> wandered through fields [transformation]
+- mullock heaps (mullock heaps) -> rubble mounds from old well [localization]
+- fifty-niners (fifty-niners) -> old laborers from canal work [localization]
+- selection (selection) -> land allotment after independence [localization]
+- live stock (live stock) -> cows and goats [localization]
+- equine scenery (equine scenery) -> oxen in fields [transformation]
+- Western Australia (Western Australia) -> Punjab [localization]
+- Queensland (Queensland) -> Haryana [localization]
+- Tambaroora (Tambaroora) -> Chunar [localization]
+- Married Man's Creek (Married Man's Creek) -> Ghantaghar Nala [localization]
+- Araluen (Araluen) -> Tons River [localization]
+- Last Chance (Last Chance) -> Antim Kosh [localization]
+- Nil Desperandum (Nil Desperandum) -> Umeed ka Srot [localization]
+- Brown Snake (Brown Snake) -> Nag Kund [localization]
+- Golden Points (Golden Points) -> Sona Talaab [localization]
+- Bakery Hill (Bakery Hill) -> Roti Pahadi [localization]
+- Deep Creeks (Deep Creeks) -> Gahiri Nadi [localization]
+- Maitland Bars (Maitland Bars) -> Rajghat [localization]
+- Specimen Flats (Specimen Flats) -> Patthar Khet [localization]
+- Chinamen's Gullies (Chinamen's Gullies) -> Bhairo ka Nala [localization]
+- Ballarat (Ballarat) -> Varanasi [localization]
+- Bendigo (Bendigo) -> Lucknow [localization]
+- Gulgong (Gulgong) -> Jaunpur [localization]
+- Lambing Flat (Lambing Flat) -> Bachcha Maidan [localization]
+- Creswick (Creswick) -> Sikandarpur [localization]
+- The Turon (The Turon) -> Tamsa River [localization]
+- The Lachlan (The Lachlan) -> Gomti River [localization]
+- The Home Rule (The Home Rule) -> Swaraj Club [localization]
+- The Canadian Lead (The Canadian Lead) -> Nehru Canal [localization]
+- Tom Brook (Tom Brook) -> Ram Nadi [localization]
+- Jack Henright (Jack Henright) -> Ramu Patel [localization]
+- Martin Ratcliffe (Martin Ratcliffe) -> Munna Lal [localization]
+- Adelaide Adolphus (Adelaide Adolphus) -> Laxmi Devi [localization]
+- Corney George (Corney George) -> Kishan Singh [localization]
+- Eureka Stockade (Eureka Stockade) -> Chauri Chaura incident [localization]
+- gun accident (gun accident) -> katta explosion [localization]
+- quartz-crushing machine (quartz-crushing machine) -> hand-operated flour mill [localization]
+- pick (pick) -> khurpi [localization]
+- shaft (shaft) -> well shaft [localization]
+- queen of the diggings (queen of the diggings) -> village midwife [localization]
+- gold wedding ring (wedding-ring made out of the gold) -> gold bangle [localization]
+- chamois-leather bags (chamois-leather gold bags) -> cloth lehenga pouch [localization]
+- golden hole (golden hole) -> hidden well treasure [localization]
+- duffer (duffer) -> nakal [localization]
+- King (King) -> Raja [localization]
+- Maggie Oliver (Maggie Oliver) -> Meera Bai [localization]
+- G. V. Brooke (G. V. Brooke) -> Pandit Tripathi [localization]
+- coach (coach) -> tonga [localization]
+- sailor hat (sailor hat) -> pheta [localization]
+- nuggets (nuggets) -> laddus [localization]
+- bit of straw (bit of straw) -> piece of sugarcane [transformation]

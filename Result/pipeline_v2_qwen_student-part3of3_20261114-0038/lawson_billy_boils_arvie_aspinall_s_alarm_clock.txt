@@ -1,0 +1,78 @@
+STORY: lawson_billy_boils_arvie_aspinall_s_alarm_clock
+
+== SKELETON ==
+CHARACTERS:
+- Arvie Aspinall (C1): the youngest son who works at a factory; son of Mrs. Aspinall. Arc: loses faith in a moral maxim after reflecting on his suffering
+- Mrs. Aspinall (C2): the mother of the family; mother of Arvie Aspinall; wife of the father; mother of the eldest son; mother of the second son; mother of the younger children. Arc: moves from exhaustion to profound grief and realization of systemic loss
+- the father (C3): deceased husband; husband of Mrs. Aspinall
+- the eldest son (C4): an older brother who returns only when in trouble; son of Mrs. Aspinall
+- the second son (C5): a brother who left the family for a better life; son of Mrs. Aspinall
+- the younger children (C6): the younger siblings; children of Mrs. Aspinall
+- the benevolent society lady (C7): a wealthy woman who initiates charity; daughter of the House of Grinder
+- the House of Grinder (C8): a wealthy industrial family; parent of the benevolent society lady
+- the constable (C9): a law officer who finds a child asleep
+EVENTS:
+- E1 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_01] the constable finds the youngest son asleep on factory steps before dawn and questions him
+- E2 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_01] the youngest son explains he woke early out of fear of being late and has no clock at home (because of E1)
+- E3 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_01] a newspaper reports the incident and a wealthy woman starts a charity to buy an alarm clock (because of E2)
+- E4 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_02] the benevolent society lady is revealed to be a daughter of the wealthy industrial family (because of E3)
+- E5 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_02] the youngest son is ill in bed during a family rest period and expresses physical weakness
+- E6 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_02] the youngest son insists on going to work despite illness and asks for the alarm clock (because of E5)
+- E7 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_02] the mother gives the alarm clock to the youngest son (because of E6)
+- E8 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_03] the youngest son reads a maxim engraved on the clock and reflects on its meaning (because of E7)
+- E9 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_03] the youngest son declares that the maxim is a lie after considering his suffering (because of E8)
+- E10 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_03] the mother places the clock on the shelf and puts the youngest son to bed (because of E9)
+- E11 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_04] the youngest son mutters in his sleep about the alarm going off (because of E10)
+- E12 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_04] the mother adjusts the alarm clock forward by two hours to give the child more rest (because of E11)
+- E13 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_04] the youngest son wakes suddenly, believing the alarm has already gone off (because of E12)
+- E14 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_04] the story contrasts the luxury of the wealthy family's home with the squalor of the alley (because of E4)
+- E15 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_04] the mother reflects on the deaths and struggles of all her children and her husband (because of E10)
+- E16 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_04] the alarm clock rings in the night due to a defect or misadjustment (because of E12)
+- E17 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_04] the mother realizes the youngest son is dead when he does not respond to the alarm (because of E16)
+- E18 [lawson_billy_boils_arvie_aspinall_s_alarm_clock_04] the mother discovers the youngest son has died with his eyes open (because of E17)
+CONFLICT: a sick child must work to survive, while a flawed system offers hollow charity instead of real change
+RESOLUTION: the child dies unnoticed, the alarm clock rings too late, and the mother confronts irreversible loss
+THEME: systemic poverty and class disparity render individual acts of charity meaningless
+TONE: tragic and ironic, with quiet despair beneath a restrained narrative
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | constable | institutions | 2
+01 | Grinder Bros | names | 3
+01 | Jones's Alley | names | 3
+01 | benevolent society lady | social_culture | 3
+01 | alarm-clock | material_culture | 2
+01 | treacle | material_culture | 3
+02 | Easter Holidays | festivals_rituals | 2
+02 | sugar and vinegar | material_culture | 3
+02 | both'rin' | slang_idiom | 3
+02 | Gimme | slang_idiom | 2
+02 | taint no use | slang_idiom | 3
+02 | Grinder Bros | names | 3
+02 | Jones's Alley | names | 3
+03 | Early to bed and early to rise Makes a man healthy and wealthy and wise | slang_idiom | 2
+04 | Southern Cross | ecology | 3
+04 | Grinderville | names | 3
+04 | Easter ball | festivals_rituals | 3
+04 | crossing sweeper | social_culture | 3
+04 | Grinder Bros | names | 3
+04 | Jones's Alley | names | 3
+
+== PLAN ==
+- constable: keep
+- Grinder Bros (Grinder Bros) -> Sharma Textiles [localization] (job: factory owner, symbol of industrial power)
+- Jones's Alley (Jones's Alley) -> Chhota Bazar lane [localization] (job: slum home, contrasts wealth)
+- benevolent society lady (benevolent society lady) -> daughter of Sharma family [transformation] (job: wealthy donor, reveals class hypocrisy)
+- alarm-clock (alarm-clock) -> digital alarm clock [localization] (job: charity gift, fails to save child)
+- treacle (treacle) -> jaggery and roti [localization] (job: child's food, shows poverty diet)
+- Easter (Easter Holidays; Easter ball) -> summer break [transformation] (job: holiday period, family rest time)
+- sugar and vinegar (sugar and vinegar) -> honey and lemon [localization] (job: home remedy for cough)
+- both'rin' (both'rin') -> ziddi kaunsi [localization] (job: slang for persistent cough)
+- Gimme (Gimme) -> Dijiye na [localization] (job: child's urgent request)
+- taint no use (taint no use) -> kuch nahi hoga [localization] (job: expression of futility)
+- Early to bed proverb (Early to bed and early to rise Makes a man healthy and wealthy and wise) -> Subah subah utho, sehatmand aur amir bano [transformation] (job: maxim questioned, irony of false promise)
+- Southern Cross: leave out
+- Grinderville (Grinderville) -> Sharma Haveli [localization] (job: wealthy estate, luxury contrast)
+- crossing sweeper (crossing sweeper) -> chowk cleaner [localization] (job: symbol of urban poor service)
+- Arvie (Arvie) -> Arif [localization] (job: name of youngest son)
+- Aspinall (Aspinall) -> Khan [localization] (job: family surname)

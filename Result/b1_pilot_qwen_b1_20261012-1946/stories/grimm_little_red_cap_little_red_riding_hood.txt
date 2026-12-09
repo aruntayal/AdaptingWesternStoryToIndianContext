@@ -1,0 +1,321 @@
+STORY: grimm_little_red_cap_little_red_riding_hood
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b1
+SETTING: S3 · a Hindi-belt village and its fields and forest · folk-tale
+WORDS: source 1378, adapted 1384   COST: $0.0000
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Here are 4 worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+EXAMPLE 1
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: THE OLD MAN AND HIS GRANDSON
+
+ORIGINAL STORY:
+There was once a very old man, whose eyes had become dim, his ears dull of hearing, his knees trembled, and when he sat at table he could hardly hold the spoon, and spilt the broth upon the table-cloth or let it run out of his mouth. His son and his son’s wife were disgusted at this, so the old grandfather at last had to sit in the corner behind the stove, and they gave him his food in an earthenware bowl, and not even enough of it. And he used to look towards the table with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they brought him a wooden bowl for a few half-pence, out of which he had to eat.
+
+They were once sitting thus when the little grandson of four years old began to gather together some bits of wood upon the ground. ‘What are you doing there?’ asked the father. ‘I am making a little trough,’ answered the child, ‘for father and mother to eat out of when I am big.’
+
+The man and his wife looked at each other for a while, and presently began to cry. Then they took the old grandfather to the table, and henceforth always let him eat with them, and likewise said nothing if he did spill a little of anything.
+
+ADAPTATION:
+TITLE: Dadaji and His Grandson
+
+There was once a very old man in a village in Uttar Pradesh, and everyone called him Dadaji. His eyes had grown dim, his ears dull of hearing, and his knees trembled. When he sat down to eat he could hardly hold the spoon, and he spilt the dal on the mat or let it run out of his mouth. His son and his son's wife were disgusted at this, so at last Dadaji had to sit in a corner near the chulha, and they gave him his food in an old clay bowl, and not even enough of it. He used to look towards the others with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they bought him a battered tin bowl for a few rupees, and he had to eat out of that.
+
+They were sitting like this one day when their little grandson, four years old, began to gather bits of wood and a little mud together on the ground. ‘What are you doing there?’ asked his father. ‘I am making a little trough,’ answered the child, ‘like the one for our buffalo. Papa and Mummy can eat from it when I am big.’
+
+The man and his wife looked at each other for a while, and then they began to cry. They took Dadaji to the mat and seated him between them, and from that day he always ate with them, and nobody said a word if he spilt a little.
+
+EXAMPLE 2
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Real Princess
+
+ORIGINAL STORY:
+There was once a Prince who wished to marry a Princess; but then she must be a real Princess. He travelled all over the world in hopes of finding such a lady; but there was always something wrong. Princesses he found in plenty; but whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a real Princess for his wife.
+
+One evening a fearful tempest arose, it thundered and lightened, and the rain poured down from the sky in torrents: besides, it was as dark as pitch. All at once there was heard a violent knocking at the door, and the old King, the Prince's father, went out himself to open it.
+
+It was a Princess who was standing outside the door. What with the rain and the wind, she was in a sad condition; the water trickled down from her hair, and her clothes clung to her body. She said she was a real Princess.
+
+“Ah! we shall soon see that!” thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead. She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+Upon this bed the Princess was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!”
+
+Now it was plain that the lady must be a real Princess, since she had been able to feel the three little peas through the twenty mattresses and twenty feather beds. None but a real Princess could have had such a delicate sense of feeling.
+
+The Prince accordingly made her his wife; being now convinced that he had found a real Princess. The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+Wasn't this a lady of real delicacy?
+
+ADAPTATION:
+TITLE: The True Rajkumari
+
+There was once a Rajkumar who wished to marry a rajkumari, but she must be a true rajkumari. He travelled through all the kingdoms of the land in the hope of finding such a lady, but there was always something wrong. Rajkumaris he found in plenty, but whether they were true rajkumaris he could not decide, for now one thing and now another seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a true rajkumari for his wife.
+
+One evening a fearful storm broke over the kingdom. It thundered and lightened, the monsoon rain poured down in torrents, and it was as dark as pitch. All at once there was a violent knocking at the palace gate, and the old Raja, the Rajkumar’s father, went out himself to open it.
+
+A young woman was standing outside. What with the rain and the wind she was in a sad condition: the water trickled down from her hair, and her dupatta and her clothes clung to her body. She said she was a true rajkumari.
+
+“Ah! we shall soon see that!” thought the old Rajmata. But she said not a word of what she meant to do. She went quietly into the guest chamber, took all the bedding off the bed, and laid three little peas on the bedstead. Over the peas she piled twenty gaddas, one upon another, and over the gaddas she spread twenty soft razais.
+
+On this bed the young woman was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night. I do not know what was in my bed, but there was something hard under me, and I am black and blue all over. It has hurt me so much!”
+
+Now it was plain that she must be a true rajkumari, since she had felt the three little peas through twenty gaddas and twenty razais. None but a true rajkumari could have such delicate skin.
+
+The Rajkumar accordingly made her his wife, being now sure that he had found a true rajkumari. The three peas were put away in the palace toshakhana, where they can still be seen, unless somebody has lost them.
+
+Was she not a lady of truly delicate feeling?
+
+EXAMPLE 3
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Garage Sale
+
+ORIGINAL STORY:
+Ellie Brooks had been planning the garage sale for two weeks. On Saturday morning she dragged a folding table to the end of the driveway, covered it with a checked cloth, and laid out everything her mother had agreed she could sell: three stuffed bears, a box of paperbacks, a lamp with a crooked shade, and a jar of pencils. She wrote a price on each thing in her neatest handwriting and put a pitcher of lemonade at the end for anyone who stopped. She needed twenty dollars. Her grandfather’s birthday was on Tuesday, and she wanted to buy him the book of bird pictures he had been admiring in the window of the bookshop on Main Street.
+
+By ten o’clock the neighbours were wandering past. Mrs. Pratt bought a bear for a dollar and said the lemonade was a bit sour. A boy from down the street haggled over the paperbacks until Ellie gave in at two dollars. By noon she had fifteen dollars and the cloth was nearly bare.
+
+Then her mother came out of the garage carrying an old record player in a worn brown case. “This was in the wrong box,” she said. “Let’s get it out of the way. Put five dollars on it.”
+
+Ellie did not look at it closely. A man walked up, Mr. Hollis from the corner house, who never smiled and always complained about the leaves from her family’s tree landing on his lawn. He paid the five dollars without a word, tucked the case under his arm, and went home.
+
+That evening Ellie counted her money and found twenty dollars. She did a little dance in the kitchen. Then her mother went pale. “That record player was your grandfather’s,” she said. “He has been looking for it for years.”
+
+The next morning, before breakfast, there was a knock at the door. Mr. Hollis stood on the porch holding the brown case. “I saw a name scratched inside the lid,” he said gruffly. “Thought someone would want it back.” Ellie held out the five dollars, but he would not take them. He left before she could thank him.
+
+ADAPTATION:
+TITLE: Pinki and Nanaji’s Gramophone
+
+Pinki Gupta had been waiting two weeks for the Diwali safai. Every year the storeroom was emptied, and every year Mummy let the children keep the raddi money. This year Pinki needed one hundred and fifty rupees. Nanaji’s birthday fell on Tuesday, and his eyes had grown too weak for the small print of his old Ramcharitmanas. She wanted to buy him the big-print one from the Gita Press shop near the clock tower.
+
+On Saturday she tied the old newspapers into bundles, collected the empty bottles, a broken pressure-cooker lid and a bent table lamp, and stacked her outgrown comics on top. Then she sat on the step to wait.
+
+The kabadiwala came down the lane at eleven, calling “Raddi-wala! Purana saaman!” from his cycle. Rafiq chacha was a thin, unsmiling man who had bought the Guptas’ newspapers for twelve years and complained every time about the stairs. He hung his scale from the verandah hook. “Twelve rupees a kilo,” he said. “Fourteen,” said Pinki, watching the needle as Mummy had taught her. He grunted and wrote six kilos in his notebook. When the bottles and the iron were weighed too, she had seventy rupees.
+
+Then Mummy came out of the storeroom with an old gramophone in a cracked brown case. “This is only taking up space,” she said. “Put it with the iron.” Rafiq chacha turned it over once, weighed it with the rest, counted out eighty rupees without a word, tied the case onto his carrier and pedalled away.
+
+That evening Pinki counted her money twice: exactly one hundred and fifty rupees. She was dancing round the kitchen when Mummy stopped, the rolling pin still in her hand. “That gramophone was Nanaji’s,” she said. “From his wedding. He asked about it only last Holi.”
+
+Next morning, before anyone had had tea, there was a knock. Rafiq chacha stood at the door with the brown case. “There is a name written inside the lid,” he said. “This is not kabad.” Pinki held out his eighty rupees. He would not take them. Mummy would not let him leave empty-handed either, and pressed a box of Diwali mithai into his hands. He took it, grumbled that the stairs got worse every year, and was gone before Pinki could say thank you.
+
+EXAMPLE 4
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Carving Knife
+
+ORIGINAL STORY:
+Every November, Margaret Cole wrote her son the same short letter: dinner at four, the usual table, the usual pie. For three years Daniel had not answered. He had walked out of the family hardware store in Ohio the day his father called his music “a hobby for children,” and he had been playing in a bar band in Chicago ever since.
+
+This year the letter was different. “Your father fell off the ladder in September,” his mother wrote. “He is all right, but his hands shake now. He says he will carve the turkey anyway. He won’t let anyone else do it.”
+
+Daniel read it twice and put it in a drawer.
+
+On Thanksgiving morning the snow came early. The highway was slow, and by the time he turned into the gravel drive the windows were lit and the family was already sitting down. Through the glass he saw his father stand, pick up the carving knife, and set it down again because his hand would not keep still.
+
+His sister Amy saw Daniel first. She did not say anything; she just got up and opened the door. The room went quiet. His mother put her napkin to her mouth.
+
+His father looked at him for a long moment. Then he held out the knife, handle first.
+
+Daniel carved. He made a mess of the first slices, the way his father always said he would, and nobody mentioned it.
+
+When the pie came out they went round the table, as they always did, each saying what they were thankful for. Amy was thankful for her new job. His mother could not finish her sentence. Daniel said he was thankful for the drive.
+
+His father went last. He cleared his throat and looked at his plate.
+
+“I’m thankful the roads were clear,” he said.
+
+The roads had not been clear. Everyone at the table knew exactly what he meant.
+
+ADAPTATION:
+TITLE: Papa’s Daura
+
+Every year, a week before Chhath, Maa sent Manish the same short message: the ghat, the dates, the thekua she would make. For three years Manish had not answered. He had walked out of the family hardware shop in Ballia the day Papa called his singing “naach-gaana for idle boys,” and he had been singing at weddings and stage shows in Delhi ever since.
+
+This year the message was different. “Your Papa fell from the ladder in the shop in Bhado,” Maa said. “He is all right, but his back is weak now. He says he will carry the daura to the ghat anyway. He won’t let anyone else touch it.”
+
+Manish listened to it twice and put the phone face down.
+
+On the day of the evening arghya the Chhath trains were packed to the doors. He stood most of the way from Delhi, and by the time he reached the Ganga ghat the sun was low and the family was already at the water. Through the crowd he saw Papa bend to lift the bamboo daura, heavy with sugarcane, fruit and thekua, and set it down again because his back would not straighten.
+
+His sister Rinki saw Manish first. She did not say anything; she just took his bag. Maa stood in the river with her hands folded and the end of her sari to her mouth.
+
+Papa looked at him for a long moment. Then he stepped back from the daura and nodded at it.
+
+Manish lifted it onto his head. He held it crooked at first, the sugarcane tipping, the way Papa always said he would, and nobody mentioned it.
+
+Next morning, after the dawn arghya, the family sat on the ghat steps sharing thekua, and the relatives asked each of them their news. Rinki had a new job at the bank. Maa could not finish her sentence. Manish said the train had been very crowded.
+
+Papa was asked last. He broke a thekua in half and looked at the river.
+
+“Train was on time this year,” he said.
+
+No train is on time at Chhath. Everyone on the steps knew exactly what he meant.
+
+Now the story to adapt.
+
+Adapt the story below for this cultural setting.
+
+Setting: a Hindi-belt village and its fields and forest. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: LITTLE RED-CAP [LITTLE RED RIDING HOOD]
+
+STORY:
+Once upon a time there was a dear little girl who was loved by everyone who looked at her, but most of all by her grandmother, and there was nothing that she would not have given to the child. Once she gave her a little cap of red velvet, which suited her so well that she would never wear anything else; so she was always called ‘Little Red-Cap.’
+
+One day her mother said to her: ‘Come, Little Red-Cap, here is a piece of cake and a bottle of wine; take them to your grandmother, she is ill and weak, and they will do her good. Set out before it gets hot, and when you are going, walk nicely and quietly and do not run off the path, or you may fall and break the bottle, and then your grandmother will get nothing; and when you go into her room, don’t forget to say, “Good morning”, and don’t peep into every corner before you do it.’
+
+‘I will take great care,’ said Little Red-Cap to her mother, and gave her hand on it.
+
+The grandmother lived out in the wood, half a league from the village, and just as Little Red-Cap entered the wood, a wolf met her. Red-Cap did not know what a wicked creature he was, and was not at all afraid of him.
+
+‘Good day, Little Red-Cap,’ said he.
+
+‘Thank you kindly, wolf.’
+
+‘Whither away so early, Little Red-Cap?’
+
+‘To my grandmother’s.’
+
+‘What have you got in your apron?’
+
+‘Cake and wine; yesterday was baking-day, so poor sick grandmother is to have something good, to make her stronger.’
+
+‘Where does your grandmother live, Little Red-Cap?’
+
+‘A good quarter of a league farther on in the wood; her house stands under the three large oak-trees, the nut-trees are just below; you surely must know it,’ replied Little Red-Cap.
+
+The wolf thought to himself: ‘What a tender young creature! what a nice plump mouthful--she will be better to eat than the old woman. I must act craftily, so as to catch both.’ So he walked for a short time by the side of Little Red-Cap, and then he said: ‘See, Little Red-Cap, how pretty the flowers are about here--why do you not look round? I believe, too, that you do not hear how sweetly the little birds are singing; you walk gravely along as if you were going to school, while everything else out here in the wood is merry.’
+
+Little Red-Cap raised her eyes, and when she saw the sunbeams dancing here and there through the trees, and pretty flowers growing everywhere, she thought: ‘Suppose I take grandmother a fresh nosegay; that would please her too. It is so early in the day that I shall still get there in good time’; and so she ran from the path into the wood to look for flowers. And whenever she had picked one, she fancied that she saw a still prettier one farther on, and ran after it, and so got deeper and deeper into the wood.
+
+Meanwhile the wolf ran straight to the grandmother’s house and knocked at the door.
+
+‘Who is there?’
+
+‘Little Red-Cap,’ replied the wolf. ‘She is bringing cake and wine; open the door.’
+
+‘Lift the latch,’ called out the grandmother, ‘I am too weak, and cannot get up.’
+
+The wolf lifted the latch, the door sprang open, and without saying a word he went straight to the grandmother’s bed, and devoured her. Then he put on her clothes, dressed himself in her cap laid himself in bed and drew the curtains.
+
+Little Red-Cap, however, had been running about picking flowers, and when she had gathered so many that she could carry no more, she remembered her grandmother, and set out on the way to her.
+
+She was surprised to find the cottage-door standing open, and when she went into the room, she had such a strange feeling that she said to herself: ‘Oh dear! how uneasy I feel today, and at other times I like being with grandmother so much.’ She called out: ‘Good morning,’ but received no answer; so she went to the bed and drew back the curtains. There lay her grandmother with her cap pulled far over her face, and looking very strange.
+
+‘Oh! grandmother,’ she said, ‘what big ears you have!’
+
+‘The better to hear you with, my child,’ was the reply.
+
+‘But, grandmother, what big eyes you have!’ she said.
+
+‘The better to see you with, my dear.’
+
+‘But, grandmother, what large hands you have!’
+
+‘The better to hug you with.’
+
+‘Oh! but, grandmother, what a terrible big mouth you have!’
+
+‘The better to eat you with!’
+
+And scarcely had the wolf said this, than with one bound he was out of bed and swallowed up Red-Cap.
+
+When the wolf had appeased his appetite, he lay down again in the bed, fell asleep and began to snore very loud. The huntsman was just passing the house, and thought to himself: ‘How the old woman is snoring! I must just see if she wants anything.’ So he went into the room, and when he came to the bed, he saw that the wolf was lying in it. ‘Do I find you here, you old sinner!’ said he. ‘I have long sought you!’ Then just as he was going to fire at him, it occurred to him that the wolf might have devoured the grandmother, and that she might still be saved, so he did not fire, but took a pair of scissors, and began to cut open the stomach of the sleeping wolf. When he had made two snips, he saw the little Red-Cap shining, and then he made two snips more, and the little girl sprang out, crying: ‘Ah, how frightened I have been! How dark it was inside the wolf’; and after that the aged grandmother came out alive also, but scarcely able to breathe. Red-Cap, however, quickly fetched great stones with which they filled the wolf’s belly, and when he awoke, he wanted to run away, but the stones were so heavy that he collapsed at once, and fell dead.
+
+Then all three were delighted. The huntsman drew off the wolf’s skin and went home with it; the grandmother ate the cake and drank the wine which Red-Cap had brought, and revived, but Red-Cap thought to herself: ‘As long as I live, I will never by myself leave the path, to run into the wood, when my mother has forbidden me to do so.’
+
+It also related that once when Red-Cap was again taking cakes to the old grandmother, another wolf spoke to her, and tried to entice her from the path. Red-Cap, however, was on her guard, and went straight forward on her way, and told her grandmother that she had met the wolf, and that he had said ‘good morning’ to her, but with such a wicked look in his eyes, that if they had not been on the public road she was certain he would have eaten her up. ‘Well,’ said the grandmother, ‘we will shut the door, that he may not come in.’ Soon afterwards the wolf knocked, and cried: ‘Open the door, grandmother, I am Little Red-Cap, and am bringing you some cakes.’ But they did not speak, or open the door, so the grey-beard stole twice or thrice round the house, and at last jumped on the roof, intending to wait until Red-Cap went home in the evening, and then to steal after her and devour her in the darkness. But the grandmother saw what was in his thoughts. In front of the house was a great stone trough, so she said to the child: ‘Take the pail, Red-Cap; I made some sausages yesterday, so carry the water in which I boiled them to the trough.’ Red-Cap carried until the great trough was quite full. Then the smell of the sausages reached the wolf, and he sniffed and peeped down, and at last stretched out his neck so far that he could no longer keep his footing and began to slip, and slipped down from the roof straight into the great trough, and was drowned. But Red-Cap went joyously home, and no one ever did anything to harm her again.
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+Lachhi and the Jungle-Baba
+
+======================================================================
+ADAPTED STORY
+======================================================================
+Once upon a time there was a dear little girl who was loved by everyone who looked at her, but most of all by her dadi, and there was nothing that she would not have given to the child. Once she gave her a little head-scarf of red silk, which suited her so well that she would never wear anything else on her head; so she was always called ‘Lachhi’—the girl with the red scarf.
+
+One day her maa said to her: ‘Come, Lachhi, here is a plate of thekua and a clay pot of sugarcane juice; take them to your dadi, she is ill and weak, and they will do her good. Set out before the sun climbs high, and when you are going, walk nicely and quietly and do not run off the path, or you may stumble and spill the pot, and then your dadi will get nothing; and when you go into her hut, don’t forget to say, “Namaste, Dadi”, and don’t peep into every corner before you do it.’
+
+‘I will take great care,’ said Lachhi to her maa, and touched her hand to her forehead in promise.
+
+The dadi lived out in the jungle, half a kosa from the village, and just as Lachhi entered the jungle, a jackal met her. Lachhi did not know what a wicked creature he was, and was not at all afraid of him.
+
+‘Good morning, Lachhi,’ said he.
+
+‘Thank you kindly, jackal.’
+
+‘Whither away so early, Lachhi?’
+
+‘To my dadi’s hut.’
+
+‘What have you got in your gamchha?’
+
+‘Thekua and ganne ka ras; yesterday was Chhath, so poor sick dadi is to have something good, to make her stronger.’
+
+‘Where does your dadi live, Lachhi?’
+
+‘A good quarter of a kosa farther on in the jungle; her hut stands under the three great peepal trees, the ber trees are just below; you surely must know it,’ replied Lachhi.
+
+The jackal thought to himself: ‘What a tender young morsel! what a nice plump mouthful—she will be better to eat than the old woman. I must act craftily, so as to catch both.’ So he walked for a short time by the side of Lachhi, and then he said: ‘See, Lachhi, how beautiful the palash flowers are about here—why do you not look round? I believe, too, that you do not hear how sweetly the koels are calling; you walk gravely along as if you were going to school, while everything else out here in the jungle is alive and singing.’
+
+Lachhi raised her eyes, and when she saw the sun-dapples dancing through the trees, and bright red flowers blooming everywhere, she thought: ‘Suppose I take dadi a fresh garland; that would please her too. It is so early in the day that I shall still get there in good time’; and so she ran from the path into the jungle to look for flowers. And whenever she had picked one, she fancied that she saw a still prettier one farther on, and ran after it, and so got deeper and deeper into the jungle.
+
+Meanwhile the jackal ran straight to the dadi’s hut and knocked at the door.
+
+‘Who is there?’
+
+‘Lachhi,’ replied the jackal. ‘She is bringing thekua and ganne ka ras; open the door.’
+
+‘Push the latch,’ called out the dadi, ‘I am too weak, and cannot get up.’
+
+The jackal pushed the latch, the door creaked open, and without saying a word he went straight to the dadi’s cot, and devoured her. Then he put on her sari, tied the head-cloth over his ears, laid himself on the cot and drew the curtain.
+
+Lachhi, however, had been running about picking flowers, and when she had gathered so many that she could carry no more, she remembered her dadi, and set out on the way to her.
+
+She was surprised to find the hut-door standing open, and when she went into the room, she had such a strange feeling that she said to herself: ‘Oh dear! how uneasy I feel today, and at other times I like being with dadi so much.’ She called out: ‘Namaste, Dadi’, but received no answer; so she went to the cot and drew back the curtain. There lay her dadi with her head-cloth pulled far over her face, and looking very strange.
+
+‘Oh! Dadi,’ she said, ‘what big ears you have!’
+
+‘The better to hear you with, my child,’ was the reply.
+
+‘But, Dadi, what big eyes you have!’ she said.
+
+‘The better to see you with, my dear.’
+
+‘But, Dadi, what large hands you have!’
+
+‘The better to hold you with.’
+
+‘Oh! but, Dadi, what a terrible big mouth you have!’
+
+‘The better to eat you with!’
+
+And scarcely had the jackal said this, than with one bound he was off the cot and swallowed up Lachhi.
+
+When the jackal had appeased his hunger, he lay down again on the cot, fell asleep and began to snore very loud. A sadhu was just passing the hut, and thought to himself: ‘How the old woman is snoring! I must just see if she needs help.’ So he went into the room, and when he came to the cot, he saw that the jackal was lying in it. ‘Do I find you here, you jungle-baba!’ said he. ‘I have long sought you!’ Then just as he was about to strike with his lathi, it occurred to him that the jackal might have devoured the dadi, and that she might still be saved, so he did not strike, but took a sharp knife, and began to cut open the belly of the sleeping jackal. When he had made two cuts, he saw Lachhi shining, and then he made two cuts more, and the girl sprang out, crying: ‘Ah, how frightened I have been! How dark it was inside the jackal!’; and after that the aged dadi came out alive also, but scarcely able to breathe. Lachhi quickly fetched heavy stones from the courtyard with which they filled the jackal’s belly, and when he awoke, he tried to run away, but the stones were so heavy that he collapsed at once, and fell dead.
+
+Then all three were delighted. The sadhu took the jackal’s skin and went on his way; the dadi ate the thekua and drank the ganne ka ras which Lachhi had brought, and grew strong again, but Lachhi thought to herself: ‘As long as I live, I will never by myself leave the path, to run into the jungle, when my maa has forbidden me to do so.’
+
+It is also told that once when Lachhi was again taking sweets to the old dadi, another jackal spoke to her, and tried to lure her from the path. Lachhi, however, was on her guard, and went straight on her way, and told her dadi that she had met the jackal, and that he had said ‘Namaste’ to her, but with such a wicked look in his eyes, that if they had not been on the public footpath she was certain he would have eaten her up. ‘Well,’ said the dadi, ‘we will bolt the door, that he may not come in.’ Soon afterwards the jackal knocked, and cried: ‘Open the door, Dadi, I am Lachhi, and am bringing you some sweets.’ But they did not speak, or open the door, so the jackal prowled twice or thrice round the hut, and at last jumped on the roof, intending to wait until Lachhi went home in the evening, and then to follow her and devour her in the dark. But the dadi saw what was in his mind. In front of the hut was a great stone trough, so she said to the child: ‘Take the matki, Lachhi; I boiled some urad dumplings yesterday, so carry the water in which I cooked them to the trough.’ Lachhi carried water until the great trough was quite full. Then the smell of the dumplings reached the jackal, and he sniffed and peeped down, and at last stretched out his neck so far that he could no longer keep his balance and began to slip, and slipped from the roof straight into the great trough, and was drowned. But Lachhi went joyously home, and no one ever harmed her again.

@@ -1,0 +1,70 @@
+STORY: grimm_the_wolf_and_the_seven_little_kids
+
+== SKELETON ==
+CHARACTERS:
+- old goat (C1): mother of the seven kids; mother of youngest kid; mother of kid in bed; mother of kid in stove; mother of kid in kitchen; mother of kid in cupboard; mother of kid under washing-bowl; mother of kid under table. Arc: grieves for her lost children, then takes action to save them and overcome the threat
+- youngest kid (C2): one of the seven kids, the smallest and most observant; child of old goat; sibling of kid in bed; sibling of kid in stove; sibling of kid in kitchen; sibling of kid in cupboard; sibling of kid under washing-bowl; sibling of kid under table. Arc: survives by hiding, helps mother rescue siblings, gains confidence
+- kid in bed (C3): one of the seven kids; child of old goat; sibling of youngest kid; sibling of kid in stove; sibling of kid in kitchen; sibling of kid in cupboard; sibling of kid under washing-bowl; sibling of kid under table
+- kid in stove (C4): one of the seven kids; child of old goat; sibling of youngest kid; sibling of kid in bed; sibling of kid in kitchen; sibling of kid in cupboard; sibling of kid under washing-bowl; sibling of kid under table
+- kid in kitchen (C5): one of the seven kids; child of old goat; sibling of youngest kid; sibling of kid in bed; sibling of kid in stove; sibling of kid in cupboard; sibling of kid under washing-bowl; sibling of kid under table
+- kid in cupboard (C6): one of the seven kids; child of old goat; sibling of youngest kid; sibling of kid in bed; sibling of kid in stove; sibling of kid in kitchen; sibling of kid under washing-bowl; sibling of kid under table
+- kid under washing-bowl (C7): one of the seven kids; child of old goat; sibling of youngest kid; sibling of kid in bed; sibling of kid in stove; sibling of kid in kitchen; sibling of kid in cupboard; sibling of kid under table
+- kid under table (C8): one of the seven kids; child of old goat; sibling of youngest kid; sibling of kid in bed; sibling of kid in stove; sibling of kid in kitchen; sibling of kid in cupboard; sibling of kid under washing-bowl
+- wolf (C9): predator who tries to eat the kids. Arc: fails in deception at first, succeeds once, but is ultimately defeated and killed
+EVENTS:
+- E1 [grimm_the_wolf_and_the_seven_little_kids_01] The mother leaves her seven kids at home and warns them about a predator who might try to trick them.
+- E2 [grimm_the_wolf_and_the_seven_little_kids_02] The predator tries to trick the kids by imitating the mother's voice, but they recognize his rough voice and refuse to open the door. (because of E1)
+- E3 [grimm_the_wolf_and_the_seven_little_kids_02] The predator changes his voice by eating a substance that makes it softer. (because of E2)
+- E4 [grimm_the_wolf_and_the_seven_little_kids_02] The predator shows his dark feet, and the kids refuse to open the door because they do not match the mother's appearance. (because of E3)
+- E5 [grimm_the_wolf_and_the_seven_little_kids_02] The predator tricks others into covering his feet with a light-colored material to disguise them. (because of E4)
+- E6 [grimm_the_wolf_and_the_seven_little_kids_03] The predator returns with a soft voice and light-colored feet, convincing the kids to let him in. (because of E5)
+- E7 [grimm_the_wolf_and_the_seven_little_kids_03] The kids hide in different places when the predator enters, but all except the youngest are found and taken by him. (because of E6)
+- E8 [grimm_the_wolf_and_the_seven_little_kids_03] The predator falls asleep after taking the kids. (because of E7)
+- E9 [grimm_the_wolf_and_the_seven_little_kids_03] The mother returns and discovers the house in disarray and her kids missing. (because of E8)
+- E10 [grimm_the_wolf_and_the_seven_little_kids_03] The youngest kid reveals himself and tells the mother what happened. (because of E9)
+- E11 [grimm_the_wolf_and_the_seven_little_kids_04] The mother and youngest kid find the predator sleeping with a swollen belly. (because of E10)
+- E12 [grimm_the_wolf_and_the_seven_little_kids_04] The mother cuts open the predator's belly and rescues the six kids, who are unharmed. (because of E11)
+- E13 [grimm_the_wolf_and_the_seven_little_kids_04] The mother and kids fill the predator's belly with stones and sew it shut while he sleeps. (because of E12)
+- E14 [grimm_the_wolf_and_the_seven_little_kids_04] The predator wakes up, feels the weight of the stones, and becomes thirsty. (because of E13)
+- E15 [grimm_the_wolf_and_the_seven_little_kids_04] The predator goes to a water source to drink. (because of E14)
+- E16 [grimm_the_wolf_and_the_seven_little_kids_04] The predator falls into the water and drowns because the stones make him too heavy. (because of E15)
+- E17 [grimm_the_wolf_and_the_seven_little_kids_04] The kids and mother celebrate the predator's death. (because of E16)
+CONFLICT: A predator tries to deceive and harm children left alone, testing their ability to recognize danger and survive.
+RESOLUTION: The mother returns, rescues her children from the predator, and ensures he is permanently stopped through clever retaliation.
+THEME: Vigilance, the importance of heeding warnings, and the power of family cooperation in overcoming danger.
+TONE: Tense and cautionary, with a shift to relief and triumph at the end.
+
+== CSIs (15) ==
+scene | span | category | foreignness
+01 | forest | ecology | 2
+01 | bleated | gestures_habits | 2
+02 | shopkeeper | social_culture | 2
+02 | chalk | material_culture | 2
+02 | baker | social_culture | 2
+02 | dough | material_culture | 2
+02 | miller | social_culture | 2
+02 | white meal | material_culture | 2
+03 | stove | material_culture | 3
+03 | clock-case | material_culture | 3
+03 | green meadow | ecology | 2
+04 | scissors | material_culture | 1
+04 | needle and thread | material_culture | 1
+04 | like a tailor at his wedding | slang_idiom | 3
+04 | well | material_culture | 2
+
+== PLAN ==
+- forest: keep
+- bleated: keep
+- shopkeeper (shopkeeper) -> kirana store owner [localization]
+- chalk (chalk) -> multani mitti [localization]
+- baker (baker) -> roti maker [localization]
+- dough (dough) -> atta [localization]
+- miller (miller) -> chakki operator [localization]
+- meal (white meal) -> chawal [localization]
+- stove (stove) -> chulha [localization]
+- clock-case (clock-case) -> wooden almirah [transformation]
+- meadow (green meadow) -> khet [localization]
+- scissors: keep
+- needle and thread: keep
+- tailor at wedding: leave out
+- well (well) -> kuan [localization]

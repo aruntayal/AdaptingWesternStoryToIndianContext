@@ -1,0 +1,32 @@
+# Prompt skeleton/v2 (pipeline_v2 / P1.1 and pipeline_critic_v2 / P2.1), from the Test-1 error analysis; evaluated on Test set 2. Text in {braces} is filled in at run time.
+
+Write the skeleton of the story below as JSON.
+
+Neutralise only the cultural surface: say "a family harvest feast", not "Thanksgiving dinner"; "a small coin", not "a shilling"; no names of people, places, foods or festivals in the summaries. But keep plot-driving acts concrete and say what they mean in the story: "the princess pays with kisses, a humiliation for a royal", "a theft", "a lie". This is a record of the original; how to adapt an act is decided later. Character names go only in the "name" field.
+
+- characters: everyone who acts or matters. id "C1", "C2", ...; role ("the youngest daughter"); relationships: "relation" is what this character is to the other one ("son", "wife", "employer"); arc = how they change, or "".
+- events: the plot in order, 6 to 20 events. id "E1", "E2", ...; scene_id = the [scene_id] where the event is told; one plain sentence that names people by role ("the lad gives the girl a needle"), never by id; actors (ids); causes = ids of earlier events that lead to it; key = true if removing it would change the plot.
+- key_details: what a joke, pun, reveal or refrain of the story depends on (a word, an object, an act), one short line each, or [] if none.
+- conflict, resolution, theme, tone: one sentence each.
+{lost}
+Reply with JSON only:
+{"characters": [{"id": "C1", "name": "...", "role": "...", "relationships": [{"to": "C2", "relation": "..."}], "arc": "..."}],
+"events": [{"id": "E1", "scene_id": "...", "summary": "...", "actors": ["C1"], "causes": [], "key": true}],
+"key_details": ["..."], "conflict": "...", "resolution": "...", "theme": "...", "tone": "..."}
+
+STORY TITLE: {title}
+
+{scenes}
+
+
+--- the check against the original ---
+
+Here is a story and an outline of it. Which important events of the story are missing from the outline, or told wrongly there (wrong person, wrong act, wrong order or wrong scene)? Ignore small details.
+
+OUTLINE:
+{outline}
+
+STORY:
+{scenes}
+
+Reply with JSON only: {"missing": ["one plain sentence per missing event"], "wrong": ["what is wrong, one sentence each"]}

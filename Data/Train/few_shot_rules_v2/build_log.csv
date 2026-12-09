@@ -1,0 +1,199 @@
+story_id,teacher,kept,why,fit,plot
+andersen_the_false_collar,few_shot_rules_v2,0,fit 2,2,3
+andersen_the_happy_family,few_shot_rules_v2,1,,3,4
+andersen_the_little_match_girl,few_shot_rules_v2,0,length 0.79,4,4
+andersen_the_naughty_boy,few_shot_rules_v2,1,,4,5
+anderson_winesburg_departure,few_shot_rules_v2,1,,4,4
+anderson_winesburg_nobody_knows,few_shot_rules_v2,1,,3,5
+anderson_winesburg_paper_pills,few_shot_rules_v2,1,,3,4
+anderson_winesburg_tandy,few_shot_rules_v2,1,,3,5
+anderson_winesburg_the_book_of_the_grotesque,few_shot_rules_v2,0,plot 3,3,3
+barrie_auld_licht_davit_lunan_s_political_reminiscences,few_shot_rules_v2,0,plot 3,3,3
+chekhov_darling_anyuta,few_shot_rules_v2,0,fit 2,2,4
+chekhov_darling_polinka,few_shot_rules_v2,1,,3,4
+chekhov_darling_talent,few_shot_rules_v2,0,length 0.74,3,4
+chekhov_horse_stealers_a_happy_ending,few_shot_rules_v2,1,,3,4
+chekhov_horse_stealers_a_slander,few_shot_rules_v2,0,length 0.79,3,5
+chekhov_horse_stealers_a_story_without_a_title,few_shot_rules_v2,0,length 0.64,3,4
+chekhov_horse_stealers_an_enigmatic_nature,few_shot_rules_v2,1,,3,4
+chekhov_horse_stealers_darkness,few_shot_rules_v2,0,fit 2,2,4
+chekhov_horse_stealers_gone_astray,few_shot_rules_v2,0,length 0.67,3,4
+chekhov_horse_stealers_minds_in_ferment,few_shot_rules_v2,1,,4,4
+chekhov_horse_stealers_the_looking_glass,few_shot_rules_v2,0,length 0.72,3,4
+gale_friendship_village_an_epilogue,few_shot_rules_v2,0,fit 2,2,4
+gale_friendship_village_covers_for_seven,few_shot_rules_v2,0,fit 2,2,3
+grimm_cat_and_mouse_in_partnership,few_shot_rules_v2,1,,3,4
+grimm_clever_elsie,few_shot_rules_v2,1,,4,5
+grimm_clever_hans,few_shot_rules_v2,0,fit 2,2,3
+grimm_doctor_knowall,few_shot_rules_v2,0,plot 3,4,3
+grimm_fundevogel,few_shot_rules_v2,1,,4,5
+grimm_jorinda_and_jorindel,few_shot_rules_v2,0,length 0.79,3,4
+grimm_little_red_cap_little_red_riding_hood,few_shot_rules_v2,1,,4,4
+grimm_mother_holle,few_shot_rules_v2,0,length 0.75,4,4
+grimm_rapunzel,few_shot_rules_v2,0,length 0.79,4,4
+grimm_rumpelstiltskin,few_shot_rules_v2,1,,3,4
+grimm_the_blue_light,few_shot_rules_v2,0,offensive,3,4
+grimm_the_dog_and_the_sparrow,few_shot_rules_v2,1,,4,4
+grimm_the_elves_and_the_shoemaker,few_shot_rules_v2,0,length 0.79,3,4
+grimm_the_four_clever_brothers,few_shot_rules_v2,0,length 0.73,3,4
+grimm_the_frog_prince,few_shot_rules_v2,0,length 0.70,4,5
+grimm_the_golden_goose,few_shot_rules_v2,1,,4,4
+grimm_the_miser_in_the_bush,few_shot_rules_v2,1,,4,5
+grimm_the_mouse_the_bird_and_the_sausage,few_shot_rules_v2,1,,3,4
+grimm_the_pink,few_shot_rules_v2,0,length 0.69,3,4
+grimm_the_queen_bee,few_shot_rules_v2,1,,4,4
+grimm_the_robber_bridegroom,few_shot_rules_v2,0,plot 3,3,3
+grimm_the_seven_ravens,few_shot_rules_v2,1,,3,5
+grimm_the_three_languages,few_shot_rules_v2,1,,3,4
+grimm_the_travelling_musicians,few_shot_rules_v2,0,plot 3,3,3
+grimm_the_twelve_dancing_princesses,few_shot_rules_v2,1,,4,4
+grimm_the_twelve_huntsmen,few_shot_rules_v2,1,,4,4
+grimm_the_wedding_of_mrs_fox,few_shot_rules_v2,1,,3,4
+grimm_the_willow_wren_and_the_bear,few_shot_rules_v2,1,,3,4
+grimm_the_wolf_and_the_seven_little_kids,few_shot_rules_v2,0,fit 2,2,4
+jacobs_english_fairy_tales_binnorie,few_shot_rules_v2,1,,4,4
+jacobs_english_fairy_tales_cap_o_rushes,few_shot_rules_v2,1,,4,5
+jacobs_english_fairy_tales_earl_mar_s_daughter,few_shot_rules_v2,1,,4,4
+jacobs_english_fairy_tales_fairy_ointment,few_shot_rules_v2,1,,4,4
+jacobs_english_fairy_tales_johnny_cake,few_shot_rules_v2,1,,4,5
+jacobs_english_fairy_tales_kate_crackernuts,few_shot_rules_v2,1,,3,4
+jacobs_english_fairy_tales_lazy_jack,few_shot_rules_v2,1,,4,5
+jacobs_english_fairy_tales_molly_whuppie,few_shot_rules_v2,1,,3,5
+jacobs_english_fairy_tales_mr_fox,few_shot_rules_v2,1,,3,5
+jacobs_english_fairy_tales_mr_vinegar,few_shot_rules_v2,1,,4,5
+jacobs_english_fairy_tales_the_ass_the_table_and_the_stick,few_shot_rules_v2,1,,4,4
+jacobs_english_fairy_tales_the_fish_and_the_ring,few_shot_rules_v2,1,,3,4
+jacobs_english_fairy_tales_the_laidly_worm_of_spindleston_heugh,few_shot_rules_v2,1,,3,4
+jacobs_english_fairy_tales_the_master_and_his_pupil,few_shot_rules_v2,0,offensive,3,4
+jacobs_english_fairy_tales_the_red_ettin,few_shot_rules_v2,0,length 0.70,4,4
+jacobs_english_fairy_tales_the_rose_tree,few_shot_rules_v2,1,,4,5
+jacobs_english_fairy_tales_the_story_of_the_three_bears,few_shot_rules_v2,1,,3,4
+jacobs_english_fairy_tales_the_story_of_the_three_little_pigs,few_shot_rules_v2,1,,4,4
+jacobs_english_fairy_tales_the_three_heads_of_the_well,few_shot_rules_v2,0,offensive,3,5
+jacobs_english_fairy_tales_the_three_sillies,few_shot_rules_v2,1,,3,5
+jacobs_english_fairy_tales_the_well_of_the_world_s_end,few_shot_rules_v2,1,,4,5
+jacobs_english_fairy_tales_titty_mouse_and_tatty_mouse,few_shot_rules_v2,1,,4,4
+jacobs_english_fairy_tales_tom_tit_tot,few_shot_rules_v2,0,length 0.65,3,4
+jacobs_more_english_fairy_a_pottle_o_brains,few_shot_rules_v2,0,length 0.74,4,4
+jacobs_more_english_fairy_catskin,few_shot_rules_v2,0,length 0.78,3,4
+jacobs_more_english_fairy_gobborn_seer,few_shot_rules_v2,1,,3,4
+jacobs_more_english_fairy_habetrot_and_scantlie_mab,few_shot_rules_v2,1,,3,4
+jacobs_more_english_fairy_hereafterthis,few_shot_rules_v2,1,,3,4
+jacobs_more_english_fairy_johnny_gloke,few_shot_rules_v2,1,,4,4
+jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury,few_shot_rules_v2,1,,3,4
+jacobs_more_english_fairy_my_own_self,few_shot_rules_v2,1,,3,5
+jacobs_more_english_fairy_rushen_coatie,few_shot_rules_v2,0,offensive,3,4
+jacobs_more_english_fairy_scrapefoot,few_shot_rules_v2,1,,3,4
+jacobs_more_english_fairy_tamlane,few_shot_rules_v2,1,,3,4
+jacobs_more_english_fairy_tattercoats,few_shot_rules_v2,1,,3,4
+jacobs_more_english_fairy_the_black_bull_of_norroway,few_shot_rules_v2,0,plot 3,4,3
+jacobs_more_english_fairy_the_children_in_the_wood,few_shot_rules_v2,1,,3,4
+jacobs_more_english_fairy_the_golden_ball,few_shot_rules_v2,1,,3,4
+jacobs_more_english_fairy_the_hedley_kow,few_shot_rules_v2,0,length 0.75,4,5
+jacobs_more_english_fairy_the_hobyahs,few_shot_rules_v2,1,,3,5
+jacobs_more_english_fairy_the_lambton_worm,few_shot_rules_v2,0,length 0.79,4,5
+jacobs_more_english_fairy_the_little_bull_calf,few_shot_rules_v2,1,,4,5
+jacobs_more_english_fairy_the_old_witch,few_shot_rules_v2,1,,4,5
+jacobs_more_english_fairy_the_pied_piper_of_franchville,few_shot_rules_v2,0,offensive,3,4
+jacobs_more_english_fairy_the_princess_of_canterbury,few_shot_rules_v2,1,,4,4
+jacobs_more_english_fairy_the_stars_in_the_sky,few_shot_rules_v2,0,fit 2,2,4
+jacobs_more_english_fairy_the_wee_bannock,few_shot_rules_v2,1,,4,4
+jacobs_more_english_fairy_the_wise_men_of_gotham,few_shot_rules_v2,1,,3,4
+jacobs_more_english_fairy_three_feathers,few_shot_rules_v2,1,,4,4
+lang_blue_fairy_the_black_bull_of_norroway,few_shot_rules_v2,1,,3,4
+lang_blue_fairy_the_master_cat_or_puss_in_boots,few_shot_rules_v2,0,length 0.68,3,4
+lang_blue_fairy_toads_and_diamonds,few_shot_rules_v2,1,,4,5
+lawson_billy_boils_a_camp_fire_yarn,few_shot_rules_v2,0,plot 3,3,3
+lawson_billy_boils_a_visit_of_condolence,few_shot_rules_v2,0,fit 2,2,4
+lawson_billy_boils_another_of_mitchell_s_plans,few_shot_rules_v2,0,fit 2,2,3
+lawson_billy_boils_arvie_aspinall_s_alarm_clock,few_shot_rules_v2,1,,3,4
+lawson_billy_boils_baldy_thompson,few_shot_rules_v2,1,,3,4
+lawson_billy_boils_brummy_usen,few_shot_rules_v2,1,,3,4
+lawson_billy_boils_dossing_out_and_camping,few_shot_rules_v2,1,,4,4
+lawson_billy_boils_drifted_back,few_shot_rules_v2,1,,3,4
+lawson_billy_boils_he_s_come_back,few_shot_rules_v2,1,,3,4
+lawson_billy_boils_his_country_after_all,few_shot_rules_v2,0,fit 2,2,2
+lawson_billy_boils_hungerford,few_shot_rules_v2,0,fit 2,2,3
+lawson_billy_boils_in_a_dry_season,few_shot_rules_v2,1,,3,4
+lawson_billy_boils_in_a_wet_season,few_shot_rules_v2,0,plot 3,3,3
+lawson_billy_boils_macquarie_s_mate,few_shot_rules_v2,0,length 0.76,3,4
+lawson_billy_boils_our_pipes,few_shot_rules_v2,1,,3,4
+lawson_billy_boils_rats,few_shot_rules_v2,1,,3,4
+lawson_billy_boils_remailed,few_shot_rules_v2,0,length 0.68,4,4
+lawson_billy_boils_shooting_the_moon,few_shot_rules_v2,1,,3,4
+lawson_billy_boils_some_day,few_shot_rules_v2,0,fit 2,2,4
+lawson_billy_boils_steelman,few_shot_rules_v2,0,fit 2,2,3
+lawson_billy_boils_steelman_s_pupil,few_shot_rules_v2,1,,3,4
+lawson_billy_boils_that_there_dog_of_mine,few_shot_rules_v2,1,,3,5
+lawson_billy_boils_the_union_buries_its_dead,few_shot_rules_v2,0,fit 2,2,4
+lawson_billy_boils_when_the_sun_went_down,few_shot_rules_v2,0,plot 3,3,3
+mansfield_bliss_the_wind_blows,few_shot_rules_v2,1,,3,4
+mansfield_garden_bank_holiday,few_shot_rules_v2,0,fit 2,2,4
+o_henry_after_twenty_years,few_shot_rules_v2,0,length 0.78,4,4
+o_henry_by_courier,few_shot_rules_v2,1,,3,4
+o_henry_from_the_cabbys_seat,few_shot_rules_v2,0,plot 2,3,2
+o_henry_man_about_town,few_shot_rules_v2,0,length 0.77,3,4
+o_henry_sixes_sevens_makes_the_whole_world_kin,few_shot_rules_v2,0,fit 2,2,3
+o_henry_sixes_sevens_new_york_by_camp_fire_light,few_shot_rules_v2,0,plot 3,3,3
+o_henry_sixes_sevens_october_and_june,few_shot_rules_v2,0,plot 2,3,2
+o_henry_sixes_sevens_the_caliph_and_the_cad,few_shot_rules_v2,1,,4,4
+o_henry_sixes_sevens_the_champion_of_the_weather,few_shot_rules_v2,0,plot 3,3,3
+o_henry_sixes_sevens_the_greater_coney,few_shot_rules_v2,1,,3,4
+o_henry_sixes_sevens_the_lady_higher_up,few_shot_rules_v2,0,fit 2,2,3
+o_henry_sixes_sevens_the_pride_of_the_cities,few_shot_rules_v2,1,,3,4
+o_henry_sixes_sevens_transformation_of_martin_burney,few_shot_rules_v2,0,fit 2,2,4
+o_henry_sixes_sevens_witches_loaves,few_shot_rules_v2,0,fit 2,2,4
+o_henry_strictly_business_the_robe_of_peace,few_shot_rules_v2,0,fit 2,2,4
+o_henry_the_romance_of_a_busy_broker,few_shot_rules_v2,1,,3,4
+o_henry_trimmed_lamp_the_ferry_of_unfulfilment,few_shot_rules_v2,0,fit 2,2,4
+o_henry_voice_city_squaring_the_circle,few_shot_rules_v2,1,,3,4
+o_henry_voice_city_the_voice_of_the_city,few_shot_rules_v2,1,,3,4
+saki_beasts_a_defensive_diamond,few_shot_rules_v2,0,fit 2,2,3
+saki_beasts_clovis_on_parental_responsibilities,few_shot_rules_v2,1,,3,4
+saki_beasts_down_pens,few_shot_rules_v2,0,fit 2,2,3
+saki_beasts_dusk,few_shot_rules_v2,0,plot 3,3,3
+saki_beasts_fur,few_shot_rules_v2,0,plot 3,3,3
+saki_beasts_the_blind_spot,few_shot_rules_v2,0,length 0.72,3,4
+saki_beasts_the_boar_pig,few_shot_rules_v2,0,fit 2,2,3
+saki_beasts_the_byzantine_omelette,few_shot_rules_v2,0,fit 2,2,4
+saki_beasts_the_feast_of_nemesis,few_shot_rules_v2,0,length 0.70,3,4
+saki_beasts_the_forbidden_buzzards,few_shot_rules_v2,0,length 0.79,3,4
+saki_beasts_the_open_window,few_shot_rules_v2,0,fit 2,2,5
+saki_beasts_the_schartz_metterklume_method,few_shot_rules_v2,0,plot 2,3,2
+saki_beasts_the_treasure_ship,few_shot_rules_v2,0,length 0.72,4,4
+saki_beasts_the_unkindest_blow,few_shot_rules_v2,0,plot 3,3,3
+saki_beasts_the_yarkand_manner,few_shot_rules_v2,0,length 0.65,3,4
+saki_clovis_a_matter_of_sentiment,few_shot_rules_v2,0,plot 2,3,2
+saki_clovis_adrian,few_shot_rules_v2,0,fit 2,2,3
+saki_clovis_esme,few_shot_rules_v2,0,fit 2,2,3
+saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped,few_shot_rules_v2,0,length 0.76,4,4
+saki_clovis_hermann_the_irascible_a_story_of_the_great_weep,few_shot_rules_v2,0,plot 3,3,3
+saki_clovis_mrs_packletide_s_tiger,few_shot_rules_v2,0,offensive,3,4
+saki_clovis_sredni_vashtar,few_shot_rules_v2,0,length 0.73,3,4
+saki_clovis_the_background,few_shot_rules_v2,0,plot 3,3,3
+saki_clovis_the_chaplet,few_shot_rules_v2,1,,3,4
+saki_clovis_the_easter_egg,few_shot_rules_v2,0,plot 3,3,3
+saki_clovis_the_jesting_of_arlington_stringham,few_shot_rules_v2,0,plot 3,3,3
+saki_clovis_the_match_maker,few_shot_rules_v2,1,,3,4
+saki_clovis_the_peace_offering,few_shot_rules_v2,0,plot 2,3,2
+saki_clovis_the_quest,few_shot_rules_v2,1,,3,4
+saki_clovis_the_recessional,few_shot_rules_v2,0,plot 3,3,3
+saki_clovis_the_stampeding_of_lady_bastable,few_shot_rules_v2,1,,3,4
+saki_clovis_the_talking_out_of_tarrington,few_shot_rules_v2,1,,3,4
+saki_clovis_wratislav,few_shot_rules_v2,1,,3,4
+scott_viger_the_pedler,few_shot_rules_v2,1,,4,5
+tolstoy_stories_children_bulka_and_the_wild_boar,few_shot_rules_v2,1,,3,5
+tolstoy_stories_children_bulka_and_the_wolf,few_shot_rules_v2,1,,3,4
+tolstoy_stories_children_how_i_learned_to_ride,few_shot_rules_v2,1,,3,5
+tolstoy_stories_children_ilyas,few_shot_rules_v2,0,length 0.74,3,4
+tolstoy_stories_children_little_girls_wiser_than_old_people,few_shot_rules_v2,1,,3,4
+tolstoy_stories_children_the_fiend_persists_but_god_resists,few_shot_rules_v2,1,,4,5
+tolstoy_stories_children_the_two_brothers_and_the_gold,few_shot_rules_v2,1,,3,4
+tolstoy_stories_children_what_happened_to_bulka_in_pyatigorsk,few_shot_rules_v2,0,fit 2,2,4
+twain_a_fine_old_man,few_shot_rules_v2,1,,3,4
+twain_my_watch,few_shot_rules_v2,1,,3,4
+twain_riley_newspaper_correspondent,few_shot_rules_v2,0,length 0.77,3,4
+twain_the_capitoline_venus,few_shot_rules_v2,0,plot 2,3,2
+twain_the_petrified_man,few_shot_rules_v2,0,length 0.79,3,4
+twain_the_story_of_the_bad_little_boy,few_shot_rules_v2,1,,3,4
+wilde_happy_prince_the_selfish_giant,few_shot_rules_v2,0,length 0.78,3,4

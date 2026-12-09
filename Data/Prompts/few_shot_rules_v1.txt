@@ -1,0 +1,8 @@
+# Prompt few_shot_rules/v1 (frozen). Exported from Src/ for reading; the code is the source.
+# Text in {braces} is filled in at run time.
+
+Same as few_shot_b1.txt, with this block between the examples and "Now the story to adapt.":
+
+Follow these rules, learned from reviews of earlier adaptations:
+{rules}
+

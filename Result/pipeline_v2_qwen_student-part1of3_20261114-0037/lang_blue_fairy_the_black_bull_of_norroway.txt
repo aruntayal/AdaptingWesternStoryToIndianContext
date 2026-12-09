@@ -1,0 +1,114 @@
+STORY: lang_blue_fairy_the_black_bull_of_norroway
+
+== SKELETON ==
+CHARACTERS:
+- the youngest daughter (C1): the youngest daughter; daughter of the mother. Arc: transforms from a fearful girl into a determined and resilient woman who wins love through sacrifice and truth
+- the mother (C2): the mother; mother of the youngest daughter; mother of the eldest daughter; mother of the second daughter
+- the eldest daughter (C3): the eldest daughter; daughter of the mother. Arc: desires status and marries falsely, then accepts bribe to delay marriage
+- the second daughter (C4): the second daughter; daughter of the mother
+- the auld witch-wife (C5): an old witch-wife
+- the Black Bull (C6): a magical black bull. Arc: transforms from a beast bound by curse to a human freed by truth and love
+- the young knight (C7): a young knight. Arc: awakens from deception to recognize true love and justice
+- the witch-wife's daughter (C8): the witch-wife's daughter; daughter of the auld witch-wife. Arc: attempts to steal another's fate, punished when truth is revealed
+- the smith (C9): a smith
+EVENTS:
+- E1 [lang_blue_fairy_the_black_bull_of_norroway_01] the eldest daughter asks her mother for food and leaves to seek her fortune
+- E2 [lang_blue_fairy_the_black_bull_of_norroway_01] the eldest daughter goes to the auld witch-wife and looks out the back door for three days (because of E1)
+- E3 [lang_blue_fairy_the_black_bull_of_norroway_01] on the third day the eldest daughter sees a coach-and-six and is taken away in it (because of E2)
+- E4 [lang_blue_fairy_the_black_bull_of_norroway_01] the second daughter asks her mother for food and leaves to seek her fortune
+- E5 [lang_blue_fairy_the_black_bull_of_norroway_01] the second daughter goes to the auld witch-wife and looks out the back door for three days (because of E4)
+- E6 [lang_blue_fairy_the_black_bull_of_norroway_01] on the third day the second daughter sees a coach-and-four and is taken away in it (because of E5)
+- E7 [lang_blue_fairy_the_black_bull_of_norroway_02] the youngest daughter asks her mother for food and leaves to seek her fortune
+- E8 [lang_blue_fairy_the_black_bull_of_norroway_02] the youngest daughter goes to the auld witch-wife and looks out the back door for three days (because of E7)
+- E9 [lang_blue_fairy_the_black_bull_of_norroway_02] on the third day the youngest daughter sees a large black bull and is forced to ride on its back (because of E8)
+- E10 [lang_blue_fairy_the_black_bull_of_norroway_03] the black bull tells the youngest daughter to eat from his right ear and drink from his left ear (because of E9)
+- E11 [lang_blue_fairy_the_black_bull_of_norroway_03] the youngest daughter visits three castles and receives an apple, a pear, and a plum with instructions not to break them unless in direst need (because of E10)
+- E12 [lang_blue_fairy_the_black_bull_of_norroway_04] the black bull tells the youngest daughter to sit on a stone and not move while he fights the devil (because of E11)
+- E13 [lang_blue_fairy_the_black_bull_of_norroway_04] the surroundings turn blue, signaling the bull's victory, but the youngest daughter moves in joy and is lost to him (because of E12)
+- E14 [lang_blue_fairy_the_black_bull_of_norroway_05] the youngest daughter wanders until she finds a smith who agrees to make her iron shoes if she serves seven years (because of E13)
+- E15 [lang_blue_fairy_the_black_bull_of_norroway_05] after seven years the youngest daughter climbs a glass hill and reaches the auld witch-wife's home (because of E14)
+- E16 [lang_blue_fairy_the_black_bull_of_norroway_05] the youngest daughter cleans bloody shirts that others could not, but the witch-wife lies and claims her own daughter did it (because of E15)
+- E17 [lang_blue_fairy_the_black_bull_of_norroway_05] the youngest daughter breaks the apple and offers its treasure to delay the wedding for one night (because of E16)
+- E18 [lang_blue_fairy_the_black_bull_of_norroway_06] the knight is drugged and sleeps through the first two nights when the youngest daughter sings to him (because of E17)
+- E19 [lang_blue_fairy_the_black_bull_of_norroway_06] on the third night the knight avoids the sleeping drink and hears the youngest daughter's song (because of E18)
+- E20 [lang_blue_fairy_the_black_bull_of_norroway_06] the youngest daughter and the knight reveal their truths, the deception is exposed, and they marry (because of E19)
+CONFLICT: the youngest daughter must overcome separation, deception, and servitude to reclaim her lost companion and prove her true worth.
+RESOLUTION: the youngest daughter uses the magical gifts and her song to awaken the knight's memory, expose the lie, and reunite with her true love.
+THEME: true love and perseverance triumph over deception and hardship when supported by faithfulness and sacrifice.
+TONE: melancholic and magical, with a steady undercurrent of hope leading to triumphant resolution
+
+== CSIs (34) ==
+scene | span | category | foreignness
+01 | Norroway | names | 3
+01 | dochters | names | 3
+01 | mither | names | 3
+01 | auldest | slang_idiom | 3
+01 | bannock | material_culture | 3
+01 | collop | material_culture | 3
+01 | gaun awa’ | slang_idiom | 3
+01 | auld witch washerwife | names | 3
+01 | coach-and-six | material_culture | 3
+01 | coach-and-four | material_culture | 3
+02 | muckle Black Bull | names | 3
+02 | yon’s for you | slang_idiom | 3
+03 | lug | slang_idiom | 3
+03 | maun | slang_idiom | 3
+03 | brither | names | 3
+03 | parlor | material_culture | 2
+03 | apple | material_culture | 2
+03 | pear | material_culture | 2
+04 | plum | material_culture | 2
+04 | glen | ecology | 3
+04 | deil | institutions | 3
+04 | turn blue | situation | 3
+04 | turn red | situation | 3
+05 | hill o’ glass | ecology | 3
+05 | smith | social_culture | 2
+05 | iron shoon | material_culture | 3
+05 | bluidy sarks | material_culture | 3
+05 | damosel | names | 3
+05 | gallant young knight | names | 3
+05 | sleeping-drink | material_culture | 3
+06 | lee-lang night | slang_idiom | 3
+06 | brak | slang_idiom | 3
+06 | wauken | slang_idiom | 3
+06 | burned | offensive | 3
+
+== PLAN ==
+- Norroway (Norroway) -> Patalpuri [localization] (job: distant magical land name)
+- dochters (dochters) -> betiyan [localization] (job: term for daughters)
+- mither (mither) -> maa [localization] (job: term for mother)
+- auldest (auldest) -> sabse badi [localization] (job: term for eldest)
+- bannock (bannock) -> roti [localization] (job: simple food request before journey)
+- collop (collop) -> seekh [localization] (job: meat portion for journey)
+- gaun awa’ (gaun awa’) -> nikal padna [localization] (job: idiom for leaving home)
+- auld witch washerwife (auld witch washerwife) -> dai-ma [transformation] (job: sinister old woman figure)
+- coach-and-six (coach-and-six) -> rath [localization] (job: grand vehicle of fortune)
+- coach-and-four (coach-and-four) -> rath [localization] (job: lesser grand vehicle)
+- yon’s for you (yon’s for you) -> yahi tumhara hai [localization] (job: fateful assignment)
+- lug (lug) -> kaan [localization] (job: body part for magical sustenance)
+- maun (maun) -> humme wahi jana hai [localization] (job: must go there)
+- brither (brither) -> bhai [localization] (job: kin of the bull)
+- parlor (parlor) -> divan-khana [localization] (job: luxurious room for gift-giving)
+- apple (apple) -> seb [localization] (job: first magical fruit with treasure)
+- pear (pear) -> nashpati [localization] (job: second magical fruit with greater treasure)
+- plum (plum) -> alu-bukhara [localization] (job: third magical fruit with greatest treasure)
+- glen (glen) -> andhera khand [localization] (job: dark place for battle)
+- deil (deil) -> rakshas [localization] (job: supernatural enemy to fight)
+- color omen: keep
+- smith (smith) -> louha-kar [localization] (job: craftsman who makes iron shoes)
+- iron shoon (iron shoon) -> lohe ke joota [localization] (job: footwear to climb glass hill)
+- bluidy sarks (bluidy sarks) -> khoon se latpath kurta [localization] (job: stained shirts to prove worth)
+- damosel (damosel) -> kumari [localization] (job: term for young woman)
+- sleeping-drink (sleeping-drink) -> nidra-paani [localization] (job: potion to prevent recognition)
+- lee-lang night (lee-lang night) -> lambe raat [localization] (job: long night of waiting)
+- brak (brak) -> todna [localization] (job: breaking fruit to release treasure)
+- wauken (wauken) -> jag uthna [localization] (job: wake up to truth)
+- burned (burned) -> vanvas [transformation] (job: punishment for deception)
+- Aweel (Aweel) -> arre wah [localization] (job: interjection of resignation)
+- Cout (Cout) -> rajkumar [localization] (job: title of noble)
+- Keeldar (Keeldar) -> Koshaldesh [localization] (job: name of noble house)
+- Scotland (Scotland) -> Patalpuri [localization] (job: homeland reference in song)
+- glassy hill: keep
+- Black Bull: keep
+- knight: keep

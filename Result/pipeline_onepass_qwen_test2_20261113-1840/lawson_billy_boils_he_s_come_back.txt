@@ -1,0 +1,73 @@
+STORY: lawson_billy_boils_he_s_come_back
+
+== SKELETON ==
+CHARACTERS:
+- Jack (C1): the husband; husband of the wife. Arc: from guilt-ridden return to final desertion
+- the wife (C2): the wife; wife of Jack; mother of the son; mother of the daughter
+- the son (C3): the younger child; son of the wife
+- the daughter (C4): the elder child; daughter of the wife
+- the other woman (C5): the woman the husband lived with; lover of Jack
+EVENTS:
+- E1 [lawson_billy_boils_he_s_come_back_01] the husband leaves his wife to find work in a distant region
+- E2 [lawson_billy_boils_he_s_come_back_01] the husband writes home regularly and sends money while away (because of E1)
+- E3 [lawson_billy_boils_he_s_come_back_01] the husband begins living with another woman (because of E1)
+- E4 [lawson_billy_boils_he_s_come_back_01] the husband is driven to drink by conflict with the woman he lived with (because of E3)
+- E5 [lawson_billy_boils_he_s_come_back_02] the husband escapes from drink and the other woman (because of E4)
+- E6 [lawson_billy_boils_he_s_come_back_02] the husband learns his wife had broken her heart after he left (because of E5)
+- E7 [lawson_billy_boils_he_s_come_back_02] the husband feels overwhelming guilt and decides to return to make amends (because of E6)
+- E8 [lawson_billy_boils_he_s_come_back_02] the husband works for a year to save money for the return (because of E7)
+- E9 [lawson_billy_boils_he_s_come_back_03] the husband prepares himself in appearance to return (because of E8)
+- E10 [lawson_billy_boils_he_s_come_back_03] the husband meets his children and gives them a small coin to deliver a message (because of E9)
+- E11 [lawson_billy_boils_he_s_come_back_03] the wife receives the message that someone will come at sundown (because of E10)
+- E12 [lawson_billy_boils_he_s_come_back_03] the husband knocks on the door at sundown (because of E11)
+- E13 [lawson_billy_boils_he_s_come_back_03] the wife opens the door and sees the husband (because of E12)
+- E14 [lawson_billy_boils_he_s_come_back_03] the wife says 'Well, so you've come back' with quiet resignation (because of E13)
+- E15 [lawson_billy_boils_he_s_come_back_03] the husband replies 'yes' to her statement (because of E14)
+- E16 [lawson_billy_boils_he_s_come_back_03] the husband stays with the family for a year (because of E15)
+- E17 [lawson_billy_boils_he_s_come_back_03] the husband deserts the wife again, this time with full intention (because of E16)
+CONFLICT: the husband's guilt over abandoning his wife clashes with the emotional distance and quiet endurance she now shows.
+RESOLUTION: the husband returns, confronts his past, but ultimately leaves again, accepting that reconciliation is impossible.
+THEME: the irreversible consequences of betrayal and the limits of redemption.
+TONE: melancholic and reflective, with understated emotional weight.
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | yarn | slang_idiom | 2
+01 | bushman | social_culture | 3
+01 | travellers' hut | material_culture | 3
+01 | Queensland | names | 2
+01 | Victoria | names | 2
+01 | South Australia | names | 2
+01 | My oath | slang_idiom | 3
+01 | Jack | names | 1
+01 | Lally Thompson | names | 2
+02 | Jack | names | 1
+02 | Lally Thompson | names | 2
+02 | joker | social_culture | 2
+02 | Reparation | institutions | 2
+03 | Jack | names | 1
+03 | Bogan Bill | names | 3
+03 | crows | currency_units | 3
+03 | Burwood, Sydney | names | 2
+03 | Sydney | names | 1
+03 | Tom Moonlight | names | 3
+03 | Bogan | names | 3
+
+== PLAN ==
+- yarn (yarn) -> kissa [localization] (job: introduces the story as a tale told secondhand, with irony)
+- bushman (bushman) -> sadhu [localization] (job: marks the storyteller as rustic and marginal)
+- travellers' hut (travellers' hut) -> dharma shala [localization] (job: setting where oral stories are exchanged by transient men)
+- Queensland (Queensland) -> Gujarat [localization] (job: distant place where man seeks work)
+- Victoria (Victoria) -> Punjab [localization] (job: distant place where man works)
+- South Australia (South Australia) -> Haryana [localization] (job: distant place where man works)
+- My oath (My oath) -> Sach much [localization] (job: emphatic interjection showing sincerity)
+- Jack (Jack) -> Ramesh [localization] (job: name of husband, used throughout)
+- Lally Thompson (Lally Thompson) -> Gopal Sharma [localization] (job: name of listener who reacts emotionally)
+- joker (joker) -> young man teasing [transformation] (job: person who mocks, disrupts mood with levity)
+- Reparation: keep
+- Bogan Bill (Bogan Bill) -> Brijesh Tiwari [localization] (job: name of approving listener)
+- crows (crows) -> two-rupee coin [localization] (job: small coin given to children as message fee)
+- Burwood: leave out
+- Sydney (Sydney) -> Mumbai [localization] (job: distant city, symbol of far-off life)
+- Tom Moonlight (Tom Moonlight) -> Chandramohan Patel [localization] (job: name of final storyteller or narrator)
+- Bogan (Bogan) -> Brijesh [localization] (job: surname or place-name implying rusticity)

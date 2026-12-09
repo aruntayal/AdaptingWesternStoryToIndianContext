@@ -1,0 +1,6 @@
+{
+ "system": "student_qwen3_8b_base",
+ "set": "dev_heldout",
+ "items": 10,
+ "source": "Data/Train/student_outputs_qwen3_8b_base.jsonl"
+}

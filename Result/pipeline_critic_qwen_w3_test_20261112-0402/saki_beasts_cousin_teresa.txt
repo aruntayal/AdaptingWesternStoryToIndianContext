@@ -1,0 +1,105 @@
+STORY: saki_beasts_cousin_teresa
+
+== SKELETON ==
+CHARACTERS:
+- Basset Harrowcluff (C1): the younger half-brother, a man of action; half-brother of Lucas Harrowcluff; son of Colonel Harrowcluff. Arc: becomes surprised and disillusioned when his half-brother, whom he looks down upon, achieves great success
+- Lucas Harrowcluff (C2): the older half-brother, a man of social activities; half-brother of Basset Harrowcluff; son of Colonel Harrowcluff. Arc: transforms from a figure of ridicule into a celebrated cultural phenomenon and receives public honor
+- Colonel Harrowcluff (C3): the father; father of Basset Harrowcluff; father of Lucas Harrowcluff. Arc: hopes for recognition for his son and is ultimately satisfied when that recognition comes, though not for the reason he expected
+EVENTS:
+- E1 [saki_beasts_cousin_teresa_01] Basset returns home after years of service abroad and feels proud of his accomplishments.
+- E2 [saki_beasts_cousin_teresa_01] Basset looks down on his half-brother Lucas for being involved in trivial pursuits. (because of E1)
+- E3 [saki_beasts_cousin_teresa_02] Lucas announces he has come up with a brilliant idea for a music-hall act.
+- E4 [saki_beasts_cousin_teresa_02] Basset dismisses Lucas's idea as another one of his fleeting fads. (because of E3)
+- E5 [saki_beasts_cousin_teresa_03] Lucas describes in detail the performance act involving a character named Cousin Teresa and mechanical dogs. (because of E3)
+- E6 [saki_beasts_cousin_teresa_03] Lucas leaves to present his idea in the city. (because of E5)
+- E7 [saki_beasts_cousin_teresa_04] The family expresses skepticism about Lucas's new idea. (because of E3)
+- E8 [saki_beasts_cousin_teresa_05] Contrary to expectations, the act becomes an immediate and massive success. (because of E6)
+- E9 [saki_beasts_cousin_teresa_05] The song and performance spread throughout the city and become a cultural sensation. (because of E8)
+- E10 [saki_beasts_cousin_teresa_05] Lucas is invited to speak about his creation to various groups. (because of E9)
+- E11 [saki_beasts_cousin_teresa_06] People in high society begin treating the act as a serious cultural topic. (because of E9)
+- E12 [saki_beasts_cousin_teresa_07] A government minister considers honoring Lucas for his cultural contribution. (because of E11)
+- E13 [saki_beasts_cousin_teresa_07] The minister decides to include Lucas in the list of honorees. (because of E12)
+- E14 [saki_beasts_cousin_teresa_07] Colonel Harrowcluff's hope for his son's recognition is fulfilled, though not for the reason he expected. (because of E13)
+CONFLICT: A man who values serious achievement looks down on his half-brother's trivial pursuits, but the trivial creation becomes wildly successful while the serious work goes unrecognized.
+RESOLUTION: The man who created the trivial but popular act is publicly honored, fulfilling his father's hopes in an unexpected way.
+THEME: Society often rewards superficial popularity more than genuine accomplishment.
+TONE: Satirical and ironic, highlighting the absurdity of cultural trends and public recognition.
+
+== CSIs (37) ==
+scene | span | category | foreignness
+01 | Basset Harrowcluff | names | 2
+01 | Whitehall | institutions | 3
+01 | Honours | institutions | 3
+01 | Lucas | names | 2
+01 | Clovis Sangrail | names | 2
+02 | Gambrinus | names | 3
+02 | ten-fifteen | currency_units | 2
+02 | Hermanova | names | 3
+03 | Cæsar | names | 2
+03 | Fido | names | 1
+03 | Jock | names | 2
+03 | borzoi | material_culture | 3
+03 | Irish terrier | material_culture | 3
+03 | black poodle | material_culture | 3
+03 | fox-terrier | material_culture | 3
+03 | sables | material_culture | 3
+03 | Nuts | social_culture | 3
+04 | Colonel Harrowcluff | names | 2
+05 | revue | social_culture | 3
+05 | stalls and boxes | material_culture | 3
+05 | encore | social_culture | 2
+05 | electric blue | material_culture | 2
+05 | Metropolis | institutions | 2
+05 | Young Mens’ Endeavour League | institutions | 3
+05 | Nine Arts Club | institutions | 3
+06 | Servia | names | 3
+06 | Adriatic | names | 3
+06 | international polo contests | social_culture | 2
+06 | Aztec | names | 2
+06 | Nilotic | names | 3
+06 | Teresa motiv | names | 3
+07 | Minister | institutions | 2
+07 | secretary | institutions | 2
+07 | knighthood | institutions | 3
+07 | L | institutions | 3
+07 | Liberalism | institutions | 3
+07 | literature | institutions | 2
+
+== PLAN ==
+- Basset Harrowcluff (Basset Harrowcluff) -> Arjun Thakur [localization]
+- Whitehall (Whitehall) -> Lutyens' Delhi [localization]
+- Honours (Honours) -> Padma Awards [localization]
+- Lucas (Lucas) -> Vikram Thakur [localization]
+- Clovis Sangrail: leave out
+- Gambrinus: leave out
+- ten-fifteen (ten-fifteen) -> fifteen hundred [localization]
+- Hermanova: leave out
+- Cæsar (Cæsar) -> Chacha Chandra [localization]
+- Fido (Fido) -> Tiger [localization]
+- Jock (Jock) -> Moti [localization]
+- borzoi (borzoi) -> Rampur Hound [localization]
+- Irish terrier (Irish terrier) -> Patto [localization]
+- poodle (black poodle) -> Pudia [localization]
+- fox-terrier (fox-terrier) -> Donga [localization]
+- sables (sables) -> Rampur Chaddar [localization]
+- Nuts (Nuts) -> Chouck [localization]
+- Colonel Harrowcluff (Colonel Harrowcluff) -> Colonel Rajendra Thakur [localization]
+- revue (revue) -> Nautanki [localization]
+- stalls and boxes (stalls and boxes) -> pottery stalls [localization]
+- encore (encore) -> phir ek baar [localization]
+- electric blue (electric blue) -> neela kamal [localization]
+- Metropolis (Metropolis) -> Lucknow [localization]
+- Young Mens’ Endeavour League (Young Mens’ Endeavour League) -> Youth Cultural Forum [localization]
+- Nine Arts Club (Nine Arts Club) -> Sanskriti Sabha [localization]
+- Servia: leave out
+- Adriatic: leave out
+- international polo contests (international polo contests) -> Camel Polo [localization]
+- Aztec: leave out
+- Nilotic: leave out
+- Teresa motiv (Teresa motiv) -> Mausi Malti [localization]
+- Minister: keep
+- secretary: keep
+- knighthood (knighthood) -> Padma Shri [localization]
+- L: leave out
+- Liberalism: leave out
+- literature (literature) -> lok katha [localization]

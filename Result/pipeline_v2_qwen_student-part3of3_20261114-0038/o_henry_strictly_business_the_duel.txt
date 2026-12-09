@@ -1,0 +1,189 @@
+STORY: o_henry_strictly_business_the_duel
+
+== SKELETON ==
+CHARACTERS:
+- Jack (C1): the artist; friend of William. Arc: moves from resistance to symbolic surrender
+- William (C2): the businessman; friend of Jack. Arc: embraces the city, losing his former identity
+EVENTS:
+- E1 [o_henry_strictly_business_the_duel_01] The narrator reflects on the unique nature of a great city compared to others, setting a mythological tone.
+- E2 [o_henry_strictly_business_the_duel_02] Every newcomer to the city must fight a continuous duel with it to either become a true citizen or be conquered. (because of E1)
+- E3 [o_henry_strictly_business_the_duel_03] The artist and the businessman arrive in the city together as friends, each pursuing a different ambition. (because of E2)
+- E4 [o_henry_strictly_business_the_duel_03] The businessman and the artist meet for lunch after four years apart. (because of E3)
+- E5 [o_henry_strictly_business_the_duel_04] The businessman shows he has fully adapted to city life, adopting its pace and values. (because of E4)
+- E6 [o_henry_strictly_business_the_duel_05] The artist declares the city is a leech and a juggernaut that demands a duel, and claims he will never be conquered. (because of E4)
+- E7 [o_henry_strictly_business_the_duel_06] The artist returns to his window and gazes at the city, feeling its powerful allure. (because of E6)
+- E8 [o_henry_strictly_business_the_duel_06] The artist receives a telegram from the West offering a reason to return. (because of E7)
+- E9 [o_henry_strictly_business_the_duel_06] The artist writes a reply refusing to return, choosing to stay in the city. (because of E8)
+- E10 [o_henry_strictly_business_the_duel_06] The artist returns to the window and symbolically drinks from the city's cup of mandragora, surrendering to its influence. (because of E9)
+- E11 [o_henry_strictly_business_the_duel_06] The narrator consults a learned friend to determine who won the duel, but the friend dismisses the question. (because of E10)
+CONFLICT: Every newcomer must fight a relentless duel with the city to either become a true citizen or be conquered, and the two friends represent opposing responses to this struggle.
+RESOLUTION: The outcome of the duel is left ambiguous, with the narrator's inquiry unanswered by a learned friend.
+THEME: The transformative and consuming power of a great city on the individual soul, and the cost of belonging.
+TONE: Philosophical, ironic, and ambiguous, blending mythic reflection with urban realism.
+
+== CSIs (72) ==
+scene | span | category | foreignness
+01 | ’Lympus | names | 3
+01 | nectar | material_culture | 2
+01 | Sabbath-slippered | material_culture | 3
+01 | Sabbath | festivals_rituals | 2
+01 | boiling greens | material_culture | 3
+01 | narcotized baby | taboo | 3
+01 | New York | names | 1
+01 | Bird Centre | names | 3
+01 | Hendrik Hudson | names | 3
+01 | art schools | institutions | 2
+01 | green goods | slang_idiom | 3
+01 | stork | social_culture | 2
+01 | Pennsylvania Railroad | names | 3
+01 | personal column ads. | social_culture | 2
+01 | heavy walking shoes | material_culture | 2
+01 | freight trains | material_culture | 2
+01 | Manhattan | names | 1
+02 | ferry-boat | material_culture | 2
+02 | Father Knickerbocker | names | 3
+02 | right-hander | gestures_habits | 2
+02 | upper-cut | gestures_habits | 2
+02 | Knickerbocker’s | names | 3
+02 | Colonel Telfair’s residence | names | 3
+02 | Jackson, Miss. | names | 3
+03 | William | names | 1
+03 | Jack | names | 1
+03 | Nebraska | names | 2
+03 | Missouri | names | 2
+03 | Minnesota | names | 2
+03 | Lochinvars | names | 3
+03 | brass knucks | material_culture | 3
+03 | City Hall | institutions | 2
+03 | luncheon | material_culture | 2
+03 | March wind | slang_idiom | 2
+03 | silk hat | material_culture | 3
+03 | waiter | social_culture | 1
+03 | bill of fare | material_culture | 2
+03 | cheese | material_culture | 2
+03 | Camembert | material_culture | 3
+03 | Noisyville-on-the-Subway | names | 3
+03 | rathskellers | material_culture | 3
+03 | Sixth Avenue | names | 2
+03 | Crusoe | names | 2
+03 | desert isle | ecology | 2
+03 | May Irwin | names | 3
+03 | E. S. Willard | names | 3
+04 | alpaca coat | material_culture | 3
+04 | blue trousers | material_culture | 1
+04 | seersucker vest | material_culture | 3
+04 | Dagoes | offensive | 3
+04 | Tarrytown-on-the-Hudson | names | 3
+04 | Hudson | names | 2
+04 | $8,000 | currency_units | 2
+04 | automatic pumps | material_culture | 2
+04 | auto ride | material_culture | 1
+04 | wine agent’s sister | material_culture | 3
+04 | street car | material_culture | 2
+04 | Edna May | names | 3
+04 | Oshkosh | names | 3
+05 | cartridge paper | material_culture | 3
+05 | filet mignon | material_culture | 3
+05 | Harrisburg | names | 2
+05 | Tommy O’Keefe’s saloon | names | 3
+05 | saloon | material_culture | 3
+05 | Sara Bernhardt | names | 2
+05 | ‘Andrew Mack’ | names | 3
+06 | Lake Ronkonkoma | names | 3
+06 | midnight | ecology | 1
+06 | DOLLY | names | 1
+06 | mandragora | ecology | 3
+06 | Christmas presents | festivals_rituals | 2
+06 | Christmas | festivals_rituals | 2
+
+== PLAN ==
+- nectar (nectar) -> amrit [localization] (job: divine drink associated with gods on 'Lympus)
+- Sabbath-slippered (Sabbath-slippered) -> Sunday-slippered [localization] (job: evokes domestic idleness on a day of rest)
+- Sabbath (Sabbath) -> Sunday [localization] (job: day of rest for reader addressed in narrative)
+- boiling greens (boiling greens) -> boiling milk [transformation] (job: domestic chore interrupting reading)
+- narcotized baby: leave out
+- New York (New York) -> Varanasi [localization] (job: represents a unique, overwhelming modern city)
+- Bird Centre (Bird Centre) -> Chidiya Ghat [localization] (job: absurd name for a tiny place, contrast with big city)
+- Hendrik Hudson (Hendrik Hudson) -> Tulsidas [localization] (job: historical figure symbolizing arrival in the city)
+- art schools (art schools) -> music gharanas [localization] (job: reason people come to the city for creative pursuit)
+- green goods (green goods) -> scam lottery calls [transformation] (job: slang for counterfeit money, lure of quick wealth)
+- stork (stork) -> newborn [localization] (job: euphemism for birth, reason people come to city)
+- Pennsylvania Railroad (Pennsylvania Railroad) -> railway [localization] (job: means of arrival in the city)
+- personal column ads. (personal column ads.) -> matrimonial ads [localization] (job: romantic or personal opportunity drawing people)
+- heavy walking shoes (heavy walking shoes) -> leather chappals [localization] (job: symbol of preparation for urban journey)
+- freight trains (freight trains) -> goods trains [localization] (job: means of arrival for the poor or desperate)
+- Manhattan (Manhattan) -> Varanasi [localization] (job: island city, setting for urban duel)
+- ferry-boat (ferry-boat) -> boat [localization] (job: means of arrival, start of urban duel)
+- Father Knickerbocker (Father Knickerbocker) -> Kashi Baba [localization] (job: personification of the city)
+- right-hander (right-hander) -> sharp retort [transformation] (job: gesture in urban combat metaphor)
+- upper-cut (upper-cut) -> cutting remark [transformation] (job: physical move in metaphorical duel)
+- Knickerbocker’s (Knickerbocker’s) -> Kashi [localization] (job: nickname for New York, site of the duel)
+- Colonel Telfair’s residence (Colonel Telfair’s residence) -> district collector’s bungalow [localization] (job: symbol of provincial pride mocked in city)
+- Jackson, Miss. (Jackson, Miss.) -> Azamgarh [localization] (job: provincial hometown contrasted with big city)
+- William (William) -> Vikram [localization] (job: name of businessman character)
+- Jack (Jack) -> Jai [localization] (job: name of artist character)
+- Nebraska (Nebraska) -> Gorakhpur [localization] (job: provincial American origin of characters)
+- Missouri: leave out
+- Minnesota: leave out
+- Lochinvars (Lochinvars) -> Abhimanyus [localization] (job: romantic heroes charging into the city)
+- brass knucks (brass knucks) -> lathi [localization] (job: symbol of aggressive, violent approach)
+- City Hall (City Hall) -> municipal office [localization] (job: symbol of political access and power)
+- luncheon (luncheon) -> lunch [localization] (job: social meal between friends)
+- March wind (March wind) -> monsoon gust [transformation] (job: metaphor for sudden, forceful arrival)
+- silk hat (silk hat) -> sherwani [localization] (job: outdated urban fashion, discarded)
+- waiter: keep
+- bill of fare (bill of fare) -> menu [localization] (job: menu in restaurant)
+- cheese (cheese) -> paneer [localization] (job: luxury food item ordered)
+- Camembert (Camembert) -> smoked paneer [transformation] (job: specific foreign cheese showing sophistication)
+- Noisyville-on-the-Subway (Noisyville-on-the-Subway) -> Bheedpur-on-the-Ganga [localization] (job: mock name for New York, showing affection)
+- rathskellers (rathskellers) -> chowk tea stalls [transformation] (job: underground bars, symbol of urban nightlife)
+- Sixth Avenue (Sixth Avenue) -> Durgakund Road [localization] (job: symbol of urban frontier, new west)
+- Crusoe (Crusoe) -> Sonu Nigam [localization] (job: entertainer name mentioned in conversation)
+- desert isle (desert isle) -> lonely ghat [localization] (job: romantic escape fantasy)
+- May Irwin (May Irwin) -> Shreya Ghoshal [localization] (job: female entertainer reference)
+- E. S. Willard (E. S. Willard) -> Amitabh Bachchan [localization] (job: male entertainer reference)
+- alpaca coat (alpaca coat) -> woolen shawl [localization] (job: old-fashioned formal wear)
+- blue trousers (blue trousers) -> dhoti [localization] (job: part of outdated provincial outfit)
+- seersucker vest (seersucker vest) -> bandhgala [localization] (job: outdated formal clothing)
+- Dagoes (Dagoes) -> locals [transformation] (job: slur for 'when in Rome' idiom)
+- Tarrytown-on-the-Hudson (Tarrytown-on-the-Hudson) -> Sarnath [localization] (job: suburban ideal)
+- Hudson (Hudson) -> Ganga [localization] (job: river associated with city)
+- automatic pumps (automatic pumps) -> solar water pumps [localization] (job: product sold for business success)
+- auto ride (auto ride) -> rickshaw ride [localization] (job: leisure activity showing urban life)
+- wine agent’s sister (wine agent’s sister) -> colleague’s sister [transformation] (job: romantic interest in urban anecdote)
+- street car (street car) -> bus [localization] (job: urban vehicle in violent incident)
+- Edna May (Edna May) -> Madhuri Dixit [localization] (job: actress reference)
+- Oshkosh (Oshkosh) -> Deoria [localization] (job: provincial dream location)
+- cartridge paper (cartridge paper) -> calendar paper [localization] (job: wallpaper in artist's room)
+- filet mignon (filet mignon) -> kebab [localization] (job: luxury food in restaurant)
+- Harrisburg (Harrisburg) -> Ballia [localization] (job: provincial place where business fails)
+- Tommy O’Keefe’s saloon (Tommy O’Keefe’s saloon) -> paan shop [transformation] (job: bar as symbol of low-end market)
+- saloon (saloon) -> paan shop [transformation] (job: place of leisure and vice)
+- Sara Bernhardt (Sara Bernhardt) -> Nargis [localization] (job: famous actress reference)
+- ‘Andrew Mack’ (‘Andrew Mack’) -> Mughal-e-Azam [localization] (job: play title showing cultural reference)
+- Lake Ronkonkoma (Lake Ronkonkoma) -> Ram Sagar [localization] (job: dream vacation spot)
+- midnight: keep
+- DOLLY (DOLLY) -> RAJU [localization] (job: telegram operator's signature)
+- mandragora (mandragora) -> bhang [transformation] (job: mythical intoxicating plant, symbol of surrender)
+- Christmas (Christmas presents; Christmas) -> Diwali [localization] (job: festival associated with gift-buying)
+- Beethoven (Beethoven) -> Ravi Shankar [localization] (job: symbol of high culture in city’s mix)
+- Billy (Billy) -> Vicky [localization] (job: nickname for William)
+- Boston (Boston) -> Allahabad [localization] (job: hometown one can't stop referencing)
+- Bryan: leave out
+- Chartreuse (Chartreuse) -> thandai [localization] (job: exotic drink in city’s essence)
+- Chicago (Chicago) -> Delhi [localization] (job: other major city one can leave without full assimilation)
+- Chinaman (Chinaman) -> tourist [transformation] (job: racial metaphor for artificial shine)
+- Delilah (Delilah) -> apsara [localization] (job: symbol of seductive danger in city’s essence)
+- France (France) -> Kerala [localization] (job: foreign ideal in travel fantasy)
+- John (John) -> Ali [localization] (job: part of boxer John L. Sullivan, symbol of power)
+- Moloch (Moloch) -> Kali [localization] (job: ancient god symbolizing city’s devouring nature)
+- Paris (Paris) -> Goa [localization] (job: romantic foreign city on train schedule)
+- Saint (Saint) -> Sant [localization] (job: part of place name Saint Jo)
+- Shucks (Shucks) -> Arre [localization] (job: interjection of dismissal)
+- Rome (Rome) -> Kashi [localization] (job: proverbial city whose ways one must adopt)
+- Sacramento (Sacramento) -> Siwan [localization] (job: distant place with poor business prospects)
+- Troy (Troy) -> Lanka [localization] (job: mythic city of siege and deception)
+- Yorker (Yorker) -> Kashivasi [localization] (job: demonym for true city citizen)
+- Philistine: keep
+- ’Lympus: keep
+- dollar: keep

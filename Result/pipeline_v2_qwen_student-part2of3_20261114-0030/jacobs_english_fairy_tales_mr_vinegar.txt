@@ -1,0 +1,75 @@
+STORY: jacobs_english_fairy_tales_mr_vinegar
+
+== SKELETON ==
+CHARACTERS:
+- Mr. Vinegar (C1): the husband; husband of Mrs. Vinegar. Arc: goes from hopeful and eager to make a fortune to humiliated and defeated
+- Mrs. Vinegar (C2): the wife; wife of Mr. Vinegar. Arc: goes from devastated by loss to angry and vengeful when her plans fail
+- the parrot (C3): a talking bird
+EVENTS:
+- E1 [jacobs_english_fairy_tales_mr_vinegar_01] the wife knocks down the house while sweeping, destroying their home
+- E2 [jacobs_english_fairy_tales_mr_vinegar_01] the husband takes the door on his back and suggests they seek their fortune (because of E1)
+- E3 [jacobs_english_fairy_tales_mr_vinegar_01] the couple sleep on the door in a tree for safety (because of E2)
+- E4 [jacobs_english_fairy_tales_mr_vinegar_01] the husband shakes the door in fear when he hears thieves below (because of E3)
+- E5 [jacobs_english_fairy_tales_mr_vinegar_02] the couple find golden coins left behind by the fleeing thieves (because of E4)
+- E6 [jacobs_english_fairy_tales_mr_vinegar_02] the wife devises a plan for the husband to buy a cow with the money (because of E5)
+- E7 [jacobs_english_fairy_tales_mr_vinegar_02] the husband buys a red cow with the forty coins (because of E6)
+- E8 [jacobs_english_fairy_tales_mr_vinegar_03] the husband trades the cow for a set of bagpipes (because of E7)
+- E9 [jacobs_english_fairy_tales_mr_vinegar_03] the husband fails to play the bagpipes and is mocked by children (because of E8)
+- E10 [jacobs_english_fairy_tales_mr_vinegar_03] the husband trades the bagpipes for a pair of warm gloves (because of E9)
+- E11 [jacobs_english_fairy_tales_mr_vinegar_04] the husband trades the gloves for a walking stick (because of E10)
+- E12 [jacobs_english_fairy_tales_mr_vinegar_04] a parrot mocks the husband for his foolish trades (because of E11)
+- E13 [jacobs_english_fairy_tales_mr_vinegar_04] the husband throws the stick at the parrot in anger (because of E12)
+- E14 [jacobs_english_fairy_tales_mr_vinegar_04] the stick gets stuck in the tree and is lost (because of E13)
+- E15 [jacobs_english_fairy_tales_mr_vinegar_04] the husband returns home with nothing (because of E14)
+- E16 [jacobs_english_fairy_tales_mr_vinegar_04] the wife beats the husband for losing everything (because of E15)
+CONFLICT: the husband's poor decisions and inability to resist impulsive trades undermine the couple's chance to build a stable life
+RESOLUTION: the husband loses everything and is physically punished by his wife, returning them to their original destitution
+THEME: the danger of foolishness and lack of foresight in pursuing happiness
+TONE: satirical and cautionary, with a touch of dark humor
+
+== CSIs (21) ==
+scene | span | category | foreignness
+01 | Mr. Vinegar | names | 2
+01 | Mrs. Vinegar | names | 2
+01 | vinegar bottle | material_culture | 3
+01 | broom | material_culture | 2
+01 | five pounds | currency_units | 3
+01 | ten pounds | currency_units | 3
+01 | three pounds | currency_units | 3
+02 | golden guineas | currency_units | 3
+02 | forty guineas | currency_units | 3
+02 | fair | social_culture | 2
+02 | cow | material_culture | 1
+02 | butter and cheese | material_culture | 2
+03 | bagpipes | material_culture | 3
+03 | Tweedle-dum tweedle-dee | slang_idiom | 3
+03 | pocketing pence | currency_units | 3
+03 | pair of gloves | material_culture | 2
+03 | November | ecology | 2
+04 | stout stick | material_culture | 2
+04 | parrot | ecology | 1
+04 | you foolish man, you blockhead, you simpleton | slang_idiom | 3
+04 | cudgelling | gestures_habits | 2
+
+== PLAN ==
+- Mr. Vinegar (Mr. Vinegar) -> Ram Charan [localization] (job: husband character name)
+- Mrs. Vinegar (Mrs. Vinegar) -> Sita Devi [localization] (job: wife character name)
+- vinegar bottle (vinegar bottle) -> earthen oil lamp [transformation] (job: container home; absurd dwelling)
+- broom (broom) -> broom made of bamboo [localization] (job: tool causing collapse)
+- pound (five pounds; ten pounds) -> rupees [localization] (job: currency dropped by thieves)
+- guinea (golden guineas; forty guineas) -> gold mohurs [localization] (job: golden coins for trade)
+- fair (fair) -> cattle market [localization] (job: place to buy a cow)
+- cow: keep
+- butter and cheese (butter and cheese) -> ghee and chhena [localization] (job: dairy products for income)
+- bagpipes (bagpipes) -> shehnai [transformation] (job: foolish musical trade)
+- Tweedle-dum tweedle-dee: leave out
+- pence (pocketing pence) -> coins [localization] (job: money earned from music)
+- gloves (pair of gloves) -> woolen mittens [localization] (job: warm handwear trade)
+- November (November) -> Kartik month [localization] (job: cold time cue)
+- stick (stout stick) -> bamboo staff [localization] (job: final trade, then lost)
+- parrot: keep
+- foolish man, blockhead, simpleton (you foolish man, you blockhead, you simpleton) -> bawarchi, muri, pagal [localization] (job: insults from parrot)
+- cudgelling: keep
+- Bill (Bill) -> Babloo [localization] (job: thief name)
+- Bob (Bob) -> Bansi [localization] (job: thief name)
+- Jack (Jack) -> Jaggu [localization] (job: thief name)

@@ -1,0 +1,112 @@
+STORY: dunbar_strength_gideon_the_trustfulness_of_polly
+
+== SKELETON ==
+CHARACTERS:
+- Polly (C1): the wife; wife of Sam. Arc: loses trust in her husband's promises and confronts the consequences of misplaced faith
+- Sam (C2): the husband; husband of Polly. Arc: remains unchanged, continuing to believe in luck despite repeated failure
+- Bob Davis (C3): a friend
+- Mrs. Morton (C4): a wealthy employer
+- Mr. McFadden (C5): a policy shop clerk
+EVENTS:
+- E1 [dunbar_strength_gideon_the_trustfulness_of_polly_01] The wife works hard to earn money while her husband avoids steady labor and dreams of winning through gambling.
+- E2 [dunbar_strength_gideon_the_trustfulness_of_polly_02] The wealthy employer offers the wife a chance to buy an item of clothing at a reduced price if she can pay within three weeks. (because of E1)
+- E3 [dunbar_strength_gideon_the_trustfulness_of_polly_02] The wife shares the opportunity with her husband, who promises support and briefly works to contribute. (because of E2)
+- E4 [dunbar_strength_gideon_the_trustfulness_of_polly_03] The wife saves coins in a jug each day, counting them as her hope grows. (because of E3)
+- E5 [dunbar_strength_gideon_the_trustfulness_of_polly_03] The husband stops working and consults a dream-book for gambling numbers. (because of E4)
+- E6 [dunbar_strength_gideon_the_trustfulness_of_polly_04] The husband tells a friend about his dream, who encourages him to gamble on the numbers. (because of E5)
+- E7 [dunbar_strength_gideon_the_trustfulness_of_polly_04] The husband steals the money from the wife's savings jug while she is working on the roof. (because of E6)
+- E8 [dunbar_strength_gideon_the_trustfulness_of_polly_05] The husband bets all the stolen money on gambling numbers at the policy shop. (because of E7)
+- E9 [dunbar_strength_gideon_the_trustfulness_of_polly_05] The husband checks the results and loses all the money. (because of E8)
+- E10 [dunbar_strength_gideon_the_trustfulness_of_polly_05] The husband wanders the streets, delaying his return home out of shame. (because of E9)
+- E11 [dunbar_strength_gideon_the_trustfulness_of_polly_06] The wife discovers the jug is empty and confronts her husband. (because of E7, E10)
+- E12 [dunbar_strength_gideon_the_trustfulness_of_polly_06] The husband admits he used the money to gamble based on a dream. (because of E11)
+- E13 [dunbar_strength_gideon_the_trustfulness_of_polly_06] The wife breaks down in tears over the loss of her savings and broken hope. (because of E12)
+- E14 [dunbar_strength_gideon_the_trustfulness_of_polly_06] The husband promises future success, showing no real change. (because of E13)
+CONFLICT: The wife's hard-earned savings are destroyed by her husband's gambling, pitting responsibility against delusion.
+RESOLUTION: The wife confronts the loss and her husband's betrayal, but he remains unchanged and promises future luck.
+THEME: The cost of misplaced trust and the fragility of hope in the face of persistent irresponsibility.
+TONE: Tragic and ironic, with a quiet despair beneath a surface of routine hardship.
+
+== CSIs (40) ==
+scene | span | category | foreignness
+01 | dollar | currency_units | 2
+01 | Sam | names | 2
+01 | Polly Jackson | names | 2
+01 | policy | institutions | 3
+01 | hosses | slang_idiom | 3
+01 | gigs | material_culture | 3
+01 | straddles | slang_idiom | 3
+01 | jes' behin' dem policy sha'ks | slang_idiom | 3
+01 | gwine | slang_idiom | 3
+01 | hit | slang_idiom | 3
+01 | fu' sho' | slang_idiom | 3
+01 | wakenin' up time | slang_idiom | 3
+02 | Mis' Mo'ton | names | 2
+02 | seven dollars | currency_units | 2
+02 | silk dress | material_culture | 2
+02 | passementrie | material_culture | 3
+02 | ketched | slang_idiom | 3
+02 | sha'ks | slang_idiom | 3
+03 | New York tenderloin | names | 3
+03 | nickels or pennies | currency_units | 3
+03 | blue jug | material_culture | 2
+03 | bank | institutions | 2
+03 | bust | slang_idiom | 2
+03 | full-length glass | material_culture | 2
+03 | dream-book | material_culture | 3
+04 | Bob Davis | names | 2
+04 | nakid black man | slang_idiom | 3
+04 | capital | institutions | 3
+04 | roof | material_culture | 2
+04 | guardian spirits | institutions | 3
+04 | enchanted belongings | institutions | 3
+05 | drawin's | institutions | 3
+05 | Mr. McFadden | names | 2
+05 | policy shop | institutions | 3
+05 | ha' pas' fou' | slang_idiom | 3
+05 | Faith, sor | slang_idiom | 3
+05 | nagur | offensive | 3
+06 | beatin' 'roun' de bush | slang_idiom | 3
+06 | Nemmine | slang_idiom | 3
+06 | ketch dem policy sha'ks | slang_idiom | 3
+
+== PLAN ==
+- dollar (dollar; seven dollars) -> rupee [localization] (job: unit of currency representing hard-earned money)
+- Sam (Sam) -> Suresh [localization] (job: husband's name)
+- Polly Jackson (Polly Jackson) -> Parvati Devi [localization] (job: wife's full name)
+- policy (policy) -> satta [localization] (job: gambling system tied to dreams and numbers)
+- hosses (hosses) -> bike races [localization] (job: slang for gambling bets on horses)
+- gigs (gigs) -> jodi [localization] (job: gambling term for number combinations)
+- straddles (straddles) -> sanga [localization] (job: gambling bet type)
+- policy sharks (jes' behin' dem policy sha'ks; sha'ks) -> satta sharks [localization] (job: phrase showing husband's delusion of winning big)
+- gwine (gwine) -> hua hoga [transformation] (job: dialect marker of husband's false confidence)
+- hit (hit) -> lag gaya [localization] (job: slang for winning the bet)
+- fu' sho' (fu' sho') -> pakka [localization] (job: emphatic promise of future success)
+- wakenin' up time (wakenin' up time) -> jagoge time [localization] (job: imagined moment of sudden wealth)
+- Mis' Mo'ton (Mis' Mo'ton) -> Mrs. Malhotra [localization] (job: employer's name)
+- silk dress (silk dress) -> Banarasi silk saree [localization] (job: symbol of wife's aspiration and dignity)
+- passementrie (passementrie) -> zari work [localization] (job: ornamental trim adding desire and cost)
+- ketched (ketched) -> pakad liye honge [localization] (job: past tense of catching policy sharks)
+- New York tenderloin: leave out
+- nickel (nickels or pennies) -> ten-rupee coin [localization] (job: small coin added to savings)
+- blue jug (blue jug) -> blue pottery jug [localization] (job: container of savings, symbol of hope)
+- bank: keep
+- bust (bust) -> dhandha bigadna [localization] (job: slang for bank failure, ironic joke)
+- full-length glass (full-length glass) -> floor-length mirror [localization] (job: object of desire to see oneself in new saree)
+- dream-book (dream-book) -> sapne ki kitaab [localization] (job: source of gambling numbers from dreams)
+- Bob Davis (Bob Davis) -> Babloo [localization] (job: friend who encourages gambling)
+- dream symbol (nakid black man) -> naked sadhu [localization] (job: trigger for gambling numbers)
+- capital (capital) -> bazaar result [localization] (job: big prize in gambling)
+- roof: keep
+- guardian spirits (guardian spirits) -> kali raatri ke deities [transformation] (job: ironic question about divine protection)
+- enchanted belongings (enchanted belongings) -> chori ki cheez roe [transformation] (job: idea that stolen items cry out)
+- drawings (drawin's) -> bazaar close [localization] (job: gambling results announcement)
+- Mr. McFadden (Mr. McFadden) -> Mr. Mishra [localization] (job: policy shop clerk)
+- policy shop (policy shop) -> satta katta [localization] (job: place where bets are placed)
+- half past four (ha' pas' fou') -> chaar baje thirti minute [localization] (job: specific time for result and tension)
+- Faith, sor (Faith, sor) -> Arre bhai [transformation] (job: clerk's exclamation of disbelief)
+- nagur: leave out
+- beating around the bush (beatin' 'roun' de bush) -> gol-gol baat karna [localization] (job: idiom for avoiding truth)
+- Nemmine (Nemmine) -> Chhod dijiye [localization] (job: dismissive phrase to end argument)
+- Bible (Bible) -> Ramayan [transformation] (job: reference for dreaming like a king)
+- Lawd (Lawd) -> Bhagwan [localization] (job: exclamation to stress urgency)

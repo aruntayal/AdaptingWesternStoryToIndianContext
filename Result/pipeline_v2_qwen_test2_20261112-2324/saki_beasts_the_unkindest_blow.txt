@@ -1,0 +1,85 @@
+STORY: saki_beasts_the_unkindest_blow
+
+== SKELETON ==
+CHARACTERS:
+- the Duke (C1): a nobleman involved in a divorce suit; spouse of the Duchess. Arc: decides to resist exploitation by withdrawing from public spectacle, then dies before resolution
+- the Duchess (C2): a noblewoman involved in a divorce suit; spouse of the Duke. Arc: joins a mutual decision to resist public exploitation, but outcome is unfulfilled
+- the reporter (C3): a journalist seeking information. Arc: moves from professional anticipation to shock and dismay at the collapse of the story
+- C4 (C4): a government official
+- C5 (C5): a foreign witness
+EVENTS:
+- E1 [saki_beasts_the_unkindest_blow_01] a strike by zoo keepers threatens public safety in the city
+- E2 [saki_beasts_the_unkindest_blow_01] the government prepares to send sailors to manage the animals (because of E1)
+- E3 [saki_beasts_the_unkindest_blow_01] the zoo keepers return to work without intervention (because of E1)
+- E4 [saki_beasts_the_unkindest_blow_02] public attention shifts to a high-profile divorce suit (because of E3)
+- E5 [saki_beasts_the_unkindest_blow_03] the divorce suit involves many prominent figures and generates widespread anticipation (because of E4)
+- E6 [saki_beasts_the_unkindest_blow_04] media and commercial preparations intensify around the trial (because of E5)
+- E7 [saki_beasts_the_unkindest_blow_05] the reporter interviews the Duke about his plans for the trial (because of E6)
+- E8 [saki_beasts_the_unkindest_blow_05] the Duke reveals that he and the Duchess plan to strike and cancel the trial (because of E7)
+- E9 [saki_beasts_the_unkindest_blow_05] the reporter expresses horror at the financial and social consequences of the cancellation (because of E8)
+- E10 [saki_beasts_the_unkindest_blow_06] the news of the strike spreads and causes widespread dismay (because of E8)
+- E11 [saki_beasts_the_unkindest_blow_06] foreign witnesses begin to cancel their attendance (because of E10)
+- E12 [saki_beasts_the_unkindest_blow_06] a conference is held to negotiate the resumption of the trial (because of E10)
+- E13 [saki_beasts_the_unkindest_blow_06] the conference succeeds in restoring the trial (because of E12)
+- E14 [saki_beasts_the_unkindest_blow_06] the Duke dies before the trial can proceed (because of E13)
+CONFLICT: the public and media build an elaborate spectacle around a divorce trial, but the participants resist by threatening to withdraw, asserting their agency against exploitation.
+RESOLUTION: the trial is nominally reinstated through negotiation, but the Duke's death renders all efforts meaningless.
+THEME: the commodification of personal drama and the futility of resistance in a culture obsessed with spectacle.
+TONE: satirical and ironic, with a detached, wry observation of social absurdity
+
+== CSIs (18) ==
+scene | span | category | foreignness
+01 | Bluejackets | material_culture | 3
+01 | Regent’s Park | names | 3
+02 | Duke of Falvertoon | names | 3
+02 | Anglian Review | names | 3
+02 | House of Lords | institutions | 3
+02 | Morocco | names | 2
+02 | a little Moor and how much it is | slang_idiom | 3
+03 | Falvertoon | names | 3
+03 | Durbar | festivals_rituals | 2
+03 | the Grand Duchy of Baden | names | 3
+03 | United States of North America | names | 1
+04 | Sicily | names | 2
+04 | Paris | names | 1
+04 | cinematograph | material_culture | 3
+04 | vegetarian sandwiches | material_culture | 2
+05 | syndicate | institutions | 2
+05 | His Grace | social_norms | 3
+06 | social ostracism | social_culture | 3
+
+== PLAN ==
+- Bluejackets (Bluejackets) -> CRPF personnel [localization] (job: military personnel sent to manage zoo animals during strike)
+- Regent’s Park (Regent’s Park) -> Moti Jheel Zoo [localization] (job: zoo location in city)
+- Duke of Falvertoon (Duke of Falvertoon) -> Mrityunjay Seth [transformation] (job: nobleman in divorce suit)
+- Anglian Review (Anglian Review) -> Economic and Political Weekly [localization] (job: prestigious journal declined by the Duke)
+- House of Lords (House of Lords) -> Rajya Sabha [localization] (job: legislative body where nobleman speaks)
+- Morocco (Morocco) -> Myanmar [localization] (job: foreign country in political debate)
+- a little Moor and how much it is (a little Moor and how much it is) -> a little more and how much it is [transformation] (job: pun on foreign name and cost)
+- Falvertoon: leave out
+- Durbar (Durbar) -> wedding reception [localization] (job: ceremonial gathering, used metaphorically)
+- Grand Duchy of Baden (the Grand Duchy of Baden) -> Switzerland [localization] (job: exotic foreign location)
+- United States of North America: keep
+- Sicily (Sicily) -> Athens [localization] (job: distant European location)
+- Paris: keep
+- cinematograph (cinematograph) -> live streaming teams [globalization] (job: early film technology for trial coverage)
+- sandwiches (vegetarian sandwiches) -> bhel puri [localization] (job: advertised food eaten by Duchess)
+- syndicate (syndicate) -> media consortium [localization] (job: media or business group)
+- His Grace (His Grace) -> Shri [transformation] (job: formal title for Duke)
+- social ostracism (social ostracism) -> social boycott [localization] (job: threat of social exclusion)
+- Admiralty (Admiralty) -> Ministry of Home Affairs [localization] (job: naval authority requesting intervention)
+- Atlantic (Atlantic) -> California [localization] (job: distant location for journalists)
+- British (British) -> Indian [localization] (job: nationality of navy)
+- Colonial (Colonial) -> former governors [transformation] (job: colonial-era officials)
+- Duchess (Duchess) -> Mrs. Mrityunjay Seth [transformation] (job: noblewoman in divorce suit)
+- Europe (Europe) -> Europe [localization] (job: source of journalists)
+- Films (Films) -> reel videos [globalization] (job: pre-recorded media content)
+- France: keep
+- Futurist (Futurist) -> Progressive Writers [localization] (job: literary movement)
+- Hungary (Hungary) -> Austria [localization] (job: foreign country with witnesses)
+- London (London) -> Kanpur [localization] (job: city center with zoo)
+- Navy (Navy) -> CRPF [localization] (job: military branch providing personnel)
+- Thumb (Thumb) -> thumbnail reels [transformation] (job: artistic shorthand for quick media)
+- Union (Union) -> zoo employees' union [localization] (job: labor union of zoo keepers)
+- Zoological: keep
+- Widespread: keep

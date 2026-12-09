@@ -1,0 +1,91 @@
+STORY: o_henry_sixes_sevens_witches_loaves
+
+== SKELETON ==
+CHARACTERS:
+- Martha (C1): the bakery owner. Arc: She begins with hopeful romantic daydreams about a customer, but after her well-intentioned act ruins his work, she becomes disillusioned and reverts to her former self, abandoning her attempts to appear more attractive or involved in his life.
+- Blumberger (C2): a regular customer. Arc: He starts as a quiet, polite man focused on his work; after his project is ruined, he briefly loses control emotionally, then returns to his professional life, though his immediate future is damaged.
+- the young man (C3): a coworker; coworker of Blumberger
+EVENTS:
+- E1 [o_henry_sixes_sevens_witches_loaves_01] Martha runs a small bakery and notices a man who regularly buys stale bread.
+- E2 [o_henry_sixes_sevens_witches_loaves_01] Martha sees stains on the man's fingers and assumes he is a poor artist. (because of E1)
+- E3 [o_henry_sixes_sevens_witches_loaves_02] Martha places a painting in the bakery to test if the man notices artistic details. (because of E2)
+- E4 [o_henry_sixes_sevens_witches_loaves_02] The man comments on the painting’s poor perspective, confirming to Martha that he is artistically trained. (because of E3)
+- E5 [o_henry_sixes_sevens_witches_loaves_03] Martha begins dressing more carefully and using a skin preparation, hoping to attract the man’s attention. (because of E4)
+- E6 [o_henry_sixes_sevens_witches_loaves_03] While the man is distracted by a passing fire engine, Martha inserts butter into his stale loaves. (because of E5)
+- E7 [o_henry_sixes_sevens_witches_loaves_04] Martha imagines the man discovering the butter and being touched by her kindness. (because of E6)
+- E8 [o_henry_sixes_sevens_witches_loaves_04] The man returns to the bakery with another person, furious and shouting at Martha. (because of E6)
+- E9 [o_henry_sixes_sevens_witches_loaves_05] The coworker explains that the man is an architectural draftsman who uses stale bread to erase pencil lines. (because of E8)
+- E10 [o_henry_sixes_sevens_witches_loaves_05] The coworker reveals that the butter ruined the man’s important drawing, making it unusable. (because of E9)
+- E11 [o_henry_sixes_sevens_witches_loaves_05] Martha removes her nice clothing and disposes of her beauty mixture, returning to her old appearance. (because of E10)
+CONFLICT: Martha misunderstands a customer's profession and, trying to help him, unintentionally ruins his important work.
+RESOLUTION: The truth is revealed, and Martha abandons her romantic hopes and self-improvement efforts.
+THEME: Good intentions can lead to harm when based on false assumptions.
+TONE: Ironically tragic, with a touch of humor and melancholy.
+
+== CSIs (34) ==
+scene | span | category | foreignness
+01 | the little bakery | material_culture | 2
+01 | three steps | material_culture | 2
+01 | bank-book | institutions | 2
+01 | two thousand dollars | currency_units | 3
+01 | false teeth | material_culture | 2
+01 | chops | material_culture | 3
+01 | light rolls | material_culture | 2
+01 | jam | material_culture | 2
+01 | garret | material_culture | 3
+02 | a painting | material_culture | 2
+02 | Venetian scene | material_culture | 3
+02 | palazzio | material_culture | 3
+02 | gondolas | material_culture | 3
+02 | chiaro-oscuro | slang_idiom | 3
+03 | Sally Lunns | material_culture | 3
+03 | quince seeds and borax | material_culture | 3
+03 | dairyman | social_culture | 2
+03 | pound | currency_units | 3
+03 | bread knife | material_culture | 2
+04 | Dummkopf | slang_idiom | 3
+04 | Tausendonfer | slang_idiom | 3
+04 | meddingsome old cat | slang_idiom | 3
+05 | architectural draftsman | social_culture | 2
+05 | city hall | institutions | 3
+05 | India rubber | material_culture | 3
+05 | railroad sandwiches | slang_idiom | 3
+01 | Miss Martha Meacham | names | 1
+01 | Martha | names | 1
+02 | Martha | names | 1
+03 | Martha | names | 1
+04 | Martha | names | 1
+05 | Martha | names | 1
+04 | Blumberger | names | 3
+05 | Blumberger | names | 3
+
+== PLAN ==
+- bakery (the little bakery) -> kirana bakery [localization]
+- steps at entrance: keep
+- bank-book (bank-book) -> passbook savings account [localization]
+- dollar (two thousand dollars) -> rupees [localization]
+- false teeth: leave out
+- chops (chops) -> cutlets [localization]
+- rolls (light rolls) -> bread rolls [localization]
+- jam (jam) -> aam ka murabba [localization]
+- garret (garret) -> chhat (terrace room) [localization]
+- painting (a painting) -> Madhubani painting [localization]
+- Venetian scene (Venetian scene) -> Ganga ghat scene [transformation]
+- palazzio (palazzio) -> haveli [transformation]
+- gondolas (gondolas) -> prayer boats [transformation]
+- chiaro-oscuro: leave out
+- Sally Lunns (Sally Lunns) -> bread pakoras [localization]
+- quince seeds and borax (quince seeds and borax) -> multani mitti and rose water [localization]
+- dairyman (dairyman) -> milk vendor [localization]
+- pound (pound) -> kilogram [localization]
+- bread knife (bread knife) -> sharp kitchen knife [localization]
+- Dummkopf (Dummkopf) -> bewakoof [transformation]
+- Tausendonfer: leave out
+- meddingsome old cat (meddingsome old cat) -> naak jhoolane wali aurat [transformation]
+- architectural draftsman (architectural draftsman) -> architectural draftsman [localization]
+- city hall (city hall) -> municipal corporation office [localization]
+- India rubber (India rubber) -> eraser [localization]
+- railroad sandwiches (railroad sandwiches) -> packed tiffin [transformation]
+- Miss Martha Meacham (Miss Martha Meacham) -> Sushila Devi [localization]
+- Martha (Martha) -> Sushila [localization]
+- Blumberger (Blumberger) -> Rajeshwar Prasad [localization]

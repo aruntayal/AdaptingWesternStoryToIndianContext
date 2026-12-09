@@ -1,0 +1,55 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+lawson_billy_boils_hungerford_01,New South Wales,names,3,word,New South Wales,paper
+lawson_billy_boils_hungerford_01,mulga,ecology,3,word,mulga,paper
+lawson_billy_boils_hungerford_01,Ministry,institutions,2,word,Ministry,paper
+lawson_billy_boils_hungerford_01,Bourke,names,3,word,Bourke,paper
+lawson_billy_boils_hungerford_01,rum,material_culture,1,word,rum,paper
+lawson_billy_boils_hungerford_01,rations,material_culture,1,word,rations,paper
+lawson_billy_boils_hungerford_01,a motion of want-of-confidence,institutions,3,word,a motion of want-of-confidence,paper
+lawson_billy_boils_hungerford_01,Hungerford,names,3,word,Hungerford,paper
+lawson_billy_boils_hungerford_01,rabbit-proof fence,material_culture,3,word,rabbit-proof fence,paper
+lawson_billy_boils_hungerford_01,Pasteur,names,3,word,Pasteur,paper
+lawson_billy_boils_hungerford_01,Noah's Ark rabbit jokes,humour,3,word,Noah's Ark rabbit jokes,paper
+lawson_billy_boils_hungerford_01,'possum,ecology,3,word,'possum,"paper; written ""possum"""
+lawson_billy_boils_hungerford_02,humpy,material_culture,3,word,humpy,paper
+lawson_billy_boils_hungerford_02,pubs,material_culture,2,word,pubs,paper
+lawson_billy_boils_hungerford_02,sour yeast,material_culture,2,word,sour yeast,paper
+lawson_billy_boils_hungerford_02,sixpence,currency_units,2,word,sixpence,paper
+lawson_billy_boils_hungerford_02,post office,institutions,1,word,post office,paper
+lawson_billy_boils_hungerford_02,Queensland,names,3,word,Queensland,paper
+lawson_billy_boils_hungerford_02,police-barracks,institutions,3,word,police-barracks,paper
+lawson_billy_boils_hungerford_02,Bananaland,slang_idiom,3,word,Bananaland,paper
+lawson_billy_boils_hungerford_02,English ale,material_culture,3,word,English ale,paper
+lawson_billy_boils_hungerford_02,Brisbane,names,3,word,Brisbane,"paper; written ""Bris bane"""
+lawson_billy_boils_hungerford_02,Sydney,names,2,word,Sydney,paper
+lawson_billy_boils_hungerford_02,hundred miles,currency_units,2,word,hundred miles,paper
+lawson_billy_boils_hungerford_02,Wills,names,3,word,Wills,paper
+lawson_billy_boils_hungerford_02,I'll take my hat off,gestures_habits,2,word,I'll take my hat off,paper
+lawson_billy_boils_hungerford_02,New South Wales,names,3,word,New South Wales,auto-repeat from scene 01
+lawson_billy_boils_hungerford_02,mulga,ecology,3,word,mulga,auto-repeat from scene 01
+lawson_billy_boils_hungerford_02,Hungerford,names,3,word,Hungerford,auto-repeat from scene 01
+lawson_billy_boils_hungerford_03,Paroo,names,3,word,Paroo,paper
+lawson_billy_boils_hungerford_03,Hungerthirst,humour,3,word,Hungerthirst,paper
+lawson_billy_boils_hungerford_03,A pound of tea,currency_units,2,word,A pound of tea,paper
+lawson_billy_boils_hungerford_03,custom-house,institutions,2,word,custom-house,paper
+lawson_billy_boils_hungerford_03,six shillings,currency_units,3,word,six shillings,"paper; written ""six-shillings"""
+lawson_billy_boils_hungerford_03,a dead-beat swagman,slang_idiom,3,word,a dead-beat swagman,paper
+lawson_billy_boils_hungerford_03,New South Wales,names,3,word,New South Wales,auto-repeat from scene 01
+lawson_billy_boils_hungerford_03,rations,material_culture,1,word,rations,auto-repeat from scene 01
+lawson_billy_boils_hungerford_03,humpy,material_culture,3,word,humpy,auto-repeat from scene 02
+lawson_billy_boils_hungerford_03,Queensland,names,3,word,Queensland,auto-repeat from scene 02
+lawson_billy_boils_hungerford_04,Victorian and South Australian border,names,2,word,Victorian and South Australian border,paper
+lawson_billy_boils_hungerford_04,Maoriland,names,3,word,Maoriland,paper
+lawson_billy_boils_hungerford_04,West Australia--and--and Tasmania,names,3,word,West Australia--and--and Tasmania,"paper; written ""West Australia and Tasmania"""
+lawson_billy_boils_hungerford_04,twenty-five shillings,currency_units,3,word,twenty-five shillings,paper
+lawson_billy_boils_hungerford_04,mutton,material_culture,1,word,mutton,paper
+lawson_billy_boils_hungerford_04,boss drover,social_culture,3,word,boss drover,paper
+lawson_billy_boils_hungerford_04,Clancy's,names,3,word,Clancy's,paper
+lawson_billy_boils_hungerford_04,swags,material_culture,3,word,swags,paper
+lawson_billy_boils_hungerford_04,black tracker,offensive,3,word,black tracker,paper
+lawson_billy_boils_hungerford_04,a trooper,institutions,3,word,a trooper,paper
+lawson_billy_boils_hungerford_04,hotel veranda,material_culture,2,word,hotel veranda,paper
+lawson_billy_boils_hungerford_04,New South Wales,names,3,word,New South Wales,auto-repeat from scene 01
+lawson_billy_boils_hungerford_04,Hungerford,names,3,word,Hungerford,auto-repeat from scene 01
+lawson_billy_boils_hungerford_04,pub,material_culture,2,word,pubs,auto-repeat from scene 02
+lawson_billy_boils_hungerford_04,Queensland,names,3,word,Queensland,auto-repeat from scene 02

@@ -1,0 +1,96 @@
+STORY: andersen_the_swineherd
+
+== SKELETON ==
+CHARACTERS:
+- Prince (C1): a young ruler of a small kingdom. Arc: learns that the woman he admires values appearances and entertainment over sincerity and meaningful gifts
+- Princess (C2): the daughter of an emperor. Arc: discovers too late that her choices based on superficial desires have cost her a genuine opportunity for love and respect
+- Emperor (C3): the ruler and father of the Princess; father of Princess
+EVENTS:
+- E1 [andersen_the_swineherd_01] A young Prince decides he wants to marry and sends gifts to a Princess to win her favor.
+- E2 [andersen_the_swineherd_01] The Prince sends a rare flowering plant and a singing bird to the Princess as tokens of his affection. (because of E1)
+- E3 [andersen_the_swineherd_02] The Princess rejects the gifts because they are natural and not artificial, showing her preference for manufactured things. (because of E2)
+- E4 [andersen_the_swineherd_02] The Prince disguises himself and asks for work at the palace after being rejected. (because of E3)
+- E5 [andersen_the_swineherd_02] The Emperor hires the disguised Prince to care for the pigs. (because of E4)
+- E6 [andersen_the_swineherd_03] The disguised Prince creates a small pot that plays music and reveals what is being cooked in the city. (because of E5)
+- E7 [andersen_the_swineherd_03] The Princess hears the music and asks about the pot, intrigued by its tune. (because of E6)
+- E8 [andersen_the_swineherd_03] The Prince demands ten kisses from the Princess in exchange for the pot. (because of E7)
+- E9 [andersen_the_swineherd_03] The Princess agrees to the kisses to obtain the pot, hiding the exchange from view. (because of E8)
+- E10 [andersen_the_swineherd_04] The Prince builds a musical rattle that plays many tunes. (because of E9)
+- E11 [andersen_the_swineherd_04] The Princess is impressed by the rattle and inquires about its price. (because of E10)
+- E12 [andersen_the_swineherd_04] The Prince demands a hundred kisses from the Princess for the rattle. (because of E11)
+- E13 [andersen_the_swineherd_04] The Princess agrees to the kisses, using her courtiers to shield the act from sight. (because of E12)
+- E14 [andersen_the_swineherd_05] The Emperor sees the gathering near the pigsty and investigates. (because of E13)
+- E15 [andersen_the_swineherd_05] The Emperor discovers the kissing and becomes angry, punishing the Princess and the swineherd. (because of E14)
+- E16 [andersen_the_swineherd_05] The Princess and the swineherd are expelled from the city. (because of E15)
+- E17 [andersen_the_swineherd_06] The swineherd reveals his true identity by washing off his disguise and changing clothes. (because of E16)
+- E18 [andersen_the_swineherd_06] The Prince tells the Princess he now despises her for valuing trivial things over sincere gifts. (because of E17)
+- E19 [andersen_the_swineherd_06] The Prince returns to his kingdom and shuts the Princess out. (because of E18)
+CONFLICT: The Prince wants to win the Princess's love with meaningful gifts, but she values superficial entertainment and rejects sincerity.
+RESOLUTION: The Prince reveals his true identity and rejects the Princess after she compromises her dignity for trivial amusements.
+THEME: True worth lies in sincerity and depth, not in surface appearances or fleeting pleasures.
+TONE: Moralizing with a touch of irony and sadness
+
+== CSIs (30) ==
+scene | span | category | foreignness
+01 | Prince | names | 1
+01 | Emperor | names | 2
+01 | Emperor's daughter | names | 2
+01 | rose tree | material_culture | 2
+01 | rose | material_culture | 2
+01 | nightingale | material_culture | 2
+01 | silver caskets | material_culture | 2
+01 | large hall | material_culture | 2
+01 | ladies of the court | social_culture | 2
+01 | Visiting | social_culture | 3
+02 | Fie, papa! | gestures_habits | 3
+02 | Superbe! Charmant! | slang_idiom | 3
+02 | blessed Empress | names | 2
+02 | musical box | material_culture | 3
+02 | Imperial Swineherd | institutions | 3
+02 | pigsty | material_culture | 3
+03 | Ach! du lieber Augustin | slang_idiom | 3
+03 | kitchen-pot | material_culture | 3
+03 | wooden slippers | material_culture | 3
+03 | ten kisses | social_norms | 3
+04 | chamberlain | institutions | 3
+04 | cobbler | social_culture | 2
+04 | rattle | material_culture | 3
+04 | waltzes and jig tunes | social_culture | 3
+05 | spectacles | material_culture | 2
+05 | slipper | material_culture | 2
+05 | boxed the Princess's ears | gestures_habits | 3
+05 | March out! | gestures_habits | 3
+06 | princely robes | material_culture | 2
+06 | palace | material_culture | 2
+
+== PLAN ==
+- Prince (Prince) -> Raja Kumar [localization]
+- Emperor (Emperor) -> Samrat [localization]
+- Emperor's daughter (Emperor's daughter) -> Rajkumari [localization]
+- rose tree (rose tree) -> Ashoka tree [localization]
+- rose (rose) -> jasmine [localization]
+- nightingale (nightingale) -> koel [localization]
+- silver caskets (silver caskets) -> brass palki [localization]
+- large hall (large hall) -> darbar hall [localization]
+- ladies of the court: keep
+- Visiting (Visiting) -> durbars [transformation]
+- Fie, papa! (Fie, papa!) -> Alas, Father! [transformation]
+- Superbe Charmant: leave out
+- Empress (blessed Empress) -> Rajmata [localization]
+- musical box (musical box) -> ghunghru-laden veena [localization]
+- Imperial Swineherd (Imperial Swineherd) -> Imperial Pig-Keeper [transformation]
+- pigsty (pigsty) -> piggery enclosure [localization]
+- Ach du lieber Augustin: leave out
+- kitchen-pot (kitchen-pot) -> handi [localization]
+- wooden slippers (wooden slippers) -> kharra [localization]
+- kisses (ten kisses) -> touching feet [transformation]
+- chamberlain (chamberlain) -> pradhana [localization]
+- cobbler (cobbler) -> craftsman [transformation]
+- rattle (rattle) -> kartal [localization]
+- waltzes jig tunes (waltzes and jig tunes) -> rasiya tunes [localization]
+- spectacles (spectacles) -> kach [localization]
+- slipper (slipper) -> mojari [localization]
+- boxed ears (boxed the Princess's ears) -> rebuked harshly [transformation]
+- March out (March out!) -> Depart at once [transformation]
+- princely robes (princely robes) -> angavastram and uttariya [localization]
+- palace (palace) -> raja mahal [localization]

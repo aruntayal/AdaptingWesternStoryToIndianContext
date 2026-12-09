@@ -1,0 +1,80 @@
+STORY: andersen_the_little_match_girl
+
+== SKELETON ==
+CHARACTERS:
+- the little girl (C1): a poor child trying to sell matches; grandchild of the grandmother. Arc: moves from suffering and isolation to a vision of love and peace before dying
+- the grandmother (C2): the deceased loved one of the girl; grandparent of the little girl
+EVENTS:
+- E1 [andersen_the_little_match_girl_01] The little girl walks the snowy street barefoot, having lost her slippers, and fails to sell any matches.
+- E2 [andersen_the_little_match_girl_01] The little girl feels cold and hungry as others celebrate a family harvest feast indoors. (because of E1)
+- E3 [andersen_the_little_match_girl_02] The little girl sits in a corner between two houses to shelter from the cold. (because of E2)
+- E4 [andersen_the_little_match_girl_02] The little girl lights a match to warm her hands. (because of E3)
+- E5 [andersen_the_little_match_girl_02] The match creates a vision of a warm stove, which vanishes when the match burns out. (because of E4)
+- E6 [andersen_the_little_match_girl_03] The little girl lights another match and sees a vision of a table with food. (because of E5)
+- E7 [andersen_the_little_match_girl_03] The vision of food disappears when the match goes out. (because of E6)
+- E8 [andersen_the_little_match_girl_03] The little girl lights another match and sees a vision of a decorated tree. (because of E7)
+- E9 [andersen_the_little_match_girl_03] The vision of the tree fades and the girl sees a falling star, reminding her of her grandmother. (because of E8)
+- E10 [andersen_the_little_match_girl_04] The little girl lights another match and sees a vision of her grandmother. (because of E9)
+- E11 [andersen_the_little_match_girl_04] The girl lights all the remaining matches to keep the vision of her grandmother alive. (because of E10)
+- E12 [andersen_the_little_match_girl_04] The girl experiences a final vision of flying with her grandmother into peace and warmth. (because of E11)
+- E13 [andersen_the_little_match_girl_04] The girl is found dead in the corner, frozen, with burnt matches in her hand. (because of E12)
+CONFLICT: The little girl struggles to survive the cold and hunger while feeling isolated and afraid to return home empty-handed.
+RESOLUTION: The girl dies in the cold, but in her final moments experiences comforting visions that bring her peace.
+THEME: Hope and love can provide comfort even in the face of suffering and death.
+TONE: Somber and compassionate, with moments of fleeting warmth and beauty.
+
+== CSIs (26) ==
+scene | span | category | foreignness
+01 | snowed | ecology | 3
+01 | evening--the last evening of the year | festivals_rituals | 2
+01 | slippers | material_culture | 2
+01 | carriages | material_culture | 3
+01 | urchin | slang_idiom | 3
+01 | cradle | material_culture | 2
+01 | matches | material_culture | 2
+01 | farthing | currency_units | 3
+01 | roast goose | material_culture | 3
+01 | New Year's Eve | festivals_rituals | 2
+02 | iron stove | material_culture | 3
+02 | brass feet | material_culture | 3
+02 | roof, through which the wind whistled | social_norms | 2
+02 | straw and rags | material_culture | 2
+03 | snow-white tablecloth | material_culture | 2
+03 | porcelain service | material_culture | 2
+03 | dried plums | material_culture | 3
+03 | knife and fork in its breast | gestures_habits | 2
+03 | Christmas tree | festivals_rituals | 2
+03 | glass door | material_culture | 2
+03 | shop-windows | material_culture | 2
+03 | a star falls | festivals_rituals | 3
+03 | a soul ascends to God | institutions | 3
+04 | noon-day | ecology | 2
+04 | with God | institutions | 3
+04 | joys of a new year | festivals_rituals | 2
+
+== PLAN ==
+- snow (snowed) -> cold winter night with fog and chill wind [transformation]
+- New Year's Eve (evening--the last evening of the year; New Year's Eve) -> Makar Sankranti evening [localization]
+- slippers (slippers) -> rubber chappals [localization]
+- carriages (carriages) -> rickshaws [localization]
+- urchin (urchin) -> street child [transformation]
+- cradle (cradle) -> doli (wooden cot) [localization]
+- matches: keep
+- farthing (farthing) -> one-rupee coin [localization]
+- roast goose (roast goose) -> puri and chana [localization]
+- iron stove (iron stove) -> chulha (clay stove) [localization]
+- brass feet (brass feet) -> brass chulha legs [localization]
+- poor housing insulation: keep
+- straw and rags (straw and rags) -> old dhoti and jute scraps [localization]
+- tablecloth (snow-white tablecloth) -> clean cotton cloth [localization]
+- porcelain (porcelain service) -> Khurja pottery dishes [localization]
+- dried plums (dried plums) -> til (sesame) sweets [localization]
+- knife and fork serving (knife and fork in its breast) -> hand eating with care [transformation]
+- Christmas tree (Christmas tree) -> mango branch with tilak and threads [localization]
+- glass door (glass door) -> glass shop front [localization]
+- shop windows (shop-windows) -> glass-fronted paan and sweet shops [localization]
+- star falling omen (a star falls) -> falling star as sign of soul's journey [localization]
+- soul to God (a soul ascends to God) -> aatma moksh (liberation of soul) [localization]
+- noon-day (noon-day) -> early morning discovery [transformation]
+- being with God (with God) -> reuniting with grandmother in Vaikuntha [localization]
+- New Year's joy (joys of a new year) -> Sankranti's hope and renewal [localization]

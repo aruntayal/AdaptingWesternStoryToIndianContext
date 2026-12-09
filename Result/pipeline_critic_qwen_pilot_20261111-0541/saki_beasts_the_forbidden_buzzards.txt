@@ -1,0 +1,109 @@
+STORY: saki_beasts_the_forbidden_buzzards
+
+== SKELETON ==
+CHARACTERS:
+- Hugo (C1): a guest interested in a romantic relationship; romantic interest of Betty. Arc: remains unchanged; his romantic attempt fails due to lack of opportunity
+- Clovis (C2): a witty and manipulative guest. Arc: uses deception to influence events, remaining detached and unchanged
+- Betty (C3): a talkative young woman; object of romantic interest of Hugo; potential romantic interest of Lanner
+- Lanner (C4): a wealthy guest with a secret passion; potential romantic interest of Betty. Arc: frustrated in both romantic and personal goals, leaves early
+- Mrs. Olston (C5): the hostess; daughter of Evelyn; son of Jack; employee of the German governess. Arc: shifts from passive hostess to active protector of the birds, then returns to normal
+- Evelyn (C6): a young daughter of the hostess; mother of Mrs. Olston
+- Jack (C7): a young son of the hostess; mother of Mrs. Olston
+- the German governess (C8): a household employee; employer of Mrs. Olston
+EVENTS:
+- E1 [saki_beasts_the_forbidden_buzzards_01] Hugo expresses his romantic interest in Betty and concern about competition from Lanner.
+- E2 [saki_beasts_the_forbidden_buzzards_01] Hugo asks Clovis for help in keeping Lanner away from Betty. (because of E1)
+- E3 [saki_beasts_the_forbidden_buzzards_02] Clovis declines direct help due to a prior conflict with Lanner. (because of E2)
+- E4 [saki_beasts_the_forbidden_buzzards_03] Clovis tells Mrs. Olston that Lanner is secretly an egg collector interested in rare birds on her property. (because of E3)
+- E5 [saki_beasts_the_forbidden_buzzards_03] Clovis claims the rare buzzards nesting on the estate are at risk from Lanner. (because of E4)
+- E6 [saki_beasts_the_forbidden_buzzards_04] Mrs. Olston becomes alarmed and feels responsible for protecting the birds. (because of E5)
+- E7 [saki_beasts_the_forbidden_buzzards_04] Clovis warns Mrs. Olston that appealing to Lanner’s ethics would be ineffective. (because of E6)
+- E8 [saki_beasts_the_forbidden_buzzards_05] Clovis suggests that Lanner be constantly accompanied to prevent him from acting on his secret goal. (because of E7)
+- E9 [saki_beasts_the_forbidden_buzzards_05] Mrs. Olston organizes household members to monitor Lanner at all times. (because of E8)
+- E10 [saki_beasts_the_forbidden_buzzards_05] Lanner is prevented from spending time alone with Betty due to constant supervision. (because of E9)
+- E11 [saki_beasts_the_forbidden_buzzards_06] Lanner is subjected to tedious tours and conversations, making his stay unpleasant. (because of E9)
+- E12 [saki_beasts_the_forbidden_buzzards_06] Lanner decides to leave the gathering earlier than planned. (because of E11)
+- E13 [saki_beasts_the_forbidden_buzzards_06] Hugo fails to pursue his romantic interest with Betty due to lack of opportunity. (because of E10)
+- E14 [saki_beasts_the_forbidden_buzzards_06] The buzzards successfully raise two young birds. (because of E9)
+- E15 [saki_beasts_the_forbidden_buzzards_06] The young buzzards are later shot by a local person. (because of E14)
+CONFLICT: Hugo wants to pursue a romantic relationship with Betty, but fears competition from Lanner, who is also present; simultaneously, the rare buzzards on the estate are threatened by Lanner’s secret desire to collect their eggs.
+RESOLUTION: Clovis manipulates the hostess into preventing Lanner from acting on his interests, leading to Lanner’s early departure, but Hugo still fails to connect with Betty, and the buzzards’ offspring are ultimately killed.
+THEME: Efforts to control outcomes through manipulation may succeed in one area but fail to achieve broader personal or moral goals.
+TONE: Satirical and detached, with irony and understated humor
+
+== CSIs (36) ==
+scene | span | category | foreignness
+01 | Hugo Peterby | names | 3
+01 | Clovis | names | 3
+01 | Coulterneb | names | 3
+01 | Betty Coulterneb | names | 3
+01 | Lanner | names | 3
+01 | our hostess | social_norms | 2
+01 | grassy paddock | material_culture | 3
+02 | smoking-room | material_culture | 3
+02 | George II. | names | 3
+02 | James II. | names | 3
+03 | Mrs. Olston | names | 3
+03 | Dresser’s ‘Birds of Europe’ | material_culture | 3
+03 | short-winged hawks | ecology | 3
+03 | rough-legged buzzards | ecology | 3
+03 | Great Britain | names | 1
+04 | Sea of Marmora | names | 3
+04 | Syrian nightjar | ecology | 3
+04 | olive gardens | ecology | 3
+04 | Armenian | names | 3
+04 | Mussulman | offensive | 2
+04 | Consular reports | institutions | 3
+05 | Evelyn | names | 3
+05 | Jack | names | 3
+05 | German governess | social_culture | 3
+05 | herb garden | material_culture | 3
+05 | greenhouses | material_culture | 3
+05 | village church | material_culture | 3
+05 | Corsica | names | 3
+06 | Aylesbury ducklings | ecology | 3
+06 | bee disease | ecology | 3
+06 | Danes | names | 3
+06 | Balkan War | institutions | 3
+06 | Schiller | names | 3
+06 | Goethe | names | 3
+06 | Charles James Fox | names | 3
+06 | local hairdresser | social_culture | 2
+
+== PLAN ==
+- Hugo Peterby (Hugo Peterby) -> Arjun Verma [localization]
+- Clovis (Clovis) -> Karan Malhotra [localization]
+- Coulterneb: leave out
+- Betty Coulterneb (Betty Coulterneb) -> Priya Verma [localization]
+- Lanner (Lanner) -> Vikram Mehta [localization]
+- hostess arranging matches (our hostess) -> mother observing guest interactions [transformation]
+- paddock (grassy paddock) -> grassy thara [localization]
+- smoking-room (smoking-room) -> chopal [localization]
+- George II: leave out
+- James II: leave out
+- Mrs. Olston (Mrs. Olston) -> Sunita Thakur [localization]
+- Birds of Europe (Dresser’s ‘Birds of Europe’) -> field guide to Indian birds [localization]
+- short-winged hawks (short-winged hawks) -> shikra [localization]
+- rough-legged buzzard (rough-legged buzzards) -> Indian spotted eagle [localization]
+- Great Britain (Great Britain) -> Delhi [localization]
+- Sea of Marmora (Sea of Marmora) -> Andaman Islands [localization]
+- Syrian nightjar (Syrian nightjar) -> Indian nightjar [localization]
+- olive gardens (olive gardens) -> mango orchard [localization]
+- Armenian: leave out
+- Mussulman: leave out
+- Consular reports (Consular reports) -> forest department notices [localization]
+- Evelyn (Evelyn) -> Ananya [localization]
+- Jack (Jack) -> Aryan [localization]
+- German governess (German governess) -> retired schoolteacher [localization]
+- herb garden (herb garden) -> nursery of native plants [localization]
+- greenhouse (greenhouses) -> plant propagation shed [localization]
+- village church (village church) -> village temple [localization]
+- Corsica (Corsica) -> Ladakh [localization]
+- Aylesbury duck (Aylesbury ducklings) -> local duck breed [localization]
+- bee disease (bee disease) -> honeybee colony collapse [localization]
+- Danes (Danes) -> foreign tourists [localization]
+- Balkan War (Balkan War) -> border conflict reports [localization]
+- Schiller (Schiller) -> Premchand [localization]
+- Goethe (Goethe) -> Rabindranath Tagore [localization]
+- Charles James Fox (Charles James Fox) -> Subhas Chandra Bose [localization]
+- hairdresser shooting birds (local hairdresser) -> local barber [localization]

@@ -1,0 +1,110 @@
+STORY: lang_blue_fairy_the_history_of_jack_the_giant_killer
+
+== SKELETON ==
+CHARACTERS:
+- Jack (C1): a bold lad. Arc: becomes a celebrated hero and marries into nobility
+- Cormoran (C2): a huge giant
+- Blunderbore (C3): a vengeful giant; brother of Blunderbore's brother
+- Blunderbore's brother (C4): a giant; brother of Blunderbore
+- a Welsh giant (C5): a deceptive host
+- a knight (C6): a captured noble; husband of the knight's lady
+- the knight's lady (C7): a captured noblewoman; wife of a knight
+- the hermit (C8): an old man
+- Galligantus (C9): an enchanted giant; ally of a magician
+- a magician (C10): a vile conjurer; ally of Galligantus
+- the duke's daughter (C11): a transformed princess. Arc: is restored from animal form to human
+- King Arthur (C12): a famous king
+- the duke (C13): a noble father; father of the duke's daughter
+EVENTS:
+- E1 [lang_blue_fairy_the_history_of_jack_the_giant_killer_01] The lad resolves to destroy the giant who raids the land for livestock.
+- E2 [lang_blue_fairy_the_history_of_jack_the_giant_killer_01] The lad digs a deep pit, covers it, and lures the giant into falling in. (because of E1)
+- E3 [lang_blue_fairy_the_history_of_jack_the_giant_killer_01] The lad kills the giant with a blow to the head while he is trapped in the pit. (because of E2)
+- E4 [lang_blue_fairy_the_history_of_jack_the_giant_killer_02] Another giant captures the lad while he sleeps and imprisons him in a room filled with corpses. (because of E3)
+- E5 [lang_blue_fairy_the_history_of_jack_the_giant_killer_02] The giant brings his brother to eat the lad's flesh. (because of E4)
+- E6 [lang_blue_fairy_the_history_of_jack_the_giant_killer_02] The lad uses a cord to strangle the two giants and then stabs them to death. (because of E5)
+- E7 [lang_blue_fairy_the_history_of_jack_the_giant_killer_02] The lad frees three ladies who were tied up and starved for refusing to eat their dead husbands. (because of E6)
+- E8 [lang_blue_fairy_the_history_of_jack_the_giant_killer_03] The lad seeks shelter at a house and is welcomed by a Welsh giant.
+- E9 [lang_blue_fairy_the_history_of_jack_the_giant_killer_03] The lad overhears the giant planning to kill him in the night. (because of E8)
+- E10 [lang_blue_fairy_the_history_of_jack_the_giant_killer_03] The lad replaces himself in bed with a log to avoid being killed. (because of E9)
+- E11 [lang_blue_fairy_the_history_of_jack_the_killer_04] The giant strikes the log in the bed, believing he has killed the lad. (because of E10)
+- E12 [lang_blue_fairy_the_history_of_jack_the_giant_killer_04] The lad pretends to have been barely disturbed and mocks the giant's failed attack. (because of E11)
+- E13 [lang_blue_fairy_the_history_of_jack_the_giant_killer_04] The lad tricks the giant into believing he can survive disembowelment by dumping hidden food. (because of E12)
+- E14 [lang_blue_fairy_the_history_of_jack_the_giant_killer_04] The giant imitates the trick and kills himself by cutting open his stomach. (because of E13)
+- E15 [lang_blue_fairy_the_history_of_jack_the_giant_killer_05] The lad acquires magical items to aid his future adventures.
+- E16 [lang_blue_fairy_the_history_of_jack_the_giant_killer_05] The lad uses his invisible coat and sword to kill a giant who is dragging a knight and his lady. (because of E15)
+- E17 [lang_blue_fairy_the_history_of_jack_the_giant_killer_06] The lad kills another giant by stabbing him in the back after missing his head. (because of E16)
+- E18 [lang_blue_fairy_the_history_of_jack_the_giant_killer_06] The lad learns from a hermit about an enchanted castle and a princess transformed into a deer. (because of E17)
+- E19 [lang_blue_fairy_the_history_of_jack_the_giant_killer_07] The lad blows a golden trumpet that breaks the enchantment and opens the castle. (because of E18)
+- E20 [lang_blue_fairy_the_history_of_jack_the_giant_killer_07] The lad kills the enchanted giant, the magician is taken by a whirlwind, and the captives are restored. (because of E19)
+- E21 [lang_blue_fairy_the_history_of_jack_the_giant_killer_07] The king rewards the lad by giving him the duke's daughter in marriage and a large estate. (because of E20)
+CONFLICT: A brave youth faces a series of powerful and cruel giants who terrorize the land and hold innocents captive.
+RESOLUTION: The youth defeats each giant through courage and cunning, breaks a magical enchantment, and is rewarded with marriage and land.
+THEME: Cleverness and bravery can overcome even the greatest physical power.
+TONE: Adventurous and triumphant, with moments of dark danger and humor.
+
+== CSIs (29) ==
+scene | span | category | foreignness
+01 | King Arthur | names | 1
+01 | Cornwall | names | 3
+01 | St. Michael’s Mount | names | 3
+01 | King Arthur’s Round Table | names | 2
+01 | armor | material_culture | 2
+01 | dark lantern | material_culture | 3
+01 | winter’s evening | ecology | 2
+02 | Blunderbore | names | 3
+02 | enchanted castle | material_culture | 3
+02 | lonely wood | ecology | 2
+02 | Cormoran | names | 3
+03 | Wales | names | 3
+03 | Welsh giant | names | 2
+04 | hasty-pudding | material_culture | 3
+04 | Ods splutter hur nails | slang_idiom | 3
+05 | cap of knowledge | material_culture | 3
+05 | sword of sharpness | material_culture | 3
+05 | shoes of swiftness | material_culture | 3
+05 | invisible coat | material_culture | 3
+05 | oak tree | ecology | 2
+06 | hermit | institutions | 2
+06 | hermitage | material_culture | 3
+06 | duke’s daughter | institutions | 3
+06 | Galligantus | names | 3
+06 | fiery griffins | ecology | 3
+06 | golden trumpet | material_culture | 2
+07 | biting their thumbs | gestures_habits | 3
+07 | whirlwind | ecology | 2
+07 | estate | material_culture | 3
+
+== PLAN ==
+- King Arthur (King Arthur) -> King Rama [localization] (job: famous legendary king who sets the noble tone)
+- Cornwall (Cornwall) -> Chitrakoot [localization] (job: distant region where Jack lives)
+- St. Michael’s Mount (St. Michael’s Mount) -> a rocky khera mound near a river [localization] (job: giant’s lair on a hill)
+- Round Table (King Arthur’s Round Table) -> the sabha of King Rama’s allies [transformation] (job: symbol of noble knights’ unity)
+- armor (armor) -> chainmail chola with metal plates [localization] (job: protective gear Jack wears)
+- dark lantern (dark lantern) -> diya in a clay lantern (kandeela) [localization] (job: light source Jack uses secretly)
+- winter (winter’s evening) -> late winter night before spring [transformation] (job: time setting for Jack’s ambush)
+- Blunderbore (Blunderbore) -> Bhasmasur [localization] (job: vengeful giant brother)
+- castle (enchanted castle) -> ruined fort (garhi) in a forest [localization] (job: enchanted stronghold of the giant)
+- wood (lonely wood) -> sal forest [localization] (job: wilderness where Jack sleeps and is captured)
+- Cormoran (Cormoran) -> Kirmira [localization] (job: first giant Jack kills)
+- Wales (Wales) -> Kashmir [localization] (job: distant land the giant plans to go to)
+- hasty-pudding (hasty-pudding) -> kheer [localization] (job: food used to fake invulnerability trick)
+- Ods splutter hur nails (Ods splutter hur nails) -> Arre Ram! Mera sar udd gaya! [transformation] (job: comic oath showing giant’s shock)
+- cap of knowledge (cap of knowledge) -> a guru’s blessing-marked turban [localization] (job: grants wisdom or insight)
+- sword of sharpness (sword of sharpness) -> enchanted talwar from a temple vault [localization] (job: magical weapon that kills giants)
+- shoes of swiftness (shoes of swiftness) -> leather jootis with silver thread [localization] (job: allow fast movement)
+- invisible coat (invisible coat) -> veil painted with Madhubani patterns [localization] (job: makes Jack unseen)
+- oak (oak tree) -> banyan tree [localization] (job: tree Jack ties his horse to)
+- hermit (hermit) -> sanyasi in a cave [localization] (job: wise old man who gives quest info)
+- hermitage (hermitage) -> cave ashram near a stream [localization] (job: dwelling of the hermit)
+- duke (duke’s daughter) -> raja of a small principality [localization] (job: noble father of the transformed princess)
+- Galligantus (Galligantus) -> Jambhasur [localization] (job: enchanted giant guarding the castle)
+- griffins (fiery griffins) -> stone narsimha statues [localization] (job: guardian beasts Jack passes unseen)
+- trumpet (golden trumpet) -> sankha (conch shell) [localization] (job: magical item that breaks enchantment)
+- biting thumbs (biting their thumbs) -> clutching their sacred threads in despair [transformation] (job: gesture of fear and defeat)
+- whirlwind: keep
+- estate (estate) -> jagir with village and fields [localization] (job: land reward for Jack’s heroism)
+- Chapbook: leave out
+- Court (Court) -> raja’s durbar [localization] (job: royal seat where Jack is honored)
+- Jack (Jack) -> Jaggu [localization] (job: bold youth protagonist)
+- Majesty (Majesty) -> Maharaj [localization] (job: title used when addressing the king)
+- Welsh: keep

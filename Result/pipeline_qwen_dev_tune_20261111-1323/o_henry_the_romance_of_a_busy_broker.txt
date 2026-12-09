@@ -1,0 +1,91 @@
+STORY: o_henry_the_romance_of_a_busy_broker
+
+== SKELETON ==
+CHARACTERS:
+- Harvey Maxwell (C1): a busy broker; employer and employee, later revealed to be spouse of Miss Leslie. Arc: goes from being completely absorbed in work to briefly remembering love, then realizing he has already acted on it
+- Miss Leslie (C2): the stenographer; employee and employer, later revealed to be spouse of Harvey Maxwell. Arc: starts as a quietly happy woman, becomes confused and emotional, then reveals a joyful truth
+- Pitcher (C3): confidential clerk; subordinate of Harvey Maxwell
+EVENTS:
+- E1 [o_henry_the_romance_of_a_busy_broker_01] Maxwell arrives at work with his stenographer and immediately begins working.
+- E2 [o_henry_the_romance_of_a_busy_broker_01] The stenographer hesitates near Maxwell's desk but says nothing when he asks if there is something. (because of E1)
+- E3 [o_henry_the_romance_of_a_busy_broker_01] The stenographer asks the clerk if Maxwell had requested a new stenographer. (because of E2)
+- E4 [o_henry_the_romance_of_a_busy_broker_03] A woman arrives from the stenographer agency, but Maxwell denies having requested a replacement. (because of E3)
+- E5 [o_henry_the_romance_of_a_busy_broker_04] During a brief pause in business, Maxwell smells a scent that reminds him of the stenographer and decides to propose. (because of E4)
+- E6 [o_henry_the_romance_of_a_busy_broker_05] Maxwell rushes to the stenographer and asks her to marry him, speaking in haste due to work demands. (because of E5)
+- E7 [o_henry_the_romance_of_a_busy_broker_05] The stenographer reacts with confusion, then tears, then affection. (because of E6)
+- E8 [o_henry_the_romance_of_a_busy_broker_05] The stenographer reveals that they were already married the previous evening. (because of E7)
+CONFLICT: The broker is so consumed by his work that he forgets his recent marriage, creating a moment of emotional disconnection with his wife.
+RESOLUTION: The stenographer gently reminds him of their marriage, restoring the emotional connection.
+THEME: The tension between professional demands and personal relationships can cause people to lose sight of what truly matters.
+TONE: Humorous and tender, with a touch of irony
+
+== CSIs (36) ==
+scene | span | category | foreignness
+01 | Pitcher | names | 3
+01 | Harvey Maxwell | names | 3
+01 | stenographer | social_culture | 2
+01 | Good-morning | gestures_habits | 2
+01 | pompadour | material_culture | 3
+01 | luncheon | material_culture | 2
+01 | macaw | ecology | 3
+01 | gold-green wing of a macaw | material_culture | 3
+01 | turban hat | material_culture | 3
+02 | Pitcher | names | 3
+02 | Mr. Pitcher | names | 3
+02 | Mr. Maxwell | names | 3
+02 | agency | institutions | 2
+02 | picture hat | material_culture | 3
+02 | pineapple chewing gum | material_culture | 3
+02 | 9.45 o’clock | currency_units | 1
+02 | ticker | material_culture | 3
+02 | desk telephone | material_culture | 2
+02 | Manhattan | names | 3
+02 | Exchange | institutions | 3
+03 | Pitcher | names | 3
+03 | velvet | material_culture | 2
+03 | ostrich tips | material_culture | 3
+03 | imitation sealskin sacque | material_culture | 3
+03 | beads as large as hickory nuts | material_culture | 3
+03 | silver heart | material_culture | 3
+03 | Stenographer’s Agency | institutions | 2
+03 | Miss Leslie | names | 3
+03 | old man | slang_idiom | 2
+04 | luncheon hour | material_culture | 2
+04 | fountain pen | material_culture | 2
+04 | janitress Spring | festival_rituals | 3
+04 | lilac | ecology | 3
+05 | By George | slang_idiom | 3
+05 | Union Pacific | names | 3
+05 | Little Church Around the Corner | names | 3
+
+== PLAN ==
+- Pitcher (Pitcher; Mr. Pitcher) -> Amit Verma [localization]
+- Harvey Maxwell (Harvey Maxwell; Mr. Maxwell) -> Arvind Mehra [localization]
+- stenographer (stenographer) -> office assistant [localization]
+- Good-morning (Good-morning) -> Namaste [localization]
+- pompadour: leave out
+- luncheon (luncheon; luncheon hour) -> light snack [localization]
+- macaw: leave out
+- macaw wing in hat: leave out
+- turban hat (turban hat) -> gamchha on shoulder [localization]
+- stenographer agency (agency; Stenographer’s Agency) -> job placement office [localization]
+- picture hat: leave out
+- pineapple chewing gum (pineapple chewing gum) -> paan [localization]
+- o’clock: keep
+- ticker (ticker) -> stock display screen [localization]
+- desk telephone (desk telephone) -> mobile phone [localization]
+- Manhattan (Manhattan) -> Delhi [localization]
+- Exchange (Exchange) -> Stock Exchange [localization]
+- velvet (velvet) -> silk shawl [localization]
+- ostrich tips: leave out
+- sealskin sacque (imitation sealskin sacque) -> woolen shawl [localization]
+- large bead necklace (beads as large as hickory nuts) -> glass bead necklace [localization]
+- silver heart (silver heart) -> locket [localization]
+- Miss Leslie (Miss Leslie) -> Anjali Sharma [localization]
+- old man (old man) -> sir [localization]
+- fountain pen (fountain pen) -> pen [localization]
+- personified Spring (janitress Spring) -> breeze with kites [transformation]
+- lilac (lilac) -> maliya flowers [localization]
+- By George (By George) -> Arre bhai [localization]
+- Union Pacific (Union Pacific) -> Indian Railways [localization]
+- Little Church Around the Corner (Little Church Around the Corner) -> Kashi Vishwanath Temple side lane [localization]

@@ -1,0 +1,112 @@
+STORY: chopin_acadie_regret
+
+== SKELETON ==
+CHARACTERS:
+- Mamzelle Aurélie (C1): a solitary woman who runs a farm. Arc: from emotional isolation to unexpected attachment, then to grief at loss of connection
+- Odile (C2): a young mother; mother of Ti Nomme; mother of Marcéline; mother of Marcélette; mother of Elodie
+- Ti Nomme (C3): the boy child; son of Odile
+- Marcéline (C4): an older girl child; daughter of Odile
+- Marcélette (C5): a younger girl child; daughter of Odile
+- Elodie (C6): an infant girl; daughter of Odile
+- Aunt Ruby (C7): the cook; employee of Mamzelle Aurélie
+- Valsin (C8): a farmhand
+- Ponto (C9): the dog; companion of Mamzelle Aurélie
+EVENTS:
+- E1 [chopin_acadie_regret_01] a young mother arrives suddenly with her four children and begs the farm woman to care for them because her mother is dangerously ill and her husband is far away
+- E2 [chopin_acadie_regret_02] the farm woman feeds the children shortly after they arrive, beginning her caregiving (because of E1)
+- E3 [chopin_acadie_regret_03] the farm woman fails to understand the children's needs and routines, showing her inexperience (because of E2)
+- E4 [chopin_acadie_regret_03] an older child instructs the farm woman to tie the boy in a chair as punishment for picking flowers (because of E3)
+- E5 [chopin_acadie_regret_03] the farm woman does not know the children require washing, nightgowns, and bedtime stories (because of E3)
+- E6 [chopin_acadie_regret_04] the cook offers a single piece of folk advice about children playing with keys (because of E3)
+- E7 [chopin_acadie_regret_04] the farm woman begins to adapt by wearing aprons, tolerating sticky kisses, and mending clothes (because of E6)
+- E8 [chopin_acadie_regret_04] the farm woman gradually becomes accustomed to the children's noise and presence over two weeks, sleeping with the infant in her bed (because of E7)
+- E9 [chopin_acadie_regret_05] the boy sharpens his knife on the grindstone when the farm woman goes to gather the children for the mother's return
+- E10 [chopin_acadie_regret_05] the farm woman sees the cart returning with the mother and is thrown into agitation
+- E11 [chopin_acadie_regret_05] the farm woman gathers the children from their activities (because of E10)
+- E12 [chopin_acadie_regret_05] the infant screams with joy at seeing her mother return (because of E10)
+- E13 [chopin_acadie_regret_05] the mother takes the children and leaves without warning (because of E11, E12)
+- E14 [chopin_acadie_regret_05] the farm woman notices the silence and disorder after the children leave (because of E13)
+- E15 [chopin_acadie_regret_05] the farm woman sits alone and begins to cry deeply, overwhelmed by loss (because of E14)
+CONFLICT: a solitary woman must care for four children unexpectedly, confronting her emotional isolation through the demands of caregiving.
+RESOLUTION: the woman fully adapts to the children's presence, only to experience profound grief when they leave and return to their mother.
+THEME: emotional transformation through unexpected caregiving, and the pain of attachment after a life of solitude.
+TONE: quietly poignant, with understated emotional depth and a sense of rural solitude.
+
+== CSIs (37) ==
+scene | span | category | foreignness
+01 | Mamzelle Aurélie | names | 3
+01 | Ponto | names | 3
+01 | negroes | offensive | 3
+01 | chicken-hawks | ecology | 3
+01 | her religion | institutions | 2
+01 | Odile | names | 3
+01 | Elodie | names | 3
+01 | Ti Nomme | names | 3
+01 | Marcéline | names | 3
+01 | Marcélette | names | 3
+01 | neighboring parish | institutions | 3
+01 | Texas | names | 2
+01 | mule-cart | material_culture | 2
+02 | gallery | material_culture | 3
+02 | long, low house | material_culture | 3
+02 | pinks | ecology | 3
+02 | flowering cotton-field | ecology | 2
+03 | gardenias | ecology | 2
+03 | pillow-slip | material_culture | 2
+03 | ox-whips | material_culture | 2
+03 | Croque-mitaine | festival_rituals | 3
+03 | Loup-garou | festival_rituals | 3
+04 | Aunt Ruby | names | 3
+04 | baskit o’ keys | slang_idiom | 3
+04 | lookin’-glass | slang_idiom | 2
+04 | raisin’ an’ manigement o’ chillun | slang_idiom | 3
+04 | five an’ bared (buried) six | slang_idiom | 3
+04 | sewing-basket | material_culture | 2
+04 | armoire | material_culture | 3
+05 | Valsin | names | 3
+05 | mulatto | offensive | 3
+05 | crib | material_culture | 3
+05 | blue cart | material_culture | 2
+05 | red sunset | ecology | 1
+05 | blue-gray twilight | ecology | 2
+05 | purple mist | ecology | 2
+05 | wheezing and creaking | material_culture | 2
+
+== PLAN ==
+- Mamzelle Aurélie (Mamzelle Aurélie) -> Savitri Devi [localization] (job: solitary female farm owner, central character)
+- Ponto: keep
+- negroes: leave out
+- chicken-hawks (chicken-hawks) -> kites [localization] (job: pests threatening poultry)
+- religion (her religion) -> daily puja at home shrine [transformation] (job: part of woman's solitary life)
+- Odile (Odile) -> Lata [localization] (job: young mother seeking help)
+- Elodie (Elodie) -> Choti [localization] (job: infant daughter)
+- Ti Nomme (Ti Nomme) -> Bunty [localization] (job: boy child, curious and mischievous)
+- Marcéline (Marcéline) -> Suman [localization] (job: older girl child, instructive)
+- Marcélette (Marcélette) -> Pooja [localization] (job: younger girl child)
+- parish (neighboring parish) -> neighboring village [localization] (job: distant location due to illness)
+- Texas (Texas) -> Delhi [localization] (job: distant place, emotionally far)
+- mule-cart (mule-cart) -> tractor-trolley [localization] (job: transport for urgent travel)
+- gallery (gallery) -> verandah [localization] (job: porch or shaded outdoor space)
+- long, low house (long, low house) -> mud-walled house with tiled roof [localization] (job: rural dwelling)
+- pinks (pinks) -> marigolds [localization] (job: fragrant garden flowers)
+- cotton-field (flowering cotton-field) -> wheat field [localization] (job: agricultural field nearby)
+- gardenias (gardenias) -> jasmine [localization] (job: flowers picked by child)
+- pillow-slip (pillow-slip) -> cotton cloth bundle [localization] (job: container for nightgowns)
+- ox-whips (ox-whips) -> like a cracking lathi [transformation] (job: simile for snapping fabric)
+- Croque-mitaine (Croque-mitaine) -> Buri Nani [localization] (job: bedtime monster story)
+- Loup-garou (Loup-garou) -> chudail [localization] (job: bedtime monster story)
+- Aunt Ruby (Aunt Ruby) -> Baiju [localization] (job: cook with folk wisdom)
+- baskit o’ keys (baskit o’ keys) -> ringaal basket [localization] (job: object children play with)
+- lookin’-glass (lookin’-glass) -> mirror [localization] (job: object in folk advice)
+- raising and management of children (raisin’ an’ manigement o’ chillun) -> care of little ones [transformation] (job: topic of folk advice)
+- five born and six buried (five an’ bared (buried) six) -> raised seven, lost two [transformation] (job: phrase showing experience and loss)
+- sewing-basket (sewing-basket) -> cloth bundle with needles and thread [localization] (job: container for mending clothes)
+- armoire (armoire) -> almirah [localization] (job: storage furniture)
+- Valsin (Valsin) -> Gopal [localization] (job: farmhand who drives cart)
+- mulatto: leave out
+- crib (crib) -> cattle shed [localization] (job: cattle feeding area)
+- blue cart (blue cart) -> green tractor-trolley [localization] (job: distinctive returning vehicle)
+- red sunset: keep
+- blue-gray twilight: keep
+- purple mist: keep
+- wheezing and creaking (wheezing and creaking) -> rattling engine sound [localization] (job: sound of departing cart)

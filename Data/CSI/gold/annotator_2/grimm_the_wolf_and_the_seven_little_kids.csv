@@ -1,0 +1,15 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+grimm_the_wolf_and_the_seven_little_kids_01,"skin, hair, and everything",slang_idiom,2,Word,Idiom / Set phrase,idiomatic expression meaning completely or entirely; orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_02,shopkeeper,social_culture,1,Word,Commercial occupation,orig_foreignness=1
+grimm_the_wolf_and_the_seven_little_kids_02,"bought himself a great lump of chalk, ate this and made his voice soft with it",gestures_habits,3,Situation,Folk belief / Voice modification,traditional folk belief that eating chalk clears or softens the voice; orig_foreignness=3
+grimm_the_wolf_and_the_seven_little_kids_02,baker,social_culture,1,Word,Trade / Food profession,orig_foreignness=1
+grimm_the_wolf_and_the_seven_little_kids_02,miller,social_culture,1,Word,Trade / Milling profession,orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_02,"Truly, this is the way of mankind.",social_norms,1,Word,Moral commentary / Aphorism,cynical storyteller commentary on moral weakness and complicity; orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_03,stove,material_culture,3,Word,Domestic heating / Masonry stove,traditional large European room stove used as a hiding spot; orig_foreignness=3
+grimm_the_wolf_and_the_seven_little_kids_03,washing-bowl,material_culture,1,Word,Traditional washbasin,orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_03,clock-case,material_culture,3,Word,Furniture / Grandfather clock case,traditional standing longcase clock spacious enough to conceal a small kid; orig_foreignness=3
+grimm_the_wolf_and_the_seven_little_kids_04,"and the goat cut open the monster’s stomach, and hardly had she made one cut, than one little kid thrust its head out, and when she had cut farther, all six sprang out one after another, and were all still alive, and had suffered no injury whatever, for in his greediness the monster had swallowed them down whole.",humour,2,Situation,Folktale motif / Swallowing whole (ATU 123),grotesque folktale motif of emerging unharmed from a predator's belly; orig_foreignness=3
+grimm_the_wolf_and_the_seven_little_kids_04,jumped like a tailor at his wedding,slang_idiom,3,Word,Folk idiom / Proverbial simile,German idiom 'sich freuen wie ein Schneider' expressing wild jubilation; orig_foreignness=3
+grimm_the_wolf_and_the_seven_little_kids_04,wedding,festivals_rituals,1,Word,Marriage rite,orig_foreignness=1
+grimm_the_wolf_and_the_seven_little_kids_04,well,material_culture,1,Word,Village water well,orig_foreignness=2
+grimm_the_wolf_and_the_seven_little_kids_04,"What rumbles and tumbles Against my poor bones? I thought ‘twas six kids, But it feels like big stones.",slang_idiom,2,Situation,Folk verse / Rhyming chant,traditional mnemonic rhyme chanted by the deceived wolf; orig_foreignness=3

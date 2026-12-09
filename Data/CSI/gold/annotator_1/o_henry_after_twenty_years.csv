@@ -1,0 +1,42 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+o_henry_after_twenty_years_01,The policeman on the beat,institutions,2,word,The policeman on the beat,paper
+o_henry_after_twenty_years_01,avenue,material_culture,1,word,avenue,paper
+o_henry_after_twenty_years_01,chilly gusts of wind,ecology,3,word,chilly gusts of wind,paper
+o_henry_after_twenty_years_01,twirling his club,gestures_habits,3,word,twirling his club,"paper; written ""twisting his club"""
+o_henry_after_twenty_years_01,cigar,material_culture,2,word,cigar,paper
+o_henry_after_twenty_years_01,hardware store,material_culture,1,word,hardware store,paper
+o_henry_after_twenty_years_01,'Big Joe' Brady's,names,3,word,'Big Joe' Brady's,paper
+o_henry_after_twenty_years_01,scarfpin,material_culture,2,word,scarfpin,paper
+o_henry_after_twenty_years_01,diamond,material_culture,1,word,diamond,paper
+o_henry_after_twenty_years_02,Jimmy Wells,names,3,word,Jimmy Wells,paper
+o_henry_after_twenty_years_02,New York,names,2,word,New York,paper
+o_henry_after_twenty_years_02,a thousand miles,currency_units,2,word,a thousand miles,paper
+o_henry_after_twenty_years_02,hustling around over it pretty,slang_idiom,3,word,hustling around over it pretty,paper
+o_henry_after_twenty_years_02,Big Joe’ Brady’s,names,3,word,'Big Joe' Brady's,auto-repeat from scene 01
+o_henry_after_twenty_years_03,You bet,slang_idiom,2,word,You bet,paper
+o_henry_after_twenty_years_03,to get my pile,slang_idiom,3,word,to get my pile,paper
+o_henry_after_twenty_years_03,gets in a groove,slang_idiom,3,word,gets in a groove,paper
+o_henry_after_twenty_years_03,razor-edge,slang_idiom,3,word,razor-edge,paper
+o_henry_after_twenty_years_03,sharp,slang_idiom,2,word,sharp,paper
+o_henry_after_twenty_years_03,cold drizzle,ecology,2,word,cold drizzle,paper
+o_henry_after_twenty_years_03,coat collars,material_culture,1,word,coat collars,paper
+o_henry_after_twenty_years_03,cigar,material_culture,2,word,cigar,auto-repeat from scene 01
+o_henry_after_twenty_years_03,hardware store,material_culture,1,word,hardware store,auto-repeat from scene 01
+o_henry_after_twenty_years_03,diamonds,material_culture,1,word,diamond,auto-repeat from scene 01
+o_henry_after_twenty_years_03,New York,names,2,word,New York,auto-repeat from scene 02
+o_henry_after_twenty_years_03,a thousand miles,currency_units,2,word,a thousand miles,auto-repeat from scene 02
+o_henry_after_twenty_years_04,long overcoat,material_culture,1,word,long overcoat,paper
+o_henry_after_twenty_years_04,Bless my heart,slang_idiom,3,word,Bless my heart,paper
+o_henry_after_twenty_years_04,two or three inches,currency_units,2,word,two or three inches,paper
+o_henry_after_twenty_years_04,grasping both the other's hands,gestures_habits,3,word,grasping both the other's hands,paper
+o_henry_after_twenty_years_04,Bully,slang_idiom,2,word,Bully,paper
+o_henry_after_twenty_years_04,sure as fate,slang_idiom,2,word,sure as fate,paper
+o_henry_after_twenty_years_04,arm in arm,gestures_habits,2,word,arm in arm,paper
+o_henry_after_twenty_years_04,drug store,material_culture,2,word,drug store,paper
+o_henry_after_twenty_years_04,Jimmy Wells,names,3,word,Jimmy Wells,auto-repeat from scene 02
+o_henry_after_twenty_years_04,New York,names,2,word,New York,auto-repeat from scene 02
+o_henry_after_twenty_years_05,'Silky' Bob,names,3,word,'Silky' Bob,"paper; written ""Silky Bob"""
+o_henry_after_twenty_years_05,Chicago,names,2,word,Chicago,paper
+o_henry_after_twenty_years_05,a plain clothes man,institutions,2,word,a plain clothes man,paper
+o_henry_after_twenty_years_05,cigar,material_culture,2,word,cigar,auto-repeat from scene 01
+o_henry_after_twenty_years_05,Jimmy Wells,names,3,word,Jimmy Wells,auto-repeat from scene 02

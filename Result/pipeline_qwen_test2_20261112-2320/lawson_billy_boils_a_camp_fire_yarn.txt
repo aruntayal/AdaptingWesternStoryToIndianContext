@@ -1,0 +1,104 @@
+STORY: lawson_billy_boils_a_camp_fire_yarn
+
+== SKELETON ==
+CHARACTERS:
+- Mitchell (C1): a man telling a story. Arc: begins confident in his humor, becomes self-doubting, then resolves to be more responsible in relationships
+- Mitchell's mate (C2): listener and responder
+- Mary (C3): the carpenter's daughter; daughter of the old man
+- the old man (C4): Mary's father; father of Mary
+- Bridget (C5): another farmer's daughter
+- the landlady (C6): a boarding house operator
+- Bobbie (C7): a young carpenter. Arc: goes from fearful avoidance to passive acceptance of an unwanted marriage
+- the old maid (C8): a woman pursuing Bobbie
+EVENTS:
+- E1 [S1] Mitchell begins telling a story about a plain young woman named Mary and her father.
+- E2 [S1] Mary and her father argue about marriage, and he insults her by saying no one would want to marry her. (because of E1)
+- E3 [S1] Mitchell feels sorry for Mary after seeing her upset. (because of E2)
+- E4 [S2] Mitchell tries to comfort Mary and impulsively says he would marry her. (because of E3)
+- E5 [S2] Mary rejects Mitchell harshly, saying she would never marry him. (because of E4)
+- E6 [S3] Mitchell becomes insecure about his own worth and decides to test whether any woman would accept his marriage proposal. (because of E5)
+- E7 [S3] Mitchell jokingly proposes to another plain woman, Bridget, to test his desirability. (because of E6)
+- E8 [S3] Bridget accepts the proposal with great emotion and begins acting as if they are engaged. (because of E7)
+- E9 [S3] Bridget visits Mitchell's family and announces their engagement, causing embarrassment. (because of E8)
+- E10 [S3] Mitchell's friends and family mock him, and he becomes overwhelmed by the situation. (because of E9)
+- E11 [S3] Mitchell tries to end the misunderstanding by sending a message, but it fails. (because of E10)
+- E12 [S3] Mitchell flees to another town to escape Bridget. (because of E11)
+- E13 [S4] Mitchell's mate tells a similar story about a young man named Bobbie pursued by an older woman. (because of E12)
+- E14 [S4] Bobbie, a young carpenter, had fled from Sydney to avoid marrying the woman. (because of E13)
+- E15 [S4] The woman tracks Bobbie to the new town and takes control of his living situation. (because of E14)
+- E16 [S4] Bobbie gives up resisting and marries the woman. (because of E15)
+- E17 [S4] The woman asserts dominance over Bobbie in public, demanding affection and obedience. (because of E16)
+- E18 [S4] Despite the forced marriage, the woman is believed to have become a good wife. (because of E17)
+CONFLICT: A man's joke proposal leads to unintended emotional consequences and forces him to confront his own insecurities about being loved, while a parallel story shows another man overwhelmed by a persistent romantic pursuit.
+RESOLUTION: Mitchell decides never to make a marriage proposal unless he truly intends to follow through, learning responsibility from his mistake.
+THEME: Thoughtless actions in personal relationships can have serious emotional consequences, and sincerity is essential in matters of love.
+TONE: Humorous and reflective, with a layer of underlying discomfort about social and emotional pressure.
+
+== CSIs (32) ==
+scene | span | category | foreignness
+01 | yarn | slang_idiom | 2
+01 | mate | gestures_habits | 2
+01 | bench | material_culture | 2
+01 | washtub | material_culture | 3
+01 | tea-time | social_culture | 2
+02 | kitchen | material_culture | 2
+02 | washing up | social_culture | 2
+02 | Venus | slang_idiom | 3
+02 | Lascar | offensive | 3
+03 | sliprails | material_culture | 3
+03 | dashed | slang_idiom | 2
+03 | hugged and kissed mother and the girls all round | gestures_habits | 3
+03 | bridesmaids | festivals_rituals | 3
+03 | best man | festivals_rituals | 3
+03 | gammon | slang_idiom | 3
+04 | hash-house | material_culture | 3
+04 | boarding-house | material_culture | 3
+04 | rent a double room | social_norms | 3
+04 | buy some cups and saucers to start housekeeping with | material_culture | 3
+04 | cleared from the church door | festivals_rituals | 3
+05 | slobbered over him | gestures_habits | 3
+05 | dressing-gown | material_culture | 3
+05 | curl papers | material_culture | 3
+05 | Come and kiss me, Bobbie | gestures_habits | 3
+05 | Sappho Smith | names | 3
+05 | Sydney _Bulletin_ | names | 3
+05 | Sydney | names | 1
+05 | Albany | names | 3
+05 | Newcastle | names | 3
+05 | Jack Mitchell | names | 3
+05 | Bridget Page | names | 3
+05 | Bobbie | names | 3
+
+== PLAN ==
+- yarn (yarn) -> kahani [localization]
+- mate (mate) -> dost [localization]
+- bench (bench) -> charpai [localization]
+- washtub (washtub) -> plastic bucket for washing clothes [transformation]
+- tea-time (tea-time) -> chai pe charcha [localization]
+- kitchen (kitchen) -> chulha area [localization]
+- washing up (washing up) -> barish ka kaam [localization]
+- Venus: leave out
+- Lascar: leave out
+- sliprails (sliprails) -> wooden fence gate [transformation]
+- dashed (dashed) -> bilkul [localization]
+- public hugging and kissing (hugged and kissed mother and the girls all round) -> public hand-holding and head tilting [transformation]
+- bridesmaids (bridesmaids) -> saheliyan [transformation]
+- best man (best man) -> dost ke taraf se sajda [transformation]
+- gammon (gammon) -> bakwaas [localization]
+- hash-house (hash-house) -> dhaba [localization]
+- boarding-house (boarding-house) -> mess [localization]
+- unmarried woman renting room (rent a double room) -> widow renting single room [transformation]
+- cups and saucers for housekeeping (buy some cups and saucers to start housekeeping with) -> kulhad and steel glass set [localization]
+- church wedding escape (cleared from the church door) -> escaped from wedding mandap [transformation]
+- slobbered over (slobbered over him) -> publicly fawned over [transformation]
+- dressing-gown (dressing-gown) -> kurta-pyjama [localization]
+- curl papers: leave out
+- public kissing demand (Come and kiss me, Bobbie) -> demanding public head-touching [transformation]
+- Sappho Smith (Sappho Smith) -> Laxmi Devi [localization]
+- Sydney Bulletin (Sydney _Bulletin_) -> Dainik Jagran [localization]
+- Sydney (Sydney) -> Lucknow [localization]
+- Albany (Albany) -> Prayagraj [localization]
+- Newcastle (Newcastle) -> Kanpur [localization]
+- Jack Mitchell (Jack Mitchell) -> Raju Verma [localization]
+- Bridget Page (Bridget Page) -> Suman Singh [localization]
+- Bobbie (Bobbie) -> Bobby Sharma [localization]

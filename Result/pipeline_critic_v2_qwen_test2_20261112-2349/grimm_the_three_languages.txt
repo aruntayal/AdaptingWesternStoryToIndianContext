@@ -1,0 +1,70 @@
+STORY: grimm_the_three_languages
+
+== SKELETON ==
+CHARACTERS:
+- the youth (C1): the count's son; son of the count. Arc: from rejected and deemed worthless to elevated to highest spiritual authority
+- the count (C2): an aged father; father of the youth. Arc: from disowning his son in anger to being proven wrong by fate
+- C3 (C3): the lord of the castle. Arc: from skeptical authority to grateful adoptive father figure
+- C4 (C4): the Pope before death
+- C5 (C5): a cardinal
+- C6 (C6): a servant
+EVENTS:
+- E1 [grimm_the_three_languages_01] The father sends his son to a master because he cannot learn anything.
+- E2 [grimm_the_three_languages_01] The youth returns and says he has learned what the dogs say when they bark. (because of E1)
+- E3 [grimm_the_three_languages_01] The father sends the youth to a second master after being disappointed. (because of E2)
+- E4 [grimm_the_three_languages_01] The youth returns and says he has learned what the birds say. (because of E3)
+- E5 [grimm_the_three_languages_01] The father sends the youth to a third master under threat of disowning him. (because of E4)
+- E6 [grimm_the_three_languages_01] The youth returns and says he has learned what the frogs croak. (because of E5)
+- E7 [grimm_the_three_languages_01] The father orders the youth to be killed and disowned. (because of E6)
+- E8 [grimm_the_three_languages_01] The servants spare the youth and present animal parts as proof of his death. (because of E7)
+- E9 [grimm_the_three_languages_02] The youth asks to stay in the haunted tower with the wild dogs. (because of E8)
+- E10 [grimm_the_three_languages_02] The youth feeds the wild dogs and they do not harm him. (because of E9)
+- E11 [grimm_the_three_languages_02] The youth learns from the dogs that they are bewitched and guarding a treasure. (because of E10)
+- E12 [grimm_the_three_languages_02] The youth retrieves the treasure and frees the dogs from their curse. (because of E11)
+- E13 [grimm_the_three_languages_02] The lord of the castle offers to adopt the youth as his son. (because of E12)
+- E14 [grimm_the_three_languages_03] The youth decides to travel to Rome. (because of E12)
+- E15 [grimm_the_three_languages_03] The youth listens to the frogs croaking and learns that he will become Pope. (because of E14)
+- E16 [grimm_the_three_languages_03] The youth arrives in Rome as the cardinals seek a divine sign for the new Pope. (because of E15)
+- E17 [grimm_the_three_languages_03] Two white doves land on the youth's shoulders, a sign accepted by the cardinals. (because of E16)
+- E18 [grimm_the_three_languages_03] The youth agrees to become Pope after being urged by the doves. (because of E17)
+- E19 [grimm_the_three_languages_03] The doves whisper the words of the mass to the new Pope because he knows none. (because of E18)
+CONFLICT: The youth is rejected by his father and society for failing to learn conventional knowledge, but possesses hidden wisdom that others cannot recognize.
+RESOLUTION: The youth's unique abilities, once scorned, prove essential and divinely guided, leading to his elevation to the highest spiritual office.
+THEME: True wisdom may be unrecognized by the world but revealed through fate and inner worth.
+TONE: Folktale wonder with moral irony and divine justice
+
+== CSIs (15) ==
+scene | span | category | foreignness
+01 | count | institutions | 3
+01 | Switzerland | names | 2
+01 | master | social_culture | 2
+01 | Lord have mercy on us | slang_idiom | 3
+02 | fortress | material_culture | 2
+02 | lord of the castle | institutions | 3
+02 | tower | material_culture | 2
+03 | Rome | names | 1
+03 | Pope | institutions | 2
+03 | cardinals | institutions | 3
+03 | divine and miraculous token | institutions | 3
+03 | anointed and consecrated | festivals_rituals | 3
+03 | mass | festivals_rituals | 3
+03 | his Holiness the Pope | institutions | 3
+03 | doves | ecology | 2
+
+== PLAN ==
+- count (count) -> Thakur [localization] (job: noble father who owns land and haveli)
+- Switzerland (Switzerland) -> the hills beyond Nainital [localization] (job: foreign, distant place with counts)
+- master (master) -> pandit [localization] (job: teacher who fails to teach youth)
+- Lord have mercy on us (Lord have mercy on us) -> Bhagwan rakhe! [localization] (job: exclamation of shock and dismay)
+- fortress (fortress) -> haveli [localization] (job: imposing estate with haunted tower)
+- lord of the castle (lord of the castle) -> zamindar [localization] (job: noble who offers haunted tower challenge)
+- tower (tower) -> baoli [localization] (job: haunted place guarded by wild dogs)
+- Rome (Rome) -> Varanasi [localization] (job: distant holy city for spiritual ascent)
+- Pope (Pope) -> head priest of Kashi Vishwanath [transformation] (job: highest spiritual leader chosen by divine sign)
+- cardinals (cardinals) -> temple trustees [localization] (job: council seeking divine sign for successor)
+- divine and miraculous token: keep
+- papal consecration (anointed and consecrated) -> temple head priest anointment [transformation] (job: ritual installation as Pope)
+- mass (mass) -> morning aarti [transformation] (job: ritual the youth cannot perform)
+- his Holiness the Pope (his Holiness the Pope) -> Mahant of Kashi [transformation] (job: title showing highest spiritual rank)
+- doves (doves) -> saras cranes [localization] (job: divine birds signaling chosen one)
+- Hark (Hark) -> Sun le! [localization] (job: call to attention before scolding)

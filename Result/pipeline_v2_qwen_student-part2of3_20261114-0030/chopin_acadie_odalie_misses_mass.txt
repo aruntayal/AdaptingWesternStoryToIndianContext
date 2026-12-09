@@ -1,0 +1,127 @@
+STORY: chopin_acadie_odalie_misses_mass
+
+== SKELETON ==
+CHARACTERS:
+- Odalie (C1): the youngest daughter; mother of her mother; sister of her sister; brother of her brother; protegée of Aunt Pinky. Arc: learns humility and compassion through sacrifice
+- her mother (C2): the mother; daughter of Odalie; daughter of her sister; son of her brother
+- her sister (C3): the sister; sister of Odalie; mother of her mother; sister of her brother
+- her brother (C4): the brother; brother of Odalie; son of her mother; brother of her sister
+- Aunt Pinky (C5): the old woman; protegée of Odalie. Arc: remains unchanged, living in memory and dependence
+- Baptiste (C6): the negro boy; son of Pug
+- Pug (C7): the servant; mother of Baptiste
+EVENTS:
+- E1 [chopin_acadie_odalie_misses_mass_01] the youngest daughter enters the old woman’s cabin to visit her before a family harvest feast.
+- E2 [chopin_acadie_odalie_misses_mass_02] the youngest daughter asks where the servant is, and learns the servant has gone to the place of worship. (because of E1)
+- E3 [chopin_acadie_odalie_misses_mass_03] the youngest daughter calls for the negro boy to stay with the old woman, but he refuses and hides. (because of E2)
+- E4 [chopin_acadie_odalie_misses_mass_03] the youngest daughter decides to stay with the old woman after her family leaves for the harvest feast. (because of E3)
+- E5 [chopin_acadie_odalie_misses_mass_04] the youngest daughter chases a pig away from the cabin to protect the old woman. (because of E4)
+- E6 [chopin_acadie_odalie_misses_mass_04] the old woman asks if the youngest daughter is going to make her first communion, and the youngest daughter laughs and corrects her. (because of E4)
+- E7 [chopin_acadie_odalie_misses_mass_05] the old woman asks if the youngest daughter is going to get married, and the youngest daughter laughs and says she is too young. (because of E6)
+- E8 [chopin_acadie_odalie_misses_mass_05] the youngest daughter brings water to the old woman and sits close to her. (because of E7)
+- E9 [chopin_acadie_odalie_misses_mass_06] the old woman recalls a past event where the youngest daughter saved her from being sold. (because of E8)
+- E10 [chopin_acadie_odalie_misses_mass_06] the old woman recalls another past event where the youngest daughter forced her grandfather to buy a man so she could marry him. (because of E9)
+- E11 [chopin_acadie_odalie_misses_mass_07] the old woman expresses fear that the youngest daughter will leave her like everyone else. (because of E10)
+- E12 [chopin_acadie_odalie_misses_mass_07] the youngest daughter falls asleep next to the old woman. (because of E11)
+- E13 [chopin_acadie_odalie_misses_mass_07] the mother arrives and wakes the youngest daughter. (because of E12)
+- E14 [chopin_acadie_odalie_misses_mass_07] the mother leads the youngest daughter away, speaking softly. (because of E13)
+- E15 [chopin_acadie_odalie_misses_mass_07] the youngest daughter realizes the old woman is dead. (because of E14)
+CONFLICT: the youngest daughter must choose between fulfilling a family obligation and staying with a vulnerable old woman who depends on her.
+RESOLUTION: the youngest daughter stays with the old woman, missing the family event, and discovers the old woman has died during her sleep.
+THEME: sacrifice and the quiet dignity of care in the face of loss.
+TONE: gentle, reflective, and quietly sorrowful
+
+== CSIs (38) ==
+scene | span | category | foreignness
+01 | mule-cart | material_culture | 2
+01 | parasol | material_culture | 2
+01 | blue to correspond with her sash | material_culture | 2
+01 | white chip hat | material_culture | 3
+01 | papillotes | material_culture | 3
+01 | Aunt Pinky | names | 2
+01 | cabin | material_culture | 3
+01 | unbleached cotton gown | material_culture | 2
+01 | bandana turban | material_culture | 2
+01 | silver-rimmed spectacles | material_culture | 2
+01 | hickory sapling | ecology | 3
+01 | kissed her on the cheek | gestures_habits | 2
+02 | prayer-book | material_culture | 2
+02 | fan | material_culture | 1
+02 | handkerchief | material_culture | 1
+02 | blue cotton mitts | material_culture | 3
+02 | chu’ch | slang_idiom | 2
+02 | de fifteent’ | festival_rituals | 3
+02 | de debble gwine pester her twell jedgment | slang_idiom | 3
+02 | He, Baptiste! | names | 2
+03 | Bonté! | slang_idiom | 3
+03 | darkies | offensive | 3
+03 | wear her out | slang_idiom | 3
+03 | miss mass | festival_rituals | 3
+04 | fus’ c’mmunion | festival_rituals | 3
+04 | maman | slang_idiom | 2
+04 | tuck | material_culture | 2
+04 | petticoat | material_culture | 2
+04 | ruffle an’ crochet’ edge | material_culture | 3
+05 | git mar’ied | social_norms | 3
+05 | gourd dipper | material_culture | 2
+05 | cacti | ecology | 2
+06 | Paulette | names | 2
+06 | med’cine | material_culture | 2
+06 | twenty | social_culture | 3
+06 | quarters | material_culture | 3
+07 | chérie | slang_idiom | 2
+07 | trod softly | gestures_habits | 2
+
+== PLAN ==
+- mule-cart (mule-cart) -> bullock cart [localization] (job: transport for family to festival)
+- parasol (parasol) -> folded cotton umbrella [localization] (job: shade and fashion accessory)
+- sash (blue to correspond with her sash) -> coloured odhni border [localization] (job: color-coordinated clothing detail)
+- chip hat (white chip hat) -> plait with ribbon [transformation] (job: stylish headwear for girl)
+- papillotes: leave out
+- Aunt Pinky (Aunt Pinky) -> Chachi Lalima [localization] (job: name showing affection and familiarity)
+- cabin (cabin) -> mud hut [localization] (job: humble dwelling of old woman)
+- cotton gown (unbleached cotton gown) -> plain cotton sari [localization] (job: simple clothing of old woman)
+- bandana turban (bandana turban) -> white cotton odhni [localization] (job: head covering for old woman)
+- spectacles (silver-rimmed spectacles) -> steel-rimmed spectacles [localization] (job: aid for elderly vision)
+- kiss on cheek (kissed her on the cheek) -> touching feet with folded hands [transformation] (job: affectionate greeting)
+- prayer-book (prayer-book) -> small Ramcharitmanas booklet [localization] (job: religious item for worship)
+- fan (fan) -> hand-held palm-leaf fan [localization] (job: cooling device)
+- handkerchief (handkerchief) -> gamcha [localization] (job: personal cloth item)
+- cotton mitts: leave out
+- church (chu’ch) -> temple [localization] (job: place of worship)
+- Assumption (de fifteent’) -> Diwali [localization] (job: feast day requiring attendance)
+- devil pester till judgment (de debble gwine pester her twell jedgment) -> gods will be displeased [transformation] (job: fear of divine punishment)
+- Baptiste (He, Baptiste!) -> Gopi [localization] (job: name of servant's son)
+- Pug (Pug) -> Munnia [localization] (job: name of servant woman)
+- Bonté (Bonté!) -> Arre wah [transformation] (job: exclamation of surprise)
+- darkies: leave out
+- miss mass (miss mass) -> miss Diwali puja [localization] (job: failing religious duty)
+- first communion (fus’ c’mmunion) -> first Diwali as married girl [transformation] (job: religious rite of passage)
+- maman (maman) -> maa [localization] (job: child's word for mother)
+- tuck (tuck) -> hem let down [localization] (job: seam let out in dress)
+- petticoat (petticoat) -> ghaghra with lace trim [localization] (job: undergarment with decorative edge)
+- crochet edge (ruffle an’ crochet’ edge) -> lace trim [localization] (job: decorative fabric detail)
+- marry at thirteen (git mar’ied) -> marry after first Diwali as adult [transformation] (job: shock at early marriage)
+- gourd dipper (gourd dipper) -> lota [localization] (job: vessel for water)
+- cacti (cacti) -> thorny shrubs [localization] (job: arid plants in hot breeze)
+- Paulette (Paulette) -> Lata [localization] (job: name old woman mistakes girl for)
+- medicine (med’cine) -> honey with hing [localization] (job: sedative given to child)
+- twenty lashes (twenty) -> sent to cowshed alone [transformation] (job: punishment for disobedience)
+- quarters (quarters) -> outhouse near barn [localization] (job: separate housing for servants)
+- chérie (chérie) -> beti [localization] (job: term of endearment)
+- trod softly at death: keep
+- Benitous: leave out
+- Catholic: leave out
+- Chotard (Chotard) -> Verma [localization] (job: family name)
+- Das (Das) -> haan [localization] (job: affirmative speech tag)
+- Hiram (Hiram) -> Ramu [localization] (job: name of man old woman wanted to marry)
+- Louisiana: leave out
+- Mammy (Mammy) -> maa [localization] (job: child's word for mother)
+- Marster: leave out
+- Misses: leave out
+- Odalie (Odalie) -> Anjali [localization] (job: name of youngest daughter)
+- Puggy (Puggy) -> Munni [localization] (job: nickname for Pug)
+- Susan (Susan) -> Sushila [localization] (job: name of servant woman)
+- Tom: leave out
+- Yallah: leave out
+- wear out: keep
+- hickory: keep

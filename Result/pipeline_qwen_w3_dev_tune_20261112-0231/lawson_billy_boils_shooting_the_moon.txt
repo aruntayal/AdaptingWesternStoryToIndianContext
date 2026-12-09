@@ -1,0 +1,73 @@
+STORY: lawson_billy_boils_shooting_the_moon
+
+== SKELETON ==
+CHARACTERS:
+- Jack Mitchell (C1): a traveling man who tells a story. Arc: reflects on a past experience that changed his view of trust and kindness
+- Tom (C2): a fellow traveler who becomes a close companion; travel companion and friend of Jack Mitchell. Arc: shows loyalty and strength, and forms a lasting bond with Jack
+- the landlord (C3): the owner of a lodging place. Arc: demonstrates unexpected generosity, changing Jack's perception of him
+- the mate (C4): Jack's current companion; current travel companion of Jack Mitchell
+EVENTS:
+- E1 [S1] Two travelers rest in a camp at night and watch the moon rise.
+- E2 [S1] Jack begins to tell a story prompted by the sight of the moon. (because of E1)
+- E3 [S2] Jack recalls staying at a pub and needing to leave without paying or saying goodbye. (because of E2)
+- E4 [S2] Jack prepares to lower his belongings out of a window using a rope. (because of E3)
+- E5 [S2] Another man in the room wakes up and reveals he also plans to leave quietly. (because of E4)
+- E6 [S2] Jack and the man, Tom, agree to help each other escape unnoticed. (because of E5)
+- E7 [S2] Tom goes down first to receive the belongings as Jack lowers them. (because of E6)
+- E8 [S2] The moon comes out and reveals that the person below is actually the landlord. (because of E7)
+- E9 [S2] Jack climbs down and confronts the landlord, expecting trouble. (because of E8)
+- E10 [S2] The landlord expresses disappointment but offers kindness instead of punishment. (because of E9)
+- E11 [S2] Jack calls Tom to come out, and they both return to the pub. (because of E10)
+- E12 [S2] The landlord hosts them for several days and provides supplies for their journey. (because of E11)
+- E13 [S1] Jack finishes telling the story to his current companion. (because of E12)
+- E14 [S1] Jack mentions that Tom traveled with him for ten years. (because of E13)
+- E15 [S1] Jack reveals that Tom has died. (because of E14)
+CONFLICT: Two men try to leave a lodging without paying, risking confrontation with the owner, but are surprised by his compassion instead of anger.
+RESOLUTION: The landlord chooses to help the men rather than punish them, leading to a lasting change in their lives and outlook.
+THEME: Kindness and trust can transform difficult circumstances and build lasting human connections.
+TONE: Reflective and conversational, with moments of tension and warmth.
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | mulga | ecology | 3
+01 | nail-rod | material_culture | 3
+01 | mate | social_norms | 2
+01 | pub | institutions | 2
+01 | swag | material_culture | 3
+01 | portmanteau | material_culture | 2
+01 | revolver | material_culture | 2
+02 | stoush yer | slang_idiom | 3
+02 | pawn | social_culture | 2
+02 | shooter | material_culture | 3
+02 | galvanized iron | material_culture | 2
+02 | scrub | ecology | 3
+02 | palings | material_culture | 3
+03 | bushies | social_culture | 3
+03 | city swells | slang_idiom | 3
+04 | tucker | material_culture | 3
+04 | a drop of stuff | material_culture | 3
+04 | a few bob | currency_units | 3
+04 | white | slang_idiom | 3
+04 | call up your mate | gestures_habits | 2
+
+== PLAN ==
+- mulga: leave out
+- nail-rod (nail-rod) -> iron rod from local blacksmith [localization]
+- mate (mate) -> saathi [localization]
+- pub (pub) -> dhaba [localization]
+- swag (swag) -> bedroll and cloth bundle [localization]
+- portmanteau (portmanteau) -> cloth-wrapped bundle [localization]
+- revolver (revolver) -> katta [localization]
+- pawn: leave out
+- shooter (shooter) -> katta [localization]
+- galvanized iron (galvanized iron) -> corrugated iron sheets [localization]
+- scrub (scrub) -> khar lands [localization]
+- palings (palings) -> bamboo fencing [localization]
+- bushies: leave out
+- city swells (city swells) -> shehri log [transformation]
+- tucker (tucker) -> khana [localization]
+- alcohol as gift (a drop of stuff) -> thandai as gift [transformation]
+- bob (a few bob) -> kuchh paise [localization]
+- white: leave out
+- calling out to mate (call up your mate) -> saathi ko awaaz dena [localization]
+- stoush: keep

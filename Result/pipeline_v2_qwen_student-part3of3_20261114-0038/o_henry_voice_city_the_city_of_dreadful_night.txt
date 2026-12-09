@@ -1,0 +1,190 @@
+STORY: o_henry_voice_city_the_city_of_dreadful_night
+
+== SKELETON ==
+CHARACTERS:
+- Carney (C1): a tenant and narrator. Arc: remains cynical and observant throughout
+- Patsey Rourke (C2): a tenant. Arc: expresses discomfort and frustration, but no change
+- the landlord (C3): owner of the apartment building. Arc: decides to exploit perceived benefit, becomes more exploitative
+- the janitor (C4): building caretaker
+- Officer Reagan (C5): police officer enforcing the park order
+EVENTS:
+- E1 [01] The city authorities issue an order allowing people to sleep in public parks due to extreme heat.
+- E2 [02] The tenants of an apartment building are forced to leave their homes and go to the park for the night. (because of E1)
+- E3 [03] The narrator reflects on the vibrant, communal life in the apartment building during hot weather. (because of E2)
+- E4 [04] The tenants arrive in the park and struggle to settle in the dark, uncomfortable environment. (because of E2)
+- E5 [05] Patsey Rourke complains about physical discomfort and the injustice of being forced to sleep in the park, citing hay fever, rheumatism, and ants in his car. (because of E4)
+- E6 [05] The narrator sarcastically refers to the park stay as the 'great annual Municipal Free Night Outing Lawn Party' given by powerful interests. (because of E5)
+- E7 [06] The janitor makes hot tea for the children and uses signboards to keep the fires going. (because of E4)
+- E8 [06] The tenants experience chaos and loss of social boundaries in the dark, but five couples form engagements by morning. (because of E4)
+- E9 [07] The narrator sits by the driveway at midnight and observes the contrast between park life and comfortable homes. (because of E4)
+- E10 [07] The landlord arrives in an automobile and speaks directly with the narrator, misunderstanding the tenants' suffering as enjoyment of nature. (because of E9)
+- E11 [07] The landlord decides to raise the rent by fifteen percent, believing the park stay has increased the value of his property. (because of E10)
+CONFLICT: The tenants are forcibly displaced from their homes into an uncomfortable public park, and their suffering is misinterpreted by the landlord as a benefit that justifies higher rent.
+RESOLUTION: The landlord raises the rent after mistaking the tenants' hardship for a desirable outdoor experience.
+THEME: The gap between the lived reality of the poor and the self-serving perceptions of the powerful leads to exploitation.
+TONE: Sarcastic, ironic, and critical of social inequality and bureaucratic indifference.
+
+== CSIs (76) ==
+scene | span | category | foreignness
+01 | Carney | names | 2
+01 | express wagon No. 8,606 | material_culture | 3
+01 | peekaboo waists | material_culture | 3
+01 | Park Commissioner | institutions | 3
+01 | Commissioner of Polis | institutions | 3
+01 | Forestry Commission | institutions | 3
+01 | Weather Bureau | institutions | 3
+01 | Secretary of Agriculture | institutions | 3
+01 | Mr. Comstock | names | 3
+01 | Village Improvement Mosquito Exterminating Society of South Orange, N. J. | institutions | 3
+01 | Central Park | names | 1
+01 | potato famine in Ireland | festivals_rituals | 3
+01 | Kishineff massacre | festivals_rituals | 3
+01 | clambake societies | social_culture | 3
+01 | oil stoves | material_culture | 2
+01 | shade trees | ecology | 2
+01 | bridle paths | material_culture | 3
+01 | Beersheba Flats | names | 3
+01 | elevated portion of the New York Central Railroad | material_culture | 3
+02 | City Club | institutions | 3
+02 | Murphy Draying, Returfing and Sodding Company | institutions | 3
+02 | Danny Geoghegan | names | 2
+02 | Missis Goldsteinupski | names | 3
+02 | blue yarn socks | material_culture | 2
+02 | janitor | social_culture | 2
+02 | Officer Reagan | names | 2
+02 | club | material_culture | 2
+03 | O'Dowds | names | 2
+03 | Steinowitzes | names | 3
+03 | Callahans | names | 2
+03 | Cohens | names | 2
+03 | Spizzinellis | names | 3
+03 | McManuses | names | 2
+03 | Spiegelmayers | names | 3
+03 | Joneses | names | 2
+03 | cans of beer | material_culture | 2
+03 | windies | slang_idiom | 3
+03 | cool growler | material_culture | 3
+03 | Rosenstein girls | names | 3
+03 | fire-escape | material_culture | 3
+03 | Patsy Rourke | names | 2
+03 | flute | material_culture | 2
+03 | synonyms | gestures_habits | 3
+03 | Mister Depew's Central | names | 3
+03 | Catskills | names | 3
+04 | Agyptian Monument | names | 3
+04 | thirty acres | currency_units | 3
+04 | automobile drives | material_culture | 2
+04 | kindling wood | material_culture | 2
+04 | quinine pills | material_culture | 2
+04 | Kelly's whiskey | material_culture | 2
+05 | anti-Tammany ticket | institutions | 3
+05 | airshaft | material_culture | 3
+05 | liver and onions | material_culture | 3
+05 | Hetty Green | names | 3
+05 | Drug Trust | institutions | 3
+05 | North Beach | names | 3
+05 | fish fry | social_culture | 3
+05 | hay fever | ecology | 2
+05 | Jersey snipes | ecology | 3
+06 | Tavern | material_culture | 3
+06 | Casino | material_culture | 2
+06 | Dago | offensive | 3
+06 | Antonio Spizzinelli | names | 3
+06 | Mike O'Dowd | names | 2
+06 | old Isaacstein | names | 3
+06 | whiskers | gestures_habits | 2
+07 | automobile | material_culture | 1
+07 | chase the duck | slang_idiom | 3
+07 | smoke their pipes | gestures_habits | 2
+07 | ordinance | institutions | 3
+07 | Polis Department | institutions | 3
+07 | Turf Cutters' Association | institutions | 3
+07 | license number on their rear axles | material_culture | 3
+07 | mortality | institutions | 3
+07 | pure air and the fragrance of the flowers and trees | ecology | 2
+
+== PLAN ==
+- Carney (Carney) -> Ramesh Patel [localization] (job: narrator and tenant, working-class voice)
+- janitor (janitor) -> chowkidar [localization] (job: caretaker who helps tenants survive)
+- Officer Reagan (Officer Reagan) -> Sub-Inspector Verma [localization] (job: enforcer of park order, symbol of state power)
+- express wagon (express wagon No. 8,606) -> auto-rickshaw [localization] (job: vehicle identifying working-class narrator)
+- peekaboo waists (peekaboo waists) -> short kurtas and vests [transformation] (job: suggestive clothing, implies heat and exposure)
+- Park Commissioner (Park Commissioner) -> Municipal Commissioner [localization] (job: bureaucratic authority allowing park sleep)
+- Commissioner of Polis (Commissioner of Polis) -> Police Commissioner [localization] (job: police authority in joint decision)
+- Forestry Commission (Forestry Commission) -> Urban Forestry Department [localization] (job: absurd bureaucratic body)
+- Weather Bureau (Weather Bureau) -> India Meteorological Department [localization] (job: official source of temperature data)
+- Secretary of Agriculture (Secretary of Agriculture) -> Chief Minister [localization] (job: high official approving order)
+- Mr. Comstock: leave out
+- Village Improvement Mosquito Exterminating Society (Village Improvement Mosquito Exterminating Society of South Orange, N. J.) -> Sanitation Task Force [transformation] (job: mock bureaucratic name)
+- Central Park (Central Park) -> Sankat Mochan Grounds [localization] (job: public park where people sleep)
+- potato famine (potato famine in Ireland) -> flood evacuation [transformation] (job: hyperbolic comparison to mass suffering)
+- Kishineff massacre (Kishineff massacre) -> communal riot [transformation] (job: hyperbolic comparison to violence)
+- clambake (clambake societies) -> yoga group [transformation] (job: absurd social group arriving at park)
+- oil stove (oil stoves) -> chulha [localization] (job: cooking device brought to park)
+- shade trees: keep
+- bridle path (bridle paths) -> service road [localization] (job: place where people huddle in park)
+- Beersheba Flats (Beersheba Flats) -> Ganga View Flats [localization] (job: name of apartment building)
+- elevated railroad (elevated portion of the New York Central Railroad) -> railway overbridge [localization] (job: noisy urban feature near building)
+- City Club (City Club) -> Civic Beautification Committee [transformation] (job: bogus authority behind eviction)
+- Danny Geoghegan (Danny Geoghegan) -> Raju Yadav [localization] (job: tenant wailing at eviction)
+- Missis Goldsteinupski (Missis Goldsteinupski) -> Mrs. Devi Singh [localization] (job: tenant wailing at eviction)
+- police club (club) -> lathi [localization] (job: symbol of police authority and threat)
+- O'Dowds (O'Dowds) -> Yadavs [localization] (job: ethnic tenant family, part of community)
+- Steinowitzes (Steinowitzes) -> Sharmas [localization] (job: ethnic tenant family, part of community)
+- Callahans (Callahans) -> Singhs [localization] (job: ethnic tenant family, part of community)
+- Cohens (Cohens) -> Verma family [localization] (job: ethnic tenant family, part of community)
+- Spizzinellis (Spizzinellis) -> Pandey family [localization] (job: ethnic tenant family, part of community)
+- McManuses (McManuses) -> Dubey family [localization] (job: ethnic tenant family, part of community)
+- Spiegelmayers (Spiegelmayers) -> Jaiswal family [localization] (job: ethnic tenant family, part of community)
+- Joneses (Joneses) -> Gupta family [localization] (job: ethnic tenant family, part of community)
+- windies (windies) -> balconies [localization] (job: apartment windows where people sit out)
+- flute (flute) -> bansuri [localization] (job: musical instrument played at night)
+- calling synonyms (synonyms) -> shouting across balconies [transformation] (job: shouting across buildings, chaotic noise)
+- Catskills (Catskills) -> Himalayan hill station [localization] (job: distant vacation spot, contrast to park)
+- Agyptian Monument (Agyptian Monument) -> Shiva temple [localization] (job: landmark in park)
+- kindling wood (kindling wood) -> dry twigs [localization] (job: fuel brought to park)
+- quinine pills (quinine pills) -> fever tablets [localization] (job: medicine for illness in heat)
+- airshaft (airshaft) -> ventilation shaft [localization] (job: place where music echoes in building)
+- liver and onions (liver and onions) -> spicy food [transformation] (job: absurd food complaint in hardship)
+- Hetty Green (Hetty Green) -> real estate tycoon [localization] (job: symbol of greed, part of sarcastic phrase)
+- Drug Trust (Drug Trust) -> pharma cartel [localization] (job: symbol of corporate greed)
+- North Beach (North Beach) -> Goa resort [localization] (job: exclusive vacation spot)
+- fish fry (fish fry) -> beach party [localization] (job: exclusive event for rich)
+- hay fever: keep
+- Jersey snipes (Jersey snipes) -> malaria mosquitoes [transformation] (job: mock name for mosquitoes)
+- Tavern (Tavern) -> paan shop [localization] (job: sign used as firewood)
+- Casino (Casino) -> mobile recharge shop [localization] (job: sign used as firewood)
+- Dago: leave out
+- Antonio Spizzinelli (Antonio Spizzinelli) -> Raju [localization] (job: ethnic name, part of romance)
+- Mike O'Dowd (Mike O'Dowd) -> Brijesh [localization] (job: prejudiced tenant, part of romance)
+- whiskers: keep
+- automobile (automobile) -> SUV [localization] (job: vehicle for landlord's arrival)
+- chase the duck (chase the duck) -> watching TV [transformation] (job: slang for leisure, contrast to suffering)
+- smoke pipes (smoke their pipes) -> sip tea [localization] (job: leisure activity of the comfortable)
+- ordinance (ordinance) -> municipal order [localization] (job: official rule forcing park stay)
+- Polis Department (Polis Department) -> Police Department [localization] (job: police authority issuing order)
+- Turf Cutters' Association (Turf Cutters' Association) -> Green Spaces Committee [transformation] (job: absurd body ratifying order)
+- license on rear axle (license number on their rear axles) -> parking permit [transformation] (job: absurd requirement for park stay)
+- mortality: keep
+- fragrance of flowers (pure air and the fragrance of the flowers and trees) -> mango blossom scent [localization] (job: landlord's romantic view of park)
+- Adam: keep
+- Grady (Grady) -> Gupta [localization] (job: ethnic name in chaotic scene)
+- Jerome (Jerome) -> Jagdish [localization] (job: tenant causing trouble)
+- Murpby (Murpby) -> Mishra [localization] (job: ethnic name in chaotic scene)
+- Oyama: leave out
+- Russian (Russian) -> refugees [transformation] (job: foreign group in chaotic comparison)
+- Russians (Russians) -> outsiders [transformation] (job: foreign group in political comparison)
+- fire escape: keep
+- Isaacstein: keep
+- Murphy Draying Company: keep
+- Patsey: keep
+- whiskey: keep
+- Rosenstein: keep
+- acre: keep
+- automobile drive: keep
+- Tammany: keep
+- beer: keep
+- Mister Depew: keep
+- growler: keep
+- Patsy Rourke: keep
+- yarn socks: keep

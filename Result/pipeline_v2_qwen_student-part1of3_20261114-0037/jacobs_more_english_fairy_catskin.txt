@@ -1,0 +1,101 @@
+STORY: jacobs_more_english_fairy_catskin
+
+== SKELETON ==
+CHARACTERS:
+- Catskin (C1): the youngest daughter; father of C2; husband of C3. Arc: from rejected daughter and servant to recognized noble and wife
+- C2 (C2): the father; daughter of Catskin. Arc: from rejecting daughter to repentant parent
+- C3 (C3): the young lord; wife of Catskin; mother of C4. Arc: from privileged heir to determined suitor and loyal husband
+- C4 (C4): the lady of the castle; son of C3. Arc: from class-conscious noble to accepting mother-in-law
+- C5 (C5): the cook
+- C6 (C6): the henwife
+EVENTS:
+- E1 [jacobs_more_english_fairy_catskin_01] The father rejects his newborn daughter because she is not a son.
+- E2 [jacobs_more_english_fairy_catskin_01] When the daughter is fifteen, the father orders her to marry the first suitor. (because of E1)
+- E3 [jacobs_more_english_fairy_catskin_01] The daughter consults the henwife, who advises her to demand impossible gifts. (because of E2)
+- E4 [jacobs_more_english_fairy_catskin_01] The father gives the daughter a coat of silver cloth, then a coat of beaten gold, then a coat of feathers, then a coat of catskin. (because of E3)
+- E5 [jacobs_more_english_fairy_catskin_01] The daughter puts on the catskin coat, hides her fine dresses, and runs away. (because of E4)
+- E6 [jacobs_more_english_fairy_catskin_02] The daughter arrives at a castle and becomes a scullion, mocked for wearing catskin. (because of E5)
+- E7 [jacobs_more_english_fairy_catskin_02] The cook throws a basin of water in the scullion's face when she expresses a wish to attend the ball. (because of E6)
+- E8 [jacobs_more_english_fairy_catskin_02] The scullion bathes and wears her silver coat to attend the ball, where the young lord falls in love with her. (because of E7)
+- E9 [jacobs_more_english_fairy_catskin_03] The scullion tells the young lord she lives at the sign of the 'Basin of Water' and flees before he can follow. (because of E8)
+- E10 [jacobs_more_english_fairy_catskin_03] The cook breaks a ladle across the scullion's back when she again asks to attend the next ball. (because of E9)
+- E11 [jacobs_more_english_fairy_catskin_03] The scullion wears her golden coat to the second ball, and the young lord dances with her all night. (because of E10)
+- E12 [jacobs_more_english_fairy_catskin_04] The scullion tells the young lord she lives at the sign of the 'Broken Ladle' and flees again. (because of E11)
+- E13 [jacobs_more_english_fairy_catskin_04] The cook breaks a skimmer across the scullion's head when she asks to attend the third ball. (because of E12)
+- E14 [jacobs_more_english_fairy_catskin_04] The scullion wears her feather coat to the third ball, and the young lord follows her and sees her change into catskin. (because of E13)
+- E15 [jacobs_more_english_fairy_catskin_05] The young lord declares he will marry the scullion, but his mother refuses. (because of E14)
+- E16 [jacobs_more_english_fairy_catskin_05] The young lord falls ill and refuses medicine unless it is given by the scullion. (because of E15)
+- E17 [jacobs_more_english_fairy_catskin_05] The doctor tells the lady that her son will die unless she consents to the marriage. (because of E16)
+- E18 [jacobs_more_english_fairy_catskin_05] The scullion appears in her golden coat, and the lady agrees to the marriage. (because of E17)
+- E19 [jacobs_more_english_fairy_catskin_05] The cook insults the child of a beggar woman, triggering the wife's memory of her past. (because of E18)
+- E20 [jacobs_more_english_fairy_catskin_06] The husband finds the wife's father, who repents, and brings him to live with them. (because of E19)
+CONFLICT: A daughter rejected by her father must hide her true identity while seeking love and acceptance, facing cruelty and class prejudice.
+RESOLUTION: The heroine's true worth is revealed through her beauty and virtue, her father repents, and her family is reconciled.
+THEME: True identity and worth cannot be hidden forever, and love triumphs over prejudice and rejection.
+TONE: Fairy-tale wonder with moments of cruelty, resilience, and poetic justice.
+
+== CSIs (32) ==
+scene | span | category | foreignness
+01 | gentleman | social_culture | 2
+01 | fine lands and houses | material_culture | 2
+01 | heir | social_norms | 2
+01 | henwife | social_culture | 3
+01 | coat of silver cloth | material_culture | 3
+01 | coat of beaten gold | material_culture | 3
+01 | feathers of all the birds of the air | material_culture | 3
+01 | pease | ecology | 3
+01 | coat of catskin | material_culture | 3
+01 | ran away into the woods | ecology | 2
+02 | fine castle | material_culture | 3
+02 | lady of the castle | social_culture | 3
+02 | scullion | social_culture | 3
+02 | grand ball | festivals_rituals | 3
+02 | fine lords and ladies | social_culture | 3
+02 | basin of water | material_culture | 2
+02 | crystal waterfall | ecology | 2
+02 | coat of silver cloth | material_culture | 3
+03 | Basin of Water | names | 3
+03 | young lord | social_culture | 3
+03 | lady of the castle | social_culture | 3
+03 | Broken Ladle | names | 3
+04 | Broken Skimmer | names | 3
+04 | skimmer | material_culture | 3
+04 | crystal spring | ecology | 2
+04 | coat of feathers | material_culture | 3
+05 | doctor | institutions | 1
+05 | grand coach | material_culture | 3
+05 | put up at an inn | material_culture | 3
+06 | sate moping and miserable | gestures_habits | 2
+06 | hardened sinner | institutions | 2
+06 | worldly goods | institutions | 2
+
+== PLAN ==
+- gentleman (gentleman) -> Thakur [localization] (job: landed patriarch wanting a male heir)
+- landed estate (fine lands and houses) -> haveli and fields [localization] (job: source of wealth and status)
+- heir: keep
+- henwife (henwife) -> dai [localization] (job: wise woman giving secret counsel)
+- silver cloth coat (coat of silver cloth) -> silver zari lehenga [localization] (job: impossible gift, symbol of beauty)
+- beaten gold coat (coat of beaten gold) -> gold zari lehenga [localization] (job: impossible gift, greater splendour)
+- feather coat (feathers of all the birds of the air; coat of feathers) -> peacock feather chunri [transformation] (job: impossible gift, magical appearance)
+- pease: leave out
+- catskin coat (coat of catskin) -> goatskin ghagra [localization] (job: disguise, object of mockery)
+- woods (ran away into the woods) -> mango grove [localization] (job: place of exile and passage)
+- castle (fine castle) -> haveli [localization] (job: noble residence, site of ball)
+- lady of castle (lady of the castle) -> matriarch [localization] (job: mistress of household)
+- scullion (scullion) -> bachi [localization] (job: lowly kitchen servant)
+- ball (grand ball) -> Holi mela [localization] (job: event where love begins)
+- lords and ladies (fine lords and ladies) -> Thakurs and their wives [localization] (job: elite guests at celebration)
+- basin (basin of water) -> lota [localization] (job: object of cruelty and later sign)
+- waterfall (crystal waterfall) -> stepwell [localization] (job: place of transformation and cleansing)
+- Basin of Water (Basin of Water) -> Sign of the Spilled Lota [transformation] (job: punning address, clue to identity)
+- young lord (young lord) -> young Thakur [localization] (job: noble suitor in love)
+- Broken Ladle (Broken Ladle) -> Sign of the Broken Chammach [transformation] (job: punning address after second injury)
+- Broken Skimmer (Broken Skimmer) -> Sign of the Broken Jhara [transformation] (job: punning address after third injury)
+- skimmer (skimmer) -> jhara [localization] (job: kitchen tool used in violence)
+- spring (crystal spring) -> stepwell [localization] (job: cleansing site before ball)
+- doctor: keep
+- coach (grand coach) -> tonga [localization] (job: vehicle for return journey)
+- inn (put up at an inn) -> dharmashala [localization] (job: temporary lodging near father's home)
+- moping: keep
+- hardened sinner (hardened sinner) -> man burdened by karma [transformation] (job: father's self-accusation and repentance)
+- worldly goods: keep

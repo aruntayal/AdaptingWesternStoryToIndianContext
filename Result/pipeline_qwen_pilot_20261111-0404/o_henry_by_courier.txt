@@ -1,0 +1,107 @@
+STORY: o_henry_by_courier
+
+== SKELETON ==
+CHARACTERS:
+- young lady (C1): the woman who receives a message; former romantic interest of young man. Arc: She moves from cold detachment to emotional reconciliation after learning new information that changes her understanding of a past event.
+- young man (C2): the man sending a message; former romantic interest of young lady. Arc: He shifts from despair and resignation to hope and determination by finding an indirect way to communicate and defend his loyalty.
+- boy (C3): messenger
+EVENTS:
+- E1 [o_henry_by_courier_01] A young woman sits alone on a bench in a park, appearing thoughtful and sad.
+- E2 [o_henry_by_courier_01] A young man walks through the park with a boy carrying his suitcase and notices the woman on the bench. (because of E1)
+- E3 [o_henry_by_courier_01] The young man reacts emotionally upon seeing the woman but continues walking when she does not acknowledge him. (because of E2)
+- E4 [o_henry_by_courier_02] The young man stops, sits on a bench, and instructs the boy to deliver a message to the woman explaining his departure and appealing for justice. (because of E3)
+- E5 [o_henry_by_courier_02] The young man gives the boy a small coin as payment for delivering the message. (because of E4)
+- E6 [o_henry_by_courier_03] The boy approaches the woman and delivers the message in his own words, offering to get help if she feels threatened. (because of E4)
+- E7 [o_henry_by_courier_03] The woman shows mild interest and allows the boy to continue, indicating she knows the man. (because of E6)
+- E8 [o_henry_by_courier_04] The woman responds by sending a message back through the boy, explaining she saw the man with another woman and felt betrayed. (because of E7)
+- E9 [o_henry_by_courier_04] The boy clarifies a word in the message and returns to the man. (because of E8)
+- E10 [o_henry_by_courier_05] The boy delivers the woman's message to the man, describing her belief that he was unfaithful. (because of E8)
+- E11 [o_henry_by_courier_05] The man suddenly remembers something important and pulls a letter from his pocket. (because of E10)
+- E12 [o_henry_by_courier_05] The man gives the letter and another coin to the boy, asking him to deliver it to the woman. (because of E11)
+- E13 [o_henry_by_courier_06] The boy delivers the letter to the woman and encourages her to read it. (because of E12)
+- E14 [o_henry_by_courier_06] The woman reads the letter, which reveals the man was helping another woman who had a medical emergency. (because of E13)
+- E15 [o_henry_by_courier_06] The woman understands her mistake and feels emotional relief. (because of E14)
+- E16 [o_henry_by_courier_06] The woman gives her response to the boy to deliver back to the man. (because of E15)
+- E17 [o_henry_by_courier_06] The boy returns to the man with the woman's message. (because of E16)
+- E18 [o_henry_by_courier_06] The woman's message tells the man she wants him back. (because of E16)
+CONFLICT: The woman believes the man betrayed her ideals of loyalty and truth, but he insists he has been misunderstood and seeks a chance to explain.
+RESOLUTION: The man provides a letter that reveals the truth behind the incident, leading the woman to realize her mistake and welcome him back.
+THEME: Misunderstandings can break relationships, but trust and communication can restore them.
+TONE: Melancholy at first, shifting to hopeful and tender by the end.
+
+== CSIs (36) ==
+scene | span | category | foreignness
+01 | the Park | names | 2
+02 | San Francisco | names | 1
+02 | Alaska moose-hunting expedition | social_culture | 3
+02 | half-dollar | currency_units | 3
+02 | plaid bicycle cap | material_culture | 3
+03 | song and dance | slang_idiom | 2
+03 | Johnny act | slang_idiom | 3
+03 | call a cop | slang_idiom | 2
+03 | spiel | slang_idiom | 3
+03 | bunch of hot air | slang_idiom | 2
+03 | open-air vaudeville | social_culture | 3
+03 | grip | material_culture | 2
+03 | scoop clean out to 'Frisco | slang_idiom | 3
+03 | shoot snow-birds in de Klondike | social_culture | 3
+03 | pink notes | material_culture | 2
+03 | garden gate | material_culture | 2
+03 | put yer wise | slang_idiom | 3
+03 | refereed him out | slang_idiom | 3
+03 | kick at de decision | slang_idiom | 3
+03 | swiped him | slang_idiom | 3
+04 | conservatory | material_culture | 3
+04 | pink oleander | ecology | 2
+04 | juxtaposition | slang_idiom | 3
+04 | propinquity | slang_idiom | 3
+05 | ghost stories | slang_idiom | 2
+05 | soft-soap | slang_idiom | 3
+05 | hot-house | material_culture | 3
+05 | posies | slang_idiom | 2
+05 | squeezing de oder gal to beat de band | slang_idiom | 3
+05 | side-stepped | gestures_habits | 2
+05 | make a sneak for de train | slang_idiom | 3
+05 | silver dollar | currency_units | 3
+06 | Dr. Arnold | names | 1
+06 | Mrs. Waldron’s reception | social_culture | 3
+06 | Robert Ashburton | names | 1
+06 | gratefully yours | gestures_habits | 2
+
+== PLAN ==
+- the Park (the Park) -> Ramakrishna Mission Ashram Park [localization]
+- San Francisco (San Francisco) -> Delhi [localization]
+- moose-hunting expedition: leave out
+- half-dollar (half-dollar) -> ten-rupee coin [localization]
+- bicycle cap (plaid bicycle cap) -> Kullu Cap [localization]
+- song and dance (song and dance) -> film music [transformation]
+- Johnny act: leave out
+- call a cop (call a cop) -> call the police [localization]
+- spiel: leave out
+- bunch of hot air (bunch of hot air) -> empty talk [transformation]
+- open-air vaudeville (open-air vaudeville) -> Nautanki Theatre [localization]
+- grip (grip) -> cloth travel bag [localization]
+- scoop clean out (scoop clean out to 'Frisco) -> left suddenly for Delhi [transformation]
+- shoot snow-birds in Klondike: leave out
+- pink notes (pink notes) -> Brassware Craft [localization]
+- garden gate (garden gate) -> ashram gate [localization]
+- put yer wise: leave out
+- refereed him out: leave out
+- kick at decision: leave out
+- swiped him: leave out
+- conservatory (conservatory) -> Nautanki Theatre [localization]
+- oleander (pink oleander) -> kaner [localization]
+- juxtaposition: leave out
+- propinquity: leave out
+- ghost stories (ghost stories) -> rumors [transformation]
+- soft-soap (soft-soap) -> flattery [transformation]
+- hot-house: leave out
+- posies (posies) -> phool [localization]
+- squeezing to beat the band (squeezing de oder gal to beat de band) -> hugging tightly [transformation]
+- side-stepped: keep
+- make a sneak for train (make a sneak for de train) -> rushed to catch the train [transformation]
+- silver dollar (silver dollar) -> fifty-rupee coin [localization]
+- Dr. Arnold (Dr. Arnold) -> Dr. Verma [localization]
+- reception (Mrs. Waldron’s reception) -> Phool Walon Ki Sair [localization]
+- Robert Ashburton (Robert Ashburton) -> Rahul Mehra [localization]
+- gratefully yours (gratefully yours) -> yours sincerely [transformation]

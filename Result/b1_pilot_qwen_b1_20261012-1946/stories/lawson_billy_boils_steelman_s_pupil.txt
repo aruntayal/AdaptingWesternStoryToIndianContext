@@ -1,0 +1,307 @@
+STORY: lawson_billy_boils_steelman_s_pupil
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b1
+SETTING: S6 · a district town in Uttar Pradesh · present-day
+WORDS: source 1695, adapted 1355   COST: $0.0000
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Here are 4 worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+EXAMPLE 1
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: THE OLD MAN AND HIS GRANDSON
+
+ORIGINAL STORY:
+There was once a very old man, whose eyes had become dim, his ears dull of hearing, his knees trembled, and when he sat at table he could hardly hold the spoon, and spilt the broth upon the table-cloth or let it run out of his mouth. His son and his son’s wife were disgusted at this, so the old grandfather at last had to sit in the corner behind the stove, and they gave him his food in an earthenware bowl, and not even enough of it. And he used to look towards the table with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they brought him a wooden bowl for a few half-pence, out of which he had to eat.
+
+They were once sitting thus when the little grandson of four years old began to gather together some bits of wood upon the ground. ‘What are you doing there?’ asked the father. ‘I am making a little trough,’ answered the child, ‘for father and mother to eat out of when I am big.’
+
+The man and his wife looked at each other for a while, and presently began to cry. Then they took the old grandfather to the table, and henceforth always let him eat with them, and likewise said nothing if he did spill a little of anything.
+
+ADAPTATION:
+TITLE: Dadaji and His Grandson
+
+There was once a very old man in a village in Uttar Pradesh, and everyone called him Dadaji. His eyes had grown dim, his ears dull of hearing, and his knees trembled. When he sat down to eat he could hardly hold the spoon, and he spilt the dal on the mat or let it run out of his mouth. His son and his son's wife were disgusted at this, so at last Dadaji had to sit in a corner near the chulha, and they gave him his food in an old clay bowl, and not even enough of it. He used to look towards the others with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they bought him a battered tin bowl for a few rupees, and he had to eat out of that.
+
+They were sitting like this one day when their little grandson, four years old, began to gather bits of wood and a little mud together on the ground. ‘What are you doing there?’ asked his father. ‘I am making a little trough,’ answered the child, ‘like the one for our buffalo. Papa and Mummy can eat from it when I am big.’
+
+The man and his wife looked at each other for a while, and then they began to cry. They took Dadaji to the mat and seated him between them, and from that day he always ate with them, and nobody said a word if he spilt a little.
+
+EXAMPLE 2
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Real Princess
+
+ORIGINAL STORY:
+There was once a Prince who wished to marry a Princess; but then she must be a real Princess. He travelled all over the world in hopes of finding such a lady; but there was always something wrong. Princesses he found in plenty; but whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a real Princess for his wife.
+
+One evening a fearful tempest arose, it thundered and lightened, and the rain poured down from the sky in torrents: besides, it was as dark as pitch. All at once there was heard a violent knocking at the door, and the old King, the Prince's father, went out himself to open it.
+
+It was a Princess who was standing outside the door. What with the rain and the wind, she was in a sad condition; the water trickled down from her hair, and her clothes clung to her body. She said she was a real Princess.
+
+“Ah! we shall soon see that!” thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead. She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+Upon this bed the Princess was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!”
+
+Now it was plain that the lady must be a real Princess, since she had been able to feel the three little peas through the twenty mattresses and twenty feather beds. None but a real Princess could have had such a delicate sense of feeling.
+
+The Prince accordingly made her his wife; being now convinced that he had found a real Princess. The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+Wasn't this a lady of real delicacy?
+
+ADAPTATION:
+TITLE: The True Rajkumari
+
+There was once a Rajkumar who wished to marry a rajkumari, but she must be a true rajkumari. He travelled through all the kingdoms of the land in the hope of finding such a lady, but there was always something wrong. Rajkumaris he found in plenty, but whether they were true rajkumaris he could not decide, for now one thing and now another seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a true rajkumari for his wife.
+
+One evening a fearful storm broke over the kingdom. It thundered and lightened, the monsoon rain poured down in torrents, and it was as dark as pitch. All at once there was a violent knocking at the palace gate, and the old Raja, the Rajkumar’s father, went out himself to open it.
+
+A young woman was standing outside. What with the rain and the wind she was in a sad condition: the water trickled down from her hair, and her dupatta and her clothes clung to her body. She said she was a true rajkumari.
+
+“Ah! we shall soon see that!” thought the old Rajmata. But she said not a word of what she meant to do. She went quietly into the guest chamber, took all the bedding off the bed, and laid three little peas on the bedstead. Over the peas she piled twenty gaddas, one upon another, and over the gaddas she spread twenty soft razais.
+
+On this bed the young woman was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night. I do not know what was in my bed, but there was something hard under me, and I am black and blue all over. It has hurt me so much!”
+
+Now it was plain that she must be a true rajkumari, since she had felt the three little peas through twenty gaddas and twenty razais. None but a true rajkumari could have such delicate skin.
+
+The Rajkumar accordingly made her his wife, being now sure that he had found a true rajkumari. The three peas were put away in the palace toshakhana, where they can still be seen, unless somebody has lost them.
+
+Was she not a lady of truly delicate feeling?
+
+EXAMPLE 3
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Garage Sale
+
+ORIGINAL STORY:
+Ellie Brooks had been planning the garage sale for two weeks. On Saturday morning she dragged a folding table to the end of the driveway, covered it with a checked cloth, and laid out everything her mother had agreed she could sell: three stuffed bears, a box of paperbacks, a lamp with a crooked shade, and a jar of pencils. She wrote a price on each thing in her neatest handwriting and put a pitcher of lemonade at the end for anyone who stopped. She needed twenty dollars. Her grandfather’s birthday was on Tuesday, and she wanted to buy him the book of bird pictures he had been admiring in the window of the bookshop on Main Street.
+
+By ten o’clock the neighbours were wandering past. Mrs. Pratt bought a bear for a dollar and said the lemonade was a bit sour. A boy from down the street haggled over the paperbacks until Ellie gave in at two dollars. By noon she had fifteen dollars and the cloth was nearly bare.
+
+Then her mother came out of the garage carrying an old record player in a worn brown case. “This was in the wrong box,” she said. “Let’s get it out of the way. Put five dollars on it.”
+
+Ellie did not look at it closely. A man walked up, Mr. Hollis from the corner house, who never smiled and always complained about the leaves from her family’s tree landing on his lawn. He paid the five dollars without a word, tucked the case under his arm, and went home.
+
+That evening Ellie counted her money and found twenty dollars. She did a little dance in the kitchen. Then her mother went pale. “That record player was your grandfather’s,” she said. “He has been looking for it for years.”
+
+The next morning, before breakfast, there was a knock at the door. Mr. Hollis stood on the porch holding the brown case. “I saw a name scratched inside the lid,” he said gruffly. “Thought someone would want it back.” Ellie held out the five dollars, but he would not take them. He left before she could thank him.
+
+ADAPTATION:
+TITLE: Pinki and Nanaji’s Gramophone
+
+Pinki Gupta had been waiting two weeks for the Diwali safai. Every year the storeroom was emptied, and every year Mummy let the children keep the raddi money. This year Pinki needed one hundred and fifty rupees. Nanaji’s birthday fell on Tuesday, and his eyes had grown too weak for the small print of his old Ramcharitmanas. She wanted to buy him the big-print one from the Gita Press shop near the clock tower.
+
+On Saturday she tied the old newspapers into bundles, collected the empty bottles, a broken pressure-cooker lid and a bent table lamp, and stacked her outgrown comics on top. Then she sat on the step to wait.
+
+The kabadiwala came down the lane at eleven, calling “Raddi-wala! Purana saaman!” from his cycle. Rafiq chacha was a thin, unsmiling man who had bought the Guptas’ newspapers for twelve years and complained every time about the stairs. He hung his scale from the verandah hook. “Twelve rupees a kilo,” he said. “Fourteen,” said Pinki, watching the needle as Mummy had taught her. He grunted and wrote six kilos in his notebook. When the bottles and the iron were weighed too, she had seventy rupees.
+
+Then Mummy came out of the storeroom with an old gramophone in a cracked brown case. “This is only taking up space,” she said. “Put it with the iron.” Rafiq chacha turned it over once, weighed it with the rest, counted out eighty rupees without a word, tied the case onto his carrier and pedalled away.
+
+That evening Pinki counted her money twice: exactly one hundred and fifty rupees. She was dancing round the kitchen when Mummy stopped, the rolling pin still in her hand. “That gramophone was Nanaji’s,” she said. “From his wedding. He asked about it only last Holi.”
+
+Next morning, before anyone had had tea, there was a knock. Rafiq chacha stood at the door with the brown case. “There is a name written inside the lid,” he said. “This is not kabad.” Pinki held out his eighty rupees. He would not take them. Mummy would not let him leave empty-handed either, and pressed a box of Diwali mithai into his hands. He took it, grumbled that the stairs got worse every year, and was gone before Pinki could say thank you.
+
+EXAMPLE 4
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Carving Knife
+
+ORIGINAL STORY:
+Every November, Margaret Cole wrote her son the same short letter: dinner at four, the usual table, the usual pie. For three years Daniel had not answered. He had walked out of the family hardware store in Ohio the day his father called his music “a hobby for children,” and he had been playing in a bar band in Chicago ever since.
+
+This year the letter was different. “Your father fell off the ladder in September,” his mother wrote. “He is all right, but his hands shake now. He says he will carve the turkey anyway. He won’t let anyone else do it.”
+
+Daniel read it twice and put it in a drawer.
+
+On Thanksgiving morning the snow came early. The highway was slow, and by the time he turned into the gravel drive the windows were lit and the family was already sitting down. Through the glass he saw his father stand, pick up the carving knife, and set it down again because his hand would not keep still.
+
+His sister Amy saw Daniel first. She did not say anything; she just got up and opened the door. The room went quiet. His mother put her napkin to her mouth.
+
+His father looked at him for a long moment. Then he held out the knife, handle first.
+
+Daniel carved. He made a mess of the first slices, the way his father always said he would, and nobody mentioned it.
+
+When the pie came out they went round the table, as they always did, each saying what they were thankful for. Amy was thankful for her new job. His mother could not finish her sentence. Daniel said he was thankful for the drive.
+
+His father went last. He cleared his throat and looked at his plate.
+
+“I’m thankful the roads were clear,” he said.
+
+The roads had not been clear. Everyone at the table knew exactly what he meant.
+
+ADAPTATION:
+TITLE: Papa’s Daura
+
+Every year, a week before Chhath, Maa sent Manish the same short message: the ghat, the dates, the thekua she would make. For three years Manish had not answered. He had walked out of the family hardware shop in Ballia the day Papa called his singing “naach-gaana for idle boys,” and he had been singing at weddings and stage shows in Delhi ever since.
+
+This year the message was different. “Your Papa fell from the ladder in the shop in Bhado,” Maa said. “He is all right, but his back is weak now. He says he will carry the daura to the ghat anyway. He won’t let anyone else touch it.”
+
+Manish listened to it twice and put the phone face down.
+
+On the day of the evening arghya the Chhath trains were packed to the doors. He stood most of the way from Delhi, and by the time he reached the Ganga ghat the sun was low and the family was already at the water. Through the crowd he saw Papa bend to lift the bamboo daura, heavy with sugarcane, fruit and thekua, and set it down again because his back would not straighten.
+
+His sister Rinki saw Manish first. She did not say anything; she just took his bag. Maa stood in the river with her hands folded and the end of her sari to her mouth.
+
+Papa looked at him for a long moment. Then he stepped back from the daura and nodded at it.
+
+Manish lifted it onto his head. He held it crooked at first, the sugarcane tipping, the way Papa always said he would, and nobody mentioned it.
+
+Next morning, after the dawn arghya, the family sat on the ghat steps sharing thekua, and the relatives asked each of them their news. Rinki had a new job at the bank. Maa could not finish her sentence. Manish said the train had been very crowded.
+
+Papa was asked last. He broke a thekua in half and looked at the river.
+
+“Train was on time this year,” he said.
+
+No train is on time at Chhath. Everyone on the steps knew exactly what he meant.
+
+Now the story to adapt.
+
+Adapt the story below for this cultural setting.
+
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: Steelman's Pupil
+
+STORY:
+Steelman was a hard case, but some said that Smith was harder. Steelman was big and good-looking, and good-natured in his way; he was a spieler, pure and simple, but did things in humorous style. Smith was small and weedy, of the sneak variety; he had a whining tone and a cringing manner. He seemed to be always so afraid you were going to hit him that he would make you want to hit him on that account alone.
+
+Steelman “had” you in a fashion that would make your friends laugh. Smith would “have” you in a way which made you feel mad at the bare recollection of having been taken in by so contemptible a little sneak.
+
+They battled round together in the North Island of Maoriland for a couple of years.
+
+One day Steelman said to Smith:
+
+“Look here, Smithy, you don't know you're born yet. I'm going to take you in hand and teach you.”
+
+And he did. If Smith wouldn't do as Steelman told him, or wasn't successful in cadging, or mugged any game they had in hand, Steelman would threaten to stoush him; and, if the warning proved ineffectual after the second or third time, he would stoush him.
+
+One day, on the track, they came to a place where an old Scottish couple kept a general store and shanty. They camped alongside the road, and Smith was just starting up to the house to beg supplies when Steelman cried:
+
+“Here!--hold on. Now where do you think you're going to?”
+
+“Why, I'm going to try and chew the old party's lug, of course. We'll be out of tucker in a couple of days,” said Smith.
+
+Steelman sat down on a stump in a hopeless, discouraged sort of way.
+
+“It's no use,” he said, regarding Smith with mingled reproach and disgust. “It's no use. I might as well give it best. I can see that it's only waste of time trying to learn you anything. Will I ever be able to knock some gumption into your thick skull? After all the time and trouble and pains I've took with your education, you hain't got any more sense than to go and mug a business like that! When will you learn sense? Hey? After all, I--Smith, you're a born mug!”
+
+He always called Smith a “mug” when he was particularly wild at him, for it hurt Smith more than anything else. “There's only two classes in the world, spielers and mugs--and you're a mug, Smith.”
+
+“What have I done, anyway?” asked Smith helplessly. “That's all I want to know.”
+
+Steelman wearily rested his brow on his hand.
+
+“That will do, Smith,” he said listlessly; “don't say another word, old man; it'll only make my head worse; don't talk. You might, at the very least, have a little consideration for my feelings--even if you haven't for your own interests.” He paused and regarded Smith sadly. “Well, I'll give you another show. I'll stage the business for you.”
+
+He made Smith doff his coat and get into his worst pair of trousers--and they were bad enough; they were hopelessly “gone” beyond the extreme limit of bush decency. He made Smith put on a rag of a felt hat and a pair of “'lastic-sides” which had fallen off a tramp and lain baking and rotting by turns on a rubbish heap; they had to be tied on Smith with bits of rag and string. He drew dark shadows round Smith's eyes, and burning spots on his cheek-bones with some greasepaints he used when they travelled as “The Great Steelman and Smith Combination Star Dramatic Co.” He damped Smith's hair to make it dark and lank, and his face more corpse-like by comparison--in short, he made him up to look like a man who had long passed the very last stage of consumption, and had been artificially kept alive in the interests of science.
+
+“Now you're ready,” said Steelman to Smith. “You left your whare the day before yesterday and started to walk to the hospital at Palmerston. An old mate picked you up dying on the road, brought you round, and carried you on his back most of the way here. You firmly believe that Providence had something to do with the sending of that old mate along at that time and place above all others. Your mate also was hard up; he was going to a job--the first show for work he'd had in nine months--but he gave it up to see you through; he'd give up his life rather than desert a mate in trouble. You only want a couple of shillings or a bit of tucker to help you on to Palmerston. You know you've got to die, and you only want to live long enough to get word to your poor old mother, and die on a bed.
+
+“Remember, they're Scotch up at that house. You understand the Scotch barrack pretty well by now--if you don't it ain't my fault. You were born in Aberdeen, but came out too young to remember much about the town. Your father's dead. You ran away to sea and came out in the _Bobbie Burns_ to Sydney. Your poor old mother's in Aberdeen now--Bruce or Wallace Wynd will do. Your mother might be dead now--poor old soul!--any way, you'll never see her again. You wish you'd never run away from home. You wish you'd been a better son to your poor old mother; you wish you'd written to her and answered her last letter. You only want to live long enough to write home and ask for forgiveness and a blessing before you die. If you had a drop of spirits of some sort to brace you up you might get along the road better. (Put this delicately.) Get the whine out of your voice and breathe with a wheeze--like this; get up the nearest approach to a deathrattle that you can. Move as if you were badly hurt in your wind--like this. (If you don't do it better'n that, I'll stoush you.) Make your face a bit longer and keep your lips dry--don't lick them, you damned fool!-_breathe_ on them; make 'em dry as chips. That's the only decent pair of breeks you've got, and the only shoon. You're a Presbyterian--not a U.P., the Auld Kirk. Your mate would have come up to the house only--well, you'll have to use the stuffing in your head a bit; you can't expect me to do all the brain work. Remember it's consumption you've got--galloping consumption; you know all the symptoms--pain on top of your right lung, bad cough, and night sweats. Something tells you that you won't see the new year--it's a week off Christmas now. And if you come back without anything, I'll blessed soon put you out of your misery.”
+
+Smith came back with about four pounds of shortbread and as much various tucker as they could conveniently carry; a pretty good suit of cast-off tweeds; a new pair of 'lastic-sides from the store stock; two bottles of patent medicine and a black bottle half-full of home-made consumption-cure; also a letter to a hospital-committee man, and three shillings to help him on his way to Palmerston. He also got about half a mile of sympathy, religious consolation, and medical advice which he didn't remember.
+
+“_Now_,” he said, triumphantly, “am I a mug or not?”
+
+Steelman kindly ignored the question. “I _did_ have a better opinion of the Scotch,” he said, contemptuously.
+
+Steelman got on at an hotel as billiard-marker and decoy, and in six months he managed that pub. Smith, who'd been away on his own account, turned up in the town one day clean broke, and in a deplorable state. He heard of Steelman's luck, and thought he was “all right,” so went to his old friend.
+
+Cold type--or any other kind of type--couldn't do justice to Steelman's disgust. To think that this was the reward of all the time and trouble he'd spent on Smith's education! However, when he cooled down, he said:
+
+“Smith, you're a young man yet, and it's never too late to mend. There is still time for reformation. I can't help you now; it would only demoralize you altogether. To think, after the way I trained you, you can't battle round any better'n this! I always thought you were an irreclaimable mug, but I expected better things of you towards the end. I thought I'd make _something_ of you. It's enough to dishearten any man and disgust him with the world. Why! you ought to be a rich man now with the chances and training you had! To think--but I won't talk of that; it has made me ill. I suppose I'll have to give you something, if it's only to get rid of the sight of you. Here's a quid, and I'm a mug for giving it to you. It'll do you more harm than good; and it ain't a friendly thing nor the right thing for me--who always had your welfare at heart--to give it to you under the circumstances. Now, get away out of my sight, and don't come near me till you've reformed. If you do, I'll have to stoush you out of regard for my own health and feelings.”
+
+But Steelman came down in the world again and picked up Smith on the road, and they battled round together for another year or so; and at last they were in Wellington--Steelman “flush” and stopping at an hotel, and Smith stumped, as usual, and staying with a friend. One night they were drinking together at the hotel, at the expense of some mugs whom Steelman was “educating.” It was raining hard. When Smith was going home, he said:
+
+“Look here, Steely, old man. Listen to the rain! I'll get wringing wet going home. You might as well lend me your overcoat to-night. You won't want it, and I won't hurt it.”
+
+And, Steelman's heart being warmed by his successes, he lent the overcoat.
+
+Smith went and pawned it, got glorious on the proceeds, and took the pawn-ticket to Steelman next day.
+
+Smith had reformed.
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+Bade Bhai and Chhote Bhai
+
+======================================================================
+ADAPTED STORY
+======================================================================
+Bade Bhai was a tough character, but some said that Chhote Bhai was tougher. Bade Bhai was tall and broad-shouldered, with a loud laugh and a careless charm—he was a jhagadia, through and through, but he pulled off his tricks with style. Chhote Bhai was small and wiry, the kind who always looked like he was hiding something; he had a whining voice and a habit of ducking his head as if expecting a slap. He seemed so nervous all the time that it made you want to slap him just to see him jump.
+
+Bade Bhai would fool you in a way that left you laughing even after you knew you’d been had. Chhote Bhai would cheat you in a way that made you furious just remembering how you’d been tricked by such a slimy little chhichhor.
+
+They travelled together through the towns of eastern Uttar Pradesh for nearly two years.
+
+One day, Bade Bhai said to Chhote Bhai:
+
+“Sun le, Chhote, tu abhi tak kuchh nahi samjha. Main tujhe sambhale rakhunga, tujhe sikhaunga.”
+
+And he did. If Chhote Bhai didn’t do as he was told, or failed to beg properly, or ruined a scam they were running, Bade Bhai would threaten to thappad maarke nikal denge; and if warnings didn’t work after two or three times, he would.
+
+One afternoon, on the highway near Mau, they came upon a small dukaan run by an old couple from Punjab. The couple lived in a kutiya beside the road, selling biscuits, kerosene and paan. They camped nearby, and Chhote Bhai was just getting up to go beg when Bade Bhai snapped:
+
+“Arre! Ruk jaa. Tu kahan ja raha hai?”
+
+“Khaane ke liye kuchh mangne ja raha hoon,” said Chhote Bhai. “Do din mein sab khatam.”
+
+Bade Bhai sank down on an old cement sack, shaking his head.
+
+“Kuchh nahi hota tera,” he said wearily, looking at Chhote Bhai with disappointment. “Maine itni mehnat ki, par tu toh kabhi nahi sudhrega. Kitni baar samjhaun? Tere dimaag mein dum nahi hai. Tere jaise chhichhor ko koi kya sikha sakta hai? Duniya mein sirf do tarah ke log hote hain—jhagadiye aur chhichhor. Aur tu, Chhote, ek pure chhichhor hai!”
+
+He always called Chhote Bhai a “chhichhor” when he was really angry—it stung more than anything else.
+
+“Maine kya kiya?” asked Chhote Bhai helplessly. “Bas yehi jaanna hai.”
+
+Bade Bhai rested his head in his hands.
+
+“Bas, Chhote,” he said, tired. “Ek shabd bhi mat bol. Mere sir dard ho raha hai. Kam se kam mere mohabbat ka ek khyal toh rakh.” He looked up sadly. “Par theek hai. Ek aur mauka deta hoon. Main khud dikhata hoon.”
+
+He made Chhote Bhai take off his shirt and wear his worst dhoti—one so torn it was barely decent. He made him wear an old lungi full of holes and a torn cap that had been lying in a gutter. He dug out some black grease from a tin he used when they posed as “Bade Bhai and Chhote Bhai’s Great Magic Show” and drew dark circles under Chhote Bhai’s eyes, red spots on his cheeks. He wetted Chhote Bhai’s hair so it stuck to his forehead, made his face look pale and sickly.
+
+“Ab tayyar hai,” said Bade Bhai. “Kal raat tu apne gaon se nikla tha, hospital jaane ke liye. Raaste mein ek purane saathi ne tujhe be-hosh dekha, tujhe jilaya aur apni peeth par bitha kar yahan tak laya. Tu maanta hai ki bhagwan ne hi uss saathi ko wahi time, wahi jagah bheja. Tera saathi bhi pareshan tha—lekin usne apni naukri chhod di tujhe bachane ke liye. Woh tujhe kabhi akela nahi chodta. Tujhe sirf do-teen rupaye chahiye ya kuchh khana, taki tu hospital tak pahunch jaaye. Tu jaanta hai ki tu marne wala hai. Bas itna chahta hai ki apni maa ko khabar pahunche, aur bed par mar jaaye.”
+
+He paused. “Sun le, woh log Punjabi hain. Tu Punjabi bolne mein thoda aaya hua hai—agar nahi hai toh maine kya kiya? Tune Amritsar mein paida hua tha, lekin chhote-pante nikal aaya. Tera baap mar chuka. Tune samundar paar jhoola liya tha, _Baba Punjab_ ke jahaj par. Teri maa abhi bhi Amritsar mein hai—Guru Nanak Pura ke koi gali. Ho sakta hai ab woh bhi mar chuki ho—garib aatma. Par tu use phir kabhi nahi dekh payega. Tune ghar chhodna galat kiya. Tujhe afsos hai. Chahta hai ki je sake toh ghar likh ke maaf maang le, ashirwad le le. Agar tujhe thoda sharbat mil jaye, toh tu thik rahega. (Yeh halka se kehna.) Apni awaaz se rone jaise sur aur saans mein khinakhin kar. Aise chal jaise phainfe mein chot lagi ho. (Agar itna bhi nahi kar paya toh maar dunga.) Muh thoda lamba bana, honth sukhe rakhe—chatka mat, badmash!—saans se gila karna. Yeh tere paas ka ek hi kapda hai, ek hi joota. Tu Shikh hai—nahi koi naye sampradaya, purana panth. Tera saathi dukaan tak nahi aaya—sun, dimaag lagana padega; main har baat nahi bata sakta. Yaad rakh, tu TB ka mariz hai—tez bukhaar, zor ka kaanpna, raat ko paseena. Kuchh kehta hai ki naya saal aane se pehle tu nahi rahenge. Aur agar kuchh nahi laya, toh main tujhe is duniya se hi udhar bhej dunga.”
+
+Chhote Bhai wapas aaya—chaar se panch kilo biscuit, kuchh rotiyan, ek purana tweed ka suit, ek naya jodi elastic-side ke jootiyan dukaan se, do bottle kaunsi medicine, ek kala bottle jisme ghar ka bana hua TB ka ilaaj tha, ek letter hospital ke committee wale ke naam, aur teen rupaye hospital tak pahunchna. Saath mein ek lambi kalaam bhi suna di—sympathy, dua, aur naseehat, jiska usne kuchh yaad bhi nahi rakh.
+
+“Ab toh dekh,” bola Chhote Bhai, jeet ke. “Main chhichhor hoon ya nahi?”
+
+Bade Bhai ne sawaal ko anjaan bana diya. “Punjabi itna bhi nahi hai,” bola woh contempt se.
+
+Bade Bhai ek dhaaba mein billiard marker aur chhapri ban gaya, aur chhe mahine mein wohi dhaaba uske hawale ho gaya. Chhote Bhai, jo apne aap chala gaya tha, ek din be-sahara wapas aaya, bechara, be-rozgaar. Usne suna ki Bade Bhai ko daulat mil gayi, so socha “ab yeh thik hai”, aur apne purane dost ke paas pahuncha.
+
+Bade Bhai ke chehre par gussa itna tez tha ki koi camera na capture kar pata. Sochne laga—yehi hai uski mehnat ka fal? Par thoda thanda hone ke baad, bola:
+
+“Chhote, tu abhi tak jaawaan hai. Sudharne mein der nahi. Abhi waqt hai. Main tujhe ab madad nahi kar sakta—nahi toh tu aur bigad jaayega. Tujhe itni training mili, phir bhi tu itni nakaami hai! Main hamesha socha ki tu ek bekaar chhichhor hai, lekin ant tak acha hoga. Main socha ki tujhmein kuchh ban jaaye. Yehi toh har insaan ko niraash kar deta hai. Sun! Itni sahoolat, itni training, aur tu abhi bhi gareeb? Soch—par ab main nahi bolta. Mere liye bura ho gaya hai. Shayaad tujhe kuchh dena padega, bas tujhe aankhon se hatane ke liye. Yeh lo, ek sau rupaye. Main chhichhor hoon ki de raha hoon. Isse tera nuksan hoga. Yeh dosti ki baat nahi hai, na sahi hai—lekin main hamesha tere bhalai ke liye sochta hoon. Ab chala ja. Mujhe nazar mein mat aana jab tak tu sudharta nahi. Agar aaya toh, apne liye bura hoga—maarunga.”
+
+Lekin baad mein Bade Bhai phir neeche gir gaya, aur raaste mein Chhote Bhai ko mil liya. Ek saal tak dono phir saath chale. Ant mein Lucknow pahunche—Bade Bhai thik-thak, hotel mein thaa, aur Chhote Bhai be-sahara, kisi dost ke ghar.
+
+Ek raat dono hotel mein peele, Bade Bhai ke paise par—kuchh chhichhore jinhe Bade Bhai “sikh raha tha”. Baarish ho rahi thi. Jab Chhote Bhai jaane laga, bola:
+
+“Sun le, Bade Bhai. Sun le baarish! Ghar tak jaate hue bilakul bhig jaunga. Ek raat ke liye apna kothi de de. Tujhe toh nahi chahiye, aur main nahi kharaab karunga.”
+
+Bade Bhai ke dil mein khushi thi, toh usne kothi de di.
+
+Chhote Bhai ne kothi gadhe mein gira di, sharab pe li, aur agle din gadhe ka ticket Bade Bhai ke paas le aaya.
+
+Chhote Bhai sudhara.

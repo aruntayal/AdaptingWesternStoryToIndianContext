@@ -1,0 +1,6 @@
+{
+ "train": {
+  "few_shot_rules_v2": "few_shot_rules_v2_teacher_train_20261118-1730",
+  "hybrid_v2": "hybrid_v2_teacher_train_20261118-1749"
+ }
+}

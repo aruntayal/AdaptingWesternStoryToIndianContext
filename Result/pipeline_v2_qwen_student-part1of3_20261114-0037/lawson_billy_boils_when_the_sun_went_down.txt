@@ -1,0 +1,77 @@
+STORY: lawson_billy_boils_when_the_sun_went_down
+
+== SKELETON ==
+CHARACTERS:
+- Jack (C1): the younger brother; brother of Tom. Arc: moves from hopeful reconciliation to grief and loss
+- Tom (C2): the elder brother; brother of Jack. Arc: moves from stubborn silence to guilt, concern, and self-sacrifice
+- the third mate (C3): a fellow worker
+EVENTS:
+- E1 [lawson_billy_boils_when_the_sun_went_down_01] the younger brother extends his hand in appeal before descending into the shaft
+- E2 [lawson_billy_boils_when_the_sun_went_down_01] the elder brother refuses the gesture and says nothing (because of E1)
+- E3 [lawson_billy_boils_when_the_sun_went_down_01] the third mate and the elder brother lower the younger brother into the shaft (because of E2)
+- E4 [lawson_billy_boils_when_the_sun_went_down_01] the elder brother finds a meal already prepared and sits down to eat but cannot (because of E2)
+- E5 [lawson_billy_boils_when_the_sun_went_down_01] the elder brother recalls the saying about not letting the sun go down on wrath (because of E4)
+- E6 [lawson_billy_boils_when_the_sun_went_down_02] the elder brother starts to go to the claim to reconcile but stops himself and sits down again (because of E5)
+- E7 [lawson_billy_boils_when_the_sun_went_down_02] the elder brother considers that his brother might be worrying alone underground and feels concern (because of E6)
+- E8 [lawson_billy_boils_when_the_sun_went_down_02] the third mate shouts a warning from the top of the shaft
+- E9 [lawson_billy_boils_when_the_sun_went_down_02] the elder brother runs to the shaft upon hearing the shout (because of E8)
+- E10 [lawson_billy_boils_when_the_sun_went_down_02] the diggers realize the shaft has collapsed and the younger brother is trapped (because of E9)
+- E11 [lawson_billy_boils_when_the_sun_went_down_02] the elder brother shouts instructions to the younger brother through the crevice (because of E10)
+- E12 [lawson_billy_boils_when_the_sun_went_down_02] the elder brother orders tools and a fan to dig through the old workings (because of E11)
+- E13 [lawson_billy_boils_when_the_sun_went_down_03] the elder brother digs frantically toward the younger brother without resting (because of E12)
+- E14 [lawson_billy_boils_when_the_sun_went_down_03] the elder brother hears a sound confirming the younger brother is alive (because of E13)
+- E15 [lawson_billy_boils_when_the_sun_went_down_03] the elder brother breaks through and speaks to the younger brother through a hole (because of E14)
+- E16 [lawson_billy_boils_when_the_sun_went_down_04] the elder brother collapses after speaking through the hole and receiving his brother's hand (because of E15)
+- E17 [lawson_billy_boils_when_the_sun_went_down_04] the younger brother gives his hand through the hole as the elder brother asks (because of E15)
+- E18 [lawson_billy_boils_when_the_sun_went_down_04] the elder brother is carried from the drive and sent up the shaft (because of E16)
+- E19 [lawson_billy_boils_when_the_sun_went_down_04] the younger brother is freed and comes to the surface (because of E18)
+- E20 [lawson_billy_boils_when_the_sun_went_down_04] the younger brother kneels by the body of his brother as the sun sets (because of E19)
+CONFLICT: The elder brother's pride and silence prevent reconciliation with his younger brother before a life-threatening accident occurs.
+RESOLUTION: The elder brother risks and ultimately loses his life to save his younger brother, achieving a final, wordless reconciliation through physical contact just before death.
+THEME: Unresolved conflict and delayed reconciliation can lead to irreversible loss, but love and duty may still find expression in action.
+TONE: Somber, reflective, and tragic, with a quiet moral weight.
+
+== CSIs (19) ==
+scene | span | category | foreignness
+01 | shaft | material_culture | 2
+01 | windlass | material_culture | 3
+01 | third mate | social_culture | 3
+01 | tin plate | material_culture | 2
+01 | pint-pot | material_culture | 3
+01 | billy | material_culture | 3
+01 | camp-oven | material_culture | 3
+01 | bacon | taboo | 3
+01 | Let not the sun go down upon your wrath | slang_idiom | 2
+01 | Hebrew--or Chinese--poet | institutions | 2
+02 | kangaroo | ecology | 3
+02 | For Christ's sake | offensive | 2
+02 | diggers | social_culture | 2
+02 | The sides of the shaft were closing in | material_culture | 3
+02 | old workings | material_culture | 3
+02 | fan | material_culture | 3
+03 | bailing | material_culture | 3
+03 | damp clay | ecology | 2
+04 | took off their hats | gestures_habits | 2
+
+== PLAN ==
+- mine shaft (shaft) -> abandoned well [localization] (job: site of work and entrapment)
+- windlass (windlass) -> matka pulley [localization] (job: device to lower and raise worker)
+- third mate (third mate) -> village laborer [transformation] (job: fellow worker assisting in lowering)
+- tin plate (tin plate) -> thali [localization] (job: container for meal)
+- pint-pot (pint-pot) -> lota [localization] (job: drinking vessel)
+- billy (billy) -> handi [localization] (job: container for cooked food near fire)
+- camp-oven (camp-oven) -> angithi with covered handi [localization] (job: retains heat for cooked food)
+- bacon: leave out
+- sun go down on wrath: keep
+- Hebrew or Chinese poet (Hebrew--or Chinese--poet) -> old schoolteacher [transformation] (job: source of moral saying, non-religious)
+- kangaroo (kangaroo) -> bullock-cart horse [transformation] (job: simile for speed and urgency)
+- For Christ's sake (For Christ's sake) -> For God's sake [transformation] (job: exclamation of urgency and distress)
+- diggers (diggers) -> village men [localization] (job: group of workers responding to crisis)
+- shaft closing in (The sides of the shaft were closing in) -> well walls cracking [localization] (job: imminent danger of collapse)
+- old workings (old workings) -> old drainage tunnels [localization] (job: adjacent tunnels for rescue access)
+- mine fan (fan) -> hand fan with motor [localization] (job: device to supply air to trapped man)
+- bailing (bailing) -> bailing with buckets [localization] (job: removing water from shaft)
+- damp clay (damp clay) -> wet earth [localization] (job: material dug through in rescue)
+- took off their hats (took off their hats) -> bowed heads in silence [transformation] (job: gesture of respect at death)
+- Jack (Jack) -> Raju [localization] (job: name of younger brother)
+- Tom (Tom) -> Vijay [localization] (job: name of elder brother)

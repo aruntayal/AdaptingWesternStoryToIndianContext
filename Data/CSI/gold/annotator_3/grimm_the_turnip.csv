@@ -1,0 +1,27 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+grimm_the_turnip_01,soldiers,social_culture,2,Word,Occupation / Soldier,orig_foreignness=2
+grimm_the_turnip_01,pulling off his red coat,material_culture,3,Situation,Military uniform / Red coat,leaving military service; orig_foreignness=4
+grimm_the_turnip_01,turnips,ecology,2,Word,Flora (Brassica rapa / turnip),orig_foreignness=3
+grimm_the_turnip_01,turnip,ecology,2,Word,Flora (Brassica rapa / turnip),giant turnip is the plot object; orig_foreignness=3
+grimm_the_turnip_01,yoked his oxen,social_culture,2,Situation,Farm work / Ox cart,orig_foreignness=2
+grimm_the_turnip_01,give it to the king as a mark of respect,social_norms,2,Situation,Gift to a king / Tribute,orig_foreignness=3
+grimm_the_turnip_01,court,institutions,2,Word,Royal court,orig_foreignness=3
+grimm_the_turnip_01,child of fortune,slang_idiom,2,Word,Idiom / Lucky person,orig_foreignness=3
+grimm_the_turnip_01,your majesty,social_norms,2,Word,Form of address / Monarch,orig_foreignness=2
+grimm_the_turnip_02,he gave him gold and lands and flocks,social_norms,2,Situation,Royal reward / Gift of wealth,orig_foreignness=3
+grimm_the_turnip_02,got together a rich present of gold and fine horses for the king; and thought he must have a much larger gift in return,social_norms,2,Situation,Gift exchange with a king / Expecting a larger return,greed misjudges the custom; orig_foreignness=3
+grimm_the_turnip_02,hired some villains to murder him,social_norms,2,Situation,Hired killers / Sibling envy,orig_foreignness=3
+grimm_the_turnip_02,hang him on a tree,institutions,2,Situation,Legal / Hanging,orig_foreignness=3
+grimm_the_turnip_02,turnip,ecology,2,Word,Flora (Brassica rapa / turnip),giant turnip is the plot object; orig_foreignness=3
+grimm_the_turnip_02,soldier,social_culture,2,Word,Occupation / Soldier,auto-repeat from scene 01
+grimm_the_turnip_03,student,social_culture,2,Word,Occupation / Wandering scholar,rides a nag and sings; orig_foreignness=3
+grimm_the_turnip_03,nag,material_culture,3,Word,Transport / Riding horse,orig_foreignness=4
+grimm_the_turnip_03,sack of wisdom,humour,2,Situation,Trickster tale / Fake wisdom sack,fools the student into taking his place; orig_foreignness=3
+grimm_the_turnip_03,all the learning of the schools,institutions,2,Word,Education / Scholastic learning,orig_foreignness=3
+grimm_the_turnip_03,signs and motions of the heavens and the stars,social_culture,2,Situation,Astrology and astronomy lore,orig_foreignness=3
+grimm_the_turnip_03,the virtues of all simples,social_culture,3,Word,Herbal medicine / Simples,"""simples"" means medicinal herbs; orig_foreignness=5"
+grimm_the_turnip_03,thee,slang_idiom,2,Word,Archaic pronoun,orig_foreignness=3
+grimm_the_turnip_04,sack of wisdom,humour,2,Situation,Trickster tale / Fake wisdom sack,same plot point as scene 03; orig_foreignness=3
+grimm_the_turnip_04,student,social_culture,2,Word,Occupation / Wandering scholar,orig_foreignness=3
+grimm_the_turnip_04,nag,material_culture,3,Word,Transport / Riding horse,orig_foreignness=4
+grimm_the_turnip_04,thee,slang_idiom,2,Word,Archaic pronoun,orig_foreignness=3

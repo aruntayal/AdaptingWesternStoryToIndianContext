@@ -1,0 +1,67 @@
+STORY: saki_beasts_the_unkindest_blow
+
+== SKELETON ==
+CHARACTERS:
+- Duke of Falvertoon (C1): a public figure involved in a high-profile legal case; spouse of Duchess. Arc: decides to take control of his situation by refusing to participate, asserting agency over his own narrative, but ultimately dies before resolution
+- Duchess (C2): the Duke's spouse, co-plaintiff in the legal case; spouse of Duke of Falvertoon. Arc: joins the Duke in a shared decision to resist exploitation, showing unity in defiance
+- Reporter (C3): a journalist seeking information for public consumption. Arc: moves from confidence in the inevitability of the trial to shock and dismay at its potential cancellation
+- C4 (C4): representative of the media and entertainment industry
+- C5 (C5): representative of the government or public authorities
+EVENTS:
+- E1 [saki_beasts_the_unkindest_blow_01] A strike by zoo workers causes a crisis that nearly leads to dangerous animals being released, but the strike ends when workers return out of concern for the animals.
+- E2 [saki_beasts_the_unkindest_blow_02] The public and media shift attention to a high-profile divorce case involving prominent individuals. (because of E1)
+- E3 [saki_beasts_the_unkindest_blow_03] The divorce case gains widespread attention due to its complexity and the number of notable people involved. (because of E2)
+- E4 [saki_beasts_the_unkindest_blow_04] Media organizations invest heavily in coverage, hiring specialists and creating promotional content in anticipation of the trial. (because of E3)
+- E5 [saki_beasts_the_unkindest_blow_05] A reporter interviews the Duke to gather details about his plans for the trial. (because of E4)
+- E6 [saki_beasts_the_unkindest_blow_05] The Duke reveals that he and the Duchess plan to withdraw from the legal proceedings as a form of protest. (because of E5)
+- E7 [saki_beasts_the_unkindest_blow_05] The reporter expresses alarm at the potential economic and social consequences of the withdrawal. (because of E6)
+- E8 [saki_beasts_the_unkindest_blow_05] The Duke explains that he and the Duchess feel exploited by the industry built around their case and demand fair consideration. (because of E6)
+- E9 [saki_beasts_the_unkindest_blow_06] News of the planned withdrawal spreads, causing widespread concern among those who have invested in the trial. (because of E6)
+- E10 [saki_beasts_the_unkindest_blow_06] A conference is held to negotiate terms that would convince the couple to resume the trial. (because of E9)
+- E11 [saki_beasts_the_unkindest_blow_06] The conference succeeds in reaching an agreement for the trial to proceed. (because of E10)
+- E12 [saki_beasts_the_unkindest_blow_06] The Duke dies before the rescheduled trial can take place, rendering the agreement meaningless. (because of E11)
+CONFLICT: The individuals at the center of a high-profile legal case resist participating, challenging the systems and industries that profit from their personal lives.
+RESOLUTION: Although an agreement is reached to resume the trial, the Duke's death prevents it from happening, leaving the conflict unresolved and the system thwarted.
+THEME: Those who are exploited by public spectacle may reclaim power by withdrawing consent, even if success is fleeting or symbolic.
+TONE: Satirical and ironic, with a detached observation of societal obsession and human futility.
+
+== CSIs (18) ==
+scene | span | category | foreignness
+01 | Bluejackets | material_culture | 3
+01 | Regent’s Park | names | 3
+02 | Duke of Falvertoon | names | 3
+02 | Anglian Review | names | 3
+02 | House of Lords | institutions | 3
+02 | Morocco | names | 2
+02 | a little Moor and how much it is | slang_idiom | 3
+03 | Falvertoon | names | 3
+03 | Durbar | festivals_rituals | 2
+03 | the Grand Duchy of Baden | names | 3
+03 | United States of North America | names | 1
+04 | Sicily | names | 2
+04 | Paris | names | 1
+04 | cinematograph | material_culture | 3
+04 | vegetarian sandwiches | material_culture | 2
+05 | syndicate | institutions | 2
+05 | His Grace | social_norms | 3
+06 | social ostracism | social_culture | 3
+
+== PLAN ==
+- Bluejackets (Bluejackets) -> Bandhani kurta [localization]
+- Regent’s Park (Regent’s Park) -> Ramnagar Fort [localization]
+- Duke of Falvertoon (Duke of Falvertoon) -> Rajan Seth [localization]
+- Anglian Review (Anglian Review) -> Prayagraj Samachar [localization]
+- House of Lords: leave out
+- Morocco (Morocco) -> Nepal [localization]
+- a little Moor and how much it is: leave out
+- Falvertoon (Falvertoon) -> Sethganj [localization]
+- Durbar (Durbar) -> family panchayat [transformation]
+- Grand Duchy of Baden: leave out
+- United States of North America (United States of North America) -> overseas investors [globalization]
+- Sicily (Sicily) -> Kashi Vishwanath [localization]
+- Paris (Paris) -> Delhi [localization]
+- cinematograph (cinematograph) -> digital news studio [localization]
+- syndicate (syndicate) -> media cartel [localization]
+- His Grace: leave out
+- social ostracism: keep
+- sandwiches: keep

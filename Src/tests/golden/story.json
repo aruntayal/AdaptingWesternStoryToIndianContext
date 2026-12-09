@@ -1,0 +1,12 @@
+{
+  "id": "s001",
+  "title": "The Monkey and the Wedge",
+  "text": "A monkey pulled a wedge out of a split log.",
+  "source_culture": "western",
+  "scenes": [
+    {
+      "scene_id": "s001_01",
+      "text": "A monkey pulled a wedge out of a split log."
+    }
+  ]
+}

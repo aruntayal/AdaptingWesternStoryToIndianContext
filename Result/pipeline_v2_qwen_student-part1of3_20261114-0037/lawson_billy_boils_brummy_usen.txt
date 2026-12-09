@@ -1,0 +1,109 @@
+STORY: lawson_billy_boils_brummy_usen
+
+== SKELETON ==
+CHARACTERS:
+- the old swagman (C1): a travelling worker. Arc: reveals a hidden past through a subtle gesture
+- Billy Nowlett (C2): a bullock-driver; husband of the bullock-driver's wife. Arc: returns after being falsely reported dead
+- the bullock-driver's wife (C3): a widow in hardship; wife of Billy Nowlett. Arc: learns her husband is alive after receiving money for his supposed death
+- the publican (C4): an innkeeper; father of the publican's daughter; employer of Brummy Usen
+- the publican's daughter (C5): a young woman; daughter of the publican. Arc: mistakenly identifies a corpse based on a memory
+- Brummy Usen (C6): a worker at a sawmill; employee of the publican. Arc: survives being declared dead and fails to prove his identity
+- the publican's wife (C7): wife of the publican; wife of the publican. Arc: holds firm to the truth that the dead man was not Brummy Usen
+EVENTS:
+- E1 [lawson_billy_boils_brummy_usen_01] the travellers meet an old swagman and rest under a tree to talk
+- E2 [lawson_billy_boils_brummy_usen_01] the old swagman says he has been reported dead before (because of E1)
+- E3 [lawson_billy_boils_brummy_usen_02] the bullock-driver's wife receives a five-pound note from the publican for her husband's supposed death
+- E4 [lawson_billy_boils_brummy_usen_02] the bullock-driver returns alive and learns he was reported dead (because of E3)
+- E5 [lawson_billy_boils_brummy_usen_03] a young man is found dead and buried under a tree, but later turns out to have been misidentified
+- E6 [lawson_billy_boils_brummy_usen_04] the publican's daughter remembers a tattoo from watching a worker in the saw-pit
+- E7 [lawson_billy_boils_brummy_usen_04] the inquest identifies the corpse as Brummy Usen based on the tattoo (because of E6)
+- E8 [lawson_billy_boils_brummy_usen_04] the inquest is held while most attendees are drunk and the corpse is badly decomposed (because of E7)
+- E9 [lawson_billy_boils_brummy_usen_04] the real Brummy Usen has a different tattoo than the one on the corpse (because of E7)
+- E10 [lawson_billy_boils_brummy_usen_05] the real Brummy Usen returns and tries to prove he is alive (because of E9)
+- E11 [lawson_billy_boils_brummy_usen_05] the publican's wife recognizes Brummy Usen and insists the dead man was not him (because of E10)
+- E12 [lawson_billy_boils_brummy_usen_05] no one believes Brummy Usen is alive, including the police (because of E11)
+- E13 [lawson_billy_boils_brummy_usen_05] Brummy Usen gives up trying to prove his identity (because of E12)
+- E14 [lawson_billy_boils_brummy_usen_05] Brummy Usen leaves to start a new life (because of E13)
+- E15 [lawson_billy_boils_brummy_usen_05] the old swagman rolls up his sleeve and reveals a tattoo of a woman holding up a branch (because of E14)
+CONFLICT: a man is falsely declared dead and cannot convince others he is alive, despite the truth.
+RESOLUTION: the man abandons attempts to prove his identity and disappears, leaving behind a haunting suggestion of his true self.
+THEME: the fragility of identity and the power of collective belief over truth.
+TONE: reflective, ironic, and subtly unsettling
+
+== CSIs (34) ==
+scene | span | category | foreignness
+01 | swagman | material_culture | 3
+01 | bush | ecology | 3
+01 | 'whaler' | slang_idiom | 3
+01 | smoking tackle | material_culture | 3
+01 | half a crown | currency_units | 3
+02 | bullock-driver | social_culture | 3
+02 | selection | material_culture | 3
+02 | missus | slang_idiom | 2
+02 | publican | institutions | 2
+02 | Coonamble | names | 3
+02 | shanty-keeper | institutions | 3
+02 | five-pound note | currency_units | 3
+02 | digger | social_culture | 3
+03 | Dead Man's Gully | names | 3
+04 | Brummy Usen | names | 3
+04 | Hughison | names | 3
+04 | bushranger | institutions | 3
+04 | Mr S--- | names | 3
+04 | E--- | names | 3
+04 | Robbery Under Arms | names | 3
+04 | inquest | institutions | 2
+04 | justifiable-homicided | institutions | 3
+04 | publican | institutions | 2
+04 | sawmill | material_culture | 2
+04 | tattooed | material_culture | 2
+04 | monkey-jacket | material_culture | 3
+05 | Kent | names | 3
+05 | Yorkshire | names | 3
+05 | bail up | slang_idiom | 3
+05 | barney | slang_idiom | 3
+05 | saw-pit | material_culture | 3
+05 | police | institutions | 1
+05 | dignity | institutions | 2
+05 | station | material_culture | 3
+
+== PLAN ==
+- swagman (swagman) -> a wandering mendicant [localization] (job: travelling worker who introduces theme of false death)
+- bush (bush) -> riverbank scrub [localization] (job: wilderness where people get lost)
+- whaler ('whaler') -> old fakir [transformation] (job: slang for old bushman, adds character)
+- smoking tackle (smoking tackle) -> hookah [localization] (job: item used to smoke, shows habit)
+- half a crown (half a crown) -> fifty rupees [localization] (job: small sum borrowed, shows casual debt)
+- bullock-driver (bullock-driver) -> bullock-cart driver [localization] (job: occupational identity, hauls goods)
+- selection (selection) -> smallholding [localization] (job: small farm where family lives)
+- missus (missus) -> wife [transformation] (job: term for wife, informal)
+- publican (publican) -> teashop owner [localization] (job: innkeeper, employer, gives money)
+- Coonamble (Coonamble) -> Gorakhpur [localization] (job: distant place, adds foreignness)
+- shanty-keeper (shanty-keeper) -> teashop owner [localization] (job: person who sends false report)
+- five-pound note (five-pound note) -> five thousand rupees [localization] (job: sum given to widow, key proof)
+- digger (digger) -> retired farmhand [localization] (job: sympathetic visitor, potential suitor)
+- Dead Man's Gully (Dead Man's Gully) -> abandoned well [localization] (job: place where body found, ominous name)
+- Brummy Usen (Brummy Usen) -> Ramu Kewat [localization] (job: man misidentified as dead)
+- Hughison: leave out
+- bushranger (bushranger) -> alleged thief [transformation] (job: criminal past, adds danger)
+- Mr S--- (Mr S---) -> village elder [localization] (job: authority figure, involved in shooting)
+- E--- (E---) -> Azamgarh [localization] (job: place name, adds vagueness)
+- Robbery Under Arms: leave out
+- inquest: keep
+- justifiable homicide: keep
+- sawmill (sawmill) -> wood workshop [localization] (job: workplace, site of tattoo memory)
+- tattoo (tattooed) -> tattoo [localization] (job: identification mark, key to misID)
+- monkey-jacket (monkey-jacket) -> soiled kurta [transformation] (job: clothing on corpse, adds detail)
+- saw-pit (saw-pit) -> wood workshop [localization] (job: workplace where tattoo seen)
+- Kent (Kent) -> Bundelkhand [localization] (job: origin place, adds foreignness)
+- Yorkshire (Yorkshire) -> Rohilkhand [localization] (job: origin place, adds foreignness)
+- bail up (bail up) -> robbery attempt [transformation] (job: robbery attempt, part of story)
+- barney (barney) -> quarrel [transformation] (job: argument, shows conflict)
+- police: keep
+- dignity: keep
+- station (station) -> railway station [localization] (job: destination, implies journey)
+- Billy (Billy) -> Gopal [localization] (job: name of bullock-driver)
+- English (English) -> village elders [transformation] (job: ethnic group, adds obstinacy)
+- Joe (Joe) -> Chotu [localization] (job: name of young dead man)
+- Lord (Lord) -> God [transformation] (job: exclamation, adds mystery)
+- Nowlett (Nowlett) -> Yadav [localization] (job: surname, part of full name)
+- Swallow (Swallow) -> Kewat [localization] (job: surname, part of full name)

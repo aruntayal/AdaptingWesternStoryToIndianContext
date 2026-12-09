@@ -1,0 +1,127 @@
+STORY: o_henry_the_love_philtre_of_ikey_schoenstein
+
+== SKELETON ==
+CHARACTERS:
+- Ikey Schoenstein (C1): a pharmacist who is in love with a woman; landlady of Mrs. Riddle; woman he loves of Rosy; rival and customer of Chunk McGowan. Arc: moves from passive longing to taking secret action against a rival, then learns his plan failed in an unexpected way
+- Mrs. Riddle (C2): a landlady; mother of Rosy
+- Rosy (C3): a young woman courted by two men; daughter of Mrs. Riddle; object of affection of Ikey Schoenstein; romantic partner of Chunk McGowan
+- Chunk McGowan (C4): a suitor competing for the same woman; customer and friend of Ikey Schoenstein; romantic partner of Rosy. Arc: moves from uncertainty to confidence and success in winning the woman
+EVENTS:
+- E1 [S1] Ikey works as a pharmacist and is known in his neighborhood for his knowledge and advice.
+- E2 [S1] Ikey lives with a landlady and has developed strong feelings for her daughter. (because of E1)
+- E3 [S2] Chunk visits Ikey at the pharmacy and reveals his plan to elope with the woman Ikey loves. (because of E2)
+- E4 [S3] Chunk expresses doubt that the woman will follow through with the elopement and asks Ikey for a substance to influence her feelings. (because of E3)
+- E5 [S4] Ikey pretends to help Chunk by preparing a powder that will cause sleep, not love. (because of E4)
+- E6 [S5] Ikey warns the woman's father about the elopement plan, hoping the father will stop it. (because of E5)
+- E7 [S5] The father plans to use a weapon to stop the suitor if he appears. (because of E6)
+- E8 [S6] Ikey waits overnight for news of the failed elopement but hears nothing. (because of E7)
+- E9 [S6] The next morning, Ikey encounters Chunk, who announces the elopement was successful. (because of E8)
+- E10 [S6] Chunk reveals he did not give the powder to the woman, but instead gave it to her father. (because of E9)
+- E11 [S6] The father fell asleep due to the powder and was unable to stop the elopement. (because of E10)
+CONFLICT: A pharmacist secretly tries to prevent a rival from eloping with the woman they both love by giving the rival a sleeping powder and warning the woman's father, but his plan backfires when the rival uses the powder on the father instead.
+RESOLUTION: The rival successfully elopes with the woman after unknowingly using the sleeping powder on her father, foiling the pharmacist's scheme.
+THEME: Attempts to manipulate love and events through deception often fail in unexpected ways.
+TONE: Ironically humorous with a touch of melancholy
+
+== CSIs (49) ==
+scene | span | category | foreignness
+01 | Blue Light Drug Store | names | 3
+01 | Bowery | names | 3
+01 | First Avenue | names | 3
+01 | ice-cream soda | material_culture | 2
+01 | bonbon | material_culture | 2
+01 | opium | material_culture | 2
+01 | laudanum | material_culture | 3
+01 | paregoric | material_culture | 3
+01 | pill-tile | material_culture | 3
+01 | spatula | material_culture | 1
+01 | calcined magnesia | material_culture | 3
+01 | pasteboard pill-boxes | material_culture | 2
+01 | cough drops | material_culture | 2
+01 | soothing syrups | material_culture | 2
+01 | Ikey Schoenstein | names | 3
+01 | Mrs. Riddle | names | 3
+01 | Rosy | names | 3
+02 | Chunk McGowan | names | 3
+02 | outfielder | social_culture | 3
+02 | iodine | material_culture | 1
+02 | rubber-plastered | material_culture | 2
+02 | Dagoes | offensive | 3
+03 | Harlem | names | 3
+03 | chrysanthemums | material_culture | 2
+03 | pulpit pounder | slang_idiom | 3
+03 | 9.30 | festival_rituals | 2
+03 | $20 a week | currency_units | 3
+04 | Tim Lacy | names | 3
+04 | croaker | slang_idiom | 3
+04 | soda water | material_culture | 2
+04 | ace-high | slang_idiom | 3
+04 | thirty cents | currency_units | 3
+04 | mule team | material_culture | 3
+04 | coaching | social_culture | 3
+04 | running bases | social_culture | 3
+05 | Parvenzano | names | 3
+05 | fire-escape | material_culture | 3
+05 | morphia | material_culture | 3
+05 | grain | currency_units | 3
+05 | sugar of milk | material_culture | 3
+05 | Morpheus | slang_idiom | 3
+05 | backyard Lochinvar | slang_idiom | 3
+05 | shot-gun | material_culture | 3
+05 | ambulance | material_culture | 2
+05 | bridal chaise | material_culture | 3
+06 | Elysium | slang_idiom | 3
+06 | blue kimono | material_culture | 2
+06 | bridge | names | 2
+06 | street car | material_culture | 3
+
+== PLAN ==
+- Blue Light Drug Store (Blue Light Drug Store) -> Surya Pharmacy [localization]
+- Bowery: leave out
+- First Avenue: leave out
+- ice-cream soda (ice-cream soda) -> aam panna [localization]
+- bonbon (bonbon) -> mithai in decorative box [localization]
+- opium (opium) -> poppy husk (doda) [localization]
+- laudanum (laudanum) -> herbal sedative decoction [localization]
+- paregoric (paregoric) -> herbal cough syrup [localization]
+- pill-tile (pill-tile) -> medicine tray [localization]
+- spatula: keep
+- calcined magnesia (calcined magnesia) -> magnesium powder (laxative) [localization]
+- pasteboard pill-boxes (pasteboard pill-boxes) -> cardboard medicine box with local print [localization]
+- cough drops (cough drops) -> herbal lozenges (mishri wafers) [localization]
+- soothing syrups (soothing syrups) -> arq or herbal tonic [localization]
+- Ikey Schoenstein (Ikey Schoenstein) -> Amitabh Shukla [localization]
+- Mrs. Riddle (Mrs. Riddle) -> Sushila Devi [localization]
+- Rosy (Rosy) -> Roshni [localization]
+- Chunk McGowan (Chunk McGowan) -> Chandan Verma [localization]
+- outfielder (outfielder) -> cricket player [transformation]
+- iodine: keep
+- rubber-plastered (rubber-plastered) -> cloth bandage with antiseptic [localization]
+- Dagoes: leave out
+- Harlem: leave out
+- chrysanthemums (chrysanthemums) -> marigold flowers [localization]
+- pulpit pounder (pulpit pounder) -> religious preacher [transformation]
+- wedding time (9.30) -> evening wedding [localization]
+- dollar ($20 a week) -> rupees [localization]
+- Tim Lacy: leave out
+- croaker (croaker) -> quack doctor [transformation]
+- soda water (soda water) -> soda with nimbu [localization]
+- ace-high (ace-high) -> top of the game [transformation]
+- cent (thirty cents) -> rupees and paise [localization]
+- mule team: leave out
+- coaching (coaching) -> tuition [transformation]
+- running bases (running bases) -> playing cricket [transformation]
+- Parvenzano: leave out
+- fire-escape (fire-escape) -> ladder to rooftop [localization]
+- morphia (morphia) -> painkiller injection [localization]
+- grain (grain) -> milligram [localization]
+- sugar of milk (sugar of milk) -> khoya [localization]
+- Morpheus (Morpheus) -> sleep [transformation]
+- Lochinvar (backyard Lochinvar) -> brave lover [transformation]
+- shotgun (shot-gun) -> katta [localization]
+- ambulance (ambulance) -> private ambulance [localization]
+- bridal chaise (bridal chaise) -> doli [localization]
+- Elysium (Elysium) -> heaven [transformation]
+- kimono (blue kimono) -> nightgown [localization]
+- bridge: leave out
+- street car: leave out

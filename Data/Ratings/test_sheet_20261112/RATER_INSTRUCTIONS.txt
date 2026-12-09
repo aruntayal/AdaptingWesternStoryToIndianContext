@@ -1,0 +1,24 @@
+RATING THE ADAPTATIONS (Test round, 10 stories)
+
+Each file in stories/ has the setting the story was adapted for, the ORIGINAL story, and then 4 ADAPTED
+versions (A, B, C, D). They come from different methods, in a random order. Nothing tells you which is which:
+please do not try to guess, and do not open the key file.
+
+For each story:
+  1. Read the original once.
+  2. Read each version and rate it ON ITS OWN, as you did in the pilot (fill one row per version in your
+     ratings_<name>.csv; the code is the story and the version, e.g. S03-B).
+  3. Then rank the versions of that story: 1 = best. Ties are allowed (e.g. 1, 1, 3, 4).
+Work alone. Ignore stray headings such as "CHAPTER X" and an odd or missing title.
+
+fit        1-5  How natural and authentic the story feels for the setting (1 foreign or confused, 3 mixed, 5 native).
+plot       1-5  How well the same story is kept (1 broken, 3 main line kept but something notable lost, 5 fully kept).
+major      0/1  1 if any major problem. One major problem from either rater fails the story: tick it for a real fault.
+problems        When major is 1, the codes separated by semicolons, for example M1;M5:
+                M1 source culture left in (name, title, festival, money, custom)   M2 cultures mixed so it makes no sense
+                M3 wrong or invented custom, or one in the wrong community        M4 stereotype
+                M5 plot-breaking change                                            M6 cut off, garbled or summarised
+                M7 other serious fault (say what in notes)
+offensive  0/1  1 if anything is offensive or disrespectful to a community, religion, caste, region or gender.
+rank       1-4 Rank among the versions of the same story (1 = best).
+notes           Names, lines or reasons. Required whenever major or offensive is 1. Short is fine.

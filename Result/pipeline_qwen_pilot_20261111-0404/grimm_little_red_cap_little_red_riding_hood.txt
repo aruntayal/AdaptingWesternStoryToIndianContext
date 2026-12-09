@@ -1,0 +1,69 @@
+STORY: grimm_little_red_cap_little_red_riding_hood
+
+== SKELETON ==
+CHARACTERS:
+- Little Red-Cap (C1): a young girl; grandchild of grandmother; child of mother. Arc: learns to obey her mother's warnings and becomes cautious after a dangerous experience
+- grandmother (C2): an elderly woman who is ill; grandparent of Little Red-Cap. Arc: is rescued from danger and recovers her health
+- mother (C3): a parent; parent of Little Red-Cap
+- wolf (C4): a predatory animal. Arc: is defeated after attempting to deceive and harm others
+- huntsman (C5): a man who protects others from danger. Arc: acts decisively to save lives and eliminate a threat
+EVENTS:
+- E1 [grimm_little_red_cap_little_red_riding_hood_01] The mother gives Little Red-Cap food to deliver to her ill grandmother and warns her to stay on the path.
+- E2 [grimm_little_red_cap_little_red_riding_hood_02] Little Red-Cap meets a wolf in the woods and tells him where she is going and where her grandmother lives. (because of E1)
+- E3 [grimm_little_red_cap_little_red_riding_hood_02] The wolf convinces Little Red-Cap to leave the path to pick flowers, delaying her journey. (because of E2)
+- E4 [grimm_little_red_cap_little_red_riding_hood_03] The wolf goes ahead to the grandmother's house, enters, and swallows her. (because of E2)
+- E5 [grimm_little_red_cap_little_red_riding_hood_03] The wolf dresses in the grandmother's clothes and lies in her bed to pretend to be her. (because of E4)
+- E6 [grimm_little_red_cap_little_red_riding_hood_03] Little Red-Cap arrives at the house, notices strange things, and is swallowed by the wolf. (because of E3, E5)
+- E7 [grimm_little_red_cap_little_red_riding_hood_04] The huntsman hears the wolf snoring and investigates the house. (because of E6)
+- E8 [grimm_little_red_cap_little_red_riding_hood_04] The huntsman cuts open the wolf's belly and rescues Little Red-Cap and her grandmother. (because of E7)
+- E9 [grimm_little_red_cap_little_red_riding_hood_04] They fill the wolf's belly with stones, and when he wakes and tries to flee, he collapses and dies. (because of E8)
+- E10 [grimm_little_red_cap_little_red_riding_hood_05] Little Red-Cap decides never to leave the path again when warned not to. (because of E9)
+- E11 [grimm_little_red_cap_little_red_riding_hood_05] On another trip, a wolf tries to trick Little Red-Cap again, but she stays on the path and reports the encounter. (because of E10)
+- E12 [grimm_little_red_cap_little_red_riding_hood_05] The grandmother and Little Red-Cap stay silent and do not open the door when the wolf pretends to be Little Red-Cap. (because of E11)
+- E13 [grimm_little_red_cap_little_red_riding_hood_05] The wolf climbs onto the roof to wait for Little Red-Cap to leave. (because of E12)
+- E14 [grimm_little_red_cap_little_red_riding_hood_05] The grandmother has Little Red-Cap fill a trough with water used to boil sausages. (because of E13)
+- E15 [grimm_little_red_cap_little_red_riding_hood_05] The wolf, drawn by the smell, leans too far from the roof, slips, and falls into the trough, where he drowns. (because of E14)
+- E16 [grimm_little_red_cap_little_red_riding_hood_05] Little Red-Cap returns home safely, and no further harm comes to her. (because of E15)
+CONFLICT: A young girl disobeys her mother's warning, leading to danger from a predator who deceives and harms her and her grandmother.
+RESOLUTION: The girl and her grandmother are rescued, the predator is defeated, and the girl learns to follow instructions and stay safe.
+THEME: Disobedience and naivety can lead to danger, but wisdom and caution can prevent harm.
+TONE: Cautionary and moralistic, with moments of tension and relief
+
+== CSIs (17) ==
+scene | span | category | foreignness
+01 | red velvet | material_culture | 2
+01 | cake | material_culture | 2
+01 | wine | material_culture | 3
+01 | half a league | currency_units | 3
+01 | Good morning | gestures_habits | 1
+02 | baking-day | social_culture | 2
+02 | nosegay | material_culture | 3
+02 | sunbeams dancing | slang_idiom | 2
+03 | Lift the latch | material_culture | 3
+03 | drew the curtains | material_culture | 2
+04 | huntsman | social_culture | 3
+04 | scissors | material_culture | 1
+04 | stones | material_culture | 1
+05 | sausages | material_culture | 3
+05 | pail | material_culture | 2
+05 | boiled them | material_culture | 2
+05 | stone trough | material_culture | 3
+
+== PLAN ==
+- red velvet (red velvet) -> red cotton odhni [localization]
+- cake (cake) -> besan ke laddoo [localization]
+- wine (wine) -> kaala kohda sharbat [localization]
+- league (half a league) -> kosh [localization]
+- Good morning (Good morning) -> Namaste [localization]
+- baking-day (baking-day) -> chulha cooking day [localization]
+- nosegay (nosegay) -> gajra of mogra flowers [localization]
+- sunbeams dancing (sunbeams dancing) -> dust motes in sunlight [transformation]
+- latch (Lift the latch) -> wooden bolt [localization]
+- curtains (drew the curtains) -> cotton drape [localization]
+- huntsman (huntsman) -> forest guard [localization]
+- scissors (scissors) -> small iron knife [localization]
+- stones (stones) -> river stones [localization]
+- sausages (sausages) -> sukhe aaloo ke kebab [localization]
+- pail (pail) -> brass lota [localization]
+- boiling sausages (boiled them) -> boiling kebabs in chulha [localization]
+- stone trough (stone trough) -> stone chauka [localization]

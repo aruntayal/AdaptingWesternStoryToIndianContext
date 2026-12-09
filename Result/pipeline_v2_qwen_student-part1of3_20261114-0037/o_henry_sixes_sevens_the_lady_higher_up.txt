@@ -1,0 +1,160 @@
+STORY: o_henry_sixes_sevens_the_lady_higher_up
+
+== SKELETON ==
+CHARACTERS:
+- Liberty (C1): a statue on an island. Arc: gains reassurance about her role and value
+- Diana (C2): a golden statue on a tower. Arc: remains confident and sociable, offers perspective
+EVENTS:
+- E1 [o_henry_sixes_sevens_the_lady_higher_up_01] The city is quiet at midnight, allowing distant sounds to carry clearly.
+- E2 [o_henry_sixes_sevens_the_lady_higher_up_01] The statue on the island gazes seaward, symbolizing a duty to welcome newcomers. (because of E1)
+- E3 [o_henry_sixes_sevens_the_lady_higher_up_02] The golden statue calls out to the island statue, beginning a conversation. (because of E2)
+- E4 [o_henry_sixes_sevens_the_lady_higher_up_02] The island statue complains of a sore throat from tourists and defends her accent as shaped by association. (because of E3)
+- E5 [o_henry_sixes_sevens_the_lady_higher_up_02] The golden statue agrees that environment shapes speech and identity. (because of E4)
+- E6 [o_henry_sixes_sevens_the_lady_higher_up_03] The island statue expresses loneliness and asks about life in the city. (because of E5)
+- E7 [o_henry_sixes_sevens_the_lady_higher_up_03] The golden statue describes the dullness of the city and mocks its social scenes. (because of E6)
+- E8 [o_henry_sixes_sevens_the_lady_higher_up_03] The island statue praises the golden statue's position in lively society. (because of E7)
+- E9 [o_henry_sixes_sevens_the_lady_higher_up_04] The island statue laments the difficulty and futility of her duty to welcome immigrants. (because of E8)
+- E10 [o_henry_sixes_sevens_the_lady_higher_up_04] The golden statue sympathizes with the island statue's isolation and appearance. (because of E9)
+- E11 [o_henry_sixes_sevens_the_lady_higher_up_04] The island statue notices a ship arriving and prepares to fulfill her duty. (because of E10)
+- E12 [o_henry_sixes_sevens_the_lady_higher_up_05] The golden statue turns with the wind and bids farewell to the island statue. (because of E11)
+- E13 [o_henry_sixes_sevens_the_lady_higher_up_05] The golden statue reassures the island statue that her work matters despite initial appearances. (because of E12)
+CONFLICT: The statue on the island feels her role is futile and unappreciated, while the golden statue on the tower represents a more glamorous but less burdened existence.
+RESOLUTION: The golden statue reassures the island statue that her work has lasting value, even if it is not immediately visible.
+THEME: Value and meaning are found not in appearance or recognition, but in enduring purpose and unseen transformation.
+TONE: Wry, conversational, and gently ironic, with a touch of melancholy and warmth.
+
+== CSIs (61) ==
+scene | span | category | foreignness
+01 | New York City | names | 2
+01 | Manhattan | names | 2
+01 | Liberty Island | names | 2
+01 | the Garden | names | 3
+01 | the Square | names | 3
+01 | Dore’s illustrations | names | 3
+01 | Inferno | names | 2
+01 | Diana | names | 2
+01 | Harlem train | names | 3
+01 | Liberty Lighting the World | names | 3
+01 | Standard Oil | names | 3
+01 | Chautauqua | names | 3
+02 | Mrs. Liberty | names | 2
+02 | Miss Diana | names | 2
+02 | Marietta, Ohio | names | 3
+02 | City Hall brogue | slang_idiom | 3
+02 | Dago | offensive | 3
+02 | French Government | institutions | 2
+02 | Dutch city | social_culture | 3
+02 | Olympus | names | 2
+02 | ancient Greek | material_culture | 2
+02 | Coney Island | names | 3
+03 | Paris by Night | names | 3
+03 | roof garden | material_culture | 3
+03 | Café McCann | names | 3
+03 | garsong | slang_idiom | 3
+03 | bohemian crowd | social_culture | 3
+03 | O’Rafferty | names | 2
+03 | downtown merchant | social_culture | 3
+03 | stenographer | social_culture | 3
+03 | Miss De St. Montmorency | names | 3
+03 | cat show | social_culture | 3
+03 | horse show | social_culture | 3
+03 | military tournaments | social_culture | 3
+03 | privates | institutions | 3
+03 | floor-walkers | social_culture | 3
+03 | Sportsmen’s Show | social_culture | 3
+03 | 36, 19, 45 | material_culture | 3
+03 | birch-bark wigwam | material_culture | 3
+03 | Grand Canal of Venice | names | 2
+03 | Vanderbilts | names | 3
+03 | Bernard McFadden | names | 3
+03 | Reverends Dowie and Duss | names | 3
+03 | French ball | social_culture | 3
+03 | Cohens | names | 3
+03 | Robert Emmet-Sangerbund Society | names | 3
+03 | Highland fling | social_culture | 3
+03 | O’Ryan ball | names | 3
+03 | French students | social_culture | 3
+03 | Tyrolean warblers | social_culture | 3
+03 | cake walk | social_culture | 3
+04 | Ellis Island | names | 3
+04 | Narrows | names | 3
+04 | steerage stewards | institutions | 3
+04 | $8.50 | currency_units | 2
+04 | doctor | institutions | 1
+05 | Esopus | names | 3
+05 | gold plank | material_culture | 3
+05 | signing checks | social_culture | 3
+05 | voting the right ticket | institutions | 3
+05 | forty dollars | currency_units | 2
+
+== PLAN ==
+- New York City (New York City) -> Delhi [localization] (job: distant city reference, explains sound carrying)
+- Manhattan (Manhattan) -> Lalita Ghat [localization] (job: location of golden statue)
+- Liberty Island (Liberty Island) -> Ramkund Island [localization] (job: island location of Liberty statue)
+- the Garden (the Garden) -> Sankat Mochan Temple [localization] (job: cultural venue with tower)
+- the Square (the Square) -> Dashashwamedh Ghat [localization] (job: public space with sleepers)
+- Dore (Dore’s illustrations) -> Ravi Varma prints [transformation] (job: artistic reference for grotesque postures)
+- Inferno (Inferno) -> Naraka scenes [transformation] (job: comparison for suffering)
+- Diana (Diana) -> Annapurna [localization] (job: golden statue on tower)
+- Liberty Lighting the World (Liberty Lighting the World) -> Jyoti Prabha [localization] (job: statue's title)
+- Standard Oil (Standard Oil) -> Reliance Industries [localization] (job: corporate power reference)
+- Chautauqua (Chautauqua) -> Katha recital [transformation] (job: cultural education reference)
+- Mrs. Liberty (Mrs. Liberty) -> Jyoti Prabha [localization] (job: name for island statue)
+- Miss Diana (Miss Diana) -> Annapurna [localization] (job: name for golden statue)
+- Marietta Ohio (Marietta, Ohio) -> Gwalior [localization] (job: origin of tourists, accent joke)
+- City Hall brogue (City Hall brogue) -> Khariboli accent [transformation] (job: mocked regional accent)
+- Dago: leave out
+- French Government (French Government) -> British colonial administration [transformation] (job: donor of statue)
+- Dutch city (Dutch city) -> British cantonment [transformation] (job: historical city reference)
+- Olympus (Olympus) -> Kailash [localization] (job: mythical origin reference)
+- ancient Greek (ancient Greek) -> Sanskrit [localization] (job: unintelligible language)
+- Coney Island (Coney Island) -> Ramna Park [localization] (job: amusement reference)
+- Paris by Night (Paris by Night) -> mangal gaur performance [transformation] (job: cabaret-style show)
+- roof garden (roof garden) -> terrace of dharamshala [localization] (job: urban leisure space)
+- Café McCann (Café McCann) -> Ganga Sagar café [localization] (job: bohemian hangout)
+- garsong (garsong) -> bhaiya [transformation] (job: mocked French word)
+- bohemian crowd: keep
+- O’Rafferty (O’Rafferty) -> Ramesh the waiter [localization] (job: angry worker)
+- downtown merchant (downtown merchant) -> cloth shop owner [localization] (job: bourgeois figure)
+- stenographer (stenographer) -> niece [localization] (job: female companion)
+- De St. Montmorency (Miss De St. Montmorency) -> Rani of Ramnagar [localization] (job: aristocratic name)
+- cat show (cat show) -> pigeon race [transformation] (job: absurd social event)
+- horse show (horse show) -> Ramnagar Ramlila procession [localization] (job: social spectacle)
+- military tournaments (military tournaments) -> police parade [transformation] (job: mocked formal display)
+- privates (privates) -> constables [localization] (job: low-ranking soldiers)
+- floor-walkers (floor-walkers) -> shop assistants [localization] (job: store staff, social contrast)
+- Sportsmen’s Show (Sportsmen’s Show) -> mela wrestling pit [transformation] (job: absurd public event)
+- 36 19 45 (36, 19, 45) -> waist 32, chest 40 [transformation] (job: measurements joke)
+- wigwam (birch-bark wigwam) -> dharamshala room [transformation] (job: exotic shelter)
+- Grand Canal Venice (Grand Canal of Venice) -> Ganga ghat [localization] (job: exotic location)
+- Vanderbilts (Vanderbilts) -> Tata family [localization] (job: wealthy elite)
+- Bernard McFadden (Bernard McFadden) -> Yoga guru [localization] (job: fitness guru)
+- Dowie Duss: leave out
+- French ball (French ball) -> Diwali party [transformation] (job: cultural event)
+- Cohens (Cohens) -> Pandit families [localization] (job: ethnic group at event)
+- Robert Emmet-Sangerbund (Robert Emmet-Sangerbund Society) -> youth cultural group [transformation] (job: ethnic society)
+- Highland fling (Highland fling) -> kathak [localization] (job: dance at event)
+- O’Ryan ball (O’Ryan ball) -> Durga Puja ball [transformation] (job: grand social event)
+- French students (French students) -> Nepali students [localization] (job: foreign participants)
+- Tyrolean warblers (Tyrolean warblers) -> Bhojpuri folk singers [transformation] (job: exotic performers)
+- cake walk (cake walk) -> dance-off [transformation] (job: dance contest)
+- Ellis Island (Ellis Island) -> railway migrant camp [transformation] (job: immigration processing)
+- Narrows (Narrows) -> Ganga bend [localization] (job: narrow waterway)
+- steerage (steerage stewards) -> general compartment [localization] (job: poor-class travel)
+- dollar ($8.50; forty dollars) -> rupees [localization] (job: currency reference)
+- doctor: keep
+- Esopus (Esopus) -> Varuna River [localization] (job: river reference)
+- gold plank (gold plank) -> gilded door [transformation] (job: absurd object)
+- signing checks (signing checks) -> signing property papers [transformation] (job: symbol of privilege)
+- voting: keep
+- American (American) -> Indian [localization] (job: national identity)
+- Aunt (Aunt) -> Didi [localization] (job: familiar address)
+- Bay (Bay) -> Ganga [localization] (job: body of water)
+- Englished (Englished) -> Sanskritized Hindi [transformation] (job: mocked language reform)
+- European (European) -> Nepali [localization] (job: origin of ship)
+- Hubbard (Hubbard) -> dhoti-kurta [transformation] (job: outdated clothing)
+- Irish (Irish) -> Bhojpuri [localization] (job: ethnic identity)
+- Seaward (Seaward) -> downstream [localization] (job: direction of gaze)
+- States (States) -> India [localization] (job: national reference)
+- United (United) -> India [localization] (job: part of country name)
+- Harlem: keep

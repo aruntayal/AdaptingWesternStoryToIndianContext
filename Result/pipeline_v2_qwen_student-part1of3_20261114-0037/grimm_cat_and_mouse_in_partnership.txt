@@ -1,0 +1,48 @@
+STORY: grimm_cat_and_mouse_in_partnership
+
+== SKELETON ==
+CHARACTERS:
+- cat (C1): a cat who forms a partnership with a mouse; housemate of mouse. Arc: becomes increasingly deceitful and finally violent
+- mouse (C2): a cautious mouse who trusts the cat; housemate of cat. Arc: loses trust and is ultimately betrayed
+EVENTS:
+- E1 [grimm_cat_and_mouse_in_partnership_01] the cat persuades the mouse to live with her and save food for winter
+- E2 [grimm_cat_and_mouse_in_partnership_01] the cat and the mouse store a pot of fat in a sacred place to keep it safe (because of E1)
+- E3 [grimm_cat_and_mouse_in_partnership_01] the cat lies about being a godmother and eats the top layer of the fat (because of E2)
+- E4 [grimm_cat_and_mouse_in_partnership_01] the cat tells the mouse the false name Top off for the imaginary child (because of E3)
+- E5 [grimm_cat_and_mouse_in_partnership_02] the cat lies again and eats half the pot of fat (because of E4)
+- E6 [grimm_cat_and_mouse_in_partnership_02] the cat tells the mouse the false name Half-done for the second imaginary child (because of E5)
+- E7 [grimm_cat_and_mouse_in_partnership_03] the cat lies a third time and eats all the remaining fat (because of E6)
+- E8 [grimm_cat_and_mouse_in_partnership_03] the cat tells the mouse the false name All-gone for the third imaginary child (because of E7)
+- E9 [grimm_cat_and_mouse_in_partnership_04] the mouse suggests retrieving the stored fat for winter use (because of E8)
+- E10 [grimm_cat_and_mouse_in_partnership_04] the cat and the mouse go to the storage place and find the pot empty (because of E9)
+- E11 [grimm_cat_and_mouse_in_partnership_04] the mouse realizes the cat has eaten the fat through a series of thefts (because of E10)
+- E12 [grimm_cat_and_mouse_in_partnership_04] the cat threatens the mouse to stay silent (because of E11)
+- E13 [grimm_cat_and_mouse_in_partnership_04] the mouse speaks the word All-gone and the cat kills and eats her (because of E12)
+CONFLICT: the cat's greed and deception clash with the mouse's trust and caution
+RESOLUTION: the mouse discovers the truth too late and is killed by the cat
+THEME: trusting the untrustworthy leads to betrayal and destruction
+TONE: darkly ironic with a fatalistic conclusion
+
+== CSIs (10) ==
+scene | span | category | foreignness
+01 | church | institutions | 2
+01 | beneath the altar | institutions | 3
+01 | godmother | social_culture | 2
+01 | hold him over the font | festivals_rituals | 3
+01 | christening | festivals_rituals | 3
+01 | sweet red christening wine | festivals_rituals | 3
+02 | Top off | names | 3
+02 | Crumb-stealer | names | 3
+03 | Half-done | names | 3
+03 | All-gone | names | 3
+
+== PLAN ==
+- church (church) -> temple [localization] (job: a sacred place where theft is unthinkable)
+- altar (beneath the altar) -> beneath the temple lingam [localization] (job: hides the pot in a consecrated, inviolable spot)
+- godmother (godmother) -> kanya daan participant [localization] (job: excuse for cat to leave home)
+- christening (hold him over the font; christening) -> naming ceremony after temple blessing [transformation] (job: event the cat claims to attend)
+- christening wine (sweet red christening wine) -> sweet thandai [localization] (job: tempting drink the cat falsely craves)
+- Top off (Top off) -> Thoda Upar [localization] (job: pun on portion eaten: top layer gone)
+- Half-done (Half-done) -> Adha Gaya [localization] (job: name puns on half the fat eaten)
+- All-gone (All-gone) -> Sab Khatam [localization] (job: name reveals entire fat is eaten)
+- Crumb-stealer: keep

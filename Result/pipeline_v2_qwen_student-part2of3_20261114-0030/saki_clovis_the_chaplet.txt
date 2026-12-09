@@ -1,0 +1,108 @@
+STORY: saki_clovis_the_chaplet
+
+== SKELETON ==
+CHARACTERS:
+- Aristide Saucourt (C1): the chef. Arc: from proud master of his craft to retired recluse after committing a violent act
+- the orchestra leader (C2): the musician
+- Clovis (C3): the storyteller
+- Clovis's friend (C4): the listener
+- C5 (C5): a diner
+EVENTS:
+- E1 [saki_clovis_the_chaplet_01] the storyteller begins recounting a tragic incident involving music and dining
+- E2 [saki_clovis_the_chaplet_02] the chef stands apart from the guests, observing the dinner with intense pride
+- E3 [saki_clovis_the_chaplet_03] the chef has prepared a masterpiece dish that represents the peak of his life's work (because of E2)
+- E4 [saki_clovis_the_chaplet_03] the orchestra begins to play a melody that has been repeated many times already (because of E3)
+- E5 [saki_clovis_the_chaplet_04] the guests recognize the melody and respond with enthusiastic humming and anticipation of applause (because of E4)
+- E6 [saki_clovis_the_chaplet_04] the chef sees that the guests are ignoring his dish completely in favor of the music (because of E5)
+- E7 [saki_clovis_the_chaplet_04] the orchestra leader prepares to play the melody again, signaling an encore (because of E5)
+- E8 [saki_clovis_the_chaplet_05] the chef shouts a violent command to stop the music from being played again (because of E7)
+- E9 [saki_clovis_the_chaplet_05] the orchestra leader defies the chef and asserts his authority to choose the music (because of E8)
+- E10 [saki_clovis_the_chaplet_05] the chef attacks the orchestra leader in a fit of rage (because of E9)
+- E11 [saki_clovis_the_chaplet_05] the chef forces the orchestra leader's head into a tureen of steaming soup (because of E10)
+- E12 [saki_clovis_the_chaplet_05] the guests continue applauding, unaware of the violence occurring nearby (because of E7)
+- E13 [saki_clovis_the_chaplet_05] the orchestra leader dies under ambiguous medical circumstances (because of E11)
+- E14 [saki_clovis_the_chaplet_05] the chef retires completely from public life after the incident (because of E13)
+CONFLICT: the chef's pride in his artistic creation is shattered when guests ignore his masterpiece to celebrate a repetitive, overplayed melody.
+RESOLUTION: the chef violently stops the music by attacking the orchestra leader, leading to the musician's death and the chef's withdrawal from society.
+THEME: the destructive clash between artistic pride and public taste, and the isolation of genius.
+TONE: darkly ironic, with a veneer of detached wit masking underlying violence and tragedy
+
+== CSIs (34) ==
+scene | span | category | foreignness
+01 | restaurant | material_culture | 2
+01 | orchestra | social_culture | 2
+01 | Ice-cream Sailor waltz | slang_idiom | 3
+01 | gala evening | festivals_rituals | 2
+01 | Grand Sybaris Hotel | names | 3
+01 | Amethyst dining-hall | names | 3
+01 | Europe | names | 1
+01 | Jordan Valley | names | 2
+01 | Tchaikowsky | names | 2
+01 | Chopin | names | 2
+01 | nocturnes | social_culture | 3
+01 | Pagliacci | names | 3
+01 | potage St. Germain | material_culture | 3
+02 | wine lists | material_culture | 2
+02 | Minor Prophet | institutions | 3
+02 | Old Testament | institutions | 3
+02 | Monsieur Aristide Saucourt | names | 3
+02 | CHEF | social_culture | 2
+02 | Max | names | 3
+03 | Krupp's | names | 3
+03 | artillery duel | social_culture | 3
+03 | Canetons à la mode d'Amblève | material_culture | 3
+03 | Deux-Sèvres | names | 3
+03 | champignons | material_culture | 3
+03 | Fifteenth Louis | institutions | 3
+03 | Grand Dukes | institutions | 3
+04 | The Chaplet | names | 3
+04 | luncheon | material_culture | 2
+04 | afternoon tea | material_culture | 2
+04 | supper | material_culture | 2
+04 | knife and fork | material_culture | 2
+04 | hand-clappings | gestures_habits | 2
+05 | tureen | material_culture | 3
+05 | waiting staff | social_culture | 2
+
+== PLAN ==
+- restaurant (restaurant) -> haveli dining courtyard [localization] (job: venue for elite dining and cultural display)
+- orchestra (orchestra) -> nautanki troupe [localization] (job: source of repetitive, overfamiliar music)
+- Ice-cream Sailor waltz (Ice-cream Sailor waltz) -> Chunariya rewa rewa [transformation] (job: absurd, overplayed melody)
+- gala evening (gala evening) -> autumn wedding feast [localization] (job: prestigious social gathering)
+- Grand Sybaris Hotel (Grand Sybaris Hotel) -> Sunder Haveli [localization] (job: prestigious, cosmopolitan venue)
+- Amethyst dining-hall (Amethyst dining-hall) -> Chiniya Diwar dining courtyard [localization] (job: named, elegant dining space)
+- Europe (Europe) -> Delhi [transformation] (job: symbol of cosmopolitan prestige)
+- Jordan Valley (Jordan Valley) -> Yamuna bank colonies [transformation] (job: geographic absurdity for comic effect)
+- Tchaikowsky (Tchaikowsky) -> Ravi Shankar [localization] (job: foreign classical reference for pretension)
+- Chopin (Chopin) -> Zakir Hussain [localization] (job: foreign classical reference for pretension)
+- nocturnes (nocturnes) -> raga Yaman [localization] (job: foreign musical form for pretension)
+- Pagliacci (Pagliacci) -> Sundari act [transformation] (job: opera reference for false musical recognition)
+- potage St. Germain (potage St. Germain) -> dals soup [localization] (job: foreign soup as starter)
+- wine lists (wine lists) -> sweetmeat trays [localization] (job: symbol of elite choice and pretension)
+- Minor Prophet (Minor Prophet) -> minor Purana [transformation] (job: obscure religious reference for analogy)
+- Old Testament (Old Testament) -> Puranas [localization] (job: foreign religious text for analogy)
+- Monsieur Aristide Saucourt (Monsieur Aristide Saucourt) -> Vishwanath Sharma [localization] (job: proud, temperamental master chef)
+- CHEF (CHEF) -> master cook [localization] (job: title indicating artistic dominance)
+- Max (Max) -> Ramu [localization] (job: waiter name for social pretension)
+- Krupp's (Krupp's) -> Banaras Metal Works [transformation] (job: industrial metaphor for creative power)
+- artillery duel (artillery duel) -> mela wrestling bout [transformation] (job: military metaphor for high-stakes moment)
+- Canetons à la mode d'Amblève (Canetons à la mode d'Amblève) -> Murgh Awadhi Zafrani [localization] (job: formal name for culinary masterpiece)
+- Deux-Sèvres (Deux-Sèvres) -> Chunar [transformation] (job: exotic French location for provenance)
+- champignons (champignons) -> kaand [localization] (job: exotic ingredient for culinary art)
+- Fifteenth Louis (Fifteenth Louis) -> Nawab of Awadh [transformation] (job: absurd historical reference for pretension)
+- Grand Dukes (Grand Dukes) -> zamindars [localization] (job: aristocratic reference for elite memory)
+- The Chaplet (The Chaplet) -> Chunariya rewa rewa [localization] (job: melody played eleven times, overfamiliar)
+- luncheon (luncheon) -> lunch [localization] (job: earlier meal where melody was played)
+- afternoon tea (afternoon tea) -> chai break [localization] (job: social meal where melody was played)
+- supper (supper) -> dinner [localization] (job: previous evening meal where melody was played)
+- knife and fork (knife and fork) -> spoons [localization] (job: cutlery laid down for clapping)
+- hand-clappings (hand-clappings) -> clapping [localization] (job: audience anticipation of encore)
+- tureen (tureen) -> degchi [localization] (job: container for steaming soup)
+- waiting staff (waiting staff) -> servers [localization] (job: onlookers who fail to intervene)
+- Clovis (Clovis) -> Alok [localization] (job: storyteller recounting the tragedy)
+- Department (Department) -> district [localization] (job: administrative region for provenance)
+- English (English) -> Sanskrit [localization] (job: language reference for linguistic purism)
+- European (European) -> Delhi [transformation] (job: cultural standard of prestige)
+- Hark (Hark) -> Sun [localization] (job: exclamation to draw attention to music)
+- Noh (Noh) -> Nahi [localization] (job: exclamation of defiance or refusal)
+- Saxon (Saxon) -> Vedic [transformation] (job: linguistic purism reference)

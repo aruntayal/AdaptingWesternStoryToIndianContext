@@ -1,0 +1,81 @@
+STORY: o_henry_sixes_sevens_at_arms_with_morpheus
+
+== SKELETON ==
+CHARACTERS:
+- Tom Hopkins (C1): a man who accidentally takes a dangerous dose of a substance; friend of Billy. Arc: goes from careless and impaired to remorseful and motivated to make amends
+- Billy (C2): a friend and medical acquaintance; friend of Tom Hopkins. Arc: goes from calm observer to desperate helper, then to remorseful deceiver who ultimately feels satisfied with the outcome
+- Doctor Gales (C3): an experienced physician
+- the young doctor (C4): a medical resident
+- the girl (C5): a woman from the past who matters to Tom; romantic interest of Tom Hopkins
+EVENTS:
+- E1 [1] Tom visits Billy after a medical call and says he feels unwell.
+- E2 [1] Tom takes what he believes is a harmless substance from a bottle on the shelf. (because of E1)
+- E3 [1] Tom collapses shortly after taking the substance. (because of E2)
+- E4 [1] Billy discovers Tom took a dangerous substance instead of the intended one. (because of E3)
+- E5 [1] Billy calls for help, bringing in another doctor and then an experienced physician. (because of E4)
+- E6 [1] The doctors administer treatment to counteract the effects of the substance. (because of E5)
+- E7 [2] The doctors leave Tom in Billy's care with instructions to keep him awake for an hour. (because of E6)
+- E8 [2] Tom begins to fall asleep despite Billy's attempts to keep him alert. (because of E7)
+- E9 [2] Billy realizes he must stimulate Tom's mind because physical methods fail. (because of E8)
+- E10 [3] Billy decides to provoke Tom emotionally by accusing him of betraying someone he cares about. (because of E9)
+- E11 [3] Billy insults Tom, claiming he abandoned a loyal person for wealth and status. (because of E10)
+- E12 [4] Tom becomes angry and tries to respond, showing signs of mental alertness. (because of E11)
+- E13 [4] Tom falls asleep again despite his anger. (because of E12)
+- E14 [4] Billy continues insulting Tom to keep him awake, intensifying the emotional attack. (because of E13)
+- E15 [5] Tom responds with weak threats but eventually falls into deep sleep. (because of E14)
+- E16 [5] Billy checks Tom's vital signs and confirms he is out of danger, allowing him to sleep. (because of E15)
+- E17 [5] Tom wakes the next morning with no memory of the previous night's events. (because of E16)
+- E18 [5] Tom thanks Billy and reveals he plans to contact the person from his past. (because of E17)
+CONFLICT: A man must stay awake after accidentally taking a dangerous substance, but cannot do so on his own, forcing his friend to use emotional manipulation to keep him conscious.
+RESOLUTION: The friend's deception succeeds in keeping the man alert long enough for the danger to pass, and the man later decides to reconnect with someone he had neglected.
+THEME: Emotional truth can be more effective than physical intervention, and guilt can inspire positive change.
+TONE: Tense and urgent at first, then ironic and reflective, ending with quiet hope.
+
+== CSIs (24) ==
+scene | span | category | foreignness
+01 | Tom Hopkins | names | 1
+01 | medical college | institutions | 2
+01 | therapeutics | institutions | 3
+01 | quinine | material_culture | 2
+01 | elixir of eucalyptus | material_culture | 3
+01 | briars | material_culture | 3
+01 | morphine | material_culture | 2
+01 | Doctor Gales | names | 1
+01 | two squares away | ecology | 3
+01 | citrate of caffeine | material_culture | 3
+01 | strong coffee | material_culture | 2
+01 | kicked | gestures_habits | 3
+02 | Tom Hopkins | names | 1
+02 | couch | material_culture | 2
+02 | Cleopatra’s needle | material_culture | 3
+03 | Tom Hopkins | names | 1
+03 | down South | ecology | 3
+03 | Southern pines | ecology | 3
+03 | Southern gentlemen | social_norms | 3
+04 | Tom Hopkins | names | 1
+04 | Fifth Avenue | names | 1
+05 | Tom Hopkins | names | 1
+05 | telegraph | material_culture | 3
+05 | the little girl | social_norms | 2
+
+== PLAN ==
+- Tom Hopkins (Tom Hopkins) -> Amit Verma [localization]
+- medical college (medical college) -> medical college [localization]
+- therapeutics (therapeutics) -> pharmacology department [localization]
+- quinine (quinine) -> artemisinin-based tablet [localization]
+- elixir of eucalyptus (elixir of eucalyptus) -> adrak wali chai with eucalyptus [localization]
+- briars: leave out
+- morphine (morphine) -> tramadol syrup [localization]
+- Doctor Gales (Doctor Gales) -> Dr. Arvind Mehra [localization]
+- two squares away (two squares away) -> across the ghat road [transformation]
+- citrate of caffeine (citrate of caffeine) -> strong elaichi chai [localization]
+- strong coffee (strong coffee) -> double kaapi [localization]
+- kicked (kicked) -> shoved weakly [transformation]
+- couch (couch) -> jhaula (wooden cot) [localization]
+- Cleopatra’s needle: leave out
+- down South: leave out
+- Southern pines: leave out
+- Southern gentlemen: leave out
+- Fifth Avenue (Fifth Avenue) -> MG Marg [localization]
+- telegraph (telegraph) -> phone call [localization]
+- the little girl (the little girl) -> the woman from his past [transformation]

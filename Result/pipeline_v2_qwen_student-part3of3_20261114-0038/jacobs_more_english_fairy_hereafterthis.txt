@@ -1,0 +1,77 @@
+STORY: jacobs_more_english_fairy_hereafterthis
+
+== SKELETON ==
+CHARACTERS:
+- Jan (C1): a farmer; husband of Mally. Arc: goes from contentment to loss and hardship, then regains prosperity through courage and quick action
+- Mally (C2): the farmer's wife; wife of Jan. Arc: remains unaware of consequences of her actions until the theft, then becomes an active participant in recovery
+- Hereafterthis (C3): a robber. Arc: deceives and steals, then is frightened into retreat
+EVENTS:
+- E1 [jacobs_more_english_fairy_hereafterthis_01] the farmer marries a woman and brings her home
+- E2 [jacobs_more_english_fairy_hereafterthis_01] the farmer asks his wife if she can milk, and she says yes, repeating her mother's habit (because of E1)
+- E3 [jacobs_more_english_fairy_hereafterthis_01] the wife drowns the cows by forcing them into a pond to drink faster (because of E2)
+- E4 [jacobs_more_english_fairy_hereafterthis_02] the farmer asks his wife if she can serve pigs, and she says yes, repeating her mother's habit (because of E3)
+- E5 [jacobs_more_english_fairy_hereafterthis_02] the wife chokes the pigs by forcing their heads into the trough (because of E4)
+- E6 [jacobs_more_english_fairy_hereafterthis_02] the farmer asks his wife if she can bake, and she says yes, repeating her mother's habit (because of E5)
+- E7 [jacobs_more_english_fairy_hereafterthis_02] the wife loses all the meal by letting the wind blow it away to remove bran (because of E6)
+- E8 [jacobs_more_english_fairy_hereafterthis_02] the farmer asks his wife if she can brew, and she says yes, repeating her mother's habit (because of E7)
+- E9 [jacobs_more_english_fairy_hereafterthis_02] the wife loses all the ale by pulling the plug from the barrel and throwing it at a dog (because of E8)
+- E10 [jacobs_more_english_fairy_hereafterthis_03] the wife discovers a bag of groats on the bed and asks the farmer what it is for (because of E9)
+- E11 [jacobs_more_english_fairy_hereafterthis_03] the farmer says the bag is for Hereafterthis (because of E10)
+- E12 [jacobs_more_english_fairy_hereafterthis_03] a robber overhears the conversation and pretends to be Hereafterthis to steal the bag of groats (because of E11)
+- E13 [jacobs_more_english_fairy_hereafterthis_03] the wife gives the bag of groats to the robber, believing he is Hereafterthis (because of E12)
+- E14 [jacobs_more_english_fairy_hereafterthis_04] the farmer learns the bag of groats has been stolen and declares they must search the world for it (because of E13)
+- E15 [jacobs_more_english_fairy_hereafterthis_04] the farmer takes the door off its hinges to use as a bed during their journey (because of E14)
+- E16 [jacobs_more_english_fairy_hereafterthis_04] the couple sleeps in a tree with the door as their bed (because of E15)
+- E17 [jacobs_more_english_fairy_hereafterthis_04] the wife sees robbers emerge from a hill with money, including Hereafterthis with a bag of groats (because of E16)
+- E18 [jacobs_more_english_fairy_hereafterthis_04] the farmer drops the door onto the robbers' table, frightening them into fleeing (because of E17)
+- E19 [jacobs_more_english_fairy_hereafterthis_04] the couple takes the money-bags and returns home (because of E18)
+- E20 [jacobs_more_english_fairy_hereafterthis_04] the farmer buys new animals and the couple lives happily (because of E19)
+CONFLICT: the farmer's wife repeatedly causes disasters through misguided actions, culminating in the theft of their last savings by a robber who exploits a misunderstanding.
+RESOLUTION: the couple recovers stolen wealth by witnessing the robber's hideout and using surprise to scare him and his gang away.
+THEME: perseverance and loyalty in the face of repeated misfortune can lead to restoration and happiness.
+TONE: lighthearted and folkloric, with a forgiving view of folly and a satisfying triumph over deceit
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | Jan | names | 2
+01 | went to church | institutions | 3
+01 | wed | festivals_rituals | 2
+01 | ten red cows | material_culture | 2
+01 | market | social_culture | 2
+02 | bake-y | slang_idiom | 3
+02 | white bread | material_culture | 2
+02 | brew-y | slang_idiom | 3
+02 | ale | material_culture | 3
+02 | barrel | material_culture | 2
+03 | groats | material_culture | 3
+03 | tester | material_culture | 3
+03 | Hereafterthis | names | 3
+03 | Mally | names | 2
+03 | fine gentleman | social_norms | 2
+04 | rent | institutions | 2
+04 | house-door | material_culture | 2
+04 | branches of a tree | material_culture | 2
+04 | long table | material_culture | 2
+04 | fine ladies and gentlemen | social_norms | 2
+
+== PLAN ==
+- Jan (Jan) -> Gopal [localization] (job: male farmer, husband, protagonist)
+- Mally (Mally) -> Lalita [localization] (job: female farmer's wife, causes mishaps)
+- Hereafterthis (Hereafterthis) -> Kalabaz [localization] (job: name overheard and used to deceive)
+- going to church (went to church) -> temple [transformation] (job: wedding location, implies formal union)
+- wedding: keep
+- red cows (ten red cows) -> ten red Desi cows [localization] (job: livestock to be milked, symbol of wealth)
+- market (market) -> weekly haat [localization] (job: place to buy livestock)
+- bake-y (bake-y) -> make roti [transformation] (job: slang for baking, prompts wife's claim)
+- white bread (white bread) -> fresh atta [localization] (job: baked item ruined by wind)
+- brew-y (brew-y) -> make chaas [transformation] (job: slang for brewing, prompts wife's claim)
+- ale (ale) -> chaas [localization] (job: fermented drink ruined by removing plug)
+- barrel (barrel) -> matka [localization] (job: container for drink, plug removed)
+- groats (groats) -> bag of sattu [localization] (job: stored grain, last savings)
+- tester (tester) -> charpai [transformation] (job: bed part where bag is found)
+- fine gentleman (fine gentleman) -> well-dressed sadhu [localization] (job: robber's disguise to appear trustworthy)
+- rent (rent) -> land tax [localization] (job: reason for needing money, raises stakes)
+- door: keep
+- sleeping on tree branches (branches of a tree) -> platform in banyan tree [transformation] (job: couple sleeps on door in tree)
+- table (long table) -> dabba [localization] (job: robbers' table disrupted by falling door)
+- fine ladies and gentlemen (fine ladies and gentlemen) -> dressed as wedding guests [localization] (job: robbers in disguise, appear wealthy)

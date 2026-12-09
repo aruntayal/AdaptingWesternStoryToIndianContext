@@ -1,0 +1,149 @@
+STORY: lawson_billy_boils_steelman_s_pupil
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b0/v2
+SETTING: S6 · a district town in Uttar Pradesh · present-day
+WORDS: source 1695, adapted 1410   COST: $0.0015
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Adapt the story below for this cultural setting.
+
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: Steelman's Pupil
+
+STORY:
+Steelman was a hard case, but some said that Smith was harder. Steelman was big and good-looking, and good-natured in his way; he was a spieler, pure and simple, but did things in humorous style. Smith was small and weedy, of the sneak variety; he had a whining tone and a cringing manner. He seemed to be always so afraid you were going to hit him that he would make you want to hit him on that account alone.
+
+Steelman “had” you in a fashion that would make your friends laugh. Smith would “have” you in a way which made you feel mad at the bare recollection of having been taken in by so contemptible a little sneak.
+
+They battled round together in the North Island of Maoriland for a couple of years.
+
+One day Steelman said to Smith:
+
+“Look here, Smithy, you don't know you're born yet. I'm going to take you in hand and teach you.”
+
+And he did. If Smith wouldn't do as Steelman told him, or wasn't successful in cadging, or mugged any game they had in hand, Steelman would threaten to stoush him; and, if the warning proved ineffectual after the second or third time, he would stoush him.
+
+One day, on the track, they came to a place where an old Scottish couple kept a general store and shanty. They camped alongside the road, and Smith was just starting up to the house to beg supplies when Steelman cried:
+
+“Here!--hold on. Now where do you think you're going to?”
+
+“Why, I'm going to try and chew the old party's lug, of course. We'll be out of tucker in a couple of days,” said Smith.
+
+Steelman sat down on a stump in a hopeless, discouraged sort of way.
+
+“It's no use,” he said, regarding Smith with mingled reproach and disgust. “It's no use. I might as well give it best. I can see that it's only waste of time trying to learn you anything. Will I ever be able to knock some gumption into your thick skull? After all the time and trouble and pains I've took with your education, you hain't got any more sense than to go and mug a business like that! When will you learn sense? Hey? After all, I--Smith, you're a born mug!”
+
+He always called Smith a “mug” when he was particularly wild at him, for it hurt Smith more than anything else. “There's only two classes in the world, spielers and mugs--and you're a mug, Smith.”
+
+“What have I done, anyway?” asked Smith helplessly. “That's all I want to know.”
+
+Steelman wearily rested his brow on his hand.
+
+“That will do, Smith,” he said listlessly; “don't say another word, old man; it'll only make my head worse; don't talk. You might, at the very least, have a little consideration for my feelings--even if you haven't for your own interests.” He paused and regarded Smith sadly. “Well, I'll give you another show. I'll stage the business for you.”
+
+He made Smith doff his coat and get into his worst pair of trousers--and they were bad enough; they were hopelessly “gone” beyond the extreme limit of bush decency. He made Smith put on a rag of a felt hat and a pair of “'lastic-sides” which had fallen off a tramp and lain baking and rotting by turns on a rubbish heap; they had to be tied on Smith with bits of rag and string. He drew dark shadows round Smith's eyes, and burning spots on his cheek-bones with some greasepaints he used when they travelled as “The Great Steelman and Smith Combination Star Dramatic Co.” He damped Smith's hair to make it dark and lank, and his face more corpse-like by comparison--in short, he made him up to look like a man who had long passed the very last stage of consumption, and had been artificially kept alive in the interests of science.
+
+“Now you're ready,” said Steelman to Smith. “You left your whare the day before yesterday and started to walk to the hospital at Palmerston. An old mate picked you up dying on the road, brought you round, and carried you on his back most of the way here. You firmly believe that Providence had something to do with the sending of that old mate along at that time and place above all others. Your mate also was hard up; he was going to a job--the first show for work he'd had in nine months--but he gave it up to see you through; he'd give up his life rather than desert a mate in trouble. You only want a couple of shillings or a bit of tucker to help you on to Palmerston. You know you've got to die, and you only want to live long enough to get word to your poor old mother, and die on a bed.
+
+“Remember, they're Scotch up at that house. You understand the Scotch barrack pretty well by now--if you don't it ain't my fault. You were born in Aberdeen, but came out too young to remember much about the town. Your father's dead. You ran away to sea and came out in the _Bobbie Burns_ to Sydney. Your poor old mother's in Aberdeen now--Bruce or Wallace Wynd will do. Your mother might be dead now--poor old soul!--any way, you'll never see her again. You wish you'd never run away from home. You wish you'd been a better son to your poor old mother; you wish you'd written to her and answered her last letter. You only want to live long enough to write home and ask for forgiveness and a blessing before you die. If you had a drop of spirits of some sort to brace you up you might get along the road better. (Put this delicately.) Get the whine out of your voice and breathe with a wheeze--like this; get up the nearest approach to a deathrattle that you can. Move as if you were badly hurt in your wind--like this. (If you don't do it better'n that, I'll stoush you.) Make your face a bit longer and keep your lips dry--don't lick them, you damned fool!-_breathe_ on them; make 'em dry as chips. That's the only decent pair of breeks you've got, and the only shoon. You're a Presbyterian--not a U.P., the Auld Kirk. Your mate would have come up to the house only--well, you'll have to use the stuffing in your head a bit; you can't expect me to do all the brain work. Remember it's consumption you've got--galloping consumption; you know all the symptoms--pain on top of your right lung, bad cough, and night sweats. Something tells you that you won't see the new year--it's a week off Christmas now. And if you come back without anything, I'll blessed soon put you out of your misery.”
+
+Smith came back with about four pounds of shortbread and as much various tucker as they could conveniently carry; a pretty good suit of cast-off tweeds; a new pair of 'lastic-sides from the store stock; two bottles of patent medicine and a black bottle half-full of home-made consumption-cure; also a letter to a hospital-committee man, and three shillings to help him on his way to Palmerston. He also got about half a mile of sympathy, religious consolation, and medical advice which he didn't remember.
+
+“_Now_,” he said, triumphantly, “am I a mug or not?”
+
+Steelman kindly ignored the question. “I _did_ have a better opinion of the Scotch,” he said, contemptuously.
+
+Steelman got on at an hotel as billiard-marker and decoy, and in six months he managed that pub. Smith, who'd been away on his own account, turned up in the town one day clean broke, and in a deplorable state. He heard of Steelman's luck, and thought he was “all right,” so went to his old friend.
+
+Cold type--or any other kind of type--couldn't do justice to Steelman's disgust. To think that this was the reward of all the time and trouble he'd spent on Smith's education! However, when he cooled down, he said:
+
+“Smith, you're a young man yet, and it's never too late to mend. There is still time for reformation. I can't help you now; it would only demoralize you altogether. To think, after the way I trained you, you can't battle round any better'n this! I always thought you were an irreclaimable mug, but I expected better things of you towards the end. I thought I'd make _something_ of you. It's enough to dishearten any man and disgust him with the world. Why! you ought to be a rich man now with the chances and training you had! To think--but I won't talk of that; it has made me ill. I suppose I'll have to give you something, if it's only to get rid of the sight of you. Here's a quid, and I'm a mug for giving it to you. It'll do you more harm than good; and it ain't a friendly thing nor the right thing for me--who always had your welfare at heart--to give it to you under the circumstances. Now, get away out of my sight, and don't come near me till you've reformed. If you do, I'll have to stoush you out of regard for my own health and feelings.”
+
+But Steelman came down in the world again and picked up Smith on the road, and they battled round together for another year or so; and at last they were in Wellington--Steelman “flush” and stopping at an hotel, and Smith stumped, as usual, and staying with a friend. One night they were drinking together at the hotel, at the expense of some mugs whom Steelman was “educating.” It was raining hard. When Smith was going home, he said:
+
+“Look here, Steely, old man. Listen to the rain! I'll get wringing wet going home. You might as well lend me your overcoat to-night. You won't want it, and I won't hurt it.”
+
+And, Steelman's heart being warmed by his successes, he lent the overcoat.
+
+Smith went and pawned it, got glorious on the proceeds, and took the pawn-ticket to Steelman next day.
+
+Smith had reformed.
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+Steelman's Pupil
+
+======================================================================
+ADAPTED STORY
+======================================================================
+Steelman was a tough one, but people said that Smith was tougher still. Steelman was tall and fair-complexioned, with an easy grin and a way of talking that made others chuckle; he was a fraudster through and through, but carried it off with flair. Smith was short and thin, the kind who looked like he’d been born scheming; his voice had a whine, and he moved like someone expecting a slap. He seemed so desperate for approval that it made you want to cuff him just to shut him up.
+
+Steelman would trick you in a way that left your friends laughing. Smith would cheat you in a manner that made you seethe days later, remembering how such a pitiful little runt had fooled you.
+
+They wandered together across the towns of Uttar Pradesh for nearly two years.
+
+One day Steelman said to Smith:
+
+“Arre, Smithy, tum paise ke asli ma’ne abhi tak nahi samjhe? Main tumhe sikhata hoon.”
+
+And he did. If Smith didn’t follow orders, failed to beg properly, or spoiled a con they were running, Steelman would threaten to beat him; and if warnings didn’t work after two or three tries, he’d deliver the beating himself.
+
+One afternoon, on the dusty road near a small railway town, they came upon a roadside shop run by an elderly Punjabi couple—groceries, tea, cigarettes, and kerosene. They set up camp under a peepal tree nearby. Just as Smith stood up to go beg for food, Steelman snapped:
+
+“Ruk ja! Sun, kidhar jaa raha hai tu?”
+
+“Khaane ki cheez mangne, yaar. Do din mein kuch bachega hi nahi,” said Smith.
+
+Steelman sank down on an old cement sack, looking utterly defeated.
+
+“Bas, chhod de,” he said, staring at Smith with a mix of sorrow and scorn. “Main samajh gaya—tumse kuch nahi ho sakta. Kitni baar sikhaun? Itni mehnat ke baad bhi dimaag nahi chalta? Ek aadmi ko hospital ke liye bhik maangte hue itna bada scene mat dikhao! Kab seekhoge? Hain? Tum toh paida hote hi ek *mug* thi!”
+
+He always called Smith a “mug” when furious—it cut deeper than anything else. “Duniya mein sirf do tarah ke log hote hain—fraud aur mug. Aur tum, Smith, ek pure mug ho.”
+
+“Par maine kya kiya?” asked Smith helplessly. “Sirf yeh jaan na chahta hoon.”
+
+Steelman rubbed his forehead wearily.
+
+“Ab bas, Smith,” he said tiredly. “Ek lafz bhi mat bol, bhai. Dimag dard kar raha hai. Thoda toh mera bhi khayal rakh—agar apne bare mein nahi sochta, toh meri feelings ke bare mein soch.” He paused, eyeing Smith sadly. “Phir bhi ek mauka deta hoon. Scene main sambhalta hoon.”
+
+He made Smith take off his decent shirt and wear his worst kurta—one threadbare, stained, and torn at the shoulder. His pyjama was already in ruins, fit only for a ragpicker’s pile. Steelman gave him a torn Gandhi cap and slippers so cracked they needed twine to stay on. With some stage makeup from their old days pretending to be “The Great Steelman & Smith Magic & Drama Show,” he darkened circles under Smith’s eyes and painted feverish red patches on his cheekbones. He dampened Smith’s hair till it clung flat, making his face look pale and lifeless—like a man clinging to breath after months of tuberculosis.
+
+“Ab tayyar ho,” said Steelman. “Tum kal subah ghar se nikle the, hospital jaa rahe the—Meerut Medical. Raaste mein ek purane saathi ne tumhe behosh dekha, zindagi mein wapas laaya, aur zyada tar raasta tumhe pith pe leke chala. Tumko lagta hai ki Bhagwan ne uss saathi ko wahi, ussi waqt bheja tha. Woh saathi khud garib tha—naukarī ke liye jaa raha tha, pehli naukri thi nau mahine baad—par usne tumhare liye chhod di. Jeetne ke liye bas do-teen rupaye ya thoda khaana chahiye. Tumko pata hai marne wale ho, par bas itna jeena chahte ho ki amma ko khabar pahunche, aur bed pe mar sake.”
+
+“Yaad rakhna, wahan upar Punjabi hain. Punjabi ka andaaz bolna tumhe aata hai—nahi toh mera kya kasoor? Tum Amritsar ke Rajgarh mein paida hue, par itni chhoti umar mein aaye ki kuch yaad nahi. Baap ka intezaal ho chuka. Samundar ke safar mein bhag gaye the aur Sydney wale ship _Baba Ambedkar_ se yahan aaye. Maa abhi bhi Amritsar mein rehti hai—Guru Nanak Lane ya Shaheed Chowk. Ho sakta hai ab tak marr chuki ho—gareebi mein. Par tum use phir kabhi nahi dekh paoge. Pachhtaa rahe ho ki ghar se bhag gaye. Pachhtaa rahe ho ki accha beta nahi bana. Pachhtaa rahe ho ki akhiri khat ka jawab nahi diya. Bas itna jeena chahte ho ki ghar likh sako, maaf maango, aur ashirwad le sako. Agar thodi peg mil jaye, toh raaste mein aasani hogi. (Ye dhire se kaho.) Nas ka sidda sidda awaaz bandh karo, saans ko halka-sa jhatakna do—aisa—saans mein jhatak jaise hawa phansi ho. Chalte waqt aise chalo jaise pet mein dard ho. (Agar aise nahi kiya toh, maar dunga.) Chehra lamba rakho, honth sukhe—lape mat, bewakoof!—*saans* se sukhaao, chipki jaise. Yehi tumhari ek acchi paijama hai aur ek jodi chappal. Tum Arya Samaji ho—na ki RSS wale, seedha purana vichar. Saathi upar nahi aaya kyunki—sun, dimaag thoda istemal kar; har baat main nahi sikhata. Yaad rakhna, TB hai tumhe—tez failta hua; sab lakshan aate hain—dard daahine side, khansi, raat ko paseene. Kuch keh raha hai ki naya saal nahi dekh payenge—abhi Sankranti se ek hafte pehle hai. Aur agar kuch lauta nahi, toh main teri tabiyat bilkul theek kar dunga.”
+
+Smith returned with nearly four kilograms of namkeen, packaged biscuits, and leftover vegetables; a second-hand wool coat and a pair of sturdy pyjamas; a new pair of cheap slippers from the shop’s stock; two bottles of tonic and a dark glass bottle half-filled with homemade herbal cure for cough; plus a letter addressed to a charity doctor in Meerut, and three rupees for the journey. He also got half a kilometer’s worth of religious advice, prayers, and home remedies he couldn’t recall.
+
+“Ab toh batao,” he said proudly, “main mug hoon ya nahin?”
+
+Steelman ignored the question. “Maine Punjabis ke baare mein behtar khayal rakha tha,” he muttered, disgusted.
+
+Later, Steelman got work at a dhaba as a carrom marker and drink promoter, and within six months, he was running the place. Smith, who had vanished on his own, turned up one day broke and in rags. When he heard of Steelman’s success, he thought he’d finally struck gold and went straight to his old friend.
+
+No words could capture Steelman’s horror. To think this was the result of all his effort! But once cooled down, he said:
+
+“Smith, tu abhi young hai, aur sudharne ke liye kabhi der nahi hoti. Abhi bhi waqt hai. Main ab tumhari madad nahi kar sakta—warna tum bilkul bigad jaoge. Kiya, maine itna sikhaya, aur tum itni achhi jagah tak nahi pahunch sakte? Main hamesha samjha tum ek *irrecoverable mug* ho, lekin ant tak kuch toh ban jaoge. Main sochta tha ki _kuch_ banaunga tumhe. Isse zyada koi nashezuda nahi ho sakta. Arre! Tum toh ab ameer bhi ho sakte the itni sahuliyat aur training ke baad! Par chhod, iske bare mein baat mat karo—mera pet kharab ho gaya. Sharminda kar diya tumne. Sun, ek rupiya de raha hoon, aur main ek mug hoon jo tumhe ye de raha hai. Tumhare liye ye nuksandeh hai; aur mujh jaise dost ke liye jo hamesha tumhare fayde ki sochta raha, ye galat kadam hai. Ab jao, mere saamne se hat jao, aur tab tak mat aana jab tak bilkul sudhre nahi. Agar aaya toh, apni sehat aur man ke liye tumhe maarna padega.”
+
+But fate brought Steelman down again. He met Smith on the road once more, and they travelled together another year. Eventually, they reached Kanpur—Steelman flush with cash, staying at a modest hotel, while Smith, broke as ever, crashed with a distant relative. One evening, they drank together at the hotel, funded by a few gullible college boys Steelman was “training.” It poured heavily outside. As Smith prepared to leave, he said:
+
+“Suno, Steely bhai. Mausam dekho! Gila hokar wapas jaana padega. Ek raat ke liye apna overcoat de do. Tumhe zaroorat nahi, aur main use kharab nahi karunga.”
+
+Moved by his luck and the warmth of liquor, Steelman handed over the coat.
+
+Next morning, Smith arrived with a pawn ticket. He had pledged the coat, gone on a drinking spree, and come back not drunk—but changed.
+
+Smith had reformed.

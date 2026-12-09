@@ -1,0 +1,95 @@
+STORY: chekhov_horse_stealers_a_dead_body
+
+== SKELETON ==
+CHARACTERS:
+- Syoma (C1): the older watchman. Arc: remains passive and unchanging, accepting his role without question
+- the young man (C2): the younger watchman. Arc: shifts from dutiful watcher to abandoning his post for money
+- the pilgrim (C3): a traveling religious man; nephew of Mihail Polikarpitch. Arc: moves from fear and avoidance to attempting to bribe his way through discomfort
+- Mihail Polikarpitch (C4): the brickyard foreman; uncle of the pilgrim
+EVENTS:
+- E1 [chekhov_horse_stealers_a_dead_body_01] Two watchmen sit beside a dead body under a tree at night, one working, the other staring into the fire.
+- E2 [chekhov_horse_stealers_a_dead_body_02] The younger watchman scolds the older one for being silent and simple-minded, urging him to think and learn. (because of E1)
+- E3 [chekhov_horse_stealers_a_dead_body_03] An owl's cry startles the younger watchman, and the older one gathers wood for the fire. (because of E2)
+- E4 [chekhov_horse_stealers_a_dead_body_04] A pilgrim sings a religious phrase and approaches the fire, initially fearing horse thieves or heathens.
+- E5 [chekhov_horse_stealers_a_dead_body_04] The pilgrim asks the way to the brickyards and is given directions by the younger watchman. (because of E4)
+- E6 [chekhov_horse_stealers_a_dead_body_05] The pilgrim sees the dead body and is terrified, revealing he is the nephew of the brickyard foreman. (because of E5)
+- E7 [chekhov_horse_stealers_a_dead_body_06] The younger watchman claims the soul of the dead lingers near the body for three days. (because of E6)
+- E8 [chekhov_horse_stealers_a_dead_body_06] The pilgrim offers a small coin for the burial, then decides not to give it, fearing the death was a suicide. (because of E6)
+- E9 [chekhov_horse_stealers_a_dead_body_07] The pilgrim decides he cannot go on alone and begs the watchmen to escort him to the village. (because of E8)
+- E10 [chekhov_horse_stealers_a_dead_body_07] The younger watchman refuses to leave the body unless the older one stays behind. (because of E9)
+- E11 [chekhov_horse_stealers_a_dead_body_07] The older watchman agrees to stay alone by the body. (because of E10)
+- E12 [chekhov_horse_stealers_a_dead_body_07] The pilgrim offers five small coins to the younger watchman for escort, which the younger man accepts. (because of E11)
+- E13 [chekhov_horse_stealers_a_dead_body_07] The younger watchman leaves with the pilgrim, abandoning his duty. (because of E12)
+- E14 [chekhov_horse_stealers_a_dead_body_07] The older watchman closes his eyes and begins to doze beside the body. (because of E13)
+- E15 [chekhov_horse_stealers_a_dead_body_07] The fire grows dim, casting a dark shadow over the dead body. (because of E14)
+CONFLICT: The pilgrim's fear of the dead body conflicts with his need to pass through the night, leading him to try to bribe the watchmen.
+RESOLUTION: The younger watchman abandons his post for money, leaving the simpleton alone with the body as the fire dies.
+THEME: Fear and superstition drive human actions more than duty or compassion.
+TONE: Somber, eerie, and subtly ironic, with a quiet critique of religious pretense and human frailty.
+
+== CSIs (30) ==
+scene | span | category | foreignness
+01 | August | festival_rituals | 1
+01 | mist | ecology | 2
+01 | bye-road | material_culture | 3
+01 | white linen | material_culture | 3
+01 | young oak-tree | ecology | 3
+01 | wooden ikon | material_culture | 3
+01 | watch | social_culture | 3
+01 | peasants | social_norms | 2
+01 | sheepskin | material_culture | 3
+01 | bark shoes | material_culture | 3
+01 | camp-fire | material_culture | 2
+02 | Syoma | names | 3
+02 | Syomushka | names | 3
+03 | owl | ecology | 2
+03 | warm countries | ecology | 2
+03 | crane | ecology | 3
+04 | Ye that love not Zion | slang_idiom | 3
+04 | monkish cassock | material_culture | 3
+04 | broad-brimmed hat | material_culture | 2
+04 | wallet | material_culture | 2
+04 | Feodosy | names | 3
+04 | Makuhinsky Brickyards | names | 3
+04 | Ananova | names | 3
+04 | mile | currency_units | 2
+05 | monastery | institutions | 3
+05 | Mihail Polikarpitch | names | 3
+06 | kopeck | currency_units | 3
+06 | rubles | currency_units | 3
+06 | three hundred miles | currency_units | 2
+07 | five kopecks | currency_units | 3
+
+== PLAN ==
+- August (August) -> November [localization] (job: sets a still, hot night)
+- mist: keep
+- bye-road (bye-road) -> kutcha road [localization] (job: marks a rural path near forest)
+- white linen (white linen) -> white cotton cloth [localization] (job: covers body, signifies ritual purity)
+- oak (young oak-tree) -> pipal tree [localization] (job: provides shade for body)
+- ikon (wooden ikon) -> tulsi mala [localization] (job: religious object on corpse)
+- watch (watch) -> duty of night watch [localization] (job: peasants guarding corpse)
+- peasants (peasants) -> village men [localization] (job: identifies social class of watchmen)
+- sheepskin (sheepskin) -> old woolen shawl [localization] (job: worn by younger watchman)
+- bark shoes (bark shoes) -> rubber chappals [localization] (job: footwear of watchman)
+- camp-fire (camp-fire) -> chulha fire [localization] (job: provides light and warmth)
+- Syoma (Syoma) -> Ghasiram [localization] (job: name of older watchman)
+- Syomushka (Syomushka) -> Ghasi [localization] (job: affectionate form of Syoma)
+- owl: keep
+- warm countries (warm countries) -> southern forests [localization] (job: explains bird migration)
+- crane (crane) -> sarus crane [localization] (job: symbol of sensitivity to cold)
+- Zion (Ye that love not Zion) -> Ram naam [transformation] (job: religious phrase in song)
+- cassock (monkish cassock) -> saffron dhoti [localization] (job: pilgrim's religious garment)
+- broad-brimmed hat (broad-brimmed hat) -> saffron turban [localization] (job: headwear of pilgrim)
+- wallet (wallet) -> cloth jholi [localization] (job: carries pilgrim's belongings)
+- Feodosy (Feodosy) -> Bhushan [localization] (job: pilgrim's name)
+- Makuhinsky Brickyards (Makuhinsky Brickyards) -> Ghatsaari Brickyards [localization] (job: destination of pilgrim)
+- Ananova (Ananova) -> Bela [localization] (job: name of nearby village)
+- mile (mile; three hundred miles) -> kilometre [localization] (job: measures distance)
+- monastery (monastery) -> ashram [localization] (job: pilgrim's destination)
+- Mihail Polikarpitch (Mihail Polikarpitch) -> Ramesh Babu [localization] (job: brickyard foreman, uncle)
+- kopeck (kopeck; five kopecks) -> one-rupee coin [localization] (job: small coin for burial offering)
+- ruble (rubles) -> rupee [localization] (job: unit of larger currency)
+- Aren: leave out
+- Lazarus (Lazarus) -> rich zamindar [transformation] (job: symbol of rich man)
+- Lord (Lord) -> Ram [localization] (job: reference to God)
+- Paradise (Paradise) -> Vaikuntha [localization] (job: afterlife belief)

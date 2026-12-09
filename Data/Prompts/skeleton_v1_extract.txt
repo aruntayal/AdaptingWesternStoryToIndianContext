@@ -1,0 +1,19 @@
+# Prompt skeleton/v1 (frozen). Exported from Src/ for reading; the code is the source.
+# Text in {braces} is filled in at run time.
+
+Write the skeleton of the story below as JSON.
+
+Keep it culture-neutral: say what happens and why in plain terms, not in the story's cultural surface ("a family harvest feast", not "Thanksgiving dinner"; "a small coin", not "a shilling"). Character names go only in the "name" field.
+
+- characters: everyone who acts or matters. id "C1", "C2", ...; role ("the youngest daughter"); relationships to others by id; arc = how they change, or "".
+- events: the plot in order, 6 to 20 events. id "E1", "E2", ...; scene_id = the [scene_id] where it happens; one plain sentence; actors (ids); causes = ids of earlier events that lead to it; key = true if removing it would change the plot.
+- conflict, resolution, theme, tone: one sentence each.
+{lost}
+Reply with JSON only:
+{"characters": [{"id": "C1", "name": "...", "role": "...", "relationships": [{"to": "C2", "relation": "..."}], "arc": "..."}],
+"events": [{"id": "E1", "scene_id": "...", "summary": "...", "actors": ["C1"], "causes": [], "key": true}],
+"conflict": "...", "resolution": "...", "theme": "...", "tone": "..."}
+
+STORY TITLE: {title}
+
+{scenes}

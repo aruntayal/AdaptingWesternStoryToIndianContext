@@ -1,0 +1,147 @@
+STORY: lawson_billy_boils_in_a_dry_season
+
+== SKELETON ==
+CHARACTERS:
+- the sundowner (C1): a wandering worker. Arc: performs a sudden act of survival, then disappears from focus
+- the fettler (C2): a railway worker
+- the shearers (C3): seasonal workers
+- the black tracker (C4): a skilled observer in official clothing
+- the bush liar (C5): a boastful traveler. Arc: is publicly discredited
+- the quiet bushman (C6): a reserved observer. Arc: transforms from passive to assertive by challenging falsehood
+- the woman (C7): a resident of a makeshift home
+- the narrator (C8): an observer on the train. Arc: maintains skeptical distance from romanticized bush life
+EVENTS:
+- E1 [lawson_billy_boils_in_a_dry_season_01] the woman throws out wash-up water from the door of a makeshift home
+- E2 [lawson_billy_boils_in_a_dry_season_01] the fettlers boil a billy over a fire outside their tent
+- E3 [lawson_billy_boils_in_a_dry_season_02] the sundowner slips his swag and drops his billy
+- E4 [lawson_billy_boils_in_a_dry_season_02] the sundowner kills a snake with his stick (because of E3)
+- E5 [lawson_billy_boils_in_a_dry_season_03] the shearers sit on trucks and wool-bales and call out to people on the train
+- E6 [lawson_billy_boils_in_a_dry_season_03] the black tracker appears in a masher uniform and Wellington boots
+- E7 [lawson_billy_boils_in_a_dry_season_04] native industry is represented by three tiles, a chimney-pot, and a length of piping on a slab
+- E8 [lawson_billy_boils_in_a_dry_season_04] the bush liar boasts of exaggerated achievements and unverified offers
+- E9 [lawson_billy_boils_in_a_dry_season_04] the quiet bushman grows restless after hearing the bush liar's claims (because of E8)
+- E10 [lawson_billy_boils_in_a_dry_season_04] the quiet bushman challenges and exposes the bush liar's falsehoods (because of E9)
+- E11 [lawson_billy_boils_in_a_dry_season_04] the narrator sees a long line of camels moving across the sunset (because of E10)
+CONFLICT: The tension between romanticized myths of the Australian bush and the harsh, unembellished reality is embodied in the clash between the boastful liar and the quiet truth-teller.
+RESOLUTION: The quiet bushman publicly dismantles the bush liar's fabrications, restoring a sense of grounded truth.
+THEME: Authenticity and endurance are valued over performance and exaggeration in the unforgiving environment of the bush.
+TONE: Skeptical, observational, and dryly ironic, with a focus on understated realism.
+
+== CSIs (56) ==
+scene | span | category | foreignness
+01 | New South Wales | names | 3
+01 | Bathurst | names | 3
+01 | the bush | ecology | 3
+01 | gums | ecology | 3
+01 | public house | material_culture | 2
+01 | The Railway Hotel | names | 3
+01 | The Railway Stores | names | 3
+01 | school-house on piles | material_culture | 3
+01 | tank | material_culture | 3
+01 | hacks | material_culture | 3
+01 | sundowner | social_culture | 3
+01 | _Bulletin_ | names | 3
+01 | box-bark humpy | material_culture | 3
+01 | fettler's tent | material_culture | 3
+01 | billy | material_culture | 3
+02 | Slop sac suits | material_culture | 3
+02 | flat-brimmed hats | material_culture | 2
+02 | crape round the crown | gestures_habits | 3
+02 | Macquarie | names | 3
+02 | Royal Alfred | material_culture | 3
+02 | billy | material_culture | 3
+02 | tail-coat turned yellow | material_culture | 3
+02 | moleskin trousers | material_culture | 3
+02 | calico patches | material_culture | 2
+02 | straw hat was covered with calico | material_culture | 3
+02 | swag | material_culture | 3
+03 | Nevertire | names | 3
+03 | Byrock | names | 3
+03 | shearers | social_culture | 3
+03 | soft felt hats with straps | material_culture | 3
+03 | black tracker | social_culture | 3
+03 | masher uniform | material_culture | 3
+03 | Wellington boots | material_culture | 2
+03 | square-cuts and stand-up collars | material_culture | 3
+03 | Government Labour Bureau | institutions | 3
+03 | publican | social_culture | 2
+03 | coach-driver | social_culture | 2
+04 | tiles | material_culture | 2
+04 | chimney-pot | material_culture | 2
+04 | slab | material_culture | 3
+04 | out back | ecology | 3
+04 | bush liar | social_culture | 3
+04 | Jim | names | 1
+04 | ball | social_culture | 2
+04 | ten “quid” | currency_units | 3
+04 | Gulf country | ecology | 3
+04 | squatters | institutions | 3
+04 | supers | social_culture | 3
+04 | telegrams | material_culture | 2
+04 | butchering | social_culture | 3
+04 | the ring | social_culture | 2
+04 | Paddy Somebody | names | 3
+04 | shore | slang_idiom | 3
+04 | four hundred sheep in nine hours | social_culture | 3
+04 | camels | ecology | 2
+04 | Bourke | names | 3
+
+== PLAN ==
+- New South Wales (New South Wales) -> Chota Nagpur Plateau [localization] (job: geographic reference to a distant, authentic bush region)
+- Bathurst (Bathurst) -> Prayagraj [localization] (job: named railway town marking a journey point)
+- the bush (the bush) -> the outlands [localization] (job: symbol of remote, untamed frontier life)
+- gums (gums) -> neem trees [localization] (job: visual marker of arid Australian landscape)
+- public house (public house) -> chai dhaba [localization] (job: social hub in a small railway town)
+- The Railway Hotel (The Railway Hotel) -> Railway Lodge [localization] (job: specific name for pub in railway town)
+- The Railway Stores (The Railway Stores) -> Railway Bazaar [localization] (job: named general store in railway town)
+- school-house on piles (school-house on piles) -> mud-walled school [localization] (job: rudimentary school building in remote area)
+- tank (tank) -> hand-pump well [localization] (job: water storage structure in village)
+- hacks (hacks) -> bicycles leaning at chai dhaba [transformation] (job: horses tied outside a pub)
+- sundowner (sundowner) -> migrant worker [localization] (job: wandering laborer at day's end)
+- _Bulletin_ (_Bulletin_) -> Dainik Jagran [localization] (job: periodical read by itinerant worker)
+- box-bark humpy (box-bark humpy) -> kutcha house [localization] (job: makeshift home of poor resident)
+- fettler's tent (fettler's tent) -> railway worker's lean-to [localization] (job: temporary shelter of railway worker)
+- billy (billy) -> lota [localization] (job: metal container for boiling water)
+- Slop sac suits (Slop sac suits) -> faded cotton kurtas [localization] (job: cheap, worn clothing of laborers)
+- flat-brimmed hats (flat-brimmed hats) -> gamchha on head [localization] (job: headwear of rural workers)
+- crape round the crown (crape round the crown) -> black thread in gamchha [transformation] (job: mourning symbol on hat)
+- Macquarie (Macquarie) -> Gomti River [localization] (job: river crossed by train)
+- Royal Alfred (Royal Alfred) -> Charminar [localization] (job: brand name on tobacco pouch)
+- tail-coat turned yellow (tail-coat turned yellow) -> yellowed dhoti [localization] (job: worn, discolored formal coat)
+- moleskin trousers (moleskin trousers) -> patched lungi [localization] (job: durable work pants with patches)
+- calico patches (calico patches) -> cloth patches on lungi [localization] (job: visible fabric repairs on clothing)
+- straw hat covered with calico (straw hat was covered with calico) -> gamchha over head [localization] (job: improvised sun protection)
+- swag (swag) -> cloth bundle [localization] (job: bundle carried by itinerant worker)
+- Nevertire (Nevertire) -> Chitrakoot [localization] (job: place name indicating dry region)
+- Byrock (Byrock) -> Mirzapur [localization] (job: location where shearers appear)
+- shearers (shearers) -> sugarcane cutters [localization] (job: seasonal workers on trucks)
+- soft felt hats with straps (soft felt hats with straps) -> turbans with cloth ties [localization] (job: distinctive headwear of shearers)
+- black tracker (black tracker) -> railway security officer [localization] (job: skilled observer in official uniform)
+- masher uniform (masher uniform) -> railway security uniform [localization] (job: distinctive official clothing)
+- Wellington boots (Wellington boots) -> rubber chappals [localization] (job: durable footwear in wet conditions)
+- square-cuts and stand-up collars (square-cuts and stand-up collars) -> stiff-collared shirts [localization] (job: formal attire of rare travelers)
+- Government Labour Bureau (Government Labour Bureau) -> employment exchange [localization] (job: employment agency for the unemployed)
+- publican (publican) -> dhaba owner [localization] (job: pub owner dealing with job seekers)
+- coach-driver (coach-driver) -> auto-rickshaw driver [localization] (job: transport worker dealing with travelers)
+- tiles (tiles) -> terracotta tiles [localization] (job: symbol of local industry)
+- chimney-pot (chimney-pot) -> clay kiln stack [localization] (job: architectural sign of industry)
+- slab (slab) -> mud platform [localization] (job: foundation for industrial display)
+- out back (out back) -> deep countryside [localization] (job: remote, authentic rural region)
+- bush liar (bush liar) -> boastful traveler [localization] (job: boastful traveler with false claims)
+- Jim (Jim) -> Ramu [localization] (job: name of the bush liar)
+- ball (ball) -> village mela wrestling pit [transformation] (job: social event where liar claims to have fought)
+- quid (ten “quid”) -> five hundred rupees [localization] (job: currency unit in false claim)
+- Gulf country (Gulf country) -> Dubai [localization] (job: distant, exotic location in lies)
+- squatters (squatters) -> sugar mill owners [localization] (job: landowners offering jobs)
+- supers (supers) -> contract supervisors [localization] (job: foremen or managers on stations)
+- telegrams (telegrams) -> job offer SMS [localization] (job: written proof of job offers)
+- butchering (butchering) -> sugarcane loading [localization] (job: skill falsely claimed to be learned quickly)
+- the ring (the ring) -> kusti [localization] (job: reference to boxing or fighting)
+- Paddy Somebody (Paddy Somebody) -> Hari Singh [localization] (job: famous fighter in liar's tale)
+- shore (shore) -> cut [transformation] (job: slang for shearing sheep)
+- shearing rate (four hundred sheep in nine hours) -> two acres in a day [localization] (job: impressive work speed in lie)
+- camels: keep
+- Bourke (Bourke) -> Jaunpur [localization] (job: town name announced on journey)
+- Adam (Adam) -> Nag Devta [transformation] (job: biblical reference to snake's origin)
+- Australia: keep
+- Tom: keep

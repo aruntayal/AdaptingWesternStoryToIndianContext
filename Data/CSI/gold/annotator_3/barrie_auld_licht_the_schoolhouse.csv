@@ -1,0 +1,81 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+barrie_auld_licht_the_schoolhouse_01,THRUMS,names,3,Word,Place name / Fictional Scottish town,Barrie's name for Kirriemuir; orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_01,THE AULD LICHT KIRK,institutions,3,Word,Religion / Scottish Presbyterian sect and church,Scots dialect; strict dissenting sect; orig_foreignness=5
+barrie_auld_licht_the_schoolhouse_01,THE OLD DOMINIE,social_culture,3,Word,Occupation / Scottish schoolmaster,Scots word for schoolmaster; orig_foreignness=5
+barrie_auld_licht_the_schoolhouse_01,CREE QUEERY AND MYSY DROLLY,names,3,Word,Personal names / Scots nicknames,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_01,T'NOWHEAD'S BELL,names,3,Word,Personal name / Scots farm name,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_01,DAVIT LUNAN'S,names,3,Word,Personal name / Scots form of David,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_01,"""BURAL""",slang_idiom,3,Word,Scots dialect spelling of burial,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_01,Sabbath,festivals_rituals,2,Word,Religion / Christian day of rest,strictly observed in Scotland; orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_01,T'nowhead,names,3,Word,Place name / Scots farm,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_01,schoolhouse,institutions,2,Word,Education / Village school and teacher's home,orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_01,glen of Quharity,names,3,Word,Place name / Scottish Highland glen,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_01,glen,ecology,3,Word,Landscape / Scottish valley,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_01,frosted glass,ecology,2,Word,Weather / Frost,orig_foreignness=2
+barrie_auld_licht_the_schoolhouse_01,forlorn hop,slang_idiom,3,Word,Idiom / Military term for a doomed attempt,used playfully of sparrows hopping; orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_01,bantam-cock,ecology,2,Word,Fauna (Gallus gallus domesticus / bantam breed),orig_foreignness=2
+barrie_auld_licht_the_schoolhouse_01,I have taken the hens into the house,social_culture,2,Situation,Rural animal husbandry in winter,hens kept in the kitchen against the cold; orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_02,wilderness of snow,ecology,2,Word,Weather / Snow,orig_foreignness=2
+barrie_auld_licht_the_schoolhouse_02,steading,material_culture,3,Word,Architecture / Scots farm buildings,orig_foreignness=5
+barrie_auld_licht_the_schoolhouse_02,Waster Lunny,names,3,Word,Personal name / Scots farm name,farmer named after his farm; orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_02,grieve,social_culture,3,Word,Occupation / Scots farm overseer,orig_foreignness=5
+barrie_auld_licht_the_schoolhouse_02,foddering the cattle,social_culture,2,Word,Farm work / Feeding livestock,orig_foreignness=2
+barrie_auld_licht_the_schoolhouse_02,Catlaw,names,3,Word,Place name / Scottish hill,hill personified as a giant; orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_02,the sharp crack of the sportsman's gun,social_culture,2,Situation,Game shooting as a pastime,shooting rabbit and partridge for sport; orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_02,partridge,ecology,2,Word,Fauna (Perdix perdix / game bird),orig_foreignness=2
+barrie_auld_licht_the_schoolhouse_02,farm-stile,material_culture,3,Word,Architecture / Pole stile over a field fence,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_02,herd,social_culture,3,Word,Occupation / Scots farm herdsman,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_02,robin,ecology,2,Word,Fauna (Erithacus rubecula / European robin),orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_02,schoolhouse,institutions,2,Word,Education / Village school and teacher's home,auto-repeat from scene 01
+barrie_auld_licht_the_schoolhouse_02,glen,ecology,3,Word,Landscape / Scottish valley,auto-repeat from scene 01
+barrie_auld_licht_the_schoolhouse_03,"""as she wasna comin';""",slang_idiom,3,Word,Scots dialect speech,"""wasna"" = was not; orig_foreignness=4"
+barrie_auld_licht_the_schoolhouse_03,till it was fresh,slang_idiom,3,Word,Scots idiom / Weather,"""fresh"" means thawed; orig_foreignness=4"
+barrie_auld_licht_the_schoolhouse_03,bairn,slang_idiom,3,Word,Scots word for child,orig_foreignness=5
+barrie_auld_licht_the_schoolhouse_03,Waster Lunny's girl,names,3,Word,Personal name / Scots farm name,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_03,March examinations,institutions,2,Word,Education / Annual school examination,orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_03,an inspector fresh from Oxford,institutions,2,Word,Education / School inspector and Oxford graduate,orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_03,Oxford,names,2,Word,Place name / English university city,orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_03,kail,ecology,3,Word,Flora (Brassica oleracea / kale),Scots spelling of kale; orig_foreignness=5
+barrie_auld_licht_the_schoolhouse_03,pheasants,ecology,2,Word,Fauna (Phasianus colchicus / game bird),orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_03,robins,ecology,2,Word,Fauna (Erithacus rubecula / European robin),orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_03,coalhouse,material_culture,2,Word,Architecture / Fuel store,orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_03,Dutch courage,slang_idiom,2,Word,Idiom / Bravery from drink or desperation,used of hungry animals; orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_03,fortnight,currency_units,2,Word,Measure of time / Two weeks,orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_03,ingle-nook,material_culture,3,Word,Architecture / Fireside corner,orig_foreignness=5
+barrie_auld_licht_the_schoolhouse_03,well-smoked ham,taboo,2,Word,Food / Cured pork,pork; could be material_culture; orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_03,farm of Tullin,names,3,Word,Place name / Scots farm,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_03,load of peats,material_culture,3,Word,Fuel / Dried peat,gift of fuel and ham from a farm; orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_03,schoolhouse,institutions,2,Word,Education / Village school and teacher's home,auto-repeat from scene 01
+barrie_auld_licht_the_schoolhouse_03,glen,ecology,3,Word,Landscape / Scottish valley,auto-repeat from scene 01
+barrie_auld_licht_the_schoolhouse_04,"""tackety"" boots",material_culture,3,Word,Clothing / Hobnailed boots,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_04,glen burn,ecology,3,Word,Landscape / Scots stream,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_04,"with wriggling worm or garish fly, I can any morning whip a savoury breakfast",social_culture,2,Situation,Angling for trout as food and pastime,worm and fly bait; orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_04,wild rosebush,ecology,2,Word,Flora (Rosa / wild rose),orig_foreignness=2
+barrie_auld_licht_the_schoolhouse_04,weasel,ecology,2,Word,Fauna (Mustela nivalis),orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_04,water-hen,ecology,2,Word,Fauna (Gallinula chloropus / moorhen),orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_04,whit-rit and beltie,ecology,3,Word,Scots dialect names for the water-hen,dialect words; orig_foreignness=5
+barrie_auld_licht_the_schoolhouse_04,tug-of-war,social_culture,2,Word,Game / Tug of war,used as metaphor; orig_foreignness=2
+barrie_auld_licht_the_schoolhouse_04,a yard of level snow,currency_units,2,Word,Measure of length / Yard,orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_04,Waster Lunny,names,3,Word,Personal name / Scots farm name,auto-repeat from scene 02
+barrie_auld_licht_the_schoolhouse_05,burn,ecology,3,Word,Landscape / Scots stream,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_05,"""girning,""",slang_idiom,3,Word,Scots dialect / Snarling or grimacing,orig_foreignness=5
+barrie_auld_licht_the_schoolhouse_05,schoolhouse,institutions,2,Word,Education / Village school and teacher's home,orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_05,Sunday,festivals_rituals,2,Word,Religion / Christian day of rest,orig_foreignness=2
+barrie_auld_licht_the_schoolhouse_05,pig-sty,material_culture,2,Word,Architecture / Pig shelter,orig_foreignness=2
+barrie_auld_licht_the_schoolhouse_05,weasel,ecology,2,Word,Fauna (Mustela nivalis),auto-repeat from scene 04
+barrie_auld_licht_the_schoolhouse_05,water-hen,ecology,2,Word,Fauna (Gallinula chloropus / moorhen),auto-repeat from scene 04
+barrie_auld_licht_the_schoolhouse_06,"""dambrod""",social_culture,3,Word,Game / Scots draughts board,playing both sides against himself; orig_foreignness=5
+barrie_auld_licht_the_schoolhouse_06,highwayman,social_culture,2,Word,Historical outlaw / Robber on the road,orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_06,Thrums,names,3,Word,Place name / Fictional Scottish town,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_06,Free Church precentor,institutions,3,Word,Religion / Presbyterian church singing leader,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_06,ten pounds a year,currency_units,2,Word,British pound / Annual wage,orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_06,five miles,currency_units,2,Word,Measure of distance / Mile,orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_06,packman,social_culture,3,Word,Occupation / Travelling pedlar,orig_foreignness=4
+barrie_auld_licht_the_schoolhouse_06,Sabbath,festivals_rituals,2,Word,Religion / Christian day of rest,only the Auld Lichts held service despite the snow; orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_06,Auld Lichts,institutions,3,Word,Religion / Scottish Presbyterian sect,orig_foreignness=5
+barrie_auld_licht_the_schoolhouse_06,manse,institutions,3,Word,Religion / Scots minister's house,orig_foreignness=5
+barrie_auld_licht_the_schoolhouse_06,thatched cottages,material_culture,2,Word,Architecture / Thatched cottage,orig_foreignness=3
+barrie_auld_licht_the_schoolhouse_06,kirk,institutions,3,Word,Religion / Scots church,orig_foreignness=5
+barrie_auld_licht_the_schoolhouse_06,schoolhouse,institutions,2,Word,Education / Village school and teacher's home,auto-repeat from scene 01
+barrie_auld_licht_the_schoolhouse_06,glen,ecology,3,Word,Landscape / Scottish valley,auto-repeat from scene 01
+barrie_auld_licht_the_schoolhouse_06,Waster Lunny,names,3,Word,Personal name / Scots farm name,auto-repeat from scene 02

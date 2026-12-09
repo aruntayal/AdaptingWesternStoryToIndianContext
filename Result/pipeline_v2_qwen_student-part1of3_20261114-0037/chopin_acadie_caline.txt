@@ -1,0 +1,87 @@
+STORY: chopin_acadie_caline
+
+== SKELETON ==
+CHARACTERS:
+- Caline (C1): the youngest daughter; daughter of C2; employer of C3. Arc: from innocent and content to disillusioned and heartbroken
+- C2 (C2): the father; father of Caline
+- C3 (C3): the flagman's sister; employer of Caline
+- C4 (C4): a young man among the travelers
+- C5 (C5): the flagman; brother of C3
+EVENTS:
+- E1 [chopin_acadie_caline_01] the youngest daughter sleeps in a field and is startled awake by the sudden stop of a train.
+- E2 [chopin_acadie_caline_01] the youngest daughter and her father stare at the stopped train and the passengers who emerge. (because of E1)
+- E3 [chopin_acadie_caline_02] a young man draws a picture of the youngest daughter while other travelers laugh and move about. (because of E2)
+- E4 [chopin_acadie_caline_02] the train departs suddenly, leaving the youngest daughter changed inside. (because of E3)
+- E5 [chopin_acadie_caline_02] the youngest daughter asks her parents where the travelers come from and where they go, but they do not know. (because of E4)
+- E6 [chopin_acadie_caline_02] the youngest daughter walks to the flagman and learns about the city and the possibility of work there. (because of E5)
+- E7 [chopin_acadie_caline_03] the youngest daughter travels to the city with a letter from the flagman to his sister. (because of E6)
+- E8 [chopin_acadie_caline_03] the flagman's sister takes in the youngest daughter as a worker in her home. (because of E7)
+- E9 [chopin_acadie_caline_03] the youngest daughter enjoys new experiences in the city, like visiting the market and watching river traffic. (because of E8)
+- E10 [chopin_acadie_caline_03] the employer asks the youngest daughter if she likes her new life, and she says she does. (because of E9)
+- E11 [chopin_acadie_caline_03] the employer asks again, and the youngest daughter is no longer sure. (because of E10)
+- E12 [chopin_acadie_caline_03] the youngest daughter realizes she did not want the city, but the young man who drew her picture. (because of E11)
+- E13 [chopin_acadie_caline_03] the youngest daughter hides behind a cistern and cries in secret. (because of E12)
+CONFLICT: the youngest daughter leaves home seeking the excitement of the city, but discovers her true desire was an emotional connection with a stranger she barely met.
+RESOLUTION: she realizes her longing was not for the city or its wonders, but for the young man who noticed her, and she weeps at the loss of that impossible hope.
+THEME: the difference between romantic longing and reality, and how desire can be misdirected.
+TONE: melancholy and reflective, with a quiet sense of loss
+
+== CSIs (27) ==
+scene | span | category | foreignness
+01 | haystack | material_culture | 2
+01 | red bodice | material_culture | 2
+01 | blue cotonade | material_culture | 2
+01 | log cabin | material_culture | 3
+01 | cotton field | material_culture | 2
+01 | Texas and Pacific road | names | 3
+01 | Caline | names | 3
+01 | mulberry tree | ecology | 1
+02 | high-heeled boots | material_culture | 2
+02 | parasols | material_culture | 2
+02 | French patois | slang_idiom | 3
+02 | sketch book | material_culture | 2
+02 | loin là bas | slang_idiom | 3
+02 | Djieu sait é où | slang_idiom | 3
+02 | five dollars | currency_units | 2
+03 | Sunday shoes | material_culture | 2
+03 | scrawl | material_culture | 2
+03 | stuccoed house | material_culture | 3
+03 | green blinds | material_culture | 2
+03 | banquette | material_culture | 3
+03 | French market | institutions | 3
+03 | sugar sheds | material_culture | 3
+03 | cotton bales | material_culture | 2
+03 | Mississippi | names | 3
+03 | Gascon butchers | names | 3
+03 | lagniappe | slang_idiom | 3
+03 | big, yellow cistern | material_culture | 3
+
+== PLAN ==
+- haystack (haystack) -> heap of sugarcane leaves [localization] (job: shelter where the girl sleeps)
+- bodice (red bodice) -> red choli [localization] (job: part of girl's rural clothing with color detail)
+- cotonade (blue cotonade) -> cotton ghagra [localization] (job: fabric of skirt, indicates rural simplicity)
+- log cabin (log cabin) -> mud-and-thatch hut [localization] (job: home structure, shows rural poverty)
+- cotton field (cotton field) -> sugarcane field [localization] (job: agricultural setting, source of livelihood)
+- Texas and Pacific road (Texas and Pacific road) -> Varanasi–Prayagraj rail line [localization] (job: rail line, symbol of distant travel)
+- Caline (Caline) -> Chhaya [localization] (job: name of youngest daughter)
+- mulberry tree (mulberry tree) -> peepal tree [localization] (job: shade and gathering point near home)
+- high-heeled boots (high-heeled boots) -> plastic sandals [localization] (job: footwear showing urban awkwardness)
+- parasols (parasols) -> foldable umbrellas [localization] (job: fashion item showing urban leisure)
+- French patois (French patois) -> Bhojpuri dialect [transformation] (job: language barrier between girl and travelers)
+- sketch book: keep
+- loin là bas (loin là bas) -> kahan se aate hain [transformation] (job: vague origin, sense of mystery)
+- Djieu sait é où (Djieu sait é où) -> kahan jaate hain [transformation] (job: vague destination, adds mystery)
+- Sunday shoes (Sunday shoes) -> new chappals [localization] (job: best footwear, shows care for journey)
+- scrawl: keep
+- stuccoed house (stuccoed house) -> plastered brick house [localization] (job: urban home, shows modest city life)
+- banquette (banquette) -> narrow footpath [transformation] (job: raised sidewalk, urban feature)
+- French market (French market) -> Godowlia market [localization] (job: vibrant urban market, sensory experience)
+- sugar sheds (sugar sheds) -> sugar mill compound [localization] (job: industrial structure, backdrop for leisure)
+- cotton bales (cotton bales) -> stone ghats [localization] (job: seating for river viewing, urban novelty)
+- Mississippi (Mississippi) -> Ganga [localization] (job: major river, symbol of movement)
+- lagniappe (lagniappe) -> free extra item [transformation] (job: unexpected gift, adds delight)
+- Acadian (Acadian) -> village girl [transformation] (job: ethnic label, marks girl as outsider)
+- dollar: keep
+- cistern: keep
+- Gascon: keep
+- blinds: keep

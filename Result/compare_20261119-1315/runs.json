@@ -1,0 +1,29 @@
+{
+ "test": {
+  "zero_shot": "zero_shot_qwen_test_20261104-1218",
+  "few_shot_rules": "few_shot_rules_qwen_test_20261104-1301",
+  "hybrid": "hybrid_qwen_test_20261112-0808",
+  "student_8b_base": "student_qwen3_8b_base_test_20261119-0727",
+  "student_8b_combined": "student_qwen3_8b_combined_test_20261119-0727",
+  "student_8b_hybrid_v2": "student_qwen3_8b_hybrid2_test_20261119-1314"
+ },
+ "dev_heldout": {
+  "zero_shot": "zero_shot_qwen_dev_heldout_20261111-1602",
+  "few_shot_rules": "few_shot_rules_qwen_dev_heldout_20261111-1618",
+  "hybrid": "hybrid_qwen_dev_heldout_20261112-0821",
+  "student_8b_base": "student_qwen3_8b_base_dev_heldout_20261119-0727",
+  "student_8b_combined": "student_qwen3_8b_combined_dev_heldout_20261119-0727",
+  "student_8b_hybrid_v2": "student_qwen3_8b_hybrid2_dev_heldout_20261119-1314"
+ },
+ "test2": {
+  "zero_shot": "zero_shot_qwen_test2_20261112-1805",
+  "few_shot_rules_v2": "few_shot_rules_v2_qwen_test2_20261112-2041",
+  "hybrid_v2": "hybrid_v2_qwen_test2_20261118-0932",
+  "pipeline_v2": "pipeline_v2_qwen_test2_20261112-2324",
+  "student_8b_base": "student_qwen3_8b_base_test2_20261119-0727",
+  "student_8b_combined": "student_qwen3_8b_combined_test2_20261119-0727",
+  "arun_student_fsr": "student_fsr_e5r32_qwen3-8b_test2_20261116-1501",
+  "arun_student_p11": "student_p11_e5r32_qwen3-8b_test2_20261116-0957",
+  "student_8b_hybrid_v2": "student_qwen3_8b_hybrid2_test2_20261119-1314"
+ }
+}

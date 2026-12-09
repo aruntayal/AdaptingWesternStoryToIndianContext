@@ -1,0 +1,73 @@
+STORY: saki_beasts_the_stalled_ox
+
+== SKELETON ==
+CHARACTERS:
+- Theophil Eshley (C1): an artist who paints animals; neighbor of Adela Pingsford. Arc: gains confidence in his artistic independence and breaks free from repetitive themes after an unexpected event inspires a new direction in his work
+- Adela Pingsford (C2): a neighbor who values order and property; neighbor of Theophil Eshley. Arc: remains rigid and resentful, failing to reconcile despite a gesture of goodwill
+EVENTS:
+- E1 [saki_beasts_the_stalled_ox_01] The artist has become known for painting peaceful scenes of cows under trees, pressured by public and institutional expectations to repeat the same subject.
+- E2 [saki_beasts_the_stalled_ox_01] The artist's attempts to paint different subjects fail, reinforcing his dependence on the familiar theme. (because of E1)
+- E3 [saki_beasts_the_stalled_ox_02] The neighbor arrives at the artist's studio to report that a large ox has entered her garden.
+- E4 [saki_beasts_the_stalled_ox_02] The neighbor asks the artist for help removing the ox, assuming his expertise with cattle due to his paintings. (because of E3)
+- E5 [saki_beasts_the_stalled_ox_03] The artist admits he has no real experience with live cattle and follows the neighbor to the garden. (because of E4)
+- E6 [saki_beasts_the_stalled_ox_03] The ox is seen eating the neighbor's flowers, and the artist's attempts to scare it away fail. (because of E5)
+- E7 [saki_beasts_the_stalled_ox_04] The artist throws sticks at the ox, which causes it to move but not leave the property. (because of E6)
+- E8 [saki_beasts_the_stalled_ox_04] The ox enters the neighbor's house through an open window, continuing to eat indoor plants. (because of E7)
+- E9 [saki_beasts_the_stalled_ox_05] The neighbor blames the artist for making the situation worse and criticizes his abilities. (because of E8)
+- E10 [saki_beasts_the_stalled_ox_05] The artist leaves and returns with painting supplies instead of tools to remove the ox. (because of E9)
+- E11 [saki_beasts_the_stalled_ox_05] The artist begins painting the ox inside the house, defying the neighbor's objections. (because of E10)
+- E12 [saki_beasts_the_stalled_ox_06] The neighbor threatens to call the police and leaves to do so. (because of E11)
+- E13 [saki_beasts_the_stalled_ox_06] The artist offers leaves to the ox to keep it in place for the painting. (because of E11)
+- E14 [saki_beasts_the_stalled_ox_06] The ox eventually leaves the house and garden on its own. (because of E13)
+- E15 [saki_beasts_the_stalled_ox_06] The artist packs up and leaves after finishing his observations. (because of E14)
+- E16 [saki_beasts_the_stalled_ox_06] The artist creates a new painting based on the incident, which becomes a critical and commercial success. (because of E11, E14)
+- E17 [saki_beasts_the_stalled_ox_06] The artist's career transforms, allowing him to explore new subjects freely. (because of E16)
+- E18 [saki_beasts_the_stalled_ox_06] The artist gives the neighbor a book and plants as a peace offering. (because of E17)
+- E19 [saki_beasts_the_stalled_ox_06] The neighbor does not accept the gesture, and no reconciliation occurs. (because of E18)
+CONFLICT: The artist is pressured to conform to a narrow artistic identity, while the neighbor demands practical help in a crisis that challenges his perceived expertise.
+RESOLUTION: The artist breaks free from artistic constraints by embracing an unexpected event as inspiration, achieving success on his own terms, while the neighbor remains dissatisfied and unreconciled.
+THEME: True creativity arises from embracing the unpredictable, not conforming to expectations.
+TONE: Satirical and dryly humorous, with subtle critique of artistic convention and social rigidity.
+
+== CSIs (19) ==
+scene | span | category | foreignness
+01 | Theophil Eshley | names | 2
+01 | ranche | material_culture | 3
+01 | dairy farm | material_culture | 2
+01 | milking-stool | material_culture | 3
+01 | branding-iron | material_culture | 3
+01 | park-like, villa-dotted district | material_culture | 2
+01 | Channel Island | names | 3
+01 | walnut trees | ecology | 2
+01 | Royal Academy | institutions | 3
+01 | Summer Exhibition | festivals_rituals | 3
+01 | Noontide Peace | names | 2
+01 | A Mid-day Sanctuary | names | 2
+01 | Where the Gad-Flies Cease from Troubling | names | 3
+01 | The Haven of the Herd | names | 2
+01 | A-dream in Dairyland | names | 2
+01 | Turtle Doves alarmed by Sparrow-hawk | names | 2
+01 | Wolves on the Roman Campagna | names | 3
+01 | Roman Campagna | names | 3
+01 | A Shaded Nook where Drowsy Milkers Dream | names | 2
+
+== PLAN ==
+- Theophil Eshley (Theophil Eshley) -> Arvind Mehta [localization]
+- ranche (ranche) -> cattle shed [localization]
+- dairy farm (dairy farm) -> gaushala [localization]
+- milking-stool (milking-stool) -> charpai [localization]
+- branding-iron: leave out
+- villa (park-like, villa-dotted district) -> bungalow [localization]
+- Channel Island: leave out
+- walnut trees (walnut trees) -> peepal tree [localization]
+- Royal Academy (Royal Academy) -> Lalit Kala Akademi [localization]
+- Summer Exhibition (Summer Exhibition) -> Annual Art Exhibition [localization]
+- Noontide Peace (Noontide Peace) -> Sham Ka Sannata [localization]
+- A Mid-day Sanctuary (A Mid-day Sanctuary) -> Dopahar Ka Aaram [localization]
+- Where the Gad-Flies Cease from Troubling (Where the Gad-Flies Cease from Troubling) -> Jahan Mosquito Nahi Aata [localization]
+- The Haven of the Herd (The Haven of the Herd) -> Gau Samuh Ka Aashiyana [localization]
+- A-dream in Dairyland (A-dream in Dairyland) -> Doodh Ke Sapne [localization]
+- Turtle Doves alarmed by Sparrow-hawk (Turtle Doves alarmed by Sparrow-hawk) -> Kabootar Dar Chidiya Ke [localization]
+- Wolves on the Roman Campagna (Wolves on the Roman Campagna) -> Bheru Jungle Mein [localization]
+- Roman Campagna (Roman Campagna) -> Kachha ilaaka [localization]
+- A Shaded Nook where Drowsy Milkers Dream (A Shaded Nook where Drowsy Milkers Dream) -> Chhaya Bhari Jageh Jahan Doodhwale So Jate Hain [localization]

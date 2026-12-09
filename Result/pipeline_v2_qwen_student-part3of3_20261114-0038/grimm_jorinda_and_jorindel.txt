@@ -1,0 +1,71 @@
+STORY: grimm_jorinda_and_jorindel
+
+== SKELETON ==
+CHARACTERS:
+- Jorinda (C1): a maiden; betrothed of Jorindel. Arc: transformed from a bird back to human, regains freedom and love
+- Jorindel (C2): a shepherd lad; betrothed of Jorinda. Arc: from helpless sorrow to determined rescuer
+- C3 (C3): an old fairy
+EVENTS:
+- E1 [grimm_jorinda_and_jorindel_01] the fairy turns any maiden who comes within a hundred paces of her castle into a bird and locks her in a cage
+- E2 [grimm_jorinda_and_jorindel_01] the maiden and the shepherd lad plan to marry and go walking in the wood to be alone
+- E3 [grimm_jorinda_and_jorindel_02] the couple unknowingly sit near the fairy's castle (because of E2)
+- E4 [grimm_jorinda_and_jorindel_02] the fairy appears in owl form and flies around them three times (because of E3)
+- E5 [grimm_jorinda_and_jorindel_02] the maiden is transformed into a nightingale and the shepherd lad is frozen in place (because of E4)
+- E6 [grimm_jorinda_and_jorindel_03] the fairy takes the nightingale in a cage and leaves (because of E5)
+- E7 [grimm_jorinda_and_jorindel_03] the fairy returns and sings a spell that releases the shepherd lad (because of E6)
+- E8 [grimm_jorinda_and_jorindel_03] the shepherd lad pleads with the fairy to return the maiden, but she refuses and laughs at him (because of E7)
+- E9 [grimm_jorinda_and_jorindel_03] the shepherd lad leaves and takes work as a shepherd in a distant village (because of E8)
+- E10 [grimm_jorinda_and_jorindel_03] the shepherd lad dreams of a magical flower that can break enchantments (because of E9)
+- E11 [grimm_jorinda_and_jorindel_04] the shepherd lad searches for the flower for nine days and finds it on the ninth (because of E10)
+- E12 [grimm_jorinda_and_jorindel_04] the shepherd lad approaches the castle with the flower and is not frozen (because of E11)
+- E13 [grimm_jorinda_and_jorindel_04] the shepherd lad touches the door with the flower and it opens (because of E12)
+- E14 [grimm_jorinda_and_jorindel_04] the fairy becomes angry when she sees the shepherd lad but cannot come near him (because of E13)
+- E15 [grimm_jorinda_and_jorindel_04] the fairy takes a caged bird and tries to escape (because of E14)
+- E16 [grimm_jorinda_and_jorindel_04] the shepherd lad touches the cage with the flower and the maiden is restored to human form (because of E15)
+- E17 [grimm_jorinda_and_jorindel_04] the shepherd lad touches all the caged birds with the flower and frees them (because of E16)
+- E18 [grimm_jorinda_and_jorindel_04] the maiden and the shepherd lad return home and marry (because of E17)
+CONFLICT: a fairy captures maidens by turning them into birds, and the beloved of one young man is taken and caged.
+RESOLUTION: the young man finds a magical flower that breaks all enchantments and frees his beloved and the other captives.
+THEME: love and perseverance can overcome even the most powerful magic.
+TONE: mysterious and foreboding, yet ultimately hopeful
+
+== CSIs (18) ==
+scene | span | category | foreignness
+01 | castle | material_culture | 2
+01 | fairy | institutions | 3
+01 | owl | ecology | 2
+01 | cat | ecology | 1
+01 | a hundred paces | currency_units | 3
+01 | Jorinda | names | 3
+01 | Jorindel | names | 3
+01 | shepherd lad | social_culture | 2
+01 | wood | ecology | 2
+01 | turtle-doves | ecology | 2
+01 | birches | ecology | 3
+02 | willow | ecology | 2
+02 | nightingale | ecology | 2
+02 | jug, jug | slang_idiom | 3
+02 | Tu whu! Tu whu! Tu whu! | slang_idiom | 3
+03 | purple flower | ecology | 3
+03 | costly pearl | material_culture | 2
+04 | dewdrop, as big as a costly pearl | ecology | 3
+
+== PLAN ==
+- castle (castle) -> haveli [localization] (job: seat of the fairy's power, source of danger and enchantment)
+- fairy (fairy) -> dakin [localization] (job: antagonist who transforms maidens and freezes intruders)
+- owl: keep
+- cat (cat) -> jackal [transformation] (job: alternate form of the fairy, shows her stealth)
+- pace (a hundred paces) -> gaz [localization] (job: unit defining the enchanted boundary around the haveli)
+- Jorinda (Jorinda) -> Lalita [localization] (job: maiden transformed into a bird, beloved of Jorindel)
+- Jorindel (Jorindel) -> Gopal [localization] (job: shepherd lad, betrothed, hero who rescues his love)
+- shepherd (shepherd lad) -> cowherd [localization] (job: denotes humble status and rural life of the hero)
+- wood (wood) -> thorn scrub forest [localization] (job: setting for secret meeting and danger, isolates the couple)
+- turtle-dove (turtle-doves) -> koel [localization] (job: symbol of love and harmony, part of romantic scene)
+- birch (birches) -> babul [localization] (job: tree in the forest, part of scenic description)
+- willow (willow) -> pipal [localization] (job: tree from which the dove sings, poetic image)
+- nightingale (nightingale) -> bulbul [localization] (job: form into which the maiden is transformed)
+- jug jug: keep
+- Tu whu: keep
+- purple flower (purple flower) -> blue lotus [localization] (job: magical object that breaks enchantments, found in dream)
+- pearl (costly pearl) -> dewdrop like a pearl [localization] (job: precious object in the flower, symbol of hope and value)
+- dewdrop like pearl: keep

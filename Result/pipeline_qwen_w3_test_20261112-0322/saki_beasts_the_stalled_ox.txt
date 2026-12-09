@@ -1,0 +1,130 @@
+STORY: saki_beasts_the_stalled_ox
+
+== SKELETON ==
+CHARACTERS:
+- Theophil Eshley (C1): an artist who paints animals; neighbor of Adela Pingsford. Arc: gains confidence in his artistic independence and breaks free from repetitive themes after an unexpected event inspires a new direction in his work
+- Adela Pingsford (C2): a neighbor who values order and property; neighbor of Theophil Eshley. Arc: remains resistant to change and holds onto resentment despite a gesture of goodwill
+EVENTS:
+- E1 [saki_beasts_the_stalled_ox_01] The artist has become known for painting peaceful scenes of cows under trees, pressured by public and institutional expectations to repeat the same subject.
+- E2 [saki_beasts_the_stalled_ox_01] The artist's attempts to paint different subjects fail, reinforcing his dependence on familiar themes. (because of E1)
+- E3 [saki_beasts_the_stalled_ox_02] The neighbor arrives at the artist's studio to report that a large ox has entered her garden.
+- E4 [saki_beasts_the_stalled_ox_02] The neighbor asks the artist for help removing the ox, assuming his expertise with cattle due to his paintings. (because of E3)
+- E5 [saki_beasts_the_stalled_ox_03] The artist examines the ox but admits he has no practical experience with live animals. (because of E4)
+- E6 [saki_beasts_the_stalled_ox_03] The ox begins eating the neighbor's flowers, increasing her frustration. (because of E5)
+- E7 [saki_beasts_the_stalled_ox_04] The artist tries to scare the ox with noise and throws sticks, which causes the animal to move. (because of E6)
+- E8 [saki_beasts_the_stalled_ox_04] The ox, startled, moves into the neighbor's house through an open window. (because of E7)
+- E9 [saki_beasts_the_stalled_ox_05] The neighbor blames the artist for making the situation worse by driving the ox indoors. (because of E8)
+- E10 [saki_beasts_the_stalled_ox_05] The artist leaves and returns with painting supplies instead of tools to remove the ox. (because of E9)
+- E11 [saki_beasts_the_stalled_ox_05] The artist begins painting the ox inside the house, ignoring the neighbor's protests. (because of E10)
+- E12 [saki_beasts_the_stalled_ox_06] The neighbor threatens to call the police and leaves to do so. (because of E11)
+- E13 [saki_beasts_the_stalled_ox_06] The artist offers the ox leaves to keep it in place while he continues painting. (because of E11)
+- E14 [saki_beasts_the_stalled_ox_06] The ox eventually leaves the house and garden on its own. (because of E13)
+- E15 [saki_beasts_the_stalled_ox_06] The artist packs up and leaves, having completed his painting. (because of E14)
+- E16 [saki_beasts_the_stalled_ox_06] The painting becomes a celebrated success and marks a turning point in the artist's career. (because of E15)
+- E17 [saki_beasts_the_stalled_ox_06] The artist gives the neighbor a book and flowering plants as a peace offering. (because of E16)
+- E18 [saki_beasts_the_stalled_ox_06] The neighbor does not accept the gesture, and their relationship remains strained. (because of E17)
+CONFLICT: The artist is pressured to conform to expectations in his work, while the immediate conflict arises from the neighbor demanding practical help with a problem that the artist is unqualified to solve.
+RESOLUTION: The artist resolves the situation not by removing the ox, but by transforming the chaotic event into a successful and groundbreaking piece of art, gaining professional freedom and recognition.
+THEME: Creative transformation can arise from unexpected disruptions, and true art often defies convention and practical expectations.
+TONE: Dryly humorous, ironic, and subtly critical of societal expectations and artistic conformity.
+
+== CSIs (48) ==
+scene | span | category | foreignness
+01 | Theophil Eshley | names | 3
+01 | ranche | material_culture | 3
+01 | dairy farm | material_culture | 2
+01 | milking-stool | material_culture | 3
+01 | branding-iron | material_culture | 3
+01 | park-like, villa-dotted district | material_culture | 3
+01 | Channel Island | material_culture | 3
+01 | walnut trees | ecology | 3
+01 | Royal Academy | institutions | 3
+01 | Summer Exhibition | festivals_rituals | 3
+01 | Noontide Peace | names | 3
+01 | A Mid-day Sanctuary | names | 3
+01 | Where the Gad-Flies Cease from Troubling | names | 3
+01 | The Haven of the Herd | names | 3
+01 | A-dream in Dairyland | names | 3
+01 | Turtle Doves alarmed by Sparrow-hawk | names | 3
+01 | Wolves on the Roman Campagna | names | 3
+01 | Roman Campagna | names | 3
+01 | A Shaded Nook where Drowsy Milkers Dream | names | 3
+02 | Adela Pingsford | names | 3
+02 | common or garden ox | slang_idiom | 3
+02 | aeroplane | material_culture | 2
+02 | Bovril | material_culture | 3
+02 | neuralgia | material_culture | 2
+03 | cinema film | material_culture | 2
+03 | horses | material_culture | 2
+03 | Kurdish nomad clan | names | 3
+03 | Japanese tea-shop girl | social_culture | 3
+03 | chrysanthemums | material_culture | 3
+04 | Mademoiselle Louise Bichot | names | 3
+04 | Ayrshire ox | material_culture | 3
+04 | pea-stick | material_culture | 3
+04 | croquet lawn | material_culture | 3
+04 | French window | material_culture | 3
+04 | morning-room | material_culture | 3
+04 | Israel Kalisch | names | 3
+04 | Virginia creeper | ecology | 3
+04 | better a dinner of herbs than a stalled ox where hate is | slang_idiom | 3
+05 | lasso | material_culture | 3
+06 | Public Library | institutions | 3
+06 | Paris Salon | institutions | 3
+06 | Munich | names | 3
+06 | Bavarian Government | institutions | 3
+06 | meat-extract firms | material_culture | 3
+06 | Barbary Apes | ecology | 3
+06 | Boudoir | material_culture | 3
+06 | Madame Adnré Blusset | names | 3
+06 | Larkdene | names | 3
+
+== PLAN ==
+- Theophil Eshley (Theophil Eshley) -> Arvind Mehrotra [localization]
+- ranche: leave out
+- dairy farm (dairy farm) -> gaushala [localization]
+- milking-stool (milking-stool) -> chauki [localization]
+- branding-iron (branding-iron) -> lauha [localization]
+- villa-dotted district (park-like, villa-dotted district) -> bungalow-style homes with walled compounds [localization]
+- Channel Island: leave out
+- walnut trees (walnut trees) -> peepal trees [localization]
+- Royal Academy (Royal Academy) -> Lalit Kala Akademi [localization]
+- Summer Exhibition (Summer Exhibition) -> annual district art exhibition [localization]
+- Noontide Peace (Noontide Peace) -> Sandhya ki Chhaya [localization]
+- A Mid-day Sanctuary (A Mid-day Sanctuary) -> Dopahar ki Thandak [localization]
+- Where the Gad-Flies Cease from Troubling (Where the Gad-Flies Cease from Troubling) -> Jahan Mosquito Nahin Pare [localization]
+- The Haven of the Herd (The Haven of the Herd) -> Gau Seva Sthal [localization]
+- A-dream in Dairyland (A-dream in Dairyland) -> Sapna Gaiyon Ka [localization]
+- Turtle Doves alarmed by Sparrow-hawk (Turtle Doves alarmed by Sparrow-hawk) -> Kabootar Bhaagte Hain Baaz Se [localization]
+- Wolves on the Roman Campagna (Wolves on the Roman Campagna) -> Jungle ke Sher [localization]
+- Roman Campagna (Roman Campagna) -> tarai region near Bijnor [localization]
+- A Shaded Nook where Drowsy Milkers Dream (A Shaded Nook where Drowsy Milkers Dream) -> Chhaya Mein Soye Dohe Wale [localization]
+- Adela Pingsford (Adela Pingsford) -> Sunita Khanna [localization]
+- common or garden (common or garden ox) -> aam jaisa [transformation]
+- aeroplane (aeroplane) -> helicopter [localization]
+- Bovril (Bovril) -> churan [localization]
+- neuralgia (neuralgia) -> sir dard [localization]
+- cinema film (cinema film) -> nautanki [localization]
+- horses (horses) -> bullocks [localization]
+- Kurdish nomad clan: leave out
+- Japanese tea-shop girl: leave out
+- chrysanthemums (chrysanthemums) -> marigolds [localization]
+- Mademoiselle Louise Bichot: leave out
+- Ayrshire ox (Ayrshire ox) -> desi gaai [localization]
+- pea-stick (pea-stick) -> bamboo stake [localization]
+- croquet lawn (croquet lawn) -> well-kept lawn with marigolds [localization]
+- French window (French window) -> jharokha-style glass window [localization]
+- morning-room (morning-room) -> drawing room [localization]
+- Israel Kalisch: leave out
+- Virginia creeper (Virginia creeper) -> bougainvillea [localization]
+- dinner of herbs proverb (better a dinner of herbs than a stalled ox where hate is) -> behtar hai daal-chawal jahan pyaar ho [localization]
+- lasso (lasso) -> ropedari [localization]
+- Public Library (Public Library) -> district library [localization]
+- Paris Salon (Paris Salon) -> National Art Exhibition [localization]
+- Munich: leave out
+- Bavarian Government: leave out
+- meat-extract firms (meat-extract firms) -> sweet and pickle shops [localization]
+- Barbary Apes: leave out
+- Boudoir (Boudoir) -> private bedroom [localization]
+- Madame Adnré Blusset: leave out
+- Larkdene (Larkdene) -> Saraswati Vihar [localization]

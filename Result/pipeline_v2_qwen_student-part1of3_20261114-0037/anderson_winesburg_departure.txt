@@ -1,0 +1,73 @@
+STORY: anderson_winesburg_departure
+
+== SKELETON ==
+CHARACTERS:
+- George Willard (C1): the young man leaving home; son of Tom Willard. Arc: moves from uncertainty and quiet anticipation to inward focus on dreams, beginning a transition to adulthood
+- Tom Willard (C2): the father; father of George Willard
+- Tom Little (C3): the conductor
+- Gertrude Wilmot (C4): a woman from the post office
+- Helen White (C5): a young woman from town
+EVENTS:
+- E1 [anderson_winesburg_departure_01] the young man gets out of bed early and carries his bag downstairs
+- E2 [anderson_winesburg_departure_01] the young man leaves the hotel and walks through the silent town (because of E1)
+- E3 [anderson_winesburg_departure_02] the young man walks to the edge of town and back along an open road (because of E2)
+- E4 [anderson_winesburg_departure_02] the father carries the young man's bag to the station (because of E3)
+- E5 [anderson_winesburg_departure_03] people gather at the station and shake the young man's hand (because of E4)
+- E6 [anderson_winesburg_departure_03] a woman speaks two words of farewell that express the mood of the others (because of E5)
+- E7 [anderson_winesburg_departure_03] the young man hurries onto the train when it arrives (because of E5)
+- E8 [anderson_winesburg_departure_03] a young woman runs to the station too late to say goodbye (because of E7)
+- E9 [anderson_winesburg_departure_03] the conductor punches the young man's ticket and says nothing (because of E7)
+- E10 [anderson_winesburg_departure_03] the young man counts his money to avoid seeming inexperienced (because of E7)
+- E11 [anderson_winesburg_departure_04] the young man looks out the window and realizes the train has not yet left (because of E10)
+- E12 [anderson_winesburg_departure_04] the young man thinks of small memories from his life in town (because of E11)
+- E13 [anderson_winesburg_departure_04] the young man closes his eyes and gives himself over to dreaming (because of E12)
+- E14 [anderson_winesburg_departure_04] the young man opens his eyes and sees the town is gone (because of E13)
+CONFLICT: the young man struggles between leaving behind his known world and stepping into an uncertain future
+RESOLUTION: he turns inward, replacing the reality of departure with a private world of dreams
+THEME: the transition to adulthood begins not with action but with the internal shift from memory to imagination
+TONE: quiet, reflective, and tinged with melancholy and anticipation
+
+== CSIs (17) ==
+scene | span | category | foreignness
+01 | Winesburg | names | 3
+01 | maple | ecology | 3
+01 | Trunion Pike | names | 3
+02 | Tom Little | names | 3
+02 | Cleveland | names | 3
+02 | Chicago | names | 3
+02 | New York | names | 3
+02 | Lake Erie | names | 3
+02 | New Willard House | names | 3
+03 | Will Henderson | names | 3
+03 | Gertrude Wilmot | names | 3
+03 | Winesburg post office | institutions | 3
+03 | Helen White | names | 3
+03 | smoking car | material_culture | 2
+03 | Sandusky Bay | names | 3
+04 | Turk Smollet | names | 3
+04 | Butch Wheeler | names | 3
+
+== PLAN ==
+- Winesburg (Winesburg) -> Sarnath [localization] (job: name of the town where the story is set)
+- maple (maple) -> peepal [localization] (job: evokes local ecology and seasonal change)
+- Trunion Pike (Trunion Pike) -> Dumra Road [localization] (job: named road leading out of town)
+- Tom Little (Tom Little) -> Ramu Chaiwala [localization] (job: name of the conductor, minor authority figure)
+- Cleveland (Cleveland) -> Gorakhpur [localization] (job: origin city of the train)
+- Chicago (Chicago) -> Delhi [localization] (job: distant city connected by rail)
+- New York (New York) -> Mumbai [localization] (job: distant city connected by rail)
+- Lake Erie (Lake Erie) -> Ganges riverbank near Rajghat [localization] (job: fishing spot for the conductor on Sundays)
+- New Willard House (New Willard House) -> Ganga View Haveli [localization] (job: hotel run by the father)
+- Will Henderson (Will Henderson) -> Babloo Tiwari [localization] (job: local man who rarely gets up early)
+- Gertrude Wilmot (Gertrude Wilmot) -> Lalita Devi [localization] (job: post office worker, older woman of routine)
+- post office: keep
+- Helen White (Helen White) -> Anjali Tripathi [localization] (job: young woman who runs late to say goodbye)
+- smoking car (smoking car) -> general second-class compartment [transformation] (job: car where men socialize and invite fishing trip)
+- Sandusky Bay (Sandusky Bay) -> Chandauli sandbanks [localization] (job: fishing destination, leisure plan)
+- Turk Smollet (Turk Smollet) -> Bansi Lal [localization] (job: local laborer seen daily, memory trigger)
+- Butch Wheeler (Butch Wheeler) -> Gopal the lantern man [localization] (job: local worker with routine, memory trigger)
+- George (George) -> Arjun [localization] (job: first name of protagonist, familiar and youthful)
+- Hey: keep
+- Main (Main) -> Market [localization] (job: name of main street)
+- Street (Street) -> Road [localization] (job: part of place name)
+- Sundays: keep
+- Willards (Willards) -> Dubey [localization] (job: family name, associated with hotel)

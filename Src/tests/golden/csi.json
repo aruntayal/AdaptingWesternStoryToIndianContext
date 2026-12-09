@@ -1,0 +1,9 @@
+{
+  "id": "csi1",
+  "span": "log",
+  "scene_id": "s001_01",
+  "category": "material",
+  "foreignness": "low",
+  "entity_id": "ent_log",
+  "implicit": false
+}

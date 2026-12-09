@@ -1,0 +1,109 @@
+STORY: chekhov_horse_stealers_darkness
+
+== SKELETON ==
+CHARACTERS:
+- Kirila (C1): the younger brother; son of the father; brother of Vaska. Arc: moves from hope to despair and back to desperate persistence
+- the father (C2): the ailing father; father of Kirila; father of Vaska. Arc: declines physically and mentally, reduced to a state of helplessness
+- Vaska (C3): the imprisoned brother; brother of Kirila; son of the father
+- the doctor (C4): the Zemstvo doctor. Arc: remains indifferent and detached throughout
+- the old man (C5): a passing peasant
+- the permanent member (C6): a local authority figure
+EVENTS:
+- E1 [chekhov_horse_stealers_darkness_01] the younger brother approaches the doctor after the doctor finishes seeing patients and asks him to release his imprisoned brother
+- E2 [chekhov_horse_stealers_darkness_01] the doctor ignores the younger brother and walks away without responding (because of E1)
+- E3 [chekhov_horse_stealers_darkness_01] the younger brother runs in front of the doctor and falls at his feet, begging for mercy (because of E2)
+- E4 [chekhov_horse_stealers_darkness_02] the doctor angrily tells the younger brother he has no authority to release the prisoner (because of E3)
+- E5 [chekhov_horse_stealers_darkness_02] the younger brother explains that his brother was unfairly convicted while drunk and not a ringleader (because of E4)
+- E6 [chekhov_horse_stealers_darkness_03] the doctor tells the younger brother to go to the authorities, dismissing his plea (because of E5)
+- E7 [chekhov_horse_stealers_darkness_03] the younger brother stands motionless in the hospital yard for ten minutes after being rejected, showing despair (because of E6)
+- E8 [chekhov_horse_stealers_darkness_03] the younger brother decides to seek higher authorities after realizing no one will help without bribery (because of E7)
+- E9 [chekhov_horse_stealers_darkness_04] the younger brother meets an old man driving a cow to town and tells him of his failed appeal to the doctor (because of E8)
+- E10 [chekhov_horse_stealers_darkness_04] the old man advises the younger brother to go to the permanent member of the rural board (because of E9)
+- E11 [chekhov_horse_stealers_darkness_04] the younger brother decides to go to the permanent member for help (because of E10)
+- E12 [chekhov_horse_stealers_darkness_05] five days later, the younger brother returns to the doctor with his father (because of E11)
+- E13 [chekhov_horse_stealers_darkness_05] the younger brother tells the doctor that the permanent member refused to speak to him (because of E12)
+- E14 [chekhov_horse_stealers_darkness_05] the father pleads with the doctor to release his son, offering labor in return (because of E13)
+- E15 [chekhov_horse_stealers_darkness_05] the younger brother raises his hand as if taking an oath to repay the doctor with work (because of E14)
+- E16 [chekhov_horse_stealers_darkness_06] the younger brother and his father fall at the doctor's feet together (because of E15)
+- E17 [chekhov_horse_stealers_darkness_06] the doctor waves his hand in despair and walks away without helping (because of E16)
+CONFLICT: a family struggles to free an unjustly imprisoned brother while facing systemic indifference and bureaucratic refusal.
+RESOLUTION: the appeals fail and the imprisoned brother remains in custody, with no relief for the family.
+THEME: the futility of seeking justice within an uncaring and rigid system.
+TONE: bleak, despairing, and critical of institutional apathy.
+
+== CSIs (35) ==
+scene | span | category | foreignness
+01 | Zemstvo doctor | institutions | 3
+01 | convict ward | institutions | 3
+01 | Varvarino | names | 3
+01 | Vaska | names | 3
+01 | Kirila | names | 3
+01 | sheepskin | material_culture | 2
+01 | felt overboots | material_culture | 2
+01 | passing the palm of his hand up and over his nose | gestures_habits | 3
+02 | Turkish tobacco | material_culture | 2
+02 | Armenian's shop | social_culture | 3
+02 | constable | institutions | 2
+02 | magistrate | institutions | 2
+02 | soldier stood behind them with a gun | social_norms | 3
+02 | people were sworn in | institutions | 2
+02 | convict battalion | institutions | 3
+02 | three years | currency_units | 1
+03 | jury | institutions | 2
+03 | gentry | social_culture | 3
+03 | Andrey Guryev | names | 3
+03 | Aloshka Huk | names | 3
+03 | blue note | currency_units | 3
+03 | governor | institutions | 2
+04 | snow | ecology | 2
+04 | district town | material_culture | 2
+04 | sentry-boxes | material_culture | 3
+04 | town copse | material_culture | 3
+04 | hoar-frost | ecology | 2
+04 | Good-day | gestures_habits | 1
+05 | permanent member of the rural board | institutions | 3
+05 | Sineokov | names | 3
+05 | Zolotovo | names | 3
+05 | twelve miles | currency_units | 1
+05 | seventy | currency_units | 1
+05 | clerk | institutions | 2
+06 | Kiryushka | names | 3
+
+== PLAN ==
+- Zemstvo (Zemstvo doctor) -> government hospital doctor [localization] (job: identifies the doctor as a state medical officer)
+- convict ward (convict ward) -> district jail [localization] (job: place where the brother is imprisoned)
+- Varvarino (Varvarino) -> Mirzapur village [localization] (job: home village of the brothers)
+- Vaska (Vaska) -> Baccha [localization] (job: name of the imprisoned brother)
+- Kirila (Kirila) -> Chotu [localization] (job: name of the younger brother)
+- sheepskin (sheepskin) -> torn dhoti and thin shawl [localization] (job: worn by the younger brother, shows poverty)
+- felt overboots (felt overboots) -> broken rubber slippers [localization] (job: footwear showing rural poverty)
+- hand over nose gesture: keep
+- Turkish tobacco (Turkish tobacco) -> gutka [localization] (job: motivates the crime, shows trivial cause)
+- Armenian's shop (Armenian's shop) -> Sethji's paan shop [localization] (job: target of the break-in, shows outsider ownership)
+- constable (constable) -> police constable [localization] (job: arrests the accused)
+- magistrate (magistrate) -> judicial magistrate [localization] (job: judges the case)
+- armed guard in court: keep
+- swearing in court: keep
+- convict battalion (convict battalion) -> three-year jail sentence [localization] (job: punishment for the brother)
+- three years: keep
+- jury (jury) -> sessions court [localization] (job: convicts the brother, final authority)
+- gentry: leave out
+- Andrey Guryev (Andrey Guryev) -> Raju and Munna [localization] (job: names of co-accused)
+- Aloshka Huk (Aloshka Huk) -> Munna [localization] (job: name of co-accused)
+- blue note (blue note) -> five hundred rupee note [localization] (job: bribe money, tested by doctor's glance)
+- governor (governor) -> chief minister [localization] (job: high authority, cannot override court)
+- snow (snow) -> dry leaves crunched under his feet [transformation] (job: setting detail, sound underfoot)
+- district town: keep
+- sentry-boxes (sentry-boxes) -> watchtowers at prison corners [localization] (job: shows prison security)
+- town copse (town copse) -> mango grove [localization] (job: natural feature near prison)
+- hoar-frost (hoar-frost) -> morning dew on leaves [transformation] (job: visual detail on trees)
+- Good-day (Good-day) -> Namaste, dada [localization] (job: greeting to old man)
+- permanent member (permanent member of the rural board) -> block development officer [localization] (job: local authority figure to approach)
+- Sineokov (Sineokov) -> Ram Swaroop [localization] (job: name of the official)
+- Zolotovo (Zolotovo) -> Zafarabad [localization] (job: place where official is located)
+- twelve miles (twelve miles) -> twenty kilometers [localization] (job: distance to official's office)
+- seventy (seventy) -> a hundred kilometers [localization] (job: emphasizes willingness to travel far)
+- clerk (clerk) -> patwari [localization] (job: writes petitions for peasants)
+- Kiryushka (Kiryushka) -> Chotu [localization] (job: affectionate form of Kirila's name)
+- Christian (Christian) -> like a human being [transformation] (job: moral appeal to judge fairly)
+- Tfoo (Tfoo) -> Arre bhai [localization] (job: expression of disgust or dismissal)

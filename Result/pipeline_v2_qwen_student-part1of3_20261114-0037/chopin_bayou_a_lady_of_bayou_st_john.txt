@@ -1,0 +1,116 @@
+STORY: chopin_bayou_a_lady_of_bayou_st_john
+
+== SKELETON ==
+CHARACTERS:
+- Madame Delisle (C1): a young married woman; husband of Gustave; companion of Sépincourt. Arc: from a childlike, lonely woman to one who embraces grief and memory as a mature expression of love
+- Gustave (C2): the husband; wife of Madame Delisle
+- Sépincourt (C3): a neighbor; suitor of Madame Delisle. Arc: from hopeful lover to disillusioned man unable to understand emotional fidelity beyond death
+- Manna-Loulou (C4): an elder servant; caretaker of Madame Delisle
+EVENTS:
+- E1 [chopin_bayou_a_lady_of_bayou_st_john_01] The young married woman lives alone, surrounded by servants, and behaves childishly due to her isolation.
+- E2 [chopin_bayou_a_lady_of_bayou_st_john_01] The neighbor visits the young married woman and feels sympathy for her loneliness. (because of E1)
+- E3 [chopin_bayou_a_lady_of_bayou_st_john_02] The neighbor begins visiting the young married woman frequently, and they grow emotionally close. (because of E2)
+- E4 [chopin_bayou_a_lady_of_bayou_st_john_02] The young married woman kisses the portrait of her absent husband, showing lingering affection. (because of E3)
+- E5 [chopin_bayou_a_lady_of_bayou_st_john_03] The neighbor proposes that they leave the country together, declaring his love. (because of E3)
+- E6 [chopin_bayou_a_lady_of_bayou_st_john_03] The young married woman withdraws in fear and refuses to see the neighbor the next day. (because of E5)
+- E7 [chopin_bayou_a_lady_of_bayou_st_john_03] The neighbor sends a desperate letter begging forgiveness and pleading to see her. (because of E6)
+- E8 [chopin_bayou_a_lady_of_bayou_st_john_04] The young married woman reads the letter and is moved by the intensity of emotion it awakens. (because of E7)
+- E9 [chopin_bayou_a_lady_of_bayou_st_john_04] The young married woman meets the neighbor and agrees to go with him anywhere. (because of E8)
+- E10 [chopin_bayou_a_lady_of_bayou_st_john_04] A message arrives announcing the death of the husband, preventing the planned elopement. (because of E9)
+- E11 [chopin_bayou_a_lady_of_bayou_st_john_04] The young married woman stops asking for stories at night and begins to live in solitude. (because of E10)
+- E12 [chopin_bayou_a_lady_of_bayou_st_john_05] After a period of mourning, the neighbor returns to declare his love again. (because of E10)
+- E13 [chopin_bayou_a_lady_of_bayou_st_john_05] The young married woman receives the neighbor kindly but shows no romantic interest. (because of E12)
+- E14 [chopin_bayou_a_lady_of_bayou_st_john_05] The neighbor pleads for her to fulfill her earlier promise and become his wife. (because of E13)
+- E15 [chopin_bayou_a_lady_of_bayou_st_john_06] The young married woman explains that her heart now belongs entirely to her deceased husband. (because of E14)
+- E16 [chopin_bayou_a_lady_of_bayou_st_john_06] The neighbor feels emotionally destroyed by her words and rises in pain. (because of E15)
+- E17 [chopin_bayou_a_lady_of_bayou_st_john_07] The neighbor takes his leave, stammering a farewell. (because of E16)
+- E18 [chopin_bayou_a_lady_of_bayou_st_john_07] The young married woman offers a polite wish for his journey, showing no emotional attachment. (because of E17)
+- E19 [chopin_bayou_a_lady_of_bayou_st_john_07] The neighbor spends many days trying and failing to understand her emotional choice. (because of E18)
+- E20 [chopin_bayou_a_lady_of_bayou_st_john_07] The young married woman continues to live in widowhood, honoring her husband's memory annually. (because of E15)
+CONFLICT: A woman must choose between a new love and the memory of her deceased husband, while a suitor struggles to understand emotional fidelity beyond death.
+RESOLUTION: The woman chooses to remain devoted to her husband's memory, rejecting the suitor, who leaves in anguish and confusion.
+THEME: Love and loyalty can persist beyond death, transforming grief into a lasting, sustaining force.
+TONE: Melancholic and introspective, with restrained emotion and quiet tragedy.
+
+== CSIs (40) ==
+scene | span | category | foreignness
+01 | Gustave | names | 2
+01 | Beauregard | names | 2
+01 | Madame Delisle | names | 2
+01 | Bayou St. John | names | 3
+01 | Virginia | names | 1
+01 | slaves | institutions | 3
+01 | Manna-Loulou | names | 3
+02 | Sépincourt | names | 3
+02 | duck | material_culture | 2
+02 | magnolias | ecology | 2
+02 | black coffee | material_culture | 2
+02 | drawing-room | material_culture | 2
+02 | gossamer handkerchief | material_culture | 3
+03 | marais | ecology | 3
+03 | M'amie | slang_idiom | 3
+03 | Paris | names | 1
+03 | triste | slang_idiom | 3
+03 | bon Dieu | slang_idiom | 3
+03 | wax candle | material_culture | 2
+03 | crystal globe | material_culture | 3
+04 | live-oak | ecology | 3
+04 | courier | social_culture | 2
+04 | Beauregard | names | 2
+04 | new year | festivals_rituals | 1
+04 | deepest mourning | social_norms | 2
+04 | curé | institutions | 3
+04 | religion | institutions | 1
+04 | cher ami | slang_idiom | 3
+05 | drawing-room | material_culture | 2
+05 | scarf | material_culture | 2
+05 | sword | material_culture | 2
+05 | embankment of flowers | material_culture | 3
+05 | marais | ecology | 3
+05 | blue firmament | ecology | 2
+06 | mon ami | slang_idiom | 3
+06 | hunt | social_culture | 2
+07 | adieu | slang_idiom | 3
+07 | bon voyage | slang_idiom | 3
+07 | solemn high mass | festivals_rituals | 3
+07 | repose of his soul | institutions | 3
+
+== PLAN ==
+- Gustave (Gustave) -> Arvind [localization] (job: name of the husband, foreign-sounding, upper-class)
+- Beauregard (Beauregard) -> Vikram [localization] (job: companion of husband, foreign name)
+- Madame Delisle (Madame Delisle) -> Sadhana [localization] (job: name of the young married woman)
+- Bayou St. John (Bayou St. John) -> Hazratganj lane [localization] (job: location of the house, evokes isolation)
+- Virginia (Virginia) -> Singapore [localization] (job: distant place where husband is)
+- slavery (slaves) -> domestic staff under family steward [transformation] (job: shows servants in pre-modern hierarchy)
+- Manna-Loulou (Manna-Loulou) -> Baiju [localization] (job: elder servant, caretaker, storyteller)
+- Sépincourt (Sépincourt) -> Rahul [localization] (job: suitor's name, foreign and elegant)
+- duck cloth (duck) -> khadi cotton kurta [localization] (job: light summer clothing, shows elegance and care)
+- magnolia (magnolias) -> ashoka trees [localization] (job: tree lining avenue, visual beauty and romance)
+- black coffee (black coffee) -> karak chai [localization] (job: shared drink during intimate talks)
+- drawing-room (drawing-room) -> baithak [localization] (job: formal space for conversation and portraits)
+- gossamer handkerchief (gossamer handkerchief) -> gamcha [localization] (job: delicate cloth for tender gesture on portrait)
+- marais (marais) -> Nawab Wajid Ali Shah's abandoned garden [localization] (job: wetland view, symbol of melancholy and escape)
+- M'amie (M'amie) -> meri jaan [transformation] (job: term of endearment, intimate and foreign)
+- Paris (Paris) -> Goa [localization] (job: romantic foreign destination for elopement)
+- triste (triste) -> dil toot gaya [transformation] (job: foreign word for sadness, adds exotic melancholy)
+- bon Dieu (bon Dieu) -> bhagwan [transformation] (job: exclamation of passion and surprise)
+- wax candle (wax candle) -> diya [localization] (job: symbol of routine, extinguished with emotional shift)
+- crystal globe (crystal globe) -> glass罩 for diya [localization] (job: protective cover for sacred flame)
+- live-oak (live-oak) -> peepal tree [localization] (job: tree at gate, meeting place of decision)
+- courier (courier) -> messenger from Singapore via phone call [localization] (job: bearer of urgent, life-changing news)
+- new year (new year) -> after Diwali [localization] (job: time marker after mourning, for renewed proposal)
+- widow's mourning (deepest mourning) -> white sari with no jewellery [localization] (job: visual sign of grief and social status)
+- curé (curé) -> family priest [transformation] (job: religious comforter, non-romantic male visitor)
+- religion: keep
+- cher ami (cher ami) -> bhai sahab [transformation] (job: affectionate but non-romantic address)
+- scarf (scarf) -> stole [localization] (job: draped on portrait, personal relic)
+- sword (sword) -> sword [localization] (job: symbol of husband's identity and legacy)
+- floral tribute (embankment of flowers) -> marigold garland [localization] (job: offering at memorial, visual of devotion)
+- blue firmament: keep
+- mon ami (mon ami) -> bhai sahab [transformation] (job: intimate address, now calmly denied)
+- hunting (hunt) -> cricket match [transformation] (job: husband's activity, memory of vitality)
+- adieu (adieu) -> alvida [transformation] (job: final farewell, emotionally distant)
+- bon voyage (bon voyage) -> safe travels [transformation] (job: polite wish for journey, emotionally empty)
+- Catholic mass (solemn high mass) -> shraadh puja [localization] (job: annual ritual for the dead)
+- repose of soul (repose of his soul) -> moksha [localization] (job: spiritual need after death)
+- Frenchman: keep

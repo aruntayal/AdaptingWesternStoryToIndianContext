@@ -1,0 +1,46 @@
+STORY: grimm_the_mouse_the_bird_and_the_sausage
+
+== SKELETON ==
+CHARACTERS:
+- the bird (C1): a partner in the household; housemate of the mouse; housemate of the sausage. Arc: goes from content with分工 to discontent and ambition, then regret and loss
+- the mouse (C2): a partner in the household; housemate of the bird; housemate of the sausage. Arc: goes from routine and stability to confusion and death
+- the sausage (C3): a partner in the household; housemate of the bird; housemate of the mouse. Arc: goes from secure role to victim of theft and death
+- the dog (C4): an outsider who seizes an opportunity
+EVENTS:
+- E1 [grimm_the_mouse_the_bird_and_the_sausage_01] the bird, the mouse, and the sausage form a household and divide the work among themselves
+- E2 [grimm_the_mouse_the_bird_and_the_sausage_01] the bird boasts to another bird about the ease of his life (because of E1)
+- E3 [grimm_the_mouse_the_bird_and_the_sausage_01] the other bird mocks the bird for doing all the work while the others enjoy comfort (because of E2)
+- E4 [grimm_the_mouse_the_bird_and_the_sausage_02] the bird refuses to gather fuel and demands a new division of labor (because of E3)
+- E5 [grimm_the_mouse_the_bird_and_the_sausage_02] the partners draw lots to reassign their tasks (because of E4)
+- E6 [grimm_the_mouse_the_bird_and_the_sausage_02] the sausage goes to gather wood and does not return (because of E5)
+- E7 [grimm_the_mouse_the_bird_and_the_sausage_02] the bird flies out to search for the sausage (because of E6)
+- E8 [grimm_the_mouse_the_bird_and_the_sausage_02] the dog commits a theft by seizing and swallowing the sausage (because of E6)
+- E9 [grimm_the_mouse_the_bird_and_the_sausage_02] the bird accuses the dog of theft, but the dog justifies it with a false claim (because of E8)
+- E10 [grimm_the_mouse_the_bird_and_the_sausage_02] the bird brings back the wood and tells the mouse what happened (because of E9)
+- E11 [grimm_the_mouse_the_bird_and_the_sausage_03] the mouse attempts to cook by rolling in the pot like the sausage did (because of E10)
+- E12 [grimm_the_mouse_the_bird_and_the_sausage_03] the mouse dies in the pot, losing her life and skin (because of E11)
+- E13 [grimm_the_mouse_the_bird_and_the_sausage_03] the bird returns and cannot find the mouse (because of E12)
+- E14 [grimm_the_mouse_the_bird_and_the_sausage_03] the bird throws wood carelessly around the room in panic (because of E13)
+- E15 [grimm_the_mouse_the_bird_and_the_sausage_03] the scattered wood catches fire and begins to blaze (because of E14)
+- E16 [grimm_the_mouse_the_bird_and_the_sausage_03] the bird tries to fetch water to put out the fire (because of E15)
+- E17 [grimm_the_mouse_the_bird_and_the_sausage_03] the bird drops the pail into the well and falls in after it (because of E16)
+- E18 [grimm_the_mouse_the_bird_and_the_sausage_03] the bird drowns in the well (because of E17)
+CONFLICT: the bird resents his role and demands a change in the household duties, disrupting a working balance
+RESOLUTION: all three partners die as a result of the changed roles and failed attempts to replicate previous methods
+THEME: disrupting a functional order out of envy or ambition leads to ruin
+TONE: cautionary and grim, with a tone of inevitable downfall
+
+== CSIs (5) ==
+scene | span | category | foreignness
+01 | sausage | material_culture | 2
+02 | dog | ecology | 2
+02 | false credentials | institutions | 3
+03 | pail | material_culture | 2
+03 | well | material_culture | 2
+
+== PLAN ==
+- sausage (sausage) -> ringaal basket [localization] (job: a household partner who rolls in broth to cook)
+- dog (dog) -> jackal [localization] (job: outsider who steals and justifies theft)
+- false credentials (false credentials) -> forged caste certificate [transformation] (job: false claim to justify theft)
+- pail (pail) -> matka [localization] (job: used to fetch water, then falls into well)
+- well (well) -> kuan [localization] (job: source of water, bird drowns in it)

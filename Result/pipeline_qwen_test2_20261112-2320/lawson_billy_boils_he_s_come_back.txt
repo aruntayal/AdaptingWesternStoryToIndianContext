@@ -1,0 +1,76 @@
+STORY: lawson_billy_boils_he_s_come_back
+
+== SKELETON ==
+CHARACTERS:
+- Jack (C1): the storyteller and husband; husband of the wife. Arc: He moves from guilt and regret to a resigned acceptance of his failure, realizing he cannot redeem himself despite trying
+- the wife (C2): the abandoned wife; wife of Jack; mother of the son; mother of the daughter
+- the son (C3): the child; son of Jack; child of the wife
+- the daughter (C4): the child; daughter of Jack; child of the wife
+- Lally Thompson (C5): listener
+- Bogan Bill (C6): listener
+- Tom Moonlight (C7): listener
+- the joker (C8): listener
+EVENTS:
+- E1 [lawson_billy_boils_he_s_come_back_01] Jack explains that he left his wife because he needed work and times were hard.
+- E2 [lawson_billy_boils_he_s_come_back_01] Jack goes to a remote area and starts a relationship with another woman. (because of E1)
+- E3 [lawson_billy_boils_he_s_come_back_01] The relationship with the other woman leads Jack to drink heavily. (because of E2)
+- E4 [lawson_billy_boils_he_s_come_back_02] Jack eventually escapes both the woman and drinking after several years. (because of E3)
+- E5 [lawson_billy_boils_he_s_come_back_02] Jack begins to feel deep guilt about abandoning his wife. (because of E4)
+- E6 [lawson_billy_boils_he_s_come_back_02] Jack learns his wife suffered greatly after he left, which increases his guilt. (because of E5)
+- E7 [lawson_billy_boils_he_s_come_back_02] Jack decides to return to his wife to make amends. (because of E6)
+- E8 [lawson_billy_boils_he_s_come_back_02] Jack works hard for a year to save money for the journey. (because of E7)
+- E9 [lawson_billy_boils_he_s_come_back_03] Jack finds out where his wife and children live. (because of E8)
+- E10 [lawson_billy_boils_he_s_come_back_03] Jack prepares himself by dressing neatly and grooming to appear changed. (because of E9)
+- E11 [lawson_billy_boils_he_s_come_back_03] Jack meets his children and gives them small coins to deliver a message to their mother. (because of E10)
+- E12 [lawson_billy_boils_he_s_come_back_03] Jack arrives at his wife's home at sunset and knocks on the door. (because of E11)
+- E13 [lawson_billy_boils_he_s_come_back_03] The wife opens the door and sees Jack after many years. (because of E12)
+- E14 [lawson_billy_boils_he_s_come_back_03] The wife says, 'Well, so you've come back,' with a tone that reveals deep emotional pain. (because of E13)
+- E15 [lawson_billy_boils_he_s_come_back_03] Jack responds simply, 'Yes,' overwhelmed by her reaction. (because of E14)
+- E16 [lawson_billy_boils_he_s_come_back_03] Jack stays with his wife for a year, trying to rebuild their life. (because of E15)
+- E17 [lawson_billy_boils_he_s_come_back_03] Jack leaves his wife again, this time with full intention. (because of E16)
+CONFLICT: A man returns to his wife after years of absence and guilt, only to realize that his presence can no longer heal the damage he caused.
+RESOLUTION: Jack leaves again, accepting that he cannot undo the past or truly make amends.
+THEME: Some actions create irreversible consequences, and remorse alone cannot restore what has been lost.
+TONE: Somber and reflective, with a sense of inevitable regret.
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | yarn | slang_idiom | 2
+01 | bushman | social_culture | 3
+01 | travellers' hut | material_culture | 3
+01 | Queensland | names | 2
+01 | Victoria | names | 2
+01 | South Australia | names | 2
+01 | My oath | slang_idiom | 3
+01 | Jack | names | 1
+01 | Lally Thompson | names | 2
+02 | Jack | names | 1
+02 | Lally Thompson | names | 2
+02 | joker | social_culture | 2
+02 | Reparation | institutions | 2
+03 | Jack | names | 1
+03 | Bogan Bill | names | 3
+03 | crows | currency_units | 3
+03 | Burwood, Sydney | names | 2
+03 | Sydney | names | 1
+03 | Tom Moonlight | names | 3
+03 | Bogan | names | 3
+
+== PLAN ==
+- yarn (yarn) -> kissa [localization]
+- bushman (bushman) -> sadhu [localization]
+- travellers' hut (travellers' hut) -> dharmashala [localization]
+- Queensland (Queensland) -> Bundelkhand [localization]
+- Victoria (Victoria) -> Purvanchal [localization]
+- South Australia (South Australia) -> Chambal [localization]
+- My oath (My oath) -> Sach bol raha hoon [localization]
+- Jack (Jack) -> Ramesh [localization]
+- Lally Thompson (Lally Thompson) -> Lalu Prasad [localization]
+- joker (joker) -> vidushak [transformation]
+- Reparation (Reparation) -> prayaścitta [localization]
+- Bogan Bill (Bogan Bill) -> Bansi Lal [localization]
+- crows (crows) -> paise [localization]
+- Burwood (Burwood, Sydney) -> Sadar Bazaar [localization]
+- Sydney (Sydney) -> Delhi [localization]
+- Tom Moonlight (Tom Moonlight) -> Tulsiram [localization]
+- Bogan (Bogan) -> Bansi [localization]

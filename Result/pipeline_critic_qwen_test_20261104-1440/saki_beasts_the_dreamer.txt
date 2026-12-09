@@ -1,0 +1,99 @@
+STORY: saki_beasts_the_dreamer
+
+== SKELETON ==
+(no valid skeleton)
+
+== CSIs (46) ==
+scene | span | category | foreignness
+01 | season of sales | social_culture | 2
+01 | Walpurgis and Nettlepink | names | 3
+01 | Arch-duchess | institutions | 3
+01 | influenza | ecology | 2
+01 | bargain hunter | slang_idiom | 2
+01 | cinematograph theatre | material_culture | 2
+01 | light refreshment | material_culture | 2
+01 | floral department | material_culture | 2
+01 | eleven | currency_units | 1
+01 | Cyprian | names | 3
+01 | house agent | social_culture | 3
+01 | sartorial quietude | material_culture | 2
+01 | ribbon seaweed | ecology | 3
+01 | parting | material_culture | 2
+01 | rendezvous | social_culture | 2
+02 | hat | material_culture | 2
+02 | Nut | slang_idiom | 3
+02 | take one’s hat off | gestures_habits | 2
+02 | orthodox | institutions | 2
+02 | table-linen counter | material_culture | 2
+02 | napkins | material_culture | 2
+03 | decanters | material_culture | 3
+03 | salad bowl | material_culture | 2
+03 | chrysanthemum vases | material_culture | 2
+03 | Christmas | festivals_rituals | 2
+03 | sunshades | material_culture | 2
+03 | Malay States | names | 3
+03 | writing paper | material_culture | 2
+03 | envelopes | material_culture | 2
+03 | lunch | material_culture | 2
+04 | refreshment department | material_culture | 2
+04 | fish cake | material_culture | 3
+04 | mince pie | material_culture | 3
+04 | coffee | material_culture | 1
+04 | men’s headwear | material_culture | 2
+04 | cloak-room attendant | social_culture | 2
+04 | cutlery department | material_culture | 2
+04 | corkscrew | material_culture | 3
+04 | suit-cases | material_culture | 2
+04 | portmanteaux | material_culture | 3
+05 | thirty-four shillings | currency_units | 3
+05 | twenty-eight | currency_units | 3
+05 | twenty-six shillings | currency_units | 3
+05 | handbag | material_culture | 2
+05 | books of devotion | material_culture | 2
+05 | Canon | institutions | 3
+
+== PLAN ==
+- sales season (season of sales) -> Diwali shopping season [localization]
+- Walpurgis and Nettlepink (Walpurgis and Nettlepink) -> Radha and Krishna [localization]
+- Arch-duchess (Arch-duchess) -> prominent temple trustee [transformation]
+- influenza: keep
+- bargain hunter (bargain hunter) -> sauda karewaala [localization]
+- cinematograph theatre (cinematograph theatre) -> Nautanki theatre [localization]
+- light refreshment (light refreshment) -> chai and pakora [localization]
+- floral department (floral department) -> phool mandi [localization]
+- eleven: keep
+- Cyprian (Cyprian) -> courtesan [localization]
+- house agent (house agent) -> property dealer [localization]
+- sartorial quietude (sartorial quietude) -> simple dhoti-kurta [localization]
+- ribbon seaweed: leave out
+- parting (parting) -> braid decoration [localization]
+- rendezvous (rendezvous) -> ganga aarti gathering [localization]
+- hat (hat) -> topi [localization]
+- Nut (Nut) -> pagal [localization]
+- hat tipping (take one’s hat off) -> namaste gesture [localization]
+- orthodox (orthodox) -> traditionalist [localization]
+- table-linen counter (table-linen counter) -> cotton dhabba [localization]
+- napkins (napkins) -> kitchen cloth [localization]
+- decanters (decanters) -> brass surahi [localization]
+- salad bowl (salad bowl) -> katori [localization]
+- chrysanthemum vases (chrysanthemum vases) -> brass flower vase [localization]
+- Christmas (Christmas) -> Diwali [localization]
+- sunshades (sunshades) -> gamcha on head [localization]
+- Malay States (Malay States) -> South India [transformation]
+- writing paper (writing paper) -> register copy [localization]
+- envelopes (envelopes) -> file cover [localization]
+- lunch (lunch) -> dabbawala meal [localization]
+- refreshment department (refreshment department) -> chai stall [localization]
+- fish cake (fish cake) -> sabudana vada [localization]
+- mince pie (mince pie) -> kachori [localization]
+- coffee (coffee) -> cutting chai [localization]
+- men’s headwear (men’s headwear) -> topi [localization]
+- cloak-room attendant (cloak-room attendant) -> cloak keeper at temple [localization]
+- cutlery department (cutlery department) -> brassware shop [localization]
+- corkscrew (corkscrew) -> bottle opener [localization]
+- suitcases (suit-cases) -> cloth travel bag [localization]
+- portmanteaux (portmanteaux) -> duffel bag [localization]
+- shilling (thirty-four shillings; twenty-eight) -> rupees [localization]
+- handbag (handbag) -> cloth jholi [localization]
+- books of devotion (books of devotion) -> bhajan books [localization]
+- Canon (Canon) -> temple priest [localization]

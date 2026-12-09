@@ -1,0 +1,57 @@
+STORY: jacobs_more_english_fairy_the_children_in_the_wood
+
+== SKELETON ==
+CHARACTERS:
+- the father (C1): a gentleman and parent of the two children; spouse of the mother; parent of the older child; parent of the younger child
+- the mother (C2): a woman and parent of the two children; spouse of the father; parent of the older child; parent of the younger child; sibling of the uncle
+- the older child (C3): a young boy, one of the two children; child of the father; child of the mother; sibling of the younger child. Arc: dies in innocence
+- the younger child (C4): a young girl, one of the two children; child of the father; child of the mother; sibling of the older child. Arc: dies in innocence
+- the uncle (C5): the brother of the mother; sibling of the mother. Arc: falls from wealth to ruin due to guilt and divine punishment
+- the wife of the uncle (C6): the spouse of the uncle; spouse of the uncle
+- the more merciful ruffian (C7): a hired man who repents of murder. Arc: commits violence to prevent greater violence, then abandons the children
+- the more ruthless ruffian (C8): a hired man who insists on murder. Arc: killed in a fight over the children's fate
+EVENTS:
+- E1 [jacobs_more_english_fairy_the_children_in_the_wood_01] the father and mother, both dying, entrust their two children to the care of the mother's brother.
+- E2 [jacobs_more_english_fairy_the_children_in_the_wood_01] the father leaves an inheritance to his children, to be inherited by their uncle if they die before coming of age.
+- E3 [jacobs_more_english_fairy_the_children_in_the_wood_01] the mother warns the uncle that God will judge him if he harms the children. (because of E1)
+- E4 [jacobs_more_english_fairy_the_children_in_the_wood_02] the uncle promises the parents he will care for the children as a father and mother would. (because of E1)
+- E5 [jacobs_more_english_fairy_the_children_in_the_wood_02] after the parents die, the uncle takes the children into his home. (because of E1)
+- E6 [jacobs_more_english_fairy_the_children_in_the_wood_02] within a year, the uncle plots to have the children killed so he can inherit their wealth. (because of E5, E2)
+- E7 [jacobs_more_english_fairy_the_children_in_the_wood_02] the uncle tells his wife a lie that he is sending the children to be raised in a city with a friend. (because of E6)
+- E8 [jacobs_more_english_fairy_the_children_in_the_wood_02] the uncle hires two ruffians to take the children into a wood and kill them. (because of E6)
+- E9 [jacobs_more_english_fairy_the_children_in_the_wood_02] the children speak innocently to the ruffians, causing the ruffians to repent of their plan to kill them. (because of E8)
+- E10 [jacobs_more_english_fairy_the_children_in_the_wood_03] the more ruthless ruffian insists on completing the murder for payment, but the more merciful ruffian disagrees. (because of E9)
+- E11 [jacobs_more_english_fairy_the_children_in_the_wood_03] the two ruffians fight over whether to kill the children, and the more merciful ruffian kills the more ruthless one. (because of E10)
+- E12 [jacobs_more_english_fairy_the_children_in_the_wood_03] the surviving ruffian leads the children two miles into the wood and abandons them there. (because of E11)
+- E13 [jacobs_more_english_fairy_the_children_in_the_wood_03] the children wander helplessly in the wood, crying and eating wild fruit until they die. (because of E12)
+- E14 [jacobs_more_english_fairy_the_children_in_the_wood_03] birds cover the bodies of the children with leaves, as no human gives them burial. (because of E13)
+- E15 [jacobs_more_english_fairy_the_children_in_the_wood_03] divine punishment falls on the uncle: his property is destroyed, his sons die, and he falls into poverty. (because of E6)
+- E16 [jacobs_more_english_fairy_the_children_in_the_wood_03] the surviving ruffian is arrested for robbery and sentenced to death. (because of E12)
+- E17 [jacobs_more_english_fairy_the_children_in_the_wood_03] the ruffian confesses in court that he was hired to kill the children, revealing the uncle's crime. (because of E16)
+- E18 [jacobs_more_english_fairy_the_children_in_the_wood_03] the truth is revealed after the ruffian's confession, exposing the uncle's treachery. (because of E17)
+CONFLICT: The uncle betrays his promise to protect the children in order to inherit their wealth, setting in motion a chain of violence, abandonment, and divine retribution.
+RESOLUTION: The crime is exposed through the confession of the surviving ruffian during his execution for robbery, revealing the uncle's treachery after his death.
+THEME: Betrayal of trust and the inevitability of justice, even when delayed, underscore the moral consequences of greed and broken promises.
+TONE: Mournful and cautionary, with a focus on innocence destroyed and the heavy cost of moral failure.
+
+== CSIs (9) ==
+scene | span | category | foreignness
+01 | Norfolk | names | 3
+01 | three hundred pounds a year | currency_units | 3
+01 | five hundred pounds in gold | currency_units | 3
+01 | marriage-day | festivals_rituals | 2
+01 | Jane | names | 2
+02 | cock-horse | material_culture | 3
+02 | London | names | 1
+03 | Robin Redbreast | names | 3
+03 | Portugal | names | 2
+
+== PLAN ==
+- Norfolk (Norfolk) -> a village near Varanasi [localization] (job: geographic origin of the family)
+- pound (three hundred pounds a year; five hundred pounds in gold) -> one thousand silver rupees [localization] (job: unit of inherited wealth)
+- marriage-day (marriage-day) -> the day of the sindoor ceremony [transformation] (job: ritual event triggering inheritance)
+- Jane (Jane) -> Lata [localization] (job: name of younger child)
+- cock-horse (cock-horse) -> a bullock cart [localization] (job: object of childlike joy and false promise)
+- London (London) -> Varanasi [localization] (job: distant city for deception)
+- Robin Redbreast (Robin Redbreast) -> a koel bird [localization] (job: symbolic creature burying the dead)
+- Portugal (Portugal) -> a pilgrimage to Ayodhya [localization] (job: foreign land where sons die in travel)

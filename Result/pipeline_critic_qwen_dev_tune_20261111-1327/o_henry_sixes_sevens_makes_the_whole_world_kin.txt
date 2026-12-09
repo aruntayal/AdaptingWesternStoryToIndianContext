@@ -1,0 +1,121 @@
+STORY: o_henry_sixes_sevens_makes_the_whole_world_kin
+
+== SKELETON ==
+CHARACTERS:
+- C1 (C1): the burglar. Arc: shifts from intent on theft to offering companionship and help due to shared experience of pain
+- C2 (C2): the homeowner. Arc: shifts from hostility and suspicion to trust and camaraderie through mutual understanding of suffering
+EVENTS:
+- E1 [S1] The burglar enters the house through a window at night.
+- E2 [S1] The burglar observes signs that the house is mostly unoccupied except for the homeowner. (because of E1)
+- E3 [S1] The burglar decides to target the homeowner's room for a small, reasonable theft. (because of E2)
+- E4 [S2] The burglar enters the homeowner's bedroom and sees personal items on the dresser. (because of E3)
+- E5 [S2] The homeowner wakes up and the burglar points a gun at him to prevent resistance. (because of E4)
+- E6 [S2] The burglar orders the homeowner to raise both hands, but the homeowner cannot due to shoulder pain. (because of E5)
+- E7 [S2] The burglar recognizes the pain as rheumatism, which he also suffers from. (because of E6)
+- E8 [S2] The homeowner and the burglar begin discussing their shared condition. (because of E7)
+- E9 [S2] Their conversation shifts from confrontation to mutual sympathy about chronic pain. (because of E8)
+- E10 [S2] The burglar puts away his gun and sits on the bed, abandoning the idea of theft. (because of E9)
+- E11 [S2] The burglar suggests they go out for a drink to ease the pain together. (because of E10)
+- E12 [S2] The homeowner says he cannot dress himself due to his condition. (because of E11)
+- E13 [S2] The burglar offers to help the homeowner get dressed. (because of E12)
+- E14 [S2] The homeowner hesitates, recognizing the unusual nature of the situation. (because of E13)
+- E15 [S2] The burglar helps the homeowner dress despite the awkwardness. (because of E13)
+- E16 [S2] The homeowner starts to retrieve money from the dresser. (because of E15)
+- E17 [S2] The burglar stops him, insisting on paying and refusing to take anything. (because of E16)
+CONFLICT: A burglar confronts a homeowner with the intent to steal, creating tension between threat and resistance.
+RESOLUTION: The burglar and homeowner bond over their shared experience of chronic pain, leading the burglar to abandon theft and offer companionship instead.
+THEME: Shared human suffering can break down barriers and create unexpected connections between strangers.
+TONE: Wry and compassionate, blending irony with empathy.
+
+== CSIs (44) ==
+scene | span | category | foreignness
+01 | Boston ivy | ecology | 3
+01 | oceanside piazza | material_culture | 3
+01 | yachting cap | material_culture | 3
+01 | September of the year and of the soul | festivals_rituals | 2
+01 | roof gardens | material_culture | 2
+01 | stenographers | social_culture | 2
+02 | Raffles | names | 3
+02 | breakfasting in a dress suit | social_culture | 3
+02 | paperhanger | social_culture | 3
+02 | Ocean Grove | names | 3
+02 | Patrolman Hennessy | names | 3
+02 | Police Gazette | material_culture | 3
+02 | States | institutions | 2
+02 | Territories | institutions | 3
+02 | five doctors | institutions | 2
+02 | only one bottle | slang_idiom | 3
+02 | great relief after the first dose | slang_idiom | 3
+02 | blue sweater | material_culture | 2
+02 | Hell’s Kitchen | names | 3
+02 | 38-calibre revolver | material_culture | 3
+02 | peppermint gum | material_culture | 2
+02 | dust protectors | material_culture | 3
+02 | safe-deposit vaults | material_culture | 2
+03 | gas | material_culture | 2
+03 | bromo-seltzer | material_culture | 3
+03 | poker chips | material_culture | 3
+03 | pink silk hair bow | material_culture | 3
+04 | rattlesnake oil | material_culture | 3
+04 | Chiselum’s Pills | names | 3
+04 | Finkelham’s Extract | names | 3
+04 | Balm of Gilead poultices | material_culture | 3
+04 | Potts’s Pain Pulverizer | names | 3
+04 | buckeye | ecology | 3
+04 | Valparaiso, Indiana | names | 3
+05 | East Lynne | names | 3
+05 | matinee | social_culture | 2
+05 | opodeldoc | material_culture | 3
+05 | Booze | slang_idiom | 2
+05 | Thomas | names | 2
+06 | duds | slang_idiom | 2
+06 | four-in-hand | material_culture | 3
+06 | Omberry’s Ointment | names | 3
+06 | witch hazel | material_culture | 3
+06 | oil of wintergreen | material_culture | 3
+
+== PLAN ==
+- Boston ivy: leave out
+- piazza (oceanside piazza) -> ghat [localization]
+- yachting cap (yachting cap) -> gamcha [localization]
+- September symbolism (September of the year and of the soul) -> Kartik month symbolism [transformation]
+- roof gardens (roof gardens) -> chhat terrace [localization]
+- stenographers: leave out
+- Raffles: leave out
+- breakfast in dress suit (breakfasting in a dress suit) -> morning tea in dhoti-kurta [transformation]
+- paperhanger: leave out
+- Ocean Grove: leave out
+- Hennessy: leave out
+- Police Gazette: leave out
+- States (States) -> government [globalization]
+- Territories: leave out
+- five doctors (five doctors) -> five hakims [localization]
+- only one bottle (only one bottle) -> ek chhota peg [localization]
+- great relief after first dose (great relief after the first dose) -> pehle dose ke baad narami [localization]
+- sweater (blue sweater) -> shawl [localization]
+- Hell’s Kitchen: leave out
+- 38-calibre revolver (38-calibre revolver) -> katta [localization]
+- peppermint gum (peppermint gum) -> paan [localization]
+- dust protectors (dust protectors) -> lungi [localization]
+- safe-deposit vaults (safe-deposit vaults) -> almirah with lock [localization]
+- gas (gas) -> chulha [localization]
+- bromo-seltzer (bromo-seltzer) -> nimbu pani with baking soda [localization]
+- poker chips: leave out
+- hair bow: leave out
+- rattlesnake oil (rattlesnake oil) -> joint pain balm [localization]
+- Chiselum’s Pills (Chiselum’s Pills) -> joint pain tablets [localization]
+- Finkelham’s Extract (Finkelham’s Extract) -> herbal pain extract [localization]
+- Balm of Gilead (Balm of Gilead poultices) -> eucalyptus ointment [localization]
+- Potts’s Pain Pulverizer (Potts’s Pain Pulverizer) -> home remedy powder [localization]
+- buckeye: leave out
+- Valparaiso: leave out
+- East Lynne: leave out
+- matinee: leave out
+- opodeldoc (opodeldoc) -> spirit-based pain rub [localization]
+- Booze (Booze) -> liquor [localization]
+- Thomas (Thomas) -> Ramesh [localization]
+- duds (duds) -> kapde [localization]
+- four-in-hand: leave out
+- Omberry’s Ointment (Omberry’s Ointment) -> local pain ointment [localization]
+- witch hazel (witch hazel) -> eucalyptus oil [localization]
+- oil of wintergreen (oil of wintergreen) -> sarson tel with herbs [localization]

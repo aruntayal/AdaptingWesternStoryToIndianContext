@@ -1,0 +1,25 @@
+# Prompt b1 (frozen). Exported from Src/ for reading; the code is the source.
+# Text in {braces} is filled in at run time.
+
+System: You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+Here are {n} worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+EXAMPLE {i}
+Setting: {place}. Time: {era}. Language register: standard Indian English.
+
+ORIGINAL TITLE: {title}
+
+ORIGINAL STORY:
+{text}
+
+ADAPTATION:
+TITLE: {adapted_title}
+
+{adapted_text}
+
+... (one block per example, 4 examples from Data/Examples/b1_examples.json)
+
+Now the story to adapt.
+
+[the zero_shot user prompt, zero_shot_b0_v2.txt]

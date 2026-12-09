@@ -1,0 +1,91 @@
+STORY: grimm_the_white_snake
+
+== SKELETON ==
+CHARACTERS:
+- the servant (C1): a trusty servant with a kind heart. Arc: transforms from a curious servant into a confident traveler who earns rewards through kindness and bravery
+- the king (C2): a wise ruler; parent of the king's daughter
+- the king's daughter (C3): a proud princess; child of the king. Arc: changes from proud and dismissive to loving and accepting
+- the ant-king (C4): the ant-king
+- one of the three fishes (C5): one of the three fishes
+- one of the three young ravens (C6): one of the three young ravens
+EVENTS:
+- E1 [grimm_the_white_snake_01] The king has a secret daily meal that no one is allowed to see.
+- E2 [grimm_the_white_snake_01] The servant gives in to curiosity and eats part of the secret dish, which contains a white snake. (because of E1)
+- E3 [grimm_the_white_snake_01] After eating the snake, the servant gains the ability to understand the language of animals. (because of E2)
+- E4 [grimm_the_white_snake_02] The queen's ring goes missing and the servant is falsely accused of stealing it. (because of E3)
+- E5 [grimm_the_white_snake_02] The servant hears ducks talking and learns that one swallowed the queen's ring. (because of E3)
+- E6 [grimm_the_white_snake_02] The servant retrieves the ring from the duck and proves his innocence. (because of E5)
+- E7 [grimm_the_white_snake_02] The king offers the servant a reward, but he asks only for a horse and money to travel. (because of E6)
+- E8 [grimm_the_white_snake_03] The servant frees three fishes trapped in reeds, and they promise to repay him. (because of E7)
+- E9 [grimm_the_white_snake_03] The servant hears ants complaining and steers his horse off their path, earning their gratitude. (because of E8)
+- E10 [grimm_the_white_snake_03] The servant kills his horse to feed three young ravens who cannot find food. (because of E9)
+- E11 [grimm_the_white_snake_04] The servant arrives in a city where the king's daughter offers marriage to anyone who completes a dangerous task. (because of E10)
+- E12 [grimm_the_white_snake_04] The servant agrees to retrieve a gold ring thrown into the sea. (because of E11)
+- E13 [grimm_the_white_snake_04] The three fishes return and give the servant a mussel containing the gold ring. (because of E12, E8)
+- E14 [grimm_the_white_snake_05] The princess gives the servant a second task: collect ten sacks of millet-seed before sunrise. (because of E13)
+- E15 [grimm_the_white_snake_05] The ant-king brings thousands of ants who complete the task during the night. (because of E14, E9)
+- E16 [grimm_the_white_snake_06] The princess sets a final task: bring her an apple from the Tree of Life. (because of E15)
+- E17 [grimm_the_white_snake_06] The servant journeys far and receives the golden apple from the three ravens. (because of E16, E10)
+- E18 [grimm_the_white_snake_06] The servant returns with the apple and gives it to the princess. (because of E17)
+- E19 [grimm_the_white_snake_06] The princess and the servant eat the apple together, and she falls in love with him. (because of E18)
+- E20 [grimm_the_white_snake_06] The couple marries and lives happily for the rest of their lives. (because of E19)
+CONFLICT: The servant must overcome false accusations and complete impossible tasks to win the princess's hand, while she resists marrying someone beneath her status.
+RESOLUTION: The servant succeeds in every task through the help of creatures he once aided, and the princess finally accepts him as her equal and partner.
+THEME: Kindness and compassion are repaid in unexpected ways, and true worth is shown through actions, not birth.
+TONE: Fairy-tale like, with wonder and moral clarity, progressing from tension to fulfillment.
+
+== CSIs (27) ==
+scene | span | category | foreignness
+01 | king | institutions | 1
+01 | servant | social_culture | 1
+01 | white snake | ecology | 3
+01 | sparrows | ecology | 1
+02 | queen | institutions | 1
+02 | ring | material_culture | 1
+02 | cook | social_culture | 1
+02 | kitchen | material_culture | 1
+02 | roasted | material_culture | 2
+03 | horse | material_culture | 2
+03 | sword | material_culture | 2
+03 | ant-king | social_culture | 3
+03 | ravens | ecology | 3
+03 | young ravens | ecology | 3
+04 | king’s daughter | institutions | 1
+04 | husband | social_norms | 1
+04 | gold ring | material_culture | 1
+04 | sea | ecology | 2
+04 | mussel | ecology | 3
+05 | millet-seed | material_culture | 2
+05 | sacks | material_culture | 1
+05 | ants | ecology | 1
+06 | Tree of Life | festivals_rituals | 3
+06 | three kingdoms | institutions | 3
+06 | Golden Apple | material_culture | 3
+06 | Apple of Life | festivals_rituals | 3
+06 | cut the Apple of Life in two | gestures_habits | 3
+
+== PLAN ==
+- king: keep
+- servant (servant) -> naukar [localization]
+- white snake (white snake) -> safed dhamini (white sand boa) [localization]
+- sparrows (sparrows) -> gauraiya [localization]
+- queen: keep
+- ring (ring; gold ring) -> mohar [localization]
+- cook (cook) -> bāwarchī [localization]
+- kitchen (kitchen) -> bāwarchīkhāna [localization]
+- roasted (roasted) -> sīke hue [localization]
+- horse (horse) -> ghoṛā [localization]
+- sword (sword) -> talwār [localization]
+- ant-king (ant-king) -> chīton kā rājā (anthill spirit) [transformation]
+- ravens (ravens; young ravens) -> kāge [localization]
+- king’s daughter: keep
+- husband: keep
+- sea (sea) -> Gangā nadi (river Ganges) [transformation]
+- mussel (mussel) -> kachchhap (freshwater mussel) [localization]
+- millet (millet-seed) -> bājra [localization]
+- sacks (sacks) -> dhoras [localization]
+- ants (ants) -> chīton [localization]
+- Tree of Life (Tree of Life; Apple of Life) -> Kalpavriksha (wish-fulfilling tree) [transformation]
+- three kingdoms: leave out
+- Golden Apple (Golden Apple) -> swarn phal (golden fruit) [transformation]
+- sharing magical apple (cut the Apple of Life in two) -> ek saath khānā (eating together) [transformation]

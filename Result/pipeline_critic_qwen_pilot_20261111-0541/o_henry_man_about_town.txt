@@ -1,0 +1,85 @@
+STORY: o_henry_man_about_town
+
+== SKELETON ==
+CHARACTERS:
+- Narrator (C1): inquirer seeking to understand a social type. Arc: begins curious and detached, ends as an unwitting embodiment of the type he sought
+EVENTS:
+- E1 [o_henry_man_about_town_01] The narrator decides to investigate what a 'Man About Town' is after failing to form a clear mental image of the type.
+- E2 [o_henry_man_about_town_02] The narrator asks a newspaper reporter for a description of a 'Man About Town'. (because of E1)
+- E3 [o_henry_man_about_town_02] The reporter gives a partial description, emphasizing the man's presence in social scenes and familiarity with city workers. (because of E2)
+- E4 [o_henry_man_about_town_03] The narrator asks a café worker for his understanding of the term 'Man About Town'. (because of E1)
+- E5 [o_henry_man_about_town_03] The café worker describes the 'Man About Town' as a well-connected, street-smart figure familiar with nightlife. (because of E4)
+- E6 [o_henry_man_about_town_04] The narrator asks a charity worker if she encounters 'Men About Town' in her work. (because of E1)
+- E7 [o_henry_man_about_town_04] The charity worker describes such men as regulars in vice-ridden areas, loyal to immoral habits. (because of E6)
+- E8 [o_henry_man_about_town_04] The narrator questions a critic friend about the nature of the 'Man About Town'. (because of E1)
+- E9 [o_henry_man_about_town_04] The critic defines the 'Man About Town' as a curious, persistent social intruder driven by novelty and urban exploration. (because of E8)
+- E10 [o_henry_man_about_town_05] The critic elaborates that the 'Man About Town' influences city culture and evades authority through familiarity. (because of E9)
+- E11 [o_henry_man_about_town_06] The narrator insists on meeting a 'Man About Town' in person to study him directly. (because of E9)
+- E12 [o_henry_man_about_town_06] The critic offers to identify such a man at the hotel where he is dining. (because of E11)
+- E13 [o_henry_man_about_town_06] The narrator declines to dine and instead sets off alone to search the city for the type. (because of E12)
+- E14 [o_henry_man_about_town_06] The narrator walks down Broadway, feeling a sense of belonging and excitement as a city dweller. (because of E13)
+- E15 [o_henry_man_about_town_06] The narrator is struck by a motor vehicle while crossing the street. (because of E14)
+- E16 [o_henry_man_about_town_06] The narrator regains consciousness in a hospital with minor injuries. (because of E15)
+- E17 [o_henry_man_about_town_06] A doctor gives the narrator a newspaper article describing the accident. (because of E16)
+- E18 [o_henry_man_about_town_06] The article identifies the injured man as a 'typical Man About Town'. (because of E17)
+CONFLICT: The narrator seeks to define a social type but fails to recognize that his own behavior mirrors the very characteristics he is investigating.
+RESOLUTION: The narrator is identified as a 'typical Man About Town' after being injured in a public incident, completing his unintentional transformation into the subject of his inquiry.
+THEME: People often embody the traits they seek to understand in others, especially when driven by curiosity and immersion in urban life.
+TONE: Wry and ironic, with a detached, observational humor
+
+== CSIs (26) ==
+scene | span | category | foreignness
+01 | John Doe | names | 2
+01 | Man Higher Up | names | 2
+02 | Rialto | names | 3
+02 | Paphian eyes | slang_idiom | 3
+02 | heimgangers | slang_idiom | 3
+02 | confidence men | social_culture | 2
+02 | panhandlers | social_culture | 2
+02 | highwaymen | social_culture | 2
+02 | Lotos Club | names | 3
+02 | Jerry McGeogheghan Galvanised Iron Workers’ Apprentices’ Left Hook Chowder Association | names | 3
+03 | Sunday paper | festivals_rituals | 2
+03 | N_w Yo_k | names | 1
+03 | Q., X. & Z. | names | 3
+03 | New York public school | institutions | 2
+03 | hot Scotch | material_culture | 3
+03 | dime | currency_units | 2
+04 | Salvation lassie | institutions | 2
+04 | Flatirons | names | 3
+05 | Händel | names | 2
+05 | Let’s All Go Up to Maud’s | names | 3
+05 | Presidents | currency_units | 3
+05 | stars | currency_units | 3
+06 | Santos-Dumont | names | 3
+06 | gasoline | material_culture | 1
+06 | Bellevue Hospital | names | 3
+06 | morning newspaper | material_culture | 1
+
+== PLAN ==
+- John Doe (John Doe) -> Rajiv Mehra [localization]
+- Man Higher Up (Man Higher Up) -> Sahab [localization]
+- Rialto (Rialto) -> Kashi Vishwanath Corridor [localization]
+- Paphian eyes: leave out
+- heimgangers: leave out
+- confidence men (confidence men) -> tarka bazaar traders [localization]
+- panhandlers (panhandlers) -> sadhu-bhikshuk [localization]
+- highwaymen (highwaymen) -> railway platform touts [localization]
+- Lotos Club (Lotos Club) -> Sarnath Club [localization]
+- Jerry McGeogheghan Association (Jerry McGeogheghan Galvanised Iron Workers’ Apprentices’ Left Hook Chowder Association) -> Kashi Artisan Guild [localization]
+- Sunday paper (Sunday paper) -> Ravivaar Patrika [localization]
+- New York (N_w Yo_k) -> Varanasi [localization]
+- Q., X. & Z. (Q., X. & Z.) -> Kashi, Ganga, Asif [localization]
+- public school (New York public school) -> government school [localization]
+- hot Scotch (hot Scotch) -> garam elaichi chai [localization]
+- dime (dime) -> ten-rupee coin [localization]
+- Salvation Army (Salvation lassie) -> Seva Bharati [localization]
+- Flatirons (Flatirons) -> dhobi ghat [localization]
+- Händel (Händel) -> Ravi Shankar [localization]
+- Let’s All Go Up to Maud’s (Let’s All Go Up to Maud’s) -> Chai pe Charcha [localization]
+- Presidents (Presidents) -> freedom fighters [localization]
+- stars (stars) -> Ashoka Chakra [localization]
+- Santos-Dumont (Santos-Dumont) -> JRD Tata [localization]
+- gasoline: keep
+- Bellevue Hospital (Bellevue Hospital) -> Sankat Mochan Hospital [localization]
+- newspaper (morning newspaper) -> Dainik Jagran [localization]

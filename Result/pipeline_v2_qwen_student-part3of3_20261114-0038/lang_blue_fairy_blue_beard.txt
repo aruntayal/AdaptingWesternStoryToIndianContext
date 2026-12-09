@@ -1,0 +1,107 @@
+STORY: lang_blue_fairy_blue_beard
+
+== SKELETON ==
+CHARACTERS:
+- Blue Beard (C1): a wealthy man with a frightening appearance; husband of the youngest daughter. Arc: goes from powerful and in control to defeated and dead
+- the youngest daughter (C2): the youngest daughter of a lady of quality; wife of Blue Beard; sister of the lady of quality; sister of the elder daughter; brother of the dragoon; brother of the musketeer. Arc: goes from curious and obedient to terrified and desperate, then saved and empowered
+- the lady of quality (C3): mother of two daughters; mother of the youngest daughter; mother of the elder daughter
+- the elder daughter (C4): the elder daughter of a lady of quality; sister of the youngest daughter; daughter of the lady of quality
+- the dragoon (C5): one of the wife's brothers; brother of the youngest daughter
+- the musketeer (C6): one of the wife's brothers; brother of the youngest daughter
+- Sister Anne (C7): the wife's sister; sister of the youngest daughter
+EVENTS:
+- E1 [lang_blue_fairy_blue_beard_01] a wealthy man with a frightening appearance proposes marriage to one of two beautiful sisters
+- E2 [lang_blue_fairy_blue_beard_01] the sisters reject the man because of his appearance and mysterious past (because of E1)
+- E3 [lang_blue_fairy_blue_beard_01] the man invites the family and others to his country estate for a week of festivities (because of E2)
+- E4 [lang_blue_fairy_blue_beard_01] during the visit, the youngest daughter begins to accept the man despite his appearance (because of E3)
+- E5 [lang_blue_fairy_blue_beard_02] the youngest daughter marries the man (because of E4)
+- E6 [lang_blue_fairy_blue_beard_02] the man gives his wife keys to all rooms in the house and forbids her from entering one small closet (because of E5)
+- E7 [lang_blue_fairy_blue_beard_02] the wife invites friends to tour the house after her husband leaves on a journey (because of E6)
+- E8 [lang_blue_fairy_blue_beard_03] the wife is overcome by curiosity and uses the forbidden key to open the closet (because of E7)
+- E9 [lang_blue_fairy_blue_beard_03] the wife discovers the bodies of the man's previous wives in the closet (because of E8)
+- E10 [lang_blue_fairy_blue_beard_03] the wife drops the key in fear and it becomes stained with blood (because of E9)
+- E11 [lang_blue_fairy_blue_beard_04] the wife fails to clean the blood from the key, which is magical and cannot be made clean (because of E10)
+- E12 [lang_blue_fairy_blue_beard_04] the man returns early and demands the keys (because of E11)
+- E13 [lang_blue_fairy_blue_beard_04] the man sees the blood on the key and accuses his wife of disobedience (because of E12)
+- E14 [lang_blue_fairy_blue_beard_05] the man condemns his wife to death for breaking his command (because of E13)
+- E15 [lang_blue_fairy_blue_beard_05] the wife asks for time to pray and sends her sister to watch for her brothers (because of E14)
+- E16 [lang_blue_fairy_blue_beard_06] the sister watches from a tower and reports no one coming at first (because of E15)
+- E17 [lang_blue_fairy_blue_beard_06] the man threatens to kill his wife if she does not come down immediately (because of E16)
+- E18 [lang_blue_fairy_blue_beard_06] the sister sees two horsemen approaching and recognizes them as the wife's brothers (because of E17)
+- E19 [lang_blue_fairy_blue_beard_07] the brothers arrive and kill the man before he can murder his wife (because of E18)
+- E20 [lang_blue_fairy_blue_beard_07] the wife inherits the man's estate and uses it to secure her family's future (because of E19)
+CONFLICT: a woman must survive her husband's deadly test after disobeying his one command.
+RESOLUTION: the woman is rescued by her brothers, her husband is killed, and she gains independence and wealth.
+THEME: curiosity and disobedience lead to danger, but truth and family loyalty bring salvation.
+TONE: dark and suspenseful, with moments of hope and deliverance.
+
+== CSIs (32) ==
+scene | span | category | foreignness
+01 | coaches gilded all over with gold | material_culture | 2
+01 | Blue Beard | names | 3
+01 | lady of quality | social_norms | 3
+01 | marrying a man who had a blue beard | social_norms | 3
+01 | country seats | material_culture | 3
+01 | parties of pleasure | social_culture | 3
+01 | hunting | social_culture | 2
+01 | rallying and joking | gestures_habits | 3
+02 | wardrobes | material_culture | 2
+02 | silver and gold plate | material_culture | 2
+02 | strong boxes | material_culture | 2
+02 | caskets of jewels | material_culture | 2
+02 | master-key | material_culture | 2
+02 | closet at the end of the great gallery | material_culture | 3
+02 | ground floor | material_culture | 2
+02 | got into his coach | material_culture | 2
+03 | tapestry | material_culture | 3
+03 | couches | material_culture | 2
+03 | cabinets | material_culture | 2
+03 | stands | material_culture | 2
+03 | looking-glasses | material_culture | 2
+03 | framed with glass, others with silver | material_culture | 2
+03 | back staircase | material_culture | 3
+04 | magical | slang_idiom | 2
+05 | Sister Anne | names | 3
+05 | top of the tower | material_culture | 3
+05 | sun, which makes a dust | ecology | 2
+06 | sabre | material_culture | 3
+06 | whole house tremble | gestures_habits | 2
+07 | dragoon | institutions | 3
+07 | musketeer | institutions | 3
+07 | captains commissions | institutions | 3
+
+== PLAN ==
+- gilded coach (coaches gilded all over with gold) -> ornate howdah on a decorated elephant [localization] (job: display of extreme wealth and status)
+- Blue Beard (Blue Beard) -> Neel Dhoora [localization] (job: fearsome husband with unnatural appearance)
+- lady of quality (lady of quality) -> thakurain [localization] (job: mother of high social standing)
+- marrying man with blue beard (marrying a man who had a blue beard) -> marrying a man marked by evil omens [transformation] (job: socially unacceptable marriage due to appearance)
+- country seat (country seats) -> purdah-griha in a village zamin [localization] (job: rural estate for lavish entertaining)
+- parties of pleasure (parties of pleasure) -> sangeet and mehfil nights [localization] (job: continuous festive activities to charm guests)
+- hunting (hunting) -> shikar with beaters and hounds [localization] (job: aristocratic outdoor recreation)
+- rallying and joking (rallying and joking) -> biting couplets in poetic mehfil [transformation] (job: late-night social banter and flirtation)
+- wardrobe (wardrobes) -> almirahs of sheesham wood [localization] (job: storage of fine household goods)
+- silver and gold plate (silver and gold plate) -> kansa and suvarna thali set [localization] (job: display of inherited wealth)
+- strong box (strong boxes) -> lauha-patra safe [localization] (job: secure storage for money)
+- jewel casket (caskets of jewels) -> ringaal basket with lacquer lining [localization] (job: container for precious gems)
+- master key (master-key) -> brass jangla key [localization] (job: symbol of household authority)
+- closet (closet at the end of the great gallery) -> antara-griha behind false wall [localization] (job: forbidden small room)
+- ground floor: keep
+- got into coach (got into his coach) -> mounted his mare and rode off [localization] (job: husband departs on journey)
+- tapestry (tapestry) -> phad paintings on cloth [localization] (job: luxurious wall decoration)
+- couch (couches) -> charpai with silk bolsters [localization] (job: luxurious seating)
+- cabinet (cabinets) -> chowki with carved legs [localization] (job: furniture for display and storage)
+- stand (stands) -> patila stand of rosewood [localization] (job: support for objects)
+- looking-glass (looking-glasses) -> aina from Ferozabad [localization] (job: mirror for full-body view)
+- mirror frames (framed with glass, others with silver) -> frames of repoussé brass [localization] (job: ornate decoration of mirrors)
+- back staircase (back staircase) -> chhup-pul hidden in wall [localization] (job: secret passage to forbidden room)
+- magical (magical) -> enchanted by tantric spell [transformation] (job: explains why blood won't wash off)
+- Anne (Sister Anne) -> Lalita [localization] (job: sister who watches for rescue)
+- tower (top of the tower) -> burj of the haveli [localization] (job: high vantage point for watching)
+- sun makes dust: keep
+- sabre (sabre) -> talwar with wootz blade [localization] (job: weapon for threatening execution)
+- bawling makes house tremble: keep
+- dragoon (dragoon) -> cavalry sowar in Company service [localization] (job: military brother on horseback)
+- musketeer (musketeer) -> sepoy with matchlock [localization] (job: military brother with firearm)
+- commission (captains commissions) -> secured ranks through patronage [transformation] (job: purchase of military rank)
+- Charles (Charles) -> Vikram [localization] (job: name of worthy gentleman)
+- Perrault: leave out

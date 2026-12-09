@@ -1,0 +1,75 @@
+STORY: grimm_doctor_knowall
+
+== SKELETON ==
+CHARACTERS:
+- Crabb (C1): a poor peasant; spouse of Grete. Arc: transforms from a poor peasant envious of a doctor's life to a confident and successful figure who gains wealth and reputation by appearing to possess special knowledge
+- Grete (C2): the peasant's wife; spouse of Crabb
+- C3 (C3): a doctor
+- C4 (C4): a wealthy lord
+- C5 (C5): first servant. Arc: changes from thief to confessor due to fear of being discovered
+- C6 (C6): second servant. Arc: changes from thief to confessor due to fear of being discovered
+- C7 (C7): third servant. Arc: changes from thief to confessor due to fear of being discovered
+- C8 (C8): fourth servant. Arc: changes from thief to confessor due to fear of being discovered
+- C9 (C9): fifth servant. Arc: changes from hidden observer to exposed out of fear
+EVENTS:
+- E1 [grimm_doctor_knowall_01] The peasant sells wood to a doctor and receives money.
+- E2 [grimm_doctor_knowall_01] The peasant observes the doctor eating well and desires the same life. (because of E1)
+- E3 [grimm_doctor_knowall_01] The peasant asks the doctor how to become a doctor, and the doctor gives him simple instructions. (because of E2)
+- E4 [grimm_doctor_knowall_01] The peasant follows the instructions by selling his cart and oxen, buying clothes and a book, and putting up a sign calling himself Doctor Knowall. (because of E3)
+- E5 [grimm_doctor_knowall_01] The peasant begins practicing as a doctor for a short time. (because of E4)
+- E6 [grimm_doctor_knowall_01] A lord's money is stolen, and someone tells him about Doctor Knowall who might know where it is. (because of E5)
+- E7 [grimm_doctor_knowall_01] The lord travels to the village and asks the peasant if he is Doctor Knowall. (because of E6)
+- E8 [grimm_doctor_knowall_01] The peasant confirms he is Doctor Knowall and says his wife must come too. (because of E7)
+- E9 [grimm_doctor_knowall_01] The lord allows the peasant and his wife to ride with him to the castle. (because of E8)
+- E10 [grimm_doctor_knowall_01] At the castle, the peasant insists his wife sit with him at the table when food is served. (because of E9)
+- E11 [grimm_doctor_knowall_01] Each time a servant brings food, the peasant nudges his wife and says 'that is the first', 'second', 'third', referring to the order of the dishes. (because of E10)
+- E12 [grimm_doctor_knowall_02] The servants misinterpret the peasant's words as accusations and become afraid. (because of E11)
+- E13 [grimm_doctor_knowall_02] The lord challenges the peasant to guess what is under a covered dish. (because of E12)
+- E14 [grimm_doctor_knowall_02] The peasant fails to guess but says 'Ah, poor Crabb,' which the lord interprets as a clue. (because of E13)
+- E15 [grimm_doctor_knowall_03] The servants signal the peasant to come outside and confess they stole the money, offering to return it if he stays silent. (because of E14)
+- E16 [grimm_doctor_knowall_03] The servants show the peasant where the money is hidden. (because of E15)
+- E17 [grimm_doctor_knowall_03] The peasant returns and pretends to find the location in his book. (because of E16)
+- E18 [grimm_doctor_knowall_03] The fifth servant hides in the stove to listen, but the peasant says a phrase that makes him think he is discovered, so he jumps out in fear. (because of E17)
+- E19 [grimm_doctor_knowall_03] The peasant reveals where the money is, without naming the thieves. (because of E18)
+- E20 [grimm_doctor_knowall_03] The peasant is rewarded with money from both the lord and the servants and becomes well-known. (because of E19)
+CONFLICT: A peasant with no medical knowledge pretends to be a doctor and is tested when asked to solve a theft he does not understand.
+RESOLUTION: The peasant's accidental remarks are misinterpreted as knowledge, leading the guilty to confess and allowing him to succeed without revealing his ignorance.
+THEME: Perception and belief can be more powerful than actual knowledge in determining outcomes.
+TONE: Humorous and ironic, with a light moral undertone.
+
+== CSIs (16) ==
+scene | span | category | foreignness
+01 | Crabb | names | 3
+01 | peasant | social_norms | 2
+01 | oxen | material_culture | 2
+01 | doctor | institutions | 2
+01 | two talers | currency_units | 3
+01 | A B C book | material_culture | 3
+01 | cock on the frontispiece | material_culture | 3
+01 | I am Doctor Knowall | material_culture | 3
+01 | Grete | names | 3
+01 | lord | institutions | 3
+01 | horses harnessed to his carriage | material_culture | 3
+01 | castle | material_culture | 3
+01 | table was spread | social_culture | 2
+01 | delicate fare | material_culture | 2
+02 | crabs | material_culture | 3
+03 | stove | material_culture | 3
+
+== PLAN ==
+- Crabb (Crabb) -> Kisan [localization]
+- peasant: keep
+- oxen (oxen) -> bullocks [localization]
+- doctor (doctor) -> vaidya [localization]
+- taler (two talers) -> rupees [localization]
+- A B C book (A B C book) -> Nimbu Bala Sanskrit primer [localization]
+- cock on the frontispiece (cock on the frontispiece) -> rooster engraving on brass plate [localization]
+- Doctor Knowall (I am Doctor Knowall) -> Vaidya Sabkuch Janta Hai [localization]
+- Grete (Grete) -> Gauri [localization]
+- lord (lord) -> zamindar [localization]
+- carriage (horses harnessed to his carriage) -> tanga [localization]
+- castle (castle) -> haveli [localization]
+- table was spread (table was spread) -> dastarkhwan laid out [localization]
+- delicate fare (delicate fare) -> sheermal and kheer [localization]
+- crabs: leave out
+- stove (stove) -> chulha [localization]

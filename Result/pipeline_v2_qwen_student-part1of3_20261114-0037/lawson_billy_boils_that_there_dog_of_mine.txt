@@ -1,0 +1,55 @@
+STORY: lawson_billy_boils_that_there_dog_of_mine
+
+== SKELETON ==
+CHARACTERS:
+- Macquarie (C1): the shearer; owner of Tally. Arc: moves from silent endurance to emotional declaration of loyalty, then relief
+- Tally (C2): the dog; companion of Macquarie
+- C3 (C3): the doctor. Arc: moves from rigid adherence to rules to compassionate exception
+- C4 (C4): the nurse
+EVENTS:
+- E1 [lawson_billy_boils_that_there_dog_of_mine_01] the shearer arrives at the hospital with serious injuries after a fight.
+- E2 [lawson_billy_boils_that_there_dog_of_mine_01] the dog limps behind the shearer, injured with a broken leg.
+- E3 [lawson_billy_boils_that_there_dog_of_mine_01] the hospital staff refuse to allow the dog on the premises. (because of E1, E2)
+- E4 [lawson_billy_boils_that_there_dog_of_mine_02] the shearer begins to leave the hospital rather than abandon his dog. (because of E3)
+- E5 [lawson_billy_boils_that_there_dog_of_mine_02] the shearer collapses from pain while trying to carry his swag. (because of E4)
+- E6 [lawson_billy_boils_that_there_dog_of_mine_02] the shearer declares that if the dog is not admitted, neither will he stay. (because of E3)
+- E7 [lawson_billy_boils_that_there_dog_of_mine_02] the shearer recounts how he carried the dog as a pup in a container and how the dog's mother followed him until she died. (because of E6)
+- E8 [lawson_billy_boils_that_there_dog_of_mine_03] the shearer describes the dog's loyalty through hardship, danger, and neglect. (because of E7)
+- E9 [lawson_billy_boils_that_there_dog_of_mine_03] the shearer declares the dog is a better companion and moral being than any human. (because of E8)
+- E10 [lawson_billy_boils_that_there_dog_of_mine_03] the shearer attempts to leave with the dog but collapses again. (because of E9)
+- E11 [lawson_billy_boils_that_there_dog_of_mine_03] the hospital staff catch the shearer and lay him on a bed. (because of E10)
+- E12 [lawson_billy_boils_that_there_dog_of_mine_03] the shearer is treated and stabilized by the hospital staff. (because of E11)
+- E13 [lawson_billy_boils_that_there_dog_of_mine_03] the shearer wakes and asks about his dog. (because of E12)
+- E14 [lawson_billy_boils_that_there_dog_of_mine_03] the nurse reassures the shearer that the dog is being treated outside. (because of E13)
+CONFLICT: the hospital's rule against animals conflicts with the shearer's absolute loyalty to his injured dog.
+RESOLUTION: the hospital staff relent and treat the dog after witnessing the depth of the man's devotion.
+THEME: true loyalty and companionship transcend species and social rules.
+TONE: gritty, emotional, and reverent toward steadfast loyalty in hardship
+
+== CSIs (11) ==
+scene | span | category | foreignness
+01 | Macquarie | names | 2
+01 | shearer | social_culture | 3
+01 | drunken row | social_culture | 3
+01 | wayside shanty | material_culture | 3
+01 | swag | material_culture | 3
+01 | Union Town | names | 3
+01 | Tally | names | 1
+02 | billy | material_culture | 3
+02 | the track | ecology | 3
+02 | pupped | slang_idiom | 3
+03 | crawling push of curs | slang_idiom | 3
+
+== PLAN ==
+- Macquarie (Macquarie) -> Gopal [localization] (job: name of the shearer, establishes identity and emotional bond with dog)
+- shearer (shearer) -> sheep herder [localization] (job: defines Macquarie's occupation and transient lifestyle)
+- drunken row (drunken row) -> quarrel over share of wages [localization] (job: explains cause of injuries, shows social conflict and recklessness)
+- shanty (wayside shanty) -> roadside dhaba [localization] (job: location of fight, symbolizes marginal, rough social space)
+- swag (swag) -> cloth bundle on bamboo pole [localization] (job: symbol of itinerant life, carried by injured man)
+- Union Town (Union Town) -> Banda [localization] (job: name of hospital town, implies formal institution)
+- Tally (Tally) -> Moti [localization] (job: dog's name, emphasizes personal bond)
+- billy (billy) -> lota [localization] (job: container for carrying pup, symbol of early care)
+- the track (the track) -> dirt road through fields [localization] (job: setting for birth of dog, symbolizes hardship and journey)
+- pupped (pupped) -> born by the roadside [transformation] (job: slang for birth of dog, adds rustic tone)
+- crawling push of curs (crawling push of curs) -> mob of jackals [transformation] (job: insult for hostile men, emphasizes dog's loyalty)
+- Christian (Christian) -> better human [transformation] (job: moral comparison, punchline on dog's virtue)

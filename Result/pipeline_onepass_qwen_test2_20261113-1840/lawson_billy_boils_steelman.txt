@@ -1,0 +1,52 @@
+STORY: lawson_billy_boils_steelman
+
+== SKELETON ==
+CHARACTERS:
+- Steelman (C1): a roving man who imposes on old acquaintances; old schoolmate of Brown. Arc: remains unchanged, maintaining control through manipulation
+- Brown (C2): a married man settled into domestic life; old schoolmate of Steelman; husband of Brown's wife. Arc: moves from passive endurance to attempted resistance, then back to submission
+- Brown's wife (C3): the wife of the settled man; wife of Brown. Arc: remains skeptical and resentful throughout
+EVENTS:
+- E1 [lawson_billy_boils_steelman_01] Steelman arrives uninvited at Brown's house and stays for tea.
+- E2 [lawson_billy_boils_steelman_01] Steelman asks to sleep on the floor and remains indefinitely. (because of E1)
+- E3 [lawson_billy_boils_steelman_01] Steelman ignores hints and resists all attempts to be removed. (because of E2)
+- E4 [lawson_billy_boils_steelman_02] Brown lies about a relative's visit to justify asking Steelman to leave. (because of E3)
+- E5 [lawson_billy_boils_steelman_03] Steelman offers to move to an unfinished back room to avoid inconvenience. (because of E4)
+- E6 [lawson_billy_boils_steelman_03] Brown gives up and accepts Steelman's continued presence. (because of E5)
+- E7 [lawson_billy_boils_steelman_03] Brown suggests to his wife that she pretend a female visitor is coming. (because of E4)
+- E8 [lawson_billy_boils_steelman_04] Brown becomes enraged and attempts to physically remove Steelman. (because of E6)
+- E9 [lawson_billy_boils_steelman_04] Steelman beats Brown in a fight. (because of E8)
+- E10 [lawson_billy_boils_steelman_04] Steelman tends to Brown's injuries while scolding him for his behavior. (because of E9)
+CONFLICT: A settled man struggles to reclaim his home and autonomy from a manipulative, uninvited guest who exploits their past friendship.
+RESOLUTION: The guest defeats the host's resistance both physically and emotionally, reasserting his dominance and securing his place in the household.
+THEME: The erosion of personal boundaries by a persistent, manipulative individual who weaponizes friendship and hospitality.
+TONE: Darkly humorous and ironic, with a sense of inevitability and helplessness.
+
+== CSIs (24) ==
+scene | span | category | foreignness
+01 | Steelman | names | 2
+01 | tea | material_culture | 2
+01 | fix up a shake-down on the floor | slang_idiom | 3
+01 | old man | gestures_habits | 2
+01 | missus | slang_idiom | 2
+02 | Brown | names | 2
+02 | Steely | names | 2
+02 | a sister of the missus | social_norms | 2
+02 | the missus | slang_idiom | 2
+03 | the little room at the back | material_culture | 2
+03 | wash-house | material_culture | 3
+03 | lumber-room | material_culture | 3
+03 | a bob | currency_units | 3
+03 | beer | material_culture | 2
+03 | a drop'll do you good | slang_idiom | 2
+03 | sister | social_norms | 2
+04 | Dunedin beer | names | 3
+04 | Dunedin beer | material_culture | 3
+04 | kicking Steelman out | social_norms | 2
+04 | gave him a hiding | slang_idiom | 3
+04 | saucer of vinegar | material_culture | 3
+04 | brown paper | material_culture | 3
+04 | raw beef-steak | material_culture | 2
+04 | bottle of soda | material_culture | 2
+
+== PLAN ==
+

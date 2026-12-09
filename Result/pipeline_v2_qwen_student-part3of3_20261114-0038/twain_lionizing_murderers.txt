@@ -1,0 +1,125 @@
+STORY: twain_lionizing_murderers
+
+== SKELETON ==
+CHARACTERS:
+- the narrator (C1): a man seeking a fortune-telling. Arc: moves from fear of a grim fate to ironic acceptance and dark satisfaction
+- the fortune-teller (C2): a woman who claims to predict the future. Arc: remains unchanged; serves as a vehicle for satire
+EVENTS:
+- E1 [twain_lionizing_murderers_01] the man visits the fortune-teller after hearing of her reputation
+- E2 [twain_lionizing_murderers_01] the fortune-teller leads the man through a dark corridor (because of E1)
+- E3 [twain_lionizing_murderers_01] the man makes a joke about following the fortune-teller's sigh (because of E2)
+- E4 [twain_lionizing_murderers_02] the fortune-teller demands personal details from the man (because of E2)
+- E5 [twain_lionizing_murderers_02] the fortune-teller declares the man will be hanged like his great-grandfather (because of E4)
+- E6 [twain_lionizing_murderers_02] the fortune-teller outlines a criminal progression in the man's life (because of E5)
+- E7 [twain_lionizing_murderers_03] the fortune-teller recounts a real murder case in detail (because of E5)
+- E8 [twain_lionizing_murderers_05] the fortune-teller predicts the man will murder his benefactors with an ax (because of E7)
+- E9 [twain_lionizing_murderers_05] the man will steal from the dead bodies of those who helped him (because of E8)
+- E10 [twain_lionizing_murderers_05] the man will spend the stolen money on riotous living (because of E9)
+- E11 [twain_lionizing_murderers_05] the man will be arrested, tried, and sentenced to death (because of E10)
+- E12 [twain_lionizing_murderers_05] the man will convert to religion only after all appeals fail (because of E11)
+- E13 [twain_lionizing_murderers_05] young women will visit the man in prison and sing hymns (because of E12)
+- E14 [twain_lionizing_murderers_05] the man will write a letter forgiving his victims' family (because of E13)
+- E15 [twain_lionizing_murderers_05] the man will be led to execution in a grand procession (because of E14)
+- E16 [twain_lionizing_murderers_05] the man will deliver a speech on the scaffold written by a minister (because of E15)
+- E17 [twain_lionizing_murderers_05] the man will be hanged and mourned as a hero (because of E16)
+- E18 [twain_lionizing_murderers_06] the man expresses joy at being hanged in a specific place (because of E17)
+- E19 [twain_lionizing_murderers_06] the man embraces the fortune-teller in gratitude (because of E18)
+- E20 [twain_lionizing_murderers_06] the man leaves, questioning society's glorification of murderers (because of E19)
+CONFLICT: the narrator struggles with the horrifying prediction of his future crimes and execution, only to confront society's perverse admiration for such fates.
+RESOLUTION: the narrator accepts his predicted fate with ironic joy, realizing that being hanged brings social honor and reverence.
+THEME: society's tendency to romanticize and glorify criminals undermines justice and moral clarity.
+TONE: satirical, ironic, and critical of societal hypocrisy
+
+== CSIs (42) ==
+scene | span | category | foreignness
+01 | Madame----- | names | 2
+01 | snuff | material_culture | 3
+01 | garlic | material_culture | 2
+01 | madam | gestures_habits | 2
+02 | Congress | institutions | 2
+02 | penitentiary | institutions | 3
+03 | Pike-Brown | names | 3
+03 | New Hampshire | names | 3
+03 | Temple Bar | names | 3
+03 | December 31 | festivals_rituals | 2
+03 | John Johnes | names | 3
+03 | Mansfield | names | 3
+03 | county of Nottingham | names | 3
+03 | March 23 | festivals_rituals | 2
+03 | shoemaker's knife | material_culture | 3
+03 | jail chaplain | institutions | 3
+03 | Bishop of Lincoln | institutions | 3
+03 | pious and benevolent ladies | social_culture | 3
+04 | white camellia | material_culture | 3
+04 | execution | institutions | 2
+05 | New Hampshire | names | 3
+05 | Boston | names | 3
+05 | ax | material_culture | 2
+05 | rowdies and courtesans | social_culture | 3
+05 | hymns | material_culture | 3
+05 | touching letter | social_culture | 3
+05 | scaffold | material_culture | 3
+05 | clergymen | institutions | 3
+05 | officials | institutions | 2
+05 | young ladies walking pensively two and two | social_culture | 3
+05 | bouquets and immortelles | material_culture | 3
+05 | great concourse stand uncovered | gestures_habits | 3
+05 | minister | institutions | 3
+05 | Paradise | institutions | 2
+05 | a rough | slang_idiom | 3
+05 | tomb | material_culture | 3
+05 | bier | material_culture | 3
+05 | wreaths of flowers | material_culture | 3
+06 | canonized | institutions | 3
+06 | slums of Boston | material_culture | 3
+06 | New Hampshire | names | 3
+06 | best New Hampshire society | social_norms | 3
+
+== PLAN ==
+- Madame (Madame-----) -> Bua Maa [localization] (job: title and name of the fortune-teller, conveys reputation and foreignness)
+- snuff (snuff) -> paan [localization] (job: suggests the fortune-teller's sensory habit, adds texture to her character)
+- garlic (garlic) -> hing [localization] (job: sensory detail tied to the fortune-teller's sigh, implies strong personal odor)
+- madam (madam) -> Bua Maa [localization] (job: form of address showing respect and distance)
+- Congress: leave out
+- penitentiary (penitentiary) -> central jail [localization] (job: institution of long-term imprisonment)
+- Pike-Brown (Pike-Brown) -> Shankar-Sharma [localization] (job: name of a real murder case used to illustrate societal glorification)
+- New Hampshire (New Hampshire) -> Meerut [localization] (job: foreign location symbolizing distant but comparable moral hypocrisy)
+- Temple Bar (Temple Bar) -> Pratidin Samachar [localization] (job: foreign journal lending false credibility to the case)
+- John Johnes (John Johnes) -> Raju Sharma [localization] (job: name of a murderer in a cited case)
+- Mansfield (Mansfield) -> Hapur [localization] (job: foreign town in the cited murder case)
+- shoemaker's knife (shoemaker's knife) -> chhura [localization] (job: murder weapon tied to the killer's trade)
+- jail chaplain (jail chaplain) -> prison imam [localization] (job: spiritual authority figure in prison)
+- Bishop of Lincoln (Bishop of Lincoln) -> district mufti [localization] (job: high-ranking religious visitor showing prisoner's prestige)
+- white camellia (white camellia) -> white jasmine garland [localization] (job: symbolic flower sent to murderer before execution)
+- execution: keep
+- Boston (Boston) -> Delhi [localization] (job: urban center of vice and riotous living)
+- ax (ax) -> kodali [localization] (job: murder weapon for family killing)
+- hymns (hymns) -> bhajans [localization] (job: religious songs sung by women in prison)
+- scaffold (scaffold) -> gibbet [localization] (job: site of public execution)
+- clergymen (clergymen) -> pandits and maulvis [localization] (job: religious figures in execution procession)
+- officials: keep
+- minister (minister) -> prison chaplain [localization] (job: religious figure who writes the final speech)
+- Paradise (Paradise) -> Jannat [localization] (job: euphemism for afterlife, ironic in criminal context)
+- a rough (a rough) -> a goonda [localization] (job: low-life who envies the hanged man's fame)
+- tomb (tomb) -> mazaar [localization] (job: burial site receiving public homage)
+- bier (bier) -> wooden bier [localization] (job: vehicle carrying body in funeral)
+- Browns (Browns) -> Sharmas [localization] (job: family name of benefactors murdered)
+- England (England) -> Delhi [localization] (job: foreign source of moral comparison)
+- Hallam (Hallam) -> Verma [localization] (job: surname of victim in foreign case)
+- Mary (Mary) -> Suman [localization] (job: first name of murdered lover)
+- States (States) -> provinces of India [localization] (job: refers to multiple U.S. states in moral critique)
+- Union (Union) -> India [localization] (job: refers to United States as a whole)
+- United (United) -> India [localization] (job: part of 'United States', foreign political entity)
+- Nottingham: keep
+- men removing hats in respect: keep
+- ladies visiting murderer: keep
+- slums: keep
+- ladies in pairs at execution: keep
+- elite afterlife society: keep
+- immortelles: keep
+- canonized: keep
+- public forgiveness letter: keep
+- wreaths: keep
+- March: keep
+- courtesans: keep
+- December: keep

@@ -1,0 +1,27 @@
+# Prompt critic/v5 (pipeline_critic_v2 / P2.1), from the Test-1 error analysis; evaluated on Test set 2. The plot check is unchanged (critic_v4_plot.txt).
+
+You are checking a story adapted for this setting: {target}. Era: {era}.
+Place, community and time of year chosen: {setting}
+
+Below, each scene of the ORIGINAL is followed by its ADAPTATION. Find the problems in the ADAPTATION that a reader from the setting would object to. Report only problems you are sure of; if you are unsure, leave it out. Report at most 5, the most important first. Types:
+- cultural_inaccuracy: a cultural item, tradition or belief described wrongly
+- unlikely_scenario: an event that would not happen given local norms
+- cliche: a stereotype, exaggeration or romanticised trope (about a community, caste, religion, region or gender)
+- factual_error: wrong geography, history or other plain fact
+- linguistic_inaccuracy: an invented or misused Hindi word, or code-mixing that does not fit
+- logical_error: the adaptation contradicts itself, repeats a passage by mistake, or breaks a joke or plot turn
+- source_left: a name, title, custom, food, money or place from the original culture left in
+- mixed_cultures: items from different regions, communities or seasons mixed together
+- offensive: anything disrespectful
+Severity: "major" only if it breaks the story for this reader or clearly breaks one of the rules below; else "minor".
+
+THE ORIGINAL PLOT. These events stay, even when they are absurd, harsh or comic: that is the story (R10). Never report that one of them happens, or ask to change or soften it; report only how it is told.
+{events}
+
+THE RULES the writer was given (cite the rule id in "problem" when one is broken):
+{rules}
+
+{story}
+
+Say what is wrong and why; do not suggest replacement words or new details (the writer will repair it with its plan).
+Reply with JSON only: {"problems": [{"scene_id": "...", "span": "copied from the adaptation", "type": "...", "severity": "major", "problem": "what is wrong and why, in one sentence"}]}

@@ -1,0 +1,874 @@
+story_id,collection,title,words,kind,year,ebook,csi_density,csi_wikidata,file
+aesop_androcles,aesop,Androcles,268,fable,1894,28,7.84,8.58,aesop/aesop_androcles.txt
+aesop_avaricious_and_envious,aesop,Avaricious and Envious,142,fable,1894,28,2.82,3.52,aesop/aesop_avaricious_and_envious.txt
+aesop_belling_the_cat,aesop,Belling the Cat,181,fable,1894,28,2.76,2.76,aesop/aesop_belling_the_cat.txt
+aesop_hercules_and_the_waggoner,aesop,Hercules and the Waggoner,98,fable,1894,28,7.14,7.14,aesop/aesop_hercules_and_the_waggoner.txt
+aesop_the_ant_and_the_grasshopper,aesop,The Ant and the Grasshopper,150,fable,1894,28,6.0,6.0,aesop/aesop_the_ant_and_the_grasshopper.txt
+aesop_the_ass_and_the_lapdog,aesop,The Ass and the Lapdog,160,fable,1894,28,10.0,13.75,aesop/aesop_the_ass_and_the_lapdog.txt
+aesop_the_ass_in_the_lions_skin,aesop,The Ass in the Lion’s Skin,107,fable,1894,28,4.67,4.67,aesop/aesop_the_ass_in_the_lions_skin.txt
+aesop_the_asss_brains,aesop,The Ass’s Brains,166,fable,1894,28,10.24,10.84,aesop/aesop_the_asss_brains.txt
+aesop_the_bald_man_and_the_fly,aesop,The Bald Man and the Fly,76,fable,1894,28,8.97,8.97,aesop/aesop_the_bald_man_and_the_fly.txt
+aesop_the_bat_the_birds_and_the_beasts,aesop,"The Bat, the Birds, and the Beasts",147,fable,1894,28,9.52,9.52,aesop/aesop_the_bat_the_birds_and_the_beasts.txt
+aesop_the_belly_and_the_members,aesop,The Belly and the Members,155,fable,1894,28,9.03,9.03,aesop/aesop_the_belly_and_the_members.txt
+aesop_the_buffoon_and_the_countryman,aesop,The Buffoon and the Countryman,143,fable,1894,28,2.8,3.5,aesop/aesop_the_buffoon_and_the_countryman.txt
+aesop_the_bundle_of_sticks,aesop,The Bundle of Sticks,106,fable,1894,28,4.72,2.83,aesop/aesop_the_bundle_of_sticks.txt
+aesop_the_cat_maiden,aesop,The Cat-Maiden,126,fable,1894,28,9.52,9.52,aesop/aesop_the_cat_maiden.txt
+aesop_the_cock_and_the_pearl,aesop,The Cock and the Pearl,95,fable,1894,28,3.16,4.21,aesop/aesop_the_cock_and_the_pearl.txt
+aesop_the_crow_and_the_pitcher,aesop,The Crow and the Pitcher,176,fable,1894,28,5.68,5.68,aesop/aesop_the_crow_and_the_pitcher.txt
+aesop_the_dog_and_the_shadow,aesop,The Dog and the Shadow,118,fable,1894,28,0.85,1.69,aesop/aesop_the_dog_and_the_shadow.txt
+aesop_the_dog_and_the_wolf,aesop,The Dog and the Wolf,193,fable,1894,28,7.77,8.81,aesop/aesop_the_dog_and_the_wolf.txt
+aesop_the_dog_in_the_manger,aesop,The Dog in the Manger,99,fable,1894,28,9.09,9.09,aesop/aesop_the_dog_in_the_manger.txt
+aesop_the_eagle_and_the_arrow,aesop,The Eagle and the Arrow,81,fable,1894,28,6.17,6.17,aesop/aesop_the_eagle_and_the_arrow.txt
+aesop_the_fisher,aesop,The Fisher,96,fable,1894,28,4.17,5.21,aesop/aesop_the_fisher.txt
+aesop_the_fisher_and_the_little_fish,aesop,The Fisher and the Little Fish,85,fable,1894,28,4.71,8.24,aesop/aesop_the_fisher_and_the_little_fish.txt
+aesop_the_four_oxen_and_the_lion,aesop,The Four Oxen and the Lion,96,fable,1894,28,4.17,4.17,aesop/aesop_the_four_oxen_and_the_lion.txt
+aesop_the_fox_and_the_cat,aesop,The Fox and the Cat,151,fable,1894,28,6.62,5.96,aesop/aesop_the_fox_and_the_cat.txt
+aesop_the_fox_and_the_crow,aesop,The Fox and the Crow,176,fable,1894,28,11.93,12.5,aesop/aesop_the_fox_and_the_crow.txt
+aesop_the_fox_and_the_goat,aesop,The Fox and the Goat,137,fable,1894,28,7.3,7.3,aesop/aesop_the_fox_and_the_goat.txt
+aesop_the_fox_and_the_grapes,aesop,The Fox and the Grapes,116,fable,1894,28,4.31,4.31,aesop/aesop_the_fox_and_the_grapes.txt
+aesop_the_fox_and_the_lion,aesop,The Fox and the Lion,97,fable,1894,28,8.25,8.25,aesop/aesop_the_fox_and_the_lion.txt
+aesop_the_fox_and_the_mask,aesop,The Fox and the Mask,75,fable,1894,28,4.0,4.0,aesop/aesop_the_fox_and_the_mask.txt
+aesop_the_fox_and_the_mosquitoes,aesop,The Fox and the Mosquitoes,121,fable,1894,28,7.44,8.26,aesop/aesop_the_fox_and_the_mosquitoes.txt
+aesop_the_fox_and_the_stork,aesop,The Fox and the Stork,181,fable,1894,28,8.29,7.18,aesop/aesop_the_fox_and_the_stork.txt
+aesop_the_fox_the_cock_and_the_dog,aesop,"The Fox, the Cock, and the Dog",169,fable,1894,28,8.28,8.28,aesop/aesop_the_fox_the_cock_and_the_dog.txt
+aesop_the_fox_without_a_tail,aesop,The Fox Without a Tail,176,fable,1894,28,1.14,1.14,aesop/aesop_the_fox_without_a_tail.txt
+aesop_the_frog_and_the_ox,aesop,The Frog and the Ox,186,fable,1894,28,6.99,6.45,aesop/aesop_the_frog_and_the_ox.txt
+aesop_the_frogs_desiring_a_king,aesop,The Frogs Desiring a King,284,fable,1894,28,7.75,8.1,aesop/aesop_the_frogs_desiring_a_king.txt
+aesop_the_goose_with_the_golden_eggs,aesop,The Goose With the Golden Eggs,120,fable,1894,28,1.67,2.5,aesop/aesop_the_goose_with_the_golden_eggs.txt
+aesop_the_hare_and_the_tortoise,aesop,The Hare and the Tortoise,150,fable,1894,28,7.33,7.33,aesop/aesop_the_hare_and_the_tortoise.txt
+aesop_the_hare_with_many_friends,aesop,The Hare With Many Friends,269,fable,1894,28,2.23,2.6,aesop/aesop_the_hare_with_many_friends.txt
+aesop_the_hares_and_the_frogs,aesop,The Hares and the Frogs,125,fable,1894,28,6.4,6.4,aesop/aesop_the_hares_and_the_frogs.txt
+aesop_the_hart_and_the_hunter,aesop,The Hart and the Hunter,134,fable,1894,28,5.22,7.46,aesop/aesop_the_hart_and_the_hunter.txt
+aesop_the_hart_in_the_ox_stall,aesop,The Hart in the Ox-Stall,132,fable,1894,28,5.3,6.06,aesop/aesop_the_hart_in_the_ox_stall.txt
+aesop_the_horse_and_the_ass,aesop,The Horse and the Ass,100,fable,1894,28,9.0,9.0,aesop/aesop_the_horse_and_the_ass.txt
+aesop_the_horse_hunter_and_stag,aesop,"The Horse, Hunter, and Stag",172,fable,1894,28,9.3,13.37,aesop/aesop_the_horse_hunter_and_stag.txt
+aesop_the_jay_and_the_peacock,aesop,The Jay and the Peacock,106,fable,1894,28,6.6,6.6,aesop/aesop_the_jay_and_the_peacock.txt
+aesop_the_labourer_and_the_nightingale,aesop,The Labourer and the Nightingale,148,fable,1894,28,8.11,7.43,aesop/aesop_the_labourer_and_the_nightingale.txt
+aesop_the_lion_and_the_mouse,aesop,The Lion and the Mouse,184,fable,1894,28,9.78,9.78,aesop/aesop_the_lion_and_the_mouse.txt
+aesop_the_lion_and_the_statue,aesop,The Lion and the Statue,104,fable,1894,28,5.77,5.77,aesop/aesop_the_lion_and_the_statue.txt
+aesop_the_lion_in_love,aesop,The Lion in Love,160,fable,1894,28,6.25,5.62,aesop/aesop_the_lion_in_love.txt
+aesop_the_lion_the_fox_and_the_beasts,aesop,"The Lion, the Fox, and the Beasts",175,fable,1894,28,9.14,9.14,aesop/aesop_the_lion_the_fox_and_the_beasts.txt
+aesop_the_lions_share,aesop,The Lion’s Share,166,fable,1894,28,8.43,9.04,aesop/aesop_the_lions_share.txt
+aesop_the_man_and_his_two_wives,aesop,The Man and His Two Wives,142,fable,1894,28,4.23,4.23,aesop/aesop_the_man_and_his_two_wives.txt
+aesop_the_man_and_the_satyr,aesop,The Man and the Satyr,179,fable,1894,28,7.26,6.7,aesop/aesop_the_man_and_the_satyr.txt
+aesop_the_man_and_the_serpent,aesop,The Man and the Serpent,155,fable,1894,28,6.45,6.45,aesop/aesop_the_man_and_the_serpent.txt
+aesop_the_man_and_the_wood,aesop,The Man and the Wood,83,fable,1894,28,7.23,7.23,aesop/aesop_the_man_and_the_wood.txt
+aesop_the_man_and_the_wooden_god,aesop,The Man and the Wooden God,101,fable,1894,28,3.96,4.95,aesop/aesop_the_man_and_the_wooden_god.txt
+aesop_the_man_the_boy_and_the_donkey,aesop,"The Man, the Boy, and the Donkey",307,fable,1894,28,8.14,7.82,aesop/aesop_the_man_the_boy_and_the_donkey.txt
+aesop_the_milkmaid_and_her_pail,aesop,The Milkmaid and Her Pail,169,fable,1894,28,7.1,6.51,aesop/aesop_the_milkmaid_and_her_pail.txt
+aesop_the_miser_and_his_gold,aesop,The Miser and His Gold,149,fable,1894,28,1.34,2.01,aesop/aesop_the_miser_and_his_gold.txt
+aesop_the_mountains_in_labour,aesop,The Mountains in Labour,130,fable,1894,28,3.08,3.08,aesop/aesop_the_mountains_in_labour.txt
+aesop_the_nurse_and_the_wolf,aesop,The Nurse and the Wolf,154,fable,1894,28,5.19,7.14,aesop/aesop_the_nurse_and_the_wolf.txt
+aesop_the_old_man_and_death,aesop,The Old Man and Death,102,fable,1894,28,4.9,3.92,aesop/aesop_the_old_man_and_death.txt
+aesop_the_old_woman_and_the_wine_jar,aesop,The Old Woman and the Wine-Jar,77,fable,1894,28,6.49,3.9,aesop/aesop_the_old_woman_and_the_wine_jar.txt
+aesop_the_one_eyed_doe,aesop,The One-Eyed Doe,110,fable,1894,28,1.82,1.82,aesop/aesop_the_one_eyed_doe.txt
+aesop_the_peacock_and_juno,aesop,The Peacock and Juno,52,fable,1894,28,7.69,7.69,aesop/aesop_the_peacock_and_juno.txt
+aesop_the_serpent_and_the_file,aesop,The Serpent and the File,68,fable,1894,28,1.47,1.47,aesop/aesop_the_serpent_and_the_file.txt
+aesop_the_shepherds_boy,aesop,The Shepherd’s Boy,192,fable,1894,28,4.69,5.21,aesop/aesop_the_shepherds_boy.txt
+aesop_the_sick_lion,aesop,The Sick Lion,127,fable,1894,28,6.3,6.3,aesop/aesop_the_sick_lion.txt
+aesop_the_swallow_and_the_other_birds,aesop,The Swallow and the Other Birds,135,fable,1894,28,4.44,4.44,aesop/aesop_the_swallow_and_the_other_birds.txt
+aesop_the_tortoise_and_the_birds,aesop,The Tortoise and the Birds,113,fable,1894,28,10.62,10.62,aesop/aesop_the_tortoise_and_the_birds.txt
+aesop_the_town_mouse_and_the_country_mouse,aesop,The Town Mouse and the Country Mouse,290,fable,1894,28,6.9,5.86,aesop/aesop_the_town_mouse_and_the_country_mouse.txt
+aesop_the_tree_and_the_reed,aesop,The Tree and the Reed,131,fable,1894,28,3.82,3.82,aesop/aesop_the_tree_and_the_reed.txt
+aesop_the_trumpeter_taken_prisoner,aesop,The Trumpeter Taken Prisoner,85,fable,1894,28,1.18,3.53,aesop/aesop_the_trumpeter_taken_prisoner.txt
+aesop_the_two_crabs,aesop,The Two Crabs,62,fable,1894,28,4.84,1.61,aesop/aesop_the_two_crabs.txt
+aesop_the_two_fellows_and_the_bear,aesop,The Two Fellows and the Bear,136,fable,1894,28,5.15,5.88,aesop/aesop_the_two_fellows_and_the_bear.txt
+aesop_the_two_pots,aesop,The Two Pots,92,fable,1894,28,3.26,3.26,aesop/aesop_the_two_pots.txt
+aesop_the_wind_and_the_sun,aesop,The Wind and the Sun,131,fable,1894,28,7.63,6.11,aesop/aesop_the_wind_and_the_sun.txt
+aesop_the_wolf_and_the_crane,aesop,The Wolf and the Crane,180,fable,1894,28,5.0,5.0,aesop/aesop_the_wolf_and_the_crane.txt
+aesop_the_wolf_and_the_kid,aesop,The Wolf and the Kid,72,fable,1894,28,4.17,6.94,aesop/aesop_the_wolf_and_the_kid.txt
+aesop_the_wolf_and_the_lamb,aesop,The Wolf and the Lamb,168,fable,1894,28,9.52,9.52,aesop/aesop_the_wolf_and_the_lamb.txt
+aesop_the_wolf_in_sheeps_clothing,aesop,The Wolf in Sheep’s Clothing,105,fable,1894,28,5.71,6.67,aesop/aesop_the_wolf_in_sheeps_clothing.txt
+aesop_the_woodman_and_the_serpent,aesop,The Woodman and the Serpent,132,fable,1894,28,5.3,5.3,aesop/aesop_the_woodman_and_the_serpent.txt
+aesop_the_young_thief_and_his_mother,aesop,The Young Thief and His Mother,170,fable,1894,28,7.65,5.88,aesop/aesop_the_young_thief_and_his_mother.txt
+andersen_the_bell,andersen,The Bell,2015,fairy_tale,1900,1597,1.93,1.74,andersen/andersen_the_bell.txt
+andersen_the_dream_of_little_tuk,andersen,The Dream of Little Tuk,1891,fairy_tale,1900,1597,6.1,5.83,andersen/andersen_the_dream_of_little_tuk.txt
+andersen_the_elderbush,andersen,The Elderbush,2997,fairy_tale,1900,1597,3.48,3.75,andersen/andersen_the_elderbush.txt
+andersen_the_emperor_s_new_clothes,andersen,The Emperor's New Clothes,1869,fairy_tale,1900,1597,2.94,4.23,andersen/andersen_the_emperor_s_new_clothes.txt
+andersen_the_false_collar,andersen,The False Collar,890,fairy_tale,1900,1597,3.37,4.04,andersen/andersen_the_false_collar.txt
+andersen_the_fir_tree,andersen,The Fir Tree,3203,fairy_tale,1900,1597,4.84,4.74,andersen/andersen_the_fir_tree.txt
+andersen_the_happy_family,andersen,The Happy Family,1296,fairy_tale,1900,1597,2.7,1.7,andersen/andersen_the_happy_family.txt
+andersen_the_leap_frog,andersen,The Leap-Frog,667,fairy_tale,1900,1597,5.7,6.15,andersen/andersen_the_leap_frog.txt
+andersen_the_little_match_girl,andersen,The Little Match Girl,1014,fairy_tale,1900,1597,2.47,1.08,andersen/andersen_the_little_match_girl.txt
+andersen_the_naughty_boy,andersen,The Naughty Boy,835,fairy_tale,1900,1597,1.68,2.28,andersen/andersen_the_naughty_boy.txt
+andersen_the_old_house,andersen,The Old House,3025,fairy_tale,1900,1597,1.09,1.32,andersen/andersen_the_old_house.txt
+andersen_the_real_princess,andersen,The Real Princess,411,fairy_tale,1900,1597,7.79,7.3,andersen/andersen_the_real_princess.txt
+andersen_the_red_shoes,andersen,The Red Shoes,2233,fairy_tale,1900,1597,4.57,4.16,andersen/andersen_the_red_shoes.txt
+andersen_the_shadow,andersen,The Shadow,4964,fairy_tale,1900,1597,1.43,1.63,andersen/andersen_the_shadow.txt
+andersen_the_shoes_of_fortune,andersen,The Shoes of Fortune,12640,fairy_tale,1900,1597,3.46,4.03,andersen/andersen_the_shoes_of_fortune.txt
+andersen_the_snow_queen,andersen,The Snow Queen,11929,fairy_tale,1900,1597,5.05,4.67,andersen/andersen_the_snow_queen.txt
+andersen_the_story_of_a_mother,andersen,The Story of a Mother,1935,fairy_tale,1900,1597,3.88,2.74,andersen/andersen_the_story_of_a_mother.txt
+andersen_the_swineherd,andersen,The Swineherd,1480,fairy_tale,1900,1597,7.3,8.25,andersen/andersen_the_swineherd.txt
+anderson_winesburg_a_man_of_ideas,anderson_winesburg,A MAN OF IDEAS,2854,short_story,1919,416,8.74,8.63,anderson_winesburg/anderson_winesburg_a_man_of_ideas.txt
+anderson_winesburg_adventure,anderson_winesburg,ADVENTURE,2823,short_story,1919,416,4.11,4.29,anderson_winesburg/anderson_winesburg_adventure.txt
+anderson_winesburg_an_awakening,anderson_winesburg,AN AWAKENING,3488,short_story,1919,416,4.5,5.33,anderson_winesburg/anderson_winesburg_an_awakening.txt
+anderson_winesburg_death,anderson_winesburg,DEATH,4205,short_story,1919,416,3.16,3.14,anderson_winesburg/anderson_winesburg_death.txt
+anderson_winesburg_departure,anderson_winesburg,DEPARTURE,1099,short_story,1919,416,5.73,6.0,anderson_winesburg/anderson_winesburg_departure.txt
+anderson_winesburg_drink,anderson_winesburg,DRINK,3313,short_story,1919,416,5.16,4.8,anderson_winesburg/anderson_winesburg_drink.txt
+anderson_winesburg_godliness,anderson_winesburg,GODLINESS,13145,short_story,1919,416,4.17,4.15,anderson_winesburg/anderson_winesburg_godliness.txt
+anderson_winesburg_hands,anderson_winesburg,HANDS,2353,short_story,1919,416,5.14,5.61,anderson_winesburg/anderson_winesburg_hands.txt
+anderson_winesburg_loneliness,anderson_winesburg,LONELINESS,3785,short_story,1919,416,4.15,4.36,anderson_winesburg/anderson_winesburg_loneliness.txt
+anderson_winesburg_mother,anderson_winesburg,MOTHER,3247,short_story,1919,416,3.39,3.76,anderson_winesburg/anderson_winesburg_mother.txt
+anderson_winesburg_nobody_knows,anderson_winesburg,NOBODY KNOWS,1229,short_story,1919,416,6.59,6.75,anderson_winesburg/anderson_winesburg_nobody_knows.txt
+anderson_winesburg_paper_pills,anderson_winesburg,PAPER PILLS,1262,short_story,1919,416,3.09,3.01,anderson_winesburg/anderson_winesburg_paper_pills.txt
+anderson_winesburg_queer,anderson_winesburg,“QUEER”,3811,short_story,1919,416,4.49,4.59,anderson_winesburg/anderson_winesburg_queer.txt
+anderson_winesburg_respectability,anderson_winesburg,RESPECTABILITY,2250,short_story,1919,416,4.7,5.28,anderson_winesburg/anderson_winesburg_respectability.txt
+anderson_winesburg_sophistication,anderson_winesburg,SOPHISTICATION,3339,short_story,1919,416,3.86,4.04,anderson_winesburg/anderson_winesburg_sophistication.txt
+anderson_winesburg_tandy,anderson_winesburg,TANDY,1158,short_story,1919,416,4.49,4.66,anderson_winesburg/anderson_winesburg_tandy.txt
+anderson_winesburg_the_book_of_the_grotesque,anderson_winesburg,THE BOOK OF THE GROTESQUE,1165,short_story,1919,416,0.77,3.18,anderson_winesburg/anderson_winesburg_the_book_of_the_grotesque.txt
+anderson_winesburg_the_philosopher,anderson_winesburg,THE PHILOSOPHER,2625,short_story,1919,416,5.21,4.94,anderson_winesburg/anderson_winesburg_the_philosopher.txt
+anderson_winesburg_the_strength_of_god,anderson_winesburg,THE STRENGTH OF GOD,3196,short_story,1919,416,5.79,5.23,anderson_winesburg/anderson_winesburg_the_strength_of_god.txt
+anderson_winesburg_the_teacher,anderson_winesburg,THE TEACHER,3080,short_story,1919,416,5.39,5.75,anderson_winesburg/anderson_winesburg_the_teacher.txt
+anderson_winesburg_the_thinker,anderson_winesburg,THE THINKER,4929,short_story,1919,416,5.17,5.17,anderson_winesburg/anderson_winesburg_the_thinker.txt
+anderson_winesburg_the_untold_lie,anderson_winesburg,THE UNTOLD LIE,2371,short_story,1919,416,4.8,4.93,anderson_winesburg/anderson_winesburg_the_untold_lie.txt
+barrie_auld_licht_a_literary_club,barrie_auld_licht,A Literary Club,3666,short_story,1896,20918,8.92,8.46,barrie_auld_licht/barrie_auld_licht_a_literary_club.txt
+barrie_auld_licht_a_very_old_family,barrie_auld_licht,A Very Old Family,1924,short_story,1896,20918,3.12,3.69,barrie_auld_licht/barrie_auld_licht_a_very_old_family.txt
+barrie_auld_licht_cree_queery_and_mysy_drolly,barrie_auld_licht,Cree Queery and Mysy Drolly,2007,short_story,1896,20918,5.98,6.08,barrie_auld_licht/barrie_auld_licht_cree_queery_and_mysy_drolly.txt
+barrie_auld_licht_davit_lunan_s_political_reminiscences,barrie_auld_licht,Davit Lunan's Political Reminiscences,1792,short_story,1896,20918,5.7,4.3,barrie_auld_licht/barrie_auld_licht_davit_lunan_s_political_reminiscences.txt
+barrie_auld_licht_lads_and_lasses,barrie_auld_licht,Lads and Lasses,3372,short_story,1896,20918,7.35,6.88,barrie_auld_licht/barrie_auld_licht_lads_and_lasses.txt
+barrie_auld_licht_little_rathie_s_bural,barrie_auld_licht,"Little Rathie's ""Bural""",2329,short_story,1896,20918,7.83,7.88,barrie_auld_licht/barrie_auld_licht_little_rathie_s_bural.txt
+barrie_auld_licht_the_auld_licht_kirk,barrie_auld_licht,The Auld Licht Kirk,6189,short_story,1896,20918,6.93,6.2,barrie_auld_licht/barrie_auld_licht_the_auld_licht_kirk.txt
+barrie_auld_licht_the_auld_lichts_in_arms,barrie_auld_licht,The Auld Lichts in Arms,2737,short_story,1896,20918,5.92,5.99,barrie_auld_licht/barrie_auld_licht_the_auld_lichts_in_arms.txt
+barrie_auld_licht_the_courting_of_t_nowhead_s_bell,barrie_auld_licht,The Courting of T'Nowhead's Bell,6414,short_story,1896,20918,8.45,8.15,barrie_auld_licht/barrie_auld_licht_the_courting_of_t_nowhead_s_bell.txt
+barrie_auld_licht_the_old_dominie,barrie_auld_licht,The Old Dominie,2569,short_story,1896,20918,5.29,4.98,barrie_auld_licht/barrie_auld_licht_the_old_dominie.txt
+barrie_auld_licht_the_schoolhouse,barrie_auld_licht,The Schoolhouse,1514,short_story,1896,20918,6.58,6.18,barrie_auld_licht/barrie_auld_licht_the_schoolhouse.txt
+barrie_auld_licht_thrums,barrie_auld_licht,Thrums,9218,short_story,1896,20918,3.56,3.8,barrie_auld_licht/barrie_auld_licht_thrums.txt
+chekhov_darling_an_artist_s_story,chekhov_darling,AN ARTIST'S STORY,7213,translation,1916,13416,3.35,3.18,chekhov_darling/chekhov_darling_an_artist_s_story.txt
+chekhov_darling_anyuta,chekhov_darling,ANYUTA,1643,translation,1916,13416,2.48,3.01,chekhov_darling/chekhov_darling_anyuta.txt
+chekhov_darling_ariadne,chekhov_darling,ARIADNE,10462,translation,1916,13416,3.04,3.01,chekhov_darling/chekhov_darling_ariadne.txt
+chekhov_darling_polinka,chekhov_darling,POLINKA,1754,translation,1916,13416,4.51,4.69,chekhov_darling/chekhov_darling_polinka.txt
+chekhov_darling_talent,chekhov_darling,TALENT,1689,translation,1916,13416,3.3,4.09,chekhov_darling/chekhov_darling_talent.txt
+chekhov_darling_the_darling,chekhov_darling,THE DARLING,4938,translation,1916,13416,4.08,3.73,chekhov_darling/chekhov_darling_the_darling.txt
+chekhov_darling_the_helpmate,chekhov_darling,THE HELPMATE,2559,translation,1916,13416,3.04,3.04,chekhov_darling/chekhov_darling_the_helpmate.txt
+chekhov_darling_the_trousseau,chekhov_darling,THE TROUSSEAU,2045,translation,1916,13416,4.24,3.54,chekhov_darling/chekhov_darling_the_trousseau.txt
+chekhov_darling_the_two_volodyas,chekhov_darling,THE TWO VOLODYAS,4646,translation,1916,13416,4.78,4.8,chekhov_darling/chekhov_darling_the_two_volodyas.txt
+chekhov_darling_three_years,chekhov_darling,THREE YEARS,35311,translation,1916,13416,3.86,3.76,chekhov_darling/chekhov_darling_three_years.txt
+chekhov_horse_stealers_a_dead_body,chekhov_horse_stealers,A DEAD BODY,1879,short_story,1921,13409,2.81,2.98,chekhov_horse_stealers/chekhov_horse_stealers_a_dead_body.txt
+chekhov_horse_stealers_a_defenceless_creature,chekhov_horse_stealers,A DEFENCELESS CREATURE,1866,short_story,1921,13409,7.85,7.23,chekhov_horse_stealers/chekhov_horse_stealers_a_defenceless_creature.txt
+chekhov_horse_stealers_a_happy_ending,chekhov_horse_stealers,A HAPPY ENDING,1637,short_story,1921,13409,3.33,4.16,chekhov_horse_stealers/chekhov_horse_stealers_a_happy_ending.txt
+chekhov_horse_stealers_a_happy_man,chekhov_horse_stealers,A HAPPY MAN,1846,short_story,1921,13409,3.82,3.43,chekhov_horse_stealers/chekhov_horse_stealers_a_happy_man.txt
+chekhov_horse_stealers_a_slander,chekhov_horse_stealers,A SLANDER,1499,short_story,1921,13409,4.42,4.84,chekhov_horse_stealers/chekhov_horse_stealers_a_slander.txt
+chekhov_horse_stealers_a_story_without_a_title,chekhov_horse_stealers,A STORY WITHOUT A TITLE,1667,short_story,1921,13409,1.63,1.69,chekhov_horse_stealers/chekhov_horse_stealers_a_story_without_a_title.txt
+chekhov_horse_stealers_a_troublesome_visitor,chekhov_horse_stealers,A TROUBLESOME VISITOR,2457,short_story,1921,13409,2.19,4.0,chekhov_horse_stealers/chekhov_horse_stealers_a_troublesome_visitor.txt
+chekhov_horse_stealers_an_actor_s_end,chekhov_horse_stealers,AN ACTOR'S END,2486,short_story,1921,13409,3.07,3.41,chekhov_horse_stealers/chekhov_horse_stealers_an_actor_s_end.txt
+chekhov_horse_stealers_an_avenger,chekhov_horse_stealers,AN AVENGER,1835,short_story,1921,13409,3.85,4.25,chekhov_horse_stealers/chekhov_horse_stealers_an_avenger.txt
+chekhov_horse_stealers_an_enigmatic_nature,chekhov_horse_stealers,AN ENIGMATIC NATURE,781,short_story,1921,13409,3.57,4.97,chekhov_horse_stealers/chekhov_horse_stealers_an_enigmatic_nature.txt
+chekhov_horse_stealers_darkness,chekhov_horse_stealers,DARKNESS,1615,short_story,1921,13409,3.62,4.13,chekhov_horse_stealers/chekhov_horse_stealers_darkness.txt
+chekhov_horse_stealers_frost,chekhov_horse_stealers,FROST,2645,short_story,1921,13409,3.88,4.08,chekhov_horse_stealers/chekhov_horse_stealers_frost.txt
+chekhov_horse_stealers_gone_astray,chekhov_horse_stealers,GONE ASTRAY,1582,short_story,1921,13409,3.27,3.01,chekhov_horse_stealers/chekhov_horse_stealers_gone_astray.txt
+chekhov_horse_stealers_in_trouble,chekhov_horse_stealers,IN TROUBLE,2501,short_story,1921,13409,3.68,3.84,chekhov_horse_stealers/chekhov_horse_stealers_in_trouble.txt
+chekhov_horse_stealers_minds_in_ferment,chekhov_horse_stealers,MINDS IN FERMENT,1364,short_story,1921,13409,6.15,6.23,chekhov_horse_stealers/chekhov_horse_stealers_minds_in_ferment.txt
+chekhov_horse_stealers_old_age,chekhov_horse_stealers,OLD AGE,2194,short_story,1921,13409,3.27,3.32,chekhov_horse_stealers/chekhov_horse_stealers_old_age.txt
+chekhov_horse_stealers_the_beggar,chekhov_horse_stealers,THE BEGGAR,2052,short_story,1921,13409,1.98,3.07,chekhov_horse_stealers/chekhov_horse_stealers_the_beggar.txt
+chekhov_horse_stealers_the_horse_stealers,chekhov_horse_stealers,THE HORSE-STEALERS,6714,short_story,1921,13409,3.46,3.41,chekhov_horse_stealers/chekhov_horse_stealers_the_horse_stealers.txt
+chekhov_horse_stealers_the_jeune_premier,chekhov_horse_stealers,THE JEUNE PREMIER,1908,short_story,1921,13409,3.13,3.87,chekhov_horse_stealers/chekhov_horse_stealers_the_jeune_premier.txt
+chekhov_horse_stealers_the_looking_glass,chekhov_horse_stealers,THE LOOKING-GLASS,1603,short_story,1921,13409,3.15,3.35,chekhov_horse_stealers/chekhov_horse_stealers_the_looking_glass.txt
+chekhov_horse_stealers_the_petchenyeg,chekhov_horse_stealers,THE PETCHENYEG,4244,short_story,1921,13409,2.69,3.31,chekhov_horse_stealers/chekhov_horse_stealers_the_petchenyeg.txt
+chekhov_horse_stealers_ward_no_6,chekhov_horse_stealers,WARD NO. 6,21581,short_story,1921,13409,4.03,4.33,chekhov_horse_stealers/chekhov_horse_stealers_ward_no_6.txt
+chopin_acadie_a_dresden_lady_in_dixie,chopin_acadie,A Dresden Lady in Dixie,2863,short_story,1897,63025,5.86,5.72,chopin_acadie/chopin_acadie_a_dresden_lady_in_dixie.txt
+chopin_acadie_a_matter_of_prejudice,chopin_acadie,A Matter of Prejudice,2558,short_story,1897,63025,7.56,5.26,chopin_acadie/chopin_acadie_a_matter_of_prejudice.txt
+chopin_acadie_a_night_in_acadie,chopin_acadie,A Night in Acadie,6773,short_story,1897,63025,4.99,4.79,chopin_acadie/chopin_acadie_a_night_in_acadie.txt
+chopin_acadie_a_respectable_woman,chopin_acadie,A Respectable Woman,1451,short_story,1897,63025,3.56,3.08,chopin_acadie/chopin_acadie_a_respectable_woman.txt
+chopin_acadie_a_sentimental_soul,chopin_acadie,A Sentimental Soul,3871,short_story,1897,63025,6.06,5.8,chopin_acadie/chopin_acadie_a_sentimental_soul.txt
+chopin_acadie_after_the_winter,chopin_acadie,After the Winter,3308,short_story,1897,63025,4.44,4.08,chopin_acadie/chopin_acadie_after_the_winter.txt
+chopin_acadie_at_cheniere_caminada,chopin_acadie,At Chenière Caminada,4209,short_story,1897,63025,5.03,4.23,chopin_acadie/chopin_acadie_at_cheniere_caminada.txt
+chopin_acadie_athenaise,chopin_acadie,Athénaïse,12364,short_story,1897,63025,3.89,3.66,chopin_acadie/chopin_acadie_athenaise.txt
+chopin_acadie_azelie,chopin_acadie,Azélie,3555,short_story,1897,63025,3.08,2.86,chopin_acadie/chopin_acadie_azelie.txt
+chopin_acadie_caline,chopin_acadie,Caline,892,short_story,1897,63025,3.02,3.02,chopin_acadie/chopin_acadie_caline.txt
+chopin_acadie_cavanelle,chopin_acadie,Cavanelle,2236,short_story,1897,63025,4.09,3.96,chopin_acadie/chopin_acadie_cavanelle.txt
+chopin_acadie_dead_men_s_shoes,chopin_acadie,Dead Men's Shoes,2948,short_story,1897,63025,6.22,6.29,chopin_acadie/chopin_acadie_dead_men_s_shoes.txt
+chopin_acadie_mamouche,chopin_acadie,Mamouche,2754,short_story,1897,63025,6.46,6.57,chopin_acadie/chopin_acadie_mamouche.txt
+chopin_acadie_neg_creol,chopin_acadie,Nég Créol,2575,short_story,1897,63025,6.34,6.46,chopin_acadie/chopin_acadie_neg_creol.txt
+chopin_acadie_odalie_misses_mass,chopin_acadie,Odalie Misses Mass,1857,short_story,1897,63025,7.56,7.3,chopin_acadie/chopin_acadie_odalie_misses_mass.txt
+chopin_acadie_ozeme_s_holiday,chopin_acadie,Ozème's Holiday,2751,short_story,1897,63025,6.37,6.26,chopin_acadie/chopin_acadie_ozeme_s_holiday.txt
+chopin_acadie_polydore,chopin_acadie,Polydore,2791,short_story,1897,63025,4.64,4.22,chopin_acadie/chopin_acadie_polydore.txt
+chopin_acadie_regret,chopin_acadie,Regret,1481,short_story,1897,63025,5.66,5.99,chopin_acadie/chopin_acadie_regret.txt
+chopin_acadie_ripe_figs,chopin_acadie,Ripe Figs,290,short_story,1897,63025,7.56,7.22,chopin_acadie/chopin_acadie_ripe_figs.txt
+chopin_acadie_tante_cat_rinette,chopin_acadie,Tante Cat'rinette,3112,short_story,1897,63025,7.24,6.92,chopin_acadie/chopin_acadie_tante_cat_rinette.txt
+chopin_acadie_the_lilies,chopin_acadie,The Lilies,1900,short_story,1897,63025,10.31,8.85,chopin_acadie/chopin_acadie_the_lilies.txt
+chopin_bayou_a_gentleman_of_bayou_teche,chopin_bayou,A GENTLEMAN OF BAYOU TÊCHE,2380,short_story,1894,46650,6.24,5.57,chopin_bayou/chopin_bayou_a_gentleman_of_bayou_teche.txt
+chopin_bayou_a_lady_of_bayou_st_john,chopin_bayou,A LADY OF BAYOU ST. JOHN,1731,short_story,1894,46650,3.4,2.94,chopin_bayou/chopin_bayou_a_lady_of_bayou_st_john.txt
+chopin_bayou_a_no_account_creole,chopin_bayou,A NO-ACCOUNT CREOLE,9965,short_story,1894,46650,4.54,4.42,chopin_bayou/chopin_bayou_a_no_account_creole.txt
+chopin_bayou_a_rude_awakening,chopin_bayou,A RUDE AWAKENING,3108,short_story,1894,46650,5.2,5.52,chopin_bayou/chopin_bayou_a_rude_awakening.txt
+chopin_bayou_a_turkey_hunt,chopin_bayou,A TURKEY HUNT,637,short_story,1894,46650,4.88,3.78,chopin_bayou/chopin_bayou_a_turkey_hunt.txt
+chopin_bayou_a_very_fine_fiddle,chopin_bayou,A VERY FINE FIDDLE,550,short_story,1894,46650,3.27,3.27,chopin_bayou/chopin_bayou_a_very_fine_fiddle.txt
+chopin_bayou_a_visit_to_avoyelles,chopin_bayou,A VISIT TO AVOYELLES,1325,short_story,1894,46650,5.72,5.35,chopin_bayou/chopin_bayou_a_visit_to_avoyelles.txt
+chopin_bayou_a_wizard_from_gettysburg,chopin_bayou,A WIZARD FROM GETTYSBURG,2615,short_story,1894,46650,4.88,4.81,chopin_bayou/chopin_bayou_a_wizard_from_gettysburg.txt
+chopin_bayou_at_cadian_wall,chopin_bayou,AT 'CADIAN WALL,3680,short_story,1894,46650,5.06,5.01,chopin_bayou/chopin_bayou_at_cadian_wall.txt
+chopin_bayou_beyond_the_bayou,chopin_bayou,BEYOND THE BAYOU,2258,short_story,1894,46650,5.56,5.47,chopin_bayou/chopin_bayou_beyond_the_bayou.txt
+chopin_bayou_boulot_and_boulotte,chopin_bayou,BOULÔT AND BOULOTTE,437,short_story,1894,46650,5.72,5.03,chopin_bayou/chopin_bayou_boulot_and_boulotte.txt
+chopin_bayou_desiree_s_baby,chopin_bayou,DÉSIRÉE'S BABY,2152,short_story,1894,46650,5.25,4.46,chopin_bayou/chopin_bayou_desiree_s_baby.txt
+chopin_bayou_for_marse_chouchoute,chopin_bayou,FOR MARSE CHOUCHOUTE,2427,short_story,1894,46650,5.48,5.31,chopin_bayou/chopin_bayou_for_marse_chouchoute.txt
+chopin_bayou_in_and_out_of_old_natchitoches,chopin_bayou,IN AND OUT OF OLD NATCHITOCHES,5013,short_story,1894,46650,7.65,6.51,chopin_bayou/chopin_bayou_in_and_out_of_old_natchitoches.txt
+chopin_bayou_in_sabine,chopin_bayou,IN SABINE,3400,short_story,1894,46650,6.27,6.07,chopin_bayou/chopin_bayou_in_sabine.txt
+chopin_bayou_la_belle_zoraide,chopin_bayou,LA BELLE ZORAÏDE,2135,short_story,1894,46650,7.96,8.06,chopin_bayou/chopin_bayou_la_belle_zoraide.txt
+chopin_bayou_loka,chopin_bayou,LOKA,2634,short_story,1894,46650,4.33,4.21,chopin_bayou/chopin_bayou_loka.txt
+chopin_bayou_love_on_the_bon_dieu,chopin_bayou,LOVE ON THE BON-DIEU,4388,short_story,1894,46650,4.96,4.37,chopin_bayou/chopin_bayou_love_on_the_bon_dieu.txt
+chopin_bayou_ma_ame_pelagie,chopin_bayou,MA'AME PÉLAGIE,3093,short_story,1894,46650,6.16,5.93,chopin_bayou/chopin_bayou_ma_ame_pelagie.txt
+chopin_bayou_madame_celestin_s_divorce,chopin_bayou,MADAME CÉLESTIN'S DIVORCE,1295,short_story,1894,46650,7.69,7.62,chopin_bayou/chopin_bayou_madame_celestin_s_divorce.txt
+chopin_bayou_old_aunt_peggy,chopin_bayou,OLD AUNT PEGGY,315,short_story,1894,46650,8.78,6.9,chopin_bayou/chopin_bayou_old_aunt_peggy.txt
+chopin_bayou_the_benitous_slave,chopin_bayou,THE BÊNITOUS' SLAVE,642,short_story,1894,46650,8.88,7.32,chopin_bayou/chopin_bayou_the_benitous_slave.txt
+chopin_bayou_the_return_of_alcibiade,chopin_bayou,THE RETURN OF ALCIBIADE,2332,short_story,1894,46650,8.27,6.77,chopin_bayou/chopin_bayou_the_return_of_alcibiade.txt
+dunbar_folks_dixie_a_family_feud,dunbar_folks_dixie,A Family Feud,4248,short_story,1898,74993,7.82,7.43,dunbar_folks_dixie/dunbar_folks_dixie_a_family_feud.txt
+dunbar_folks_dixie_anner_lizer_s_stumblin_block,dunbar_folks_dixie,Anner 'Lizer's Stumblin' Block,4572,short_story,1898,74993,4.69,4.87,dunbar_folks_dixie/dunbar_folks_dixie_anner_lizer_s_stumblin_block.txt
+dunbar_folks_dixie_at_shaft_11,dunbar_folks_dixie,At Shaft 11,5364,short_story,1898,74993,3.44,3.72,dunbar_folks_dixie/dunbar_folks_dixie_at_shaft_11.txt
+dunbar_folks_dixie_aunt_mandy_s_investment,dunbar_folks_dixie,Aunt Mandy's Investment,1582,short_story,1898,74993,5.55,5.55,dunbar_folks_dixie/dunbar_folks_dixie_aunt_mandy_s_investment.txt
+dunbar_folks_dixie_jimsella,dunbar_folks_dixie,Jimsella,1642,short_story,1898,74993,3.03,2.97,dunbar_folks_dixie/dunbar_folks_dixie_jimsella.txt
+dunbar_folks_dixie_mt_pisgah_s_christmas_possum,dunbar_folks_dixie,Mt. Pisgah's Christmas 'Possum,1638,short_story,1898,74993,6.14,5.29,dunbar_folks_dixie/dunbar_folks_dixie_mt_pisgah_s_christmas_possum.txt
+dunbar_folks_dixie_nelse_hatton_s_vengeance,dunbar_folks_dixie,Nelse Hatton's Vengeance,3395,short_story,1898,74993,4.88,5.0,dunbar_folks_dixie/dunbar_folks_dixie_nelse_hatton_s_vengeance.txt
+dunbar_folks_dixie_the_colonel_s_awakening,dunbar_folks_dixie,The Colonel's Awakening,2236,short_story,1898,74993,7.45,6.78,dunbar_folks_dixie/dunbar_folks_dixie_the_colonel_s_awakening.txt
+dunbar_folks_dixie_the_deliberation_of_mr_dunkin,dunbar_folks_dixie,The Deliberation of Mr. Dunkin,5438,short_story,1898,74993,9.77,7.8,dunbar_folks_dixie/dunbar_folks_dixie_the_deliberation_of_mr_dunkin.txt
+dunbar_folks_dixie_the_intervention_of_peter,dunbar_folks_dixie,The Intervention of Peter,2021,short_story,1898,74993,4.79,5.23,dunbar_folks_dixie/dunbar_folks_dixie_the_intervention_of_peter.txt
+dunbar_folks_dixie_the_ordeal_at_mt_hope,dunbar_folks_dixie,The Ordeal at Mt. Hope,7230,short_story,1898,74993,3.53,3.58,dunbar_folks_dixie/dunbar_folks_dixie_the_ordeal_at_mt_hope.txt
+dunbar_folks_dixie_the_trial_sermons_on_bull_skin,dunbar_folks_dixie,The Trial Sermons on Bull-Skin,5145,short_story,1898,74993,6.08,6.53,dunbar_folks_dixie/dunbar_folks_dixie_the_trial_sermons_on_bull_skin.txt
+dunbar_strength_gideon_a_council_of_state,dunbar_strength_gideon,A Council of State,4132,short_story,1900,15886,6.44,5.91,dunbar_strength_gideon/dunbar_strength_gideon_a_council_of_state.txt
+dunbar_strength_gideon_a_mess_of_pottage,dunbar_strength_gideon,A Mess of Pottage,2401,short_story,1900,15886,6.47,6.55,dunbar_strength_gideon/dunbar_strength_gideon_a_mess_of_pottage.txt
+dunbar_strength_gideon_an_old_time_christmas,dunbar_strength_gideon,An Old-Time Christmas,1455,short_story,1900,15886,6.39,5.43,dunbar_strength_gideon/dunbar_strength_gideon_an_old_time_christmas.txt
+dunbar_strength_gideon_jim_s_probation,dunbar_strength_gideon,Jim's Probation,2159,short_story,1900,15886,5.7,6.58,dunbar_strength_gideon/dunbar_strength_gideon_jim_s_probation.txt
+dunbar_strength_gideon_johnsonham_junior,dunbar_strength_gideon,"Johnsonham, Junior",1496,short_story,1900,15886,6.35,5.95,dunbar_strength_gideon/dunbar_strength_gideon_johnsonham_junior.txt
+dunbar_strength_gideon_mammy_peggy_s_pride,dunbar_strength_gideon,Mammy Peggy's Pride,4554,short_story,1900,15886,3.95,3.6,dunbar_strength_gideon/dunbar_strength_gideon_mammy_peggy_s_pride.txt
+dunbar_strength_gideon_mr_cornelius_johnson_office_seeker,dunbar_strength_gideon,"Mr. Cornelius Johnson, Office-Seeker",3770,short_story,1900,15886,5.01,5.04,dunbar_strength_gideon/dunbar_strength_gideon_mr_cornelius_johnson_office_seeker.txt
+dunbar_strength_gideon_one_man_s_fortunes,dunbar_strength_gideon,One Man's Fortunes,6196,short_story,1900,15886,4.73,4.22,dunbar_strength_gideon/dunbar_strength_gideon_one_man_s_fortunes.txt
+dunbar_strength_gideon_silas_jackson,dunbar_strength_gideon,Silas Jackson,4394,short_story,1900,15886,4.12,4.48,dunbar_strength_gideon/dunbar_strength_gideon_silas_jackson.txt
+dunbar_strength_gideon_the_case_of_ca_line,dunbar_strength_gideon,The Case of 'Ca'line,1135,short_story,1900,15886,6.24,5.8,dunbar_strength_gideon/dunbar_strength_gideon_the_case_of_ca_line.txt
+dunbar_strength_gideon_the_faith_cure_man,dunbar_strength_gideon,The Faith Cure Man,1619,short_story,1900,15886,4.8,4.43,dunbar_strength_gideon/dunbar_strength_gideon_the_faith_cure_man.txt
+dunbar_strength_gideon_the_finding_of_zach,dunbar_strength_gideon,The Finding of Zach,1529,short_story,1900,15886,5.42,6.08,dunbar_strength_gideon/dunbar_strength_gideon_the_finding_of_zach.txt
+dunbar_strength_gideon_the_finish_of_patsy_barnes,dunbar_strength_gideon,The Finish of Patsy Barnes,2532,short_story,1900,15886,4.5,4.62,dunbar_strength_gideon/dunbar_strength_gideon_the_finish_of_patsy_barnes.txt
+dunbar_strength_gideon_the_fruitful_sleeping_of_the_rev_elisha_edwards,dunbar_strength_gideon,The Fruitful Sleeping of the Rev. Elisha Edwards,2500,short_story,1900,15886,4.71,4.91,dunbar_strength_gideon/dunbar_strength_gideon_the_fruitful_sleeping_of_the_rev_elisha_edwards.txt
+dunbar_strength_gideon_the_ingrate,dunbar_strength_gideon,The Ingrate,3040,short_story,1900,15886,6.52,6.02,dunbar_strength_gideon/dunbar_strength_gideon_the_ingrate.txt
+dunbar_strength_gideon_the_strength_of_gideon,dunbar_strength_gideon,The Strength of Gideon,4244,short_story,1900,15886,5.29,5.67,dunbar_strength_gideon/dunbar_strength_gideon_the_strength_of_gideon.txt
+dunbar_strength_gideon_the_tragedy_at_three_forks,dunbar_strength_gideon,The Tragedy at Three Forks,2793,short_story,1900,15886,4.11,4.44,dunbar_strength_gideon/dunbar_strength_gideon_the_tragedy_at_three_forks.txt
+dunbar_strength_gideon_the_trustfulness_of_polly,dunbar_strength_gideon,The Trustfulness of Polly,1658,short_story,1900,15886,3.74,4.04,dunbar_strength_gideon/dunbar_strength_gideon_the_trustfulness_of_polly.txt
+dunbar_strength_gideon_uncle_simon_s_sundays_out,dunbar_strength_gideon,Uncle Simon's Sundays Out,4949,short_story,1900,15886,8.16,7.59,dunbar_strength_gideon/dunbar_strength_gideon_uncle_simon_s_sundays_out.txt
+dunbar_strength_gideon_viney_s_free_papers,dunbar_strength_gideon,Viney's Free Papers,3649,short_story,1900,15886,4.6,4.77,dunbar_strength_gideon/dunbar_strength_gideon_viney_s_free_papers.txt
+gale_friendship_village_an_epilogue,gale_friendship_village,An Epilogue,1225,short_story,1908,26644,6.29,6.2,gale_friendship_village/gale_friendship_village_an_epilogue.txt
+gale_friendship_village_covers_for_seven,gale_friendship_village,Covers for Seven,1595,short_story,1908,26644,5.88,5.32,gale_friendship_village/gale_friendship_village_covers_for_seven.txt
+gale_friendship_village_herself,gale_friendship_village,Herself,2977,short_story,1908,26644,2.66,3.02,gale_friendship_village/gale_friendship_village_herself.txt
+gale_friendship_village_in_the_wilderness_a_cedar,gale_friendship_village,In the Wilderness a Cedar,3947,short_story,1908,26644,3.72,3.7,gale_friendship_village/gale_friendship_village_in_the_wilderness_a_cedar.txt
+gale_friendship_village_lonesomei,gale_friendship_village,Lonesome—I,3493,short_story,1908,26644,4.74,5.02,gale_friendship_village/gale_friendship_village_lonesomei.txt
+gale_friendship_village_lonesomeii,gale_friendship_village,Lonesome—II,3011,short_story,1908,26644,5.17,5.37,gale_friendship_village/gale_friendship_village_lonesomeii.txt
+gale_friendship_village_nobody_sick_nobody_poor,gale_friendship_village,"Nobody Sick, Nobody Poor",3203,short_story,1908,26644,6.83,6.3,gale_friendship_village/gale_friendship_village_nobody_sick_nobody_poor.txt
+gale_friendship_village_not_as_the_world_giveth,gale_friendship_village,Not as the World Giveth,3414,short_story,1908,26644,8.56,7.33,gale_friendship_village/gale_friendship_village_not_as_the_world_giveth.txt
+gale_friendship_village_of_the_sky_and_some_rosemary,gale_friendship_village,Of the Sky and Some Rosemary,4385,short_story,1908,26644,6.98,6.46,gale_friendship_village/gale_friendship_village_of_the_sky_and_some_rosemary.txt
+gale_friendship_village_put_on_thy_beautiful_garments,gale_friendship_village,Put on thy Beautiful Garments,5293,short_story,1908,26644,5.06,5.02,gale_friendship_village/gale_friendship_village_put_on_thy_beautiful_garments.txt
+gale_friendship_village_stock,gale_friendship_village,Stock,2451,short_story,1908,26644,9.09,8.23,gale_friendship_village/gale_friendship_village_stock.txt
+gale_friendship_village_the_big_wind,gale_friendship_village,The Big Wind,6642,short_story,1908,26644,6.11,5.8,gale_friendship_village/gale_friendship_village_the_big_wind.txt
+gale_friendship_village_the_debut,gale_friendship_village,The Début,3902,short_story,1908,26644,10.01,9.65,gale_friendship_village/gale_friendship_village_the_debut.txt
+gale_friendship_village_the_grandma_ladies,gale_friendship_village,The Grandma Ladies,3425,short_story,1908,26644,6.93,6.29,gale_friendship_village/gale_friendship_village_the_grandma_ladies.txt
+gale_friendship_village_the_hidings_of_power,gale_friendship_village,The Hidings of Power,4505,short_story,1908,26644,6.84,6.64,gale_friendship_village/gale_friendship_village_the_hidings_of_power.txt
+gale_friendship_village_the_shadow_of_good_things_to_come,gale_friendship_village,The Shadow of Good Things to Come,3981,short_story,1908,26644,5.66,5.58,gale_friendship_village/gale_friendship_village_the_shadow_of_good_things_to_come.txt
+gale_friendship_village_the_side_door,gale_friendship_village,The Side Door,1876,short_story,1908,26644,7.83,8.04,gale_friendship_village/gale_friendship_village_the_side_door.txt
+gale_friendship_village_the_tea_party,gale_friendship_village,The Tea Party,4455,short_story,1908,26644,6.46,5.83,gale_friendship_village/gale_friendship_village_the_tea_party.txt
+gale_friendship_village_top_floor_back,gale_friendship_village,Top Floor Back,6134,short_story,1908,26644,3.56,2.94,gale_friendship_village/gale_friendship_village_top_floor_back.txt
+gale_friendship_village_what_is_that_in_thine_hand,gale_friendship_village,What is That in thine Hand?,5103,short_story,1908,26644,7.15,6.68,gale_friendship_village/gale_friendship_village_what_is_that_in_thine_hand.txt
+gale_love_stories_adoption,gale_love_stories,Adoption,4430,short_story,1909,54676,2.48,2.32,gale_love_stories/gale_love_stories_adoption.txt
+gale_love_stories_afraid,gale_love_stories,Afraid,4230,short_story,1909,54676,5.21,4.51,gale_love_stories/gale_love_stories_afraid.txt
+gale_love_stories_at_peter_s_house,gale_love_stories,At Peter's House,3626,short_story,1909,54676,4.32,4.08,gale_love_stories/gale_love_stories_at_peter_s_house.txt
+gale_love_stories_different,gale_love_stories,Different,4062,short_story,1909,54676,4.1,4.25,gale_love_stories/gale_love_stories_different.txt
+gale_love_stories_evening_dress,gale_love_stories,Evening Dress,6389,short_story,1909,54676,7.39,7.17,gale_love_stories/gale_love_stories_evening_dress.txt
+gale_love_stories_householdry,gale_love_stories,Householdry,3738,short_story,1909,54676,7.37,7.35,gale_love_stories/gale_love_stories_householdry.txt
+gale_love_stories_inside_june,gale_love_stories,Inside June,4219,short_story,1909,54676,3.39,3.53,gale_love_stories/gale_love_stories_inside_june.txt
+gale_love_stories_miggy,gale_love_stories,Miggy,2277,short_story,1909,54676,2.5,3.16,gale_love_stories/gale_love_stories_miggy.txt
+gale_love_stories_open_arms,gale_love_stories,Open Arms,3278,short_story,1909,54676,3.99,3.99,gale_love_stories/gale_love_stories_open_arms.txt
+gale_love_stories_peter,gale_love_stories,Peter,2223,short_story,1909,54676,2.75,2.88,gale_love_stories/gale_love_stories_peter.txt
+gale_love_stories_postmarks,gale_love_stories,Postmarks,6120,short_story,1909,54676,7.2,6.96,gale_love_stories/gale_love_stories_postmarks.txt
+gale_love_stories_splendour_town,gale_love_stories,Splendour Town,4417,short_story,1909,54676,3.64,3.91,gale_love_stories/gale_love_stories_splendour_town.txt
+gale_love_stories_the_cold_shoulder,gale_love_stories,The Cold Shoulder,2638,short_story,1909,54676,5.88,5.43,gale_love_stories/gale_love_stories_the_cold_shoulder.txt
+gale_love_stories_the_custodian,gale_love_stories,The Custodian,3094,short_story,1909,54676,6.0,5.94,gale_love_stories/gale_love_stories_the_custodian.txt
+gale_love_stories_the_fond_forenoon,gale_love_stories,The Fond Forenoon,3486,short_story,1909,54676,4.82,4.93,gale_love_stories/gale_love_stories_the_fond_forenoon.txt
+gale_love_stories_the_java_entertainment,gale_love_stories,The Java Entertainment,4562,short_story,1909,54676,6.75,6.12,gale_love_stories/gale_love_stories_the_java_entertainment.txt
+gale_love_stories_the_new_village,gale_love_stories,The New Village,3562,short_story,1909,54676,2.1,1.96,gale_love_stories/gale_love_stories_the_new_village.txt
+gale_love_stories_the_way_the_world_is,gale_love_stories,The Way the World Is,3437,short_story,1909,54676,3.2,3.46,gale_love_stories/gale_love_stories_the_way_the_world_is.txt
+gale_love_stories_undern,gale_love_stories,Undern,3527,short_story,1909,54676,5.09,5.32,gale_love_stories/gale_love_stories_undern.txt
+grimm_ashputtel,grimm,ASHPUTTEL,2563,fairy_tale,1823,2591,3.96,2.88,grimm/grimm_ashputtel.txt
+grimm_briar_rose,grimm,BRIAR ROSE,1510,fairy_tale,1823,2591,4.22,3.49,grimm/grimm_briar_rose.txt
+grimm_cat_and_mouse_in_partnership,grimm,CAT AND MOUSE IN PARTNERSHIP,975,fairy_tale,1823,2591,1.78,0.69,grimm/grimm_cat_and_mouse_in_partnership.txt
+grimm_cat_skin,grimm,CAT-SKIN,2125,fairy_tale,1823,2591,5.04,4.3,grimm/grimm_cat_skin.txt
+grimm_clever_elsie,grimm,CLEVER ELSIE,1335,fairy_tale,1823,2591,5.96,5.31,grimm/grimm_clever_elsie.txt
+grimm_clever_gretel,grimm,CLEVER GRETEL,932,fairy_tale,1823,2591,3.66,6.17,grimm/grimm_clever_gretel.txt
+grimm_clever_hans,grimm,CLEVER HANS,895,fairy_tale,1823,2591,12.06,10.2,grimm/grimm_clever_hans.txt
+grimm_doctor_knowall,grimm,DOCTOR KNOWALL,778,fairy_tale,1823,2591,4.91,6.55,grimm/grimm_doctor_knowall.txt
+grimm_frederick_and_catherine,grimm,FREDERICK AND CATHERINE,1902,fairy_tale,1823,2591,3.83,2.67,grimm/grimm_frederick_and_catherine.txt
+grimm_fundevogel,grimm,FUNDEVOGEL,938,fairy_tale,1823,2591,4.9,6.26,grimm/grimm_fundevogel.txt
+grimm_hans_in_luck,grimm,HANS IN LUCK,2351,fairy_tale,1823,2591,2.32,2.57,grimm/grimm_hans_in_luck.txt
+grimm_hansel_and_gretel,grimm,HANSEL AND GRETEL,2929,fairy_tale,1823,2591,4.07,3.43,grimm/grimm_hansel_and_gretel.txt
+grimm_iron_hans,grimm,IRON HANS,3208,fairy_tale,1823,2591,3.06,2.78,grimm/grimm_iron_hans.txt
+grimm_jorinda_and_jorindel,grimm,JORINDA AND JORINDEL,1133,fairy_tale,1823,2591,3.16,2.46,grimm/grimm_jorinda_and_jorindel.txt
+grimm_king_grisly_beard,grimm,KING GRISLY-BEARD,1469,fairy_tale,1823,2591,4.16,4.82,grimm/grimm_king_grisly_beard.txt
+grimm_lily_and_the_lion,grimm,LILY AND THE LION,2336,fairy_tale,1823,2591,3.12,2.83,grimm/grimm_lily_and_the_lion.txt
+grimm_little_red_cap_little_red_riding_hood,grimm,LITTLE RED-CAP [LITTLE RED RIDING HOOD],1378,fairy_tale,1823,2591,5.94,3.25,grimm/grimm_little_red_cap_little_red_riding_hood.txt
+grimm_mother_holle,grimm,MOTHER HOLLE,1267,fairy_tale,1823,2591,3.66,2.18,grimm/grimm_mother_holle.txt
+grimm_old_sultan,grimm,OLD SULTAN,870,fairy_tale,1823,2591,1.93,5.22,grimm/grimm_old_sultan.txt
+grimm_rapunzel,grimm,RAPUNZEL,1401,fairy_tale,1823,2591,2.46,2.46,grimm/grimm_rapunzel.txt
+grimm_rumpelstiltskin,grimm,RUMPELSTILTSKIN,1138,fairy_tale,1823,2591,4.96,5.13,grimm/grimm_rumpelstiltskin.txt
+grimm_snow_white_and_rose_red,grimm,SNOW-WHITE AND ROSE-RED,2607,fairy_tale,1823,2591,3.34,2.73,grimm/grimm_snow_white_and_rose_red.txt
+grimm_snowdrop,grimm,SNOWDROP,2380,fairy_tale,1823,2591,4.98,4.69,grimm/grimm_snowdrop.txt
+grimm_sweetheart_roland,grimm,SWEETHEART ROLAND,1473,fairy_tale,1823,2591,2.41,2.47,grimm/grimm_sweetheart_roland.txt
+grimm_the_adventures_of_chanticleer_and_partlet,grimm,THE ADVENTURES OF CHANTICLEER AND PARTLET,1871,fairy_tale,1823,2591,6.17,5.44,grimm/grimm_the_adventures_of_chanticleer_and_partlet.txt
+grimm_the_blue_light,grimm,THE BLUE LIGHT,1739,fairy_tale,1823,2591,2.24,3.75,grimm/grimm_the_blue_light.txt
+grimm_the_dog_and_the_sparrow,grimm,THE DOG AND THE SPARROW,1342,fairy_tale,1823,2591,1.44,2.44,grimm/grimm_the_dog_and_the_sparrow.txt
+grimm_the_elves_and_the_shoemaker,grimm,THE ELVES AND THE SHOEMAKER,743,fairy_tale,1823,2591,0.54,0.4,grimm/grimm_the_elves_and_the_shoemaker.txt
+grimm_the_fisherman_and_his_wife,grimm,THE FISHERMAN AND HIS WIFE,2115,fairy_tale,1823,2591,3.55,3.78,grimm/grimm_the_fisherman_and_his_wife.txt
+grimm_the_four_clever_brothers,grimm,THE FOUR CLEVER BROTHERS,1698,fairy_tale,1823,2591,1.95,2.47,grimm/grimm_the_four_clever_brothers.txt
+grimm_the_fox_and_the_cat,grimm,THE FOX AND THE CAT,292,fairy_tale,1823,2591,3.63,3.3,grimm/grimm_the_fox_and_the_cat.txt
+grimm_the_fox_and_the_horse,grimm,THE FOX AND THE HORSE,490,fairy_tale,1823,2591,1.0,2.4,grimm/grimm_the_fox_and_the_horse.txt
+grimm_the_frog_prince,grimm,THE FROG-PRINCE,1192,fairy_tale,1823,2591,4.03,4.12,grimm/grimm_the_frog_prince.txt
+grimm_the_golden_bird,grimm,THE GOLDEN BIRD,2527,fairy_tale,1823,2591,2.7,2.93,grimm/grimm_the_golden_bird.txt
+grimm_the_golden_goose,grimm,THE GOLDEN GOOSE,1582,fairy_tale,1823,2591,4.43,2.81,grimm/grimm_the_golden_goose.txt
+grimm_the_goose_girl,grimm,THE GOOSE-GIRL,2220,fairy_tale,1823,2591,5.25,4.8,grimm/grimm_the_goose_girl.txt
+grimm_the_juniper_tree,grimm,THE JUNIPER-TREE,3077,fairy_tale,1823,2591,4.55,3.16,grimm/grimm_the_juniper_tree.txt
+grimm_the_king_of_the_golden_mountain,grimm,THE KING OF THE GOLDEN MOUNTAIN,2468,fairy_tale,1823,2591,2.95,2.55,grimm/grimm_the_king_of_the_golden_mountain.txt
+grimm_the_little_peasant,grimm,THE LITTLE PEASANT,2069,fairy_tale,1823,2591,3.28,5.44,grimm/grimm_the_little_peasant.txt
+grimm_the_miser_in_the_bush,grimm,THE MISER IN THE BUSH,1166,fairy_tale,1823,2591,1.76,2.51,grimm/grimm_the_miser_in_the_bush.txt
+grimm_the_mouse_the_bird_and_the_sausage,grimm,"THE MOUSE, THE BIRD, AND THE SAUSAGE",704,fairy_tale,1823,2591,1.7,0.71,grimm/grimm_the_mouse_the_bird_and_the_sausage.txt
+grimm_the_old_man_and_his_grandson,grimm,THE OLD MAN AND HIS GRANDSON,249,fairy_tale,1823,2591,1.19,0.0,grimm/grimm_the_old_man_and_his_grandson.txt
+grimm_the_pink,grimm,THE PINK,1799,fairy_tale,1823,2591,4.11,4.0,grimm/grimm_the_pink.txt
+grimm_the_queen_bee,grimm,THE QUEEN BEE,850,fairy_tale,1823,2591,1.29,1.75,grimm/grimm_the_queen_bee.txt
+grimm_the_raven,grimm,THE RAVEN,2412,fairy_tale,1823,2591,2.16,0.86,grimm/grimm_the_raven.txt
+grimm_the_robber_bridegroom,grimm,THE ROBBER BRIDEGROOM,1474,fairy_tale,1823,2591,1.6,1.46,grimm/grimm_the_robber_bridegroom.txt
+grimm_the_salad,grimm,THE SALAD,2189,fairy_tale,1823,2591,2.5,2.06,grimm/grimm_the_salad.txt
+grimm_the_seven_ravens,grimm,THE SEVEN RAVENS,1008,fairy_tale,1823,2591,1.86,0.98,grimm/grimm_the_seven_ravens.txt
+grimm_the_story_of_the_youth_who_went_forth_to_learn_what_fear_was,grimm,THE STORY OF THE YOUTH WHO WENT FORTH TO LEARN WHAT FEAR WAS,3780,fairy_tale,1823,2591,2.52,1.73,grimm/grimm_the_story_of_the_youth_who_went_forth_to_learn_what_fear_was.txt
+grimm_the_straw_the_coal_and_the_bean,grimm,"THE STRAW, THE COAL, AND THE BEAN",503,fairy_tale,1823,2591,0.39,0.97,grimm/grimm_the_straw_the_coal_and_the_bean.txt
+grimm_the_three_languages,grimm,THE THREE LANGUAGES,946,fairy_tale,1823,2591,3.85,3.33,grimm/grimm_the_three_languages.txt
+grimm_the_travelling_musicians,grimm,THE TRAVELLING MUSICIANS,1361,fairy_tale,1823,2591,1.01,2.08,grimm/grimm_the_travelling_musicians.txt
+grimm_the_turnip,grimm,THE TURNIP,1153,fairy_tale,1823,2591,1.71,2.56,grimm/grimm_the_turnip.txt
+grimm_the_twelve_dancing_princesses,grimm,THE TWELVE DANCING PRINCESSES,1601,fairy_tale,1823,2591,2.22,2.96,grimm/grimm_the_twelve_dancing_princesses.txt
+grimm_the_twelve_huntsmen,grimm,THE TWELVE HUNTSMEN,1059,fairy_tale,1823,2591,4.07,3.61,grimm/grimm_the_twelve_huntsmen.txt
+grimm_the_valiant_little_tailor,grimm,THE VALIANT LITTLE TAILOR,3336,fairy_tale,1823,2591,1.52,3.34,grimm/grimm_the_valiant_little_tailor.txt
+grimm_the_water_of_life,grimm,THE WATER OF LIFE,2822,fairy_tale,1823,2591,4.55,3.4,grimm/grimm_the_water_of_life.txt
+grimm_the_wedding_of_mrs_fox,grimm,THE WEDDING OF MRS FOX,785,fairy_tale,1823,2591,13.74,11.53,grimm/grimm_the_wedding_of_mrs_fox.txt
+grimm_the_white_snake,grimm,THE WHITE SNAKE,1601,fairy_tale,1823,2591,2.16,2.78,grimm/grimm_the_white_snake.txt
+grimm_the_willow_wren_and_the_bear,grimm,THE WILLOW-WREN AND THE BEAR,908,fairy_tale,1823,2591,4.63,4.31,grimm/grimm_the_willow_wren_and_the_bear.txt
+grimm_the_wolf_and_the_seven_little_kids,grimm,THE WOLF AND THE SEVEN LITTLE KIDS,1099,fairy_tale,1823,2591,2.68,2.24,grimm/grimm_the_wolf_and_the_seven_little_kids.txt
+grimm_tom_thumb,grimm,TOM THUMB,2501,fairy_tale,1823,2591,3.72,2.83,grimm/grimm_tom_thumb.txt
+jacobs_english_fairy_tales_binnorie,jacobs_english_fairy_tales,BINNORIE,771,fairy_tale,1890,7439,8.3,6.87,jacobs_english_fairy_tales/jacobs_english_fairy_tales_binnorie.txt
+jacobs_english_fairy_tales_cap_o_rushes,jacobs_english_fairy_tales,CAP O' RUSHES,1358,fairy_tale,1890,7439,5.89,4.93,jacobs_english_fairy_tales/jacobs_english_fairy_tales_cap_o_rushes.txt
+jacobs_english_fairy_tales_childe_rowland,jacobs_english_fairy_tales,CHILDE ROWLAND,1875,fairy_tale,1890,7439,9.39,9.49,jacobs_english_fairy_tales/jacobs_english_fairy_tales_childe_rowland.txt
+jacobs_english_fairy_tales_earl_mar_s_daughter,jacobs_english_fairy_tales,EARL MAR'S DAUGHTER,1089,fairy_tale,1890,7439,6.43,5.42,jacobs_english_fairy_tales/jacobs_english_fairy_tales_earl_mar_s_daughter.txt
+jacobs_english_fairy_tales_fairy_ointment,jacobs_english_fairy_tales,FAIRY OINTMENT,804,fairy_tale,1890,7439,3.61,2.99,jacobs_english_fairy_tales/jacobs_english_fairy_tales_fairy_ointment.txt
+jacobs_english_fairy_tales_henny_penny,jacobs_english_fairy_tales,HENNY-PENNY,668,fairy_tale,1890,7439,24.81,24.66,jacobs_english_fairy_tales/jacobs_english_fairy_tales_henny_penny.txt
+jacobs_english_fairy_tales_how_jack_went_to_seek_his_fortune,jacobs_english_fairy_tales,HOW JACK WENT TO SEEK HIS FORTUNE,639,fairy_tale,1890,7439,2.5,2.5,jacobs_english_fairy_tales/jacobs_english_fairy_tales_how_jack_went_to_seek_his_fortune.txt
+jacobs_english_fairy_tales_jack_and_his_golden_snuff_box,jacobs_english_fairy_tales,JACK AND HIS GOLDEN SNUFF-BOX,3550,fairy_tale,1890,7439,5.87,5.0,jacobs_english_fairy_tales/jacobs_english_fairy_tales_jack_and_his_golden_snuff_box.txt
+jacobs_english_fairy_tales_jack_and_the_beanstalk,jacobs_english_fairy_tales,JACK AND THE BEANSTALK,2431,fairy_tale,1890,7439,4.07,3.46,jacobs_english_fairy_tales/jacobs_english_fairy_tales_jack_and_the_beanstalk.txt
+jacobs_english_fairy_tales_jack_hannaford,jacobs_english_fairy_tales,JACK HANNAFORD,679,fairy_tale,1890,7439,2.95,4.27,jacobs_english_fairy_tales/jacobs_english_fairy_tales_jack_hannaford.txt
+jacobs_english_fairy_tales_jack_the_giant_killer,jacobs_english_fairy_tales,JACK THE GIANT-KILLER,3973,fairy_tale,1890,7439,5.86,4.86,jacobs_english_fairy_tales/jacobs_english_fairy_tales_jack_the_giant_killer.txt
+jacobs_english_fairy_tales_johnny_cake,jacobs_english_fairy_tales,JOHNNY-CAKE,828,fairy_tale,1890,7439,7.11,6.87,jacobs_english_fairy_tales/jacobs_english_fairy_tales_johnny_cake.txt
+jacobs_english_fairy_tales_kate_crackernuts,jacobs_english_fairy_tales,KATE CRACKERNUTS,1219,fairy_tale,1890,7439,6.4,6.73,jacobs_english_fairy_tales/jacobs_english_fairy_tales_kate_crackernuts.txt
+jacobs_english_fairy_tales_lazy_jack,jacobs_english_fairy_tales,LAZY JACK,701,fairy_tale,1890,7439,6.7,5.28,jacobs_english_fairy_tales/jacobs_english_fairy_tales_lazy_jack.txt
+jacobs_english_fairy_tales_master_of_all_masters,jacobs_english_fairy_tales,MASTER OF ALL MASTERS,294,fairy_tale,1890,7439,5.69,5.02,jacobs_english_fairy_tales/jacobs_english_fairy_tales_master_of_all_masters.txt
+jacobs_english_fairy_tales_molly_whuppie,jacobs_english_fairy_tales,MOLLY WHUPPIE,1389,fairy_tale,1890,7439,4.1,4.25,jacobs_english_fairy_tales/jacobs_english_fairy_tales_molly_whuppie.txt
+jacobs_english_fairy_tales_mouse_and_mouser,jacobs_english_fairy_tales,MOUSE AND MOUSER,295,fairy_tale,1890,7439,11.86,11.86,jacobs_english_fairy_tales/jacobs_english_fairy_tales_mouse_and_mouser.txt
+jacobs_english_fairy_tales_mr_fox,jacobs_english_fairy_tales,MR. FOX,1031,fairy_tale,1890,7439,18.43,15.71,jacobs_english_fairy_tales/jacobs_english_fairy_tales_mr_fox.txt
+jacobs_english_fairy_tales_mr_miacca,jacobs_english_fairy_tales,MR. MIACCA,639,fairy_tale,1890,7439,12.99,9.86,jacobs_english_fairy_tales/jacobs_english_fairy_tales_mr_miacca.txt
+jacobs_english_fairy_tales_mr_vinegar,jacobs_english_fairy_tales,MR. VINEGAR,1115,fairy_tale,1890,7439,8.52,5.02,jacobs_english_fairy_tales/jacobs_english_fairy_tales_mr_vinegar.txt
+jacobs_english_fairy_tales_nix_nought_nothing,jacobs_english_fairy_tales,NIX NOUGHT NOTHING,1887,fairy_tale,1890,7439,7.1,6.62,jacobs_english_fairy_tales/jacobs_english_fairy_tales_nix_nought_nothing.txt
+jacobs_english_fairy_tales_teeny_tiny,jacobs_english_fairy_tales,TEENY-TINY,330,fairy_tale,1890,7439,2.42,1.82,jacobs_english_fairy_tales/jacobs_english_fairy_tales_teeny_tiny.txt
+jacobs_english_fairy_tales_the_ass_the_table_and_the_stick,jacobs_english_fairy_tales,"THE ASS, THE TABLE, AND THE STICK",1188,fairy_tale,1890,7439,3.19,2.69,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_ass_the_table_and_the_stick.txt
+jacobs_english_fairy_tales_the_cat_and_the_mouse,jacobs_english_fairy_tales,THE CAT AND THE MOUSE,389,fairy_tale,1890,7439,5.4,9.77,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_cat_and_the_mouse.txt
+jacobs_english_fairy_tales_the_cauld_lad_of_hilton,jacobs_english_fairy_tales,THE CAULD LAD OF HILTON,428,fairy_tale,1890,7439,9.07,7.91,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_cauld_lad_of_hilton.txt
+jacobs_english_fairy_tales_the_fish_and_the_ring,jacobs_english_fairy_tales,THE FISH AND THE RING,1188,fairy_tale,1890,7439,6.3,5.46,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_fish_and_the_ring.txt
+jacobs_english_fairy_tales_the_golden_arm,jacobs_english_fairy_tales,THE GOLDEN ARM,261,fairy_tale,1890,7439,1.92,1.92,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_golden_arm.txt
+jacobs_english_fairy_tales_the_history_of_tom_thumb,jacobs_english_fairy_tales,THE HISTORY OF TOM THUMB,1873,fairy_tale,1890,7439,7.26,5.71,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_history_of_tom_thumb.txt
+jacobs_english_fairy_tales_the_laidly_worm_of_spindleston_heugh,jacobs_english_fairy_tales,THE LAIDLY WORM OF SPINDLESTON HEUGH,1278,fairy_tale,1890,7439,11.27,10.64,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_laidly_worm_of_spindleston_heugh.txt
+jacobs_english_fairy_tales_the_magpie_s_nest,jacobs_english_fairy_tales,THE MAGPIE'S NEST,409,fairy_tale,1890,7439,4.16,4.65,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_magpie_s_nest.txt
+jacobs_english_fairy_tales_the_master_and_his_pupil,jacobs_english_fairy_tales,THE MASTER AND HIS PUPIL,781,fairy_tale,1890,7439,0.51,1.66,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_master_and_his_pupil.txt
+jacobs_english_fairy_tales_the_old_woman_and_her_pig,jacobs_english_fairy_tales,THE OLD WOMAN AND HER PIG,687,fairy_tale,1890,7439,1.6,3.35,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_old_woman_and_her_pig.txt
+jacobs_english_fairy_tales_the_red_ettin,jacobs_english_fairy_tales,THE RED ETTIN,1680,fairy_tale,1890,7439,5.6,4.64,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_red_ettin.txt
+jacobs_english_fairy_tales_the_rose_tree,jacobs_english_fairy_tales,THE ROSE-TREE,955,fairy_tale,1890,7439,4.5,3.14,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_rose_tree.txt
+jacobs_english_fairy_tales_the_story_of_the_three_bears,jacobs_english_fairy_tales,THE STORY OF THE THREE BEARS,1344,fairy_tale,1890,7439,13.45,13.52,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_story_of_the_three_bears.txt
+jacobs_english_fairy_tales_the_story_of_the_three_little_pigs,jacobs_english_fairy_tales,THE STORY OF THE THREE LITTLE PIGS,963,fairy_tale,1890,7439,2.7,3.01,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_story_of_the_three_little_pigs.txt
+jacobs_english_fairy_tales_the_strange_visitor,jacobs_english_fairy_tales,THE STRANGE VISITOR,502,fairy_tale,1890,7439,2.37,2.37,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_strange_visitor.txt
+jacobs_english_fairy_tales_the_three_heads_of_the_well,jacobs_english_fairy_tales,THE THREE HEADS OF THE WELL,1397,fairy_tale,1890,7439,6.08,5.58,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_three_heads_of_the_well.txt
+jacobs_english_fairy_tales_the_three_sillies,jacobs_english_fairy_tales,THE THREE SILLIES,1332,fairy_tale,1890,7439,2.03,1.28,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_three_sillies.txt
+jacobs_english_fairy_tales_the_well_of_the_world_s_end,jacobs_english_fairy_tales,THE WELL OF THE WORLD'S END,1110,fairy_tale,1890,7439,8.2,6.67,jacobs_english_fairy_tales/jacobs_english_fairy_tales_the_well_of_the_world_s_end.txt
+jacobs_english_fairy_tales_titty_mouse_and_tatty_mouse,jacobs_english_fairy_tales,TITTY MOUSE AND TATTY MOUSE,753,fairy_tale,1890,7439,7.3,6.64,jacobs_english_fairy_tales/jacobs_english_fairy_tales_titty_mouse_and_tatty_mouse.txt
+jacobs_english_fairy_tales_tom_tit_tot,jacobs_english_fairy_tales,TOM TIT TOT,1699,fairy_tale,1890,7439,2.41,2.29,jacobs_english_fairy_tales/jacobs_english_fairy_tales_tom_tit_tot.txt
+jacobs_english_fairy_tales_whittington_and_his_cat,jacobs_english_fairy_tales,WHITTINGTON AND HIS CAT,3200,fairy_tale,1890,7439,7.88,7.66,jacobs_english_fairy_tales/jacobs_english_fairy_tales_whittington_and_his_cat.txt
+jacobs_more_english_fairy_a_pottle_o_brains,jacobs_more_english_fairy,A POTTLE O' BRAINS,1656,fairy_tale,1894,14241,1.09,0.24,jacobs_more_english_fairy/jacobs_more_english_fairy_a_pottle_o_brains.txt
+jacobs_more_english_fairy_a_son_of_adam,jacobs_more_english_fairy,A SON OF ADAM,381,fairy_tale,1894,14241,2.1,3.67,jacobs_more_english_fairy/jacobs_more_english_fairy_a_son_of_adam.txt
+jacobs_more_english_fairy_catskin,jacobs_more_english_fairy,CATSKIN,1616,fairy_tale,1894,14241,7.05,6.18,jacobs_more_english_fairy/jacobs_more_english_fairy_catskin.txt
+jacobs_more_english_fairy_coat_o_clay,jacobs_more_english_fairy,COAT O' CLAY,1818,fairy_tale,1894,14241,2.31,1.15,jacobs_more_english_fairy/jacobs_more_english_fairy_coat_o_clay.txt
+jacobs_more_english_fairy_gobborn_seer,jacobs_more_english_fairy,GOBBORN SEER,1094,fairy_tale,1894,14241,7.86,6.86,jacobs_more_english_fairy/jacobs_more_english_fairy_gobborn_seer.txt
+jacobs_more_english_fairy_habetrot_and_scantlie_mab,jacobs_more_english_fairy,HABETROT AND SCANTLIE MAB,1318,fairy_tale,1894,14241,4.02,3.34,jacobs_more_english_fairy/jacobs_more_english_fairy_habetrot_and_scantlie_mab.txt
+jacobs_more_english_fairy_hereafterthis,jacobs_more_english_fairy,HEREAFTERTHIS,1167,fairy_tale,1894,14241,5.23,5.14,jacobs_more_english_fairy/jacobs_more_english_fairy_hereafterthis.txt
+jacobs_more_english_fairy_johnny_gloke,jacobs_more_english_fairy,JOHNNY GLOKE,849,fairy_tale,1894,14241,2.59,3.18,jacobs_more_english_fairy/jacobs_more_english_fairy_johnny_gloke.txt
+jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury,jacobs_more_english_fairy,KING JOHN AND THE ABBOT OF CANTERBURY,834,fairy_tale,1894,14241,11.15,14.27,jacobs_more_english_fairy/jacobs_more_english_fairy_king_john_and_the_abbot_of_canterbury.txt
+jacobs_more_english_fairy_lawkamercyme,jacobs_more_english_fairy,LAWKAMERCYME,174,fairy_tale,1894,14241,8.05,8.05,jacobs_more_english_fairy/jacobs_more_english_fairy_lawkamercyme.txt
+jacobs_more_english_fairy_my_own_self,jacobs_more_english_fairy,MY OWN SELF,984,fairy_tale,1894,14241,0.81,0.61,jacobs_more_english_fairy/jacobs_more_english_fairy_my_own_self.txt
+jacobs_more_english_fairy_news,jacobs_more_english_fairy,NEWS!,289,fairy_tale,1894,14241,17.99,14.88,jacobs_more_english_fairy/jacobs_more_english_fairy_news.txt
+jacobs_more_english_fairy_old_mother_wiggle_waggle,jacobs_more_english_fairy,OLD MOTHER WIGGLE-WAGGLE,434,fairy_tale,1894,14241,10.83,11.06,jacobs_more_english_fairy/jacobs_more_english_fairy_old_mother_wiggle_waggle.txt
+jacobs_more_english_fairy_puddock_mousie_and_ratton,jacobs_more_english_fairy,"PUDDOCK, MOUSIE AND RATTON",202,fairy_tale,1894,14241,23.76,21.78,jacobs_more_english_fairy/jacobs_more_english_fairy_puddock_mousie_and_ratton.txt
+jacobs_more_english_fairy_rushen_coatie,jacobs_more_english_fairy,RUSHEN COATIE,1435,fairy_tale,1894,14241,7.94,5.85,jacobs_more_english_fairy/jacobs_more_english_fairy_rushen_coatie.txt
+jacobs_more_english_fairy_scrapefoot,jacobs_more_english_fairy,SCRAPEFOOT,897,fairy_tale,1894,14241,9.13,9.35,jacobs_more_english_fairy/jacobs_more_english_fairy_scrapefoot.txt
+jacobs_more_english_fairy_sir_gammer_vans,jacobs_more_english_fairy,SIR GAMMER VANS,542,fairy_tale,1894,14241,2.95,2.03,jacobs_more_english_fairy/jacobs_more_english_fairy_sir_gammer_vans.txt
+jacobs_more_english_fairy_stupid_s_cries,jacobs_more_english_fairy,STUPID'S CRIES,604,fairy_tale,1894,14241,4.97,4.97,jacobs_more_english_fairy/jacobs_more_english_fairy_stupid_s_cries.txt
+jacobs_more_english_fairy_tamlane,jacobs_more_english_fairy,TAMLANE,947,fairy_tale,1894,14241,10.77,10.56,jacobs_more_english_fairy/jacobs_more_english_fairy_tamlane.txt
+jacobs_more_english_fairy_tattercoats,jacobs_more_english_fairy,TATTERCOATS,1303,fairy_tale,1894,14241,5.07,4.91,jacobs_more_english_fairy/jacobs_more_english_fairy_tattercoats.txt
+jacobs_more_english_fairy_the_black_bull_of_norroway,jacobs_more_english_fairy,THE BLACK BULL OF NORROWAY,1635,fairy_tale,1894,14241,4.16,3.79,jacobs_more_english_fairy/jacobs_more_english_fairy_the_black_bull_of_norroway.txt
+jacobs_more_english_fairy_the_blinded_giant,jacobs_more_english_fairy,THE BLINDED GIANT,441,fairy_tale,1894,14241,5.22,3.63,jacobs_more_english_fairy/jacobs_more_english_fairy_the_blinded_giant.txt
+jacobs_more_english_fairy_the_buried_moon,jacobs_more_english_fairy,THE BURIED MOON,1868,fairy_tale,1894,14241,3.75,3.59,jacobs_more_english_fairy/jacobs_more_english_fairy_the_buried_moon.txt
+jacobs_more_english_fairy_the_children_in_the_wood,jacobs_more_english_fairy,THE CHILDREN IN THE WOOD,924,fairy_tale,1894,14241,16.13,15.48,jacobs_more_english_fairy/jacobs_more_english_fairy_the_children_in_the_wood.txt
+jacobs_more_english_fairy_the_golden_ball,jacobs_more_english_fairy,THE GOLDEN BALL,959,fairy_tale,1894,14241,2.82,2.4,jacobs_more_english_fairy/jacobs_more_english_fairy_the_golden_ball.txt
+jacobs_more_english_fairy_the_hedley_kow,jacobs_more_english_fairy,THE HEDLEY KOW,1055,fairy_tale,1894,14241,1.8,1.23,jacobs_more_english_fairy/jacobs_more_english_fairy_the_hedley_kow.txt
+jacobs_more_english_fairy_the_hobyahs,jacobs_more_english_fairy,THE HOBYAHS,740,fairy_tale,1894,14241,7.43,7.43,jacobs_more_english_fairy/jacobs_more_english_fairy_the_hobyahs.txt
+jacobs_more_english_fairy_the_king_o_the_cats,jacobs_more_english_fairy,THE KING 'O THE CATS,523,fairy_tale,1894,14241,11.03,10.65,jacobs_more_english_fairy/jacobs_more_english_fairy_the_king_o_the_cats.txt
+jacobs_more_english_fairy_the_king_of_england_and_his_three_sons,jacobs_more_english_fairy,THE KING OF ENGLAND AND HIS THREE SONS,4319,fairy_tale,1894,14241,3.75,3.35,jacobs_more_english_fairy/jacobs_more_english_fairy_the_king_of_england_and_his_three_sons.txt
+jacobs_more_english_fairy_the_lambton_worm,jacobs_more_english_fairy,THE LAMBTON WORM,1486,fairy_tale,1894,14241,8.34,8.21,jacobs_more_english_fairy/jacobs_more_english_fairy_the_lambton_worm.txt
+jacobs_more_english_fairy_the_little_bull_calf,jacobs_more_english_fairy,THE LITTLE BULL-CALF,1168,fairy_tale,1894,14241,2.57,1.8,jacobs_more_english_fairy/jacobs_more_english_fairy_the_little_bull_calf.txt
+jacobs_more_english_fairy_the_old_witch,jacobs_more_english_fairy,THE OLD WITCH,1167,fairy_tale,1894,14241,4.8,6.26,jacobs_more_english_fairy/jacobs_more_english_fairy_the_old_witch.txt
+jacobs_more_english_fairy_the_pedlar_of_swaffham,jacobs_more_english_fairy,THE PEDLAR OF SWAFFHAM,551,fairy_tale,1894,14241,2.54,2.54,jacobs_more_english_fairy/jacobs_more_english_fairy_the_pedlar_of_swaffham.txt
+jacobs_more_english_fairy_the_pied_piper_of_franchville,jacobs_more_english_fairy,THE PIED PIPER OF FRANCHVILLE,1277,fairy_tale,1894,14241,4.23,3.84,jacobs_more_english_fairy/jacobs_more_english_fairy_the_pied_piper_of_franchville.txt
+jacobs_more_english_fairy_the_princess_of_canterbury,jacobs_more_english_fairy,THE PRINCESS OF CANTERBURY,900,fairy_tale,1894,14241,5.11,5.11,jacobs_more_english_fairy/jacobs_more_english_fairy_the_princess_of_canterbury.txt
+jacobs_more_english_fairy_the_stars_in_the_sky,jacobs_more_english_fairy,THE STARS IN THE SKY,1059,fairy_tale,1894,14241,4.43,4.34,jacobs_more_english_fairy/jacobs_more_english_fairy_the_stars_in_the_sky.txt
+jacobs_more_english_fairy_the_three_cows,jacobs_more_english_fairy,THE THREE COWS,558,fairy_tale,1894,14241,2.69,3.23,jacobs_more_english_fairy/jacobs_more_english_fairy_the_three_cows.txt
+jacobs_more_english_fairy_the_three_wishes,jacobs_more_english_fairy,THE THREE WISHES,619,fairy_tale,1894,14241,2.1,1.13,jacobs_more_english_fairy/jacobs_more_english_fairy_the_three_wishes.txt
+jacobs_more_english_fairy_the_wee_bannock,jacobs_more_english_fairy,THE WEE BANNOCK,1195,fairy_tale,1894,14241,1.76,2.18,jacobs_more_english_fairy/jacobs_more_english_fairy_the_wee_bannock.txt
+jacobs_more_english_fairy_the_wee_wee_mannie,jacobs_more_english_fairy,"THE WEE, WEE MANNIE",603,fairy_tale,1894,14241,12.27,10.95,jacobs_more_english_fairy/jacobs_more_english_fairy_the_wee_wee_mannie.txt
+jacobs_more_english_fairy_the_wise_men_of_gotham,jacobs_more_english_fairy,THE WISE MEN OF GOTHAM,1361,fairy_tale,1894,14241,4.85,5.36,jacobs_more_english_fairy/jacobs_more_english_fairy_the_wise_men_of_gotham.txt
+jacobs_more_english_fairy_three_feathers,jacobs_more_english_fairy,THREE FEATHERS,1286,fairy_tale,1894,14241,2.02,3.35,jacobs_more_english_fairy/jacobs_more_english_fairy_three_feathers.txt
+jacobs_more_english_fairy_tom_hickathrift,jacobs_more_english_fairy,TOM HICKATHRIFT,2137,fairy_tale,1894,14241,4.45,4.91,jacobs_more_english_fairy/jacobs_more_english_fairy_tom_hickathrift.txt
+jacobs_more_english_fairy_yallery_brown,jacobs_more_english_fairy,YALLERY BROWN,2168,fairy_tale,1894,14241,4.05,4.23,jacobs_more_english_fairy/jacobs_more_english_fairy_yallery_brown.txt
+jewett_old_friends_a_bit_of_shore_life,jewett_old_friends,A BIT OF SHORE LIFE,9564,short_story,1879,32382,2.78,2.16,jewett_old_friends/jewett_old_friends_a_bit_of_shore_life.txt
+jewett_old_friends_a_late_supper,jewett_old_friends,A LATE SUPPER,7487,short_story,1879,32382,6.1,4.62,jewett_old_friends/jewett_old_friends_a_late_supper.txt
+jewett_old_friends_a_lost_lover,jewett_old_friends,A LOST LOVER,7535,short_story,1879,32382,5.14,4.21,jewett_old_friends/jewett_old_friends_a_lost_lover.txt
+jewett_old_friends_a_sorrowful_guest,jewett_old_friends,A SORROWFUL GUEST,8552,short_story,1879,32382,3.35,3.24,jewett_old_friends/jewett_old_friends_a_sorrowful_guest.txt
+jewett_old_friends_lady_ferry,jewett_old_friends,LADY FERRY,11517,short_story,1879,32382,3.88,3.53,jewett_old_friends/jewett_old_friends_lady_ferry.txt
+jewett_old_friends_miss_sydney_s_flowers,jewett_old_friends,MISS SYDNEY'S FLOWERS,7023,short_story,1879,32382,4.29,3.52,jewett_old_friends/jewett_old_friends_miss_sydney_s_flowers.txt
+jewett_old_friends_mr_bruce,jewett_old_friends,MR. BRUCE,6593,short_story,1879,32382,6.92,5.7,jewett_old_friends/jewett_old_friends_mr_bruce.txt
+jewett_strangers_a_winter_courtship,jewett_strangers,A Winter Courtship,3317,short_story,1890,31857,6.37,5.74,jewett_strangers/jewett_strangers_a_winter_courtship.txt
+jewett_strangers_by_the_morning_boat,jewett_strangers,By the Morning Boat,4830,short_story,1890,31857,2.63,2.36,jewett_strangers/jewett_strangers_by_the_morning_boat.txt
+jewett_strangers_fair_day,jewett_strangers,Fair Day,4544,short_story,1890,31857,3.47,3.06,jewett_strangers/jewett_strangers_fair_day.txt
+jewett_strangers_going_to_shrewsbury,jewett_strangers,Going to Shrewsbury,3931,short_story,1890,31857,3.04,2.64,jewett_strangers/jewett_strangers_going_to_shrewsbury.txt
+jewett_strangers_in_dark_new_england_days,jewett_strangers,In Dark New England Days,7445,short_story,1890,31857,4.83,4.24,jewett_strangers/jewett_strangers_in_dark_new_england_days.txt
+jewett_strangers_the_luck_of_the_bogans,jewett_strangers,The Luck of the Bogans,7737,short_story,1890,31857,5.58,5.04,jewett_strangers/jewett_strangers_the_luck_of_the_bogans.txt
+jewett_strangers_the_mistress_of_sydenham_plantation,jewett_strangers,The Mistress of Sydenham Plantation,3629,short_story,1890,31857,4.36,4.69,jewett_strangers/jewett_strangers_the_mistress_of_sydenham_plantation.txt
+jewett_strangers_the_quest_of_mr_teaby,jewett_strangers,The Quest of Mr. Teaby,3938,short_story,1890,31857,4.05,3.72,jewett_strangers/jewett_strangers_the_quest_of_mr_teaby.txt
+jewett_strangers_the_taking_of_captain_ball,jewett_strangers,The Taking of Captain Ball,8154,short_story,1890,31857,6.59,5.99,jewett_strangers/jewett_strangers_the_taking_of_captain_ball.txt
+jewett_strangers_the_town_poor,jewett_strangers,The Town Poor,4896,short_story,1890,31857,6.14,4.95,jewett_strangers/jewett_strangers_the_town_poor.txt
+jewett_strangers_the_white_rose_road,jewett_strangers,The White Rose Road,4711,short_story,1890,31857,1.53,1.74,jewett_strangers/jewett_strangers_the_white_rose_road.txt
+lang_blue_fairy_beauty_and_the_beast,lang_blue_fairy,BEAUTY AND THE BEAST,7172,fairy_tale,1889,503,3.69,3.28,lang_blue_fairy/lang_blue_fairy_beauty_and_the_beast.txt
+lang_blue_fairy_blue_beard,lang_blue_fairy,BLUE BEARD,1853,fairy_tale,1889,503,3.29,3.56,lang_blue_fairy/lang_blue_fairy_blue_beard.txt
+lang_blue_fairy_cinderella_or_the_little_glass_slipper,lang_blue_fairy,"CINDERELLA, OR THE LITTLE GLASS SLIPPER",2455,fairy_tale,1889,503,4.32,3.55,lang_blue_fairy/lang_blue_fairy_cinderella_or_the_little_glass_slipper.txt
+lang_blue_fairy_east_of_the_sun_and_west_of_the_moon,lang_blue_fairy,EAST OF THE SUN AND WEST OF THE MOON,4402,fairy_tale,1889,503,4.41,3.68,lang_blue_fairy/lang_blue_fairy_east_of_the_sun_and_west_of_the_moon.txt
+lang_blue_fairy_felicia_and_the_pot_of_pinks,lang_blue_fairy,FELICIA AND THE POT OF PINKS,3116,fairy_tale,1889,503,5.74,5.58,lang_blue_fairy/lang_blue_fairy_felicia_and_the_pot_of_pinks.txt
+lang_blue_fairy_little_red_riding_hood,lang_blue_fairy,LITTLE RED RIDING HOOD,664,fairy_tale,1889,503,8.58,6.78,lang_blue_fairy/lang_blue_fairy_little_red_riding_hood.txt
+lang_blue_fairy_little_thumb,lang_blue_fairy,LITTLE THUMB,3634,fairy_tale,1889,503,3.28,2.53,lang_blue_fairy/lang_blue_fairy_little_thumb.txt
+lang_blue_fairy_prince_darling,lang_blue_fairy,PRINCE DARLING,4686,fairy_tale,1889,503,4.95,4.97,lang_blue_fairy/lang_blue_fairy_prince_darling.txt
+lang_blue_fairy_prince_hyacinth_and_the_dear_little_princess,lang_blue_fairy,PRINCE HYACINTH AND THE DEAR LITTLE PRINCESS,2606,fairy_tale,1889,503,7.68,7.45,lang_blue_fairy/lang_blue_fairy_prince_hyacinth_and_the_dear_little_princess.txt
+lang_blue_fairy_the_black_bull_of_norroway,lang_blue_fairy,THE BLACK BULL OF NORROWAY,1668,fairy_tale,1889,503,3.54,3.6,lang_blue_fairy/lang_blue_fairy_the_black_bull_of_norroway.txt
+lang_blue_fairy_the_bronze_ring,lang_blue_fairy,THE BRONZE RING,3691,fairy_tale,1889,503,4.28,5.01,lang_blue_fairy/lang_blue_fairy_the_bronze_ring.txt
+lang_blue_fairy_the_history_of_jack_the_giant_killer,lang_blue_fairy,THE HISTORY OF JACK THE GIANT-KILLER,1840,fairy_tale,1889,503,5.0,4.19,lang_blue_fairy/lang_blue_fairy_the_history_of_jack_the_giant_killer.txt
+lang_blue_fairy_the_history_of_whittington,lang_blue_fairy,THE HISTORY OF WHITTINGTON,2801,fairy_tale,1889,503,7.82,8.07,lang_blue_fairy/lang_blue_fairy_the_history_of_whittington.txt
+lang_blue_fairy_the_master_cat_or_puss_in_boots,lang_blue_fairy,"THE MASTER CAT; OR, PUSS IN BOOTS",1729,fairy_tale,1889,503,9.14,8.97,lang_blue_fairy/lang_blue_fairy_the_master_cat_or_puss_in_boots.txt
+lang_blue_fairy_the_master_maid,lang_blue_fairy,THE MASTER-MAID,6140,fairy_tale,1889,503,3.75,3.83,lang_blue_fairy/lang_blue_fairy_the_master_maid.txt
+lang_blue_fairy_the_princess_on_the_glass_hill,lang_blue_fairy,THE PRINCESS ON THE GLASS HILL,3746,fairy_tale,1889,503,3.12,3.1,lang_blue_fairy/lang_blue_fairy_the_princess_on_the_glass_hill.txt
+lang_blue_fairy_the_red_etin,lang_blue_fairy,THE RED ETIN,1880,fairy_tale,1889,503,6.22,5.0,lang_blue_fairy/lang_blue_fairy_the_red_etin.txt
+lang_blue_fairy_the_sleeping_beauty_in_the_wood,lang_blue_fairy,THE SLEEPING BEAUTY IN THE WOOD,3635,fairy_tale,1889,503,6.35,5.78,lang_blue_fairy/lang_blue_fairy_the_sleeping_beauty_in_the_wood.txt
+lang_blue_fairy_the_story_of_pretty_goldilocks,lang_blue_fairy,THE STORY OF PRETTY GOLDILOCKS,4657,fairy_tale,1889,503,6.94,7.17,lang_blue_fairy/lang_blue_fairy_the_story_of_pretty_goldilocks.txt
+lang_blue_fairy_the_terrible_head,lang_blue_fairy,THE TERRIBLE HEAD,3781,fairy_tale,1889,503,5.92,5.4,lang_blue_fairy/lang_blue_fairy_the_terrible_head.txt
+lang_blue_fairy_the_water_lily_the_gold_spinners,lang_blue_fairy,THE WATER-LILY. THE GOLD-SPINNERS,2958,fairy_tale,1889,503,3.88,3.78,lang_blue_fairy/lang_blue_fairy_the_water_lily_the_gold_spinners.txt
+lang_blue_fairy_the_white_cat,lang_blue_fairy,THE WHITE CAT,6235,fairy_tale,1889,503,5.43,5.07,lang_blue_fairy/lang_blue_fairy_the_white_cat.txt
+lang_blue_fairy_the_wonderful_sheep,lang_blue_fairy,THE WONDERFUL SHEEP,6003,fairy_tale,1889,503,6.01,6.15,lang_blue_fairy/lang_blue_fairy_the_wonderful_sheep.txt
+lang_blue_fairy_the_yellow_dwarf,lang_blue_fairy,THE YELLOW DWARF,7875,fairy_tale,1889,503,7.75,7.47,lang_blue_fairy/lang_blue_fairy_the_yellow_dwarf.txt
+lang_blue_fairy_toads_and_diamonds,lang_blue_fairy,TOADS AND DIAMONDS,916,fairy_tale,1889,503,3.39,1.75,lang_blue_fairy/lang_blue_fairy_toads_and_diamonds.txt
+lang_blue_fairy_why_the_sea_is_salt,lang_blue_fairy,WHY THE SEA IS SALT,1803,fairy_tale,1889,503,4.27,2.22,lang_blue_fairy/lang_blue_fairy_why_the_sea_is_salt.txt
+lawson_billy_boils_a_camp_fire_yarn,lawson_billy_boils,A Camp-fire Yarn,1370,short_story,1896,7144,3.97,4.19,lawson_billy_boils/lawson_billy_boils_a_camp_fire_yarn.txt
+lawson_billy_boils_a_day_on_a_selection,lawson_billy_boils,A Day on a Selection,2163,short_story,1896,7144,3.82,4.46,lawson_billy_boils/lawson_billy_boils_a_day_on_a_selection.txt
+lawson_billy_boils_a_visit_of_condolence,lawson_billy_boils,A Visit of Condolence,1503,short_story,1896,7144,4.44,4.24,lawson_billy_boils/lawson_billy_boils_a_visit_of_condolence.txt
+lawson_billy_boils_across_the_straits,lawson_billy_boils,Across the Straits,2064,short_story,1896,7144,2.62,2.57,lawson_billy_boils/lawson_billy_boils_across_the_straits.txt
+lawson_billy_boils_an_echo_from_the_old_bark_school,lawson_billy_boils,An Echo from the Old Bark School,388,short_story,1896,7144,10.85,9.56,lawson_billy_boils/lawson_billy_boils_an_echo_from_the_old_bark_school.txt
+lawson_billy_boils_an_old_mate_of_your_father_s,lawson_billy_boils,An Old Mate of Your Father's,1605,short_story,1896,7144,8.03,7.35,lawson_billy_boils/lawson_billy_boils_an_old_mate_of_your_father_s.txt
+lawson_billy_boils_an_unfinished_love_story,lawson_billy_boils,An Unfinished Love Story,1702,short_story,1896,7144,2.34,2.23,lawson_billy_boils/lawson_billy_boils_an_unfinished_love_story.txt
+lawson_billy_boils_another_of_mitchell_s_plans,lawson_billy_boils,Another of Mitchell's Plans,704,short_story,1896,7144,1.24,0.96,lawson_billy_boils/lawson_billy_boils_another_of_mitchell_s_plans.txt
+lawson_billy_boils_arvie_aspinall_s_alarm_clock,lawson_billy_boils,Arvie Aspinall's Alarm Clock,1226,short_story,1896,7144,5.53,5.37,lawson_billy_boils/lawson_billy_boils_arvie_aspinall_s_alarm_clock.txt
+lawson_billy_boils_baldy_thompson,lawson_billy_boils,Baldy Thompson,1011,short_story,1896,7144,4.04,5.33,lawson_billy_boils/lawson_billy_boils_baldy_thompson.txt
+lawson_billy_boils_board_and_residence,lawson_billy_boils,Board and Residence,2065,short_story,1896,7144,4.99,3.54,lawson_billy_boils/lawson_billy_boils_board_and_residence.txt
+lawson_billy_boils_bogg_of_geebung,lawson_billy_boils,Bogg of Geebung,1036,short_story,1896,7144,5.5,5.89,lawson_billy_boils/lawson_billy_boils_bogg_of_geebung.txt
+lawson_billy_boils_brummy_usen,lawson_billy_boils,Brummy Usen,1440,short_story,1896,7144,3.81,4.5,lawson_billy_boils/lawson_billy_boils_brummy_usen.txt
+lawson_billy_boils_coming_across,lawson_billy_boils,Coming Across,4594,short_story,1896,7144,3.34,4.29,lawson_billy_boils/lawson_billy_boils_coming_across.txt
+lawson_billy_boils_dossing_out_and_camping,lawson_billy_boils,“Dossing Out” and “Camping”,1350,short_story,1896,7144,2.81,3.7,lawson_billy_boils/lawson_billy_boils_dossing_out_and_camping.txt
+lawson_billy_boils_drifted_back,lawson_billy_boils,Drifted Back,759,short_story,1896,7144,5.92,5.79,lawson_billy_boils/lawson_billy_boils_drifted_back.txt
+lawson_billy_boils_enter_mitchell,lawson_billy_boils,Enter Mitchell,672,short_story,1896,7144,2.68,1.93,lawson_billy_boils/lawson_billy_boils_enter_mitchell.txt
+lawson_billy_boils_for_auld_lang_syne,lawson_billy_boils,For Auld Lang Syne,2916,short_story,1896,7144,4.81,5.87,lawson_billy_boils/lawson_billy_boils_for_auld_lang_syne.txt
+lawson_billy_boils_going_blind,lawson_billy_boils,Going Blind,2140,short_story,1896,7144,2.61,2.24,lawson_billy_boils/lawson_billy_boils_going_blind.txt
+lawson_billy_boils_he_s_come_back,lawson_billy_boils,He's Come Back,781,short_story,1896,7144,5.34,4.83,lawson_billy_boils/lawson_billy_boils_he_s_come_back.txt
+lawson_billy_boils_his_colonial_oath,lawson_billy_boils,His Colonial Oath,360,short_story,1896,7144,6.09,4.71,lawson_billy_boils/lawson_billy_boils_his_colonial_oath.txt
+lawson_billy_boils_his_country_after_all,lawson_billy_boils,His Country--After All,1609,short_story,1896,7144,4.59,5.58,lawson_billy_boils/lawson_billy_boils_his_country_after_all.txt
+lawson_billy_boils_his_father_s_mate,lawson_billy_boils,His Father's Mate,3745,short_story,1896,7144,4.67,3.68,lawson_billy_boils/lawson_billy_boils_his_father_s_mate.txt
+lawson_billy_boils_hungerford,lawson_billy_boils,Hungerford,1285,short_story,1896,7144,5.99,6.07,lawson_billy_boils/lawson_billy_boils_hungerford.txt
+lawson_billy_boils_in_a_dry_season,lawson_billy_boils,In a Dry Season,1166,short_story,1896,7144,4.29,4.38,lawson_billy_boils/lawson_billy_boils_in_a_dry_season.txt
+lawson_billy_boils_in_a_wet_season,lawson_billy_boils,In a Wet Season,1410,short_story,1896,7144,2.97,3.19,lawson_billy_boils/lawson_billy_boils_in_a_wet_season.txt
+lawson_billy_boils_jones_s_alley,lawson_billy_boils,Jones's Alley,4185,short_story,1896,7144,5.29,4.91,lawson_billy_boils/lawson_billy_boils_jones_s_alley.txt
+lawson_billy_boils_macquarie_s_mate,lawson_billy_boils,Macquarie's Mate,1501,short_story,1896,7144,5.13,5.73,lawson_billy_boils/lawson_billy_boils_macquarie_s_mate.txt
+lawson_billy_boils_mitchell_a_character_sketch,lawson_billy_boils,Mitchell: A Character Sketch,549,short_story,1896,7144,3.8,5.42,lawson_billy_boils/lawson_billy_boils_mitchell_a_character_sketch.txt
+lawson_billy_boils_mitchell_doesn_t_believe_in_the_sack,lawson_billy_boils,Mitchell Doesn't Believe in the Sack,536,short_story,1896,7144,2.37,2.37,lawson_billy_boils/lawson_billy_boils_mitchell_doesn_t_believe_in_the_sack.txt
+lawson_billy_boils_on_the_edge_of_a_plain,lawson_billy_boils,On the Edge of a Plain,501,short_story,1896,7144,2.79,2.0,lawson_billy_boils/lawson_billy_boils_on_the_edge_of_a_plain.txt
+lawson_billy_boils_our_pipes,lawson_billy_boils,Our Pipes,1186,short_story,1896,7144,2.6,1.84,lawson_billy_boils/lawson_billy_boils_our_pipes.txt
+lawson_billy_boils_rats,lawson_billy_boils,“Rats”,992,short_story,1896,7144,3.22,3.22,lawson_billy_boils/lawson_billy_boils_rats.txt
+lawson_billy_boils_remailed,lawson_billy_boils,Remailed,1487,short_story,1896,7144,5.31,5.44,lawson_billy_boils/lawson_billy_boils_remailed.txt
+lawson_billy_boils_settling_on_the_land,lawson_billy_boils,Settling on the Land,2140,short_story,1896,7144,2.52,3.13,lawson_billy_boils/lawson_billy_boils_settling_on_the_land.txt
+lawson_billy_boils_she_wouldn_t_speak,lawson_billy_boils,She Wouldn't Speak,964,short_story,1896,7144,4.67,4.88,lawson_billy_boils/lawson_billy_boils_she_wouldn_t_speak.txt
+lawson_billy_boils_shooting_the_moon,lawson_billy_boils,Shooting the Moon,996,short_story,1896,7144,2.18,3.47,lawson_billy_boils/lawson_billy_boils_shooting_the_moon.txt
+lawson_billy_boils_some_day,lawson_billy_boils,Some Day,990,short_story,1896,7144,1.71,2.11,lawson_billy_boils/lawson_billy_boils_some_day.txt
+lawson_billy_boils_steelman,lawson_billy_boils,Steelman,1029,short_story,1896,7144,3.31,3.11,lawson_billy_boils/lawson_billy_boils_steelman.txt
+lawson_billy_boils_steelman_s_pupil,lawson_billy_boils,Steelman's Pupil,1695,short_story,1896,7144,4.82,4.82,lawson_billy_boils/lawson_billy_boils_steelman_s_pupil.txt
+lawson_billy_boils_stiffner_and_jim_thirdly_bill,lawson_billy_boils,"Stiffner and Jim (Thirdly, Bill)",2660,short_story,1896,7144,2.81,2.81,lawson_billy_boils/lawson_billy_boils_stiffner_and_jim_thirdly_bill.txt
+lawson_billy_boils_stragglers,lawson_billy_boils,Stragglers,2145,short_story,1896,7144,1.91,2.1,lawson_billy_boils/lawson_billy_boils_stragglers.txt
+lawson_billy_boils_that_there_dog_of_mine,lawson_billy_boils,That There Dog of Mine,854,short_story,1896,7144,1.52,1.87,lawson_billy_boils/lawson_billy_boils_that_there_dog_of_mine.txt
+lawson_billy_boils_the_bush_undertaker,lawson_billy_boils,The Bush Undertaker,2976,short_story,1896,7144,2.08,2.48,lawson_billy_boils/lawson_billy_boils_the_bush_undertaker.txt
+lawson_billy_boils_the_drover_s_wife,lawson_billy_boils,The Drover's Wife,3189,short_story,1896,7144,2.38,1.98,lawson_billy_boils/lawson_billy_boils_the_drover_s_wife.txt
+lawson_billy_boils_the_geological_spieler,lawson_billy_boils,The Geological Spieler,2935,short_story,1896,7144,3.61,4.46,lawson_billy_boils/lawson_billy_boils_the_geological_spieler.txt
+lawson_billy_boils_the_man_who_forgot,lawson_billy_boils,The Man who Forgot,1915,short_story,1896,7144,5.11,6.15,lawson_billy_boils/lawson_billy_boils_the_man_who_forgot.txt
+lawson_billy_boils_the_shearing_of_the_cook_s_dog,lawson_billy_boils,The Shearing of the Cook's Dog,1243,short_story,1896,7144,1.69,2.65,lawson_billy_boils/lawson_billy_boils_the_shearing_of_the_cook_s_dog.txt
+lawson_billy_boils_the_story_of_malachi,lawson_billy_boils,The Story of Malachi,1815,short_story,1896,7144,3.9,4.4,lawson_billy_boils/lawson_billy_boils_the_story_of_malachi.txt
+lawson_billy_boils_the_union_buries_its_dead,lawson_billy_boils,The Union Buries its Dead,1694,short_story,1896,7144,4.18,3.95,lawson_billy_boils/lawson_billy_boils_the_union_buries_its_dead.txt
+lawson_billy_boils_two_dogs_and_a_fence,lawson_billy_boils,Two Dogs and a Fence,655,short_story,1896,7144,0.76,1.52,lawson_billy_boils/lawson_billy_boils_two_dogs_and_a_fence.txt
+lawson_billy_boils_when_the_sun_went_down,lawson_billy_boils,When the Sun Went Down,961,short_story,1896,7144,2.91,3.43,lawson_billy_boils/lawson_billy_boils_when_the_sun_went_down.txt
+london_love_a_day_s_lodging,london_love,A DAY'S LODGING,5539,short_story,1906,710,2.58,2.65,london_love/london_love_a_day_s_lodging.txt
+london_love_brown_wolf,london_love,BROWN WOLF,5697,short_story,1906,710,3.74,4.19,london_love/london_love_brown_wolf.txt
+london_love_love_of_life,london_love,LOVE OF LIFE,8143,short_story,1906,710,1.19,1.23,london_love/london_love_love_of_life.txt
+london_love_negore_the_coward,london_love,"NEGORE, THE COWARD",4383,short_story,1906,710,5.57,5.52,london_love/london_love_negore_the_coward.txt
+london_love_the_story_of_keesh,london_love,THE STORY OF KEESH,3157,short_story,1906,710,3.1,2.91,london_love/london_love_the_story_of_keesh.txt
+london_love_the_sun_dog_trail,london_love,THE SUN-DOG TRAIL,8359,short_story,1906,710,3.01,2.82,london_love/london_love_the_sun_dog_trail.txt
+london_love_the_unexpected,london_love,THE UNEXPECTED,8029,short_story,1906,710,3.91,4.2,london_love/london_love_the_unexpected.txt
+london_love_the_white_man_s_way,london_love,THE WHITE MAN'S WAY,5218,short_story,1906,710,4.26,4.22,london_love/london_love_the_white_man_s_way.txt
+mansfield_bliss_a_dill_pickle,mansfield_bliss,A Dill Pickle,2720,short_story,1920,44385,2.22,1.77,mansfield_bliss/mansfield_bliss_a_dill_pickle.txt
+mansfield_bliss_bliss,mansfield_bliss,Bliss,4749,short_story,1920,44385,6.12,5.28,mansfield_bliss/mansfield_bliss_bliss.txt
+mansfield_bliss_feuille_dalbum,mansfield_bliss,Feuille d’Album,2433,short_story,1920,44385,1.39,1.35,mansfield_bliss/mansfield_bliss_feuille_dalbum.txt
+mansfield_bliss_je_ne_parle_pas_francais,mansfield_bliss,Je ne Parle pas Français,10597,short_story,1920,44385,3.17,3.03,mansfield_bliss/mansfield_bliss_je_ne_parle_pas_francais.txt
+mansfield_bliss_mr_reginald_peacocks_day,mansfield_bliss,Mr. Reginald Peacock’s Day,3191,short_story,1920,44385,5.04,4.45,mansfield_bliss/mansfield_bliss_mr_reginald_peacocks_day.txt
+mansfield_bliss_pictures,mansfield_bliss,Pictures,3235,short_story,1920,44385,10.52,8.65,mansfield_bliss/mansfield_bliss_pictures.txt
+mansfield_bliss_prelude,mansfield_bliss,Prelude,16883,short_story,1920,44385,4.78,3.93,mansfield_bliss/mansfield_bliss_prelude.txt
+mansfield_bliss_psychology,mansfield_bliss,Psychology,2712,short_story,1920,44385,1.56,1.22,mansfield_bliss/mansfield_bliss_psychology.txt
+mansfield_bliss_revelations,mansfield_bliss,Revelations,2333,short_story,1920,44385,4.18,3.8,mansfield_bliss/mansfield_bliss_revelations.txt
+mansfield_bliss_sun_and_moon,mansfield_bliss,Sun and Moon,2248,short_story,1920,44385,6.26,5.9,mansfield_bliss/mansfield_bliss_sun_and_moon.txt
+mansfield_bliss_the_escape,mansfield_bliss,The Escape,2290,short_story,1920,44385,3.21,2.63,mansfield_bliss/mansfield_bliss_the_escape.txt
+mansfield_bliss_the_little_governess,mansfield_bliss,The Little Governess,5779,short_story,1920,44385,3.37,3.21,mansfield_bliss/mansfield_bliss_the_little_governess.txt
+mansfield_bliss_the_man_without_a_temperament,mansfield_bliss,The Man without a Temperament,4949,short_story,1920,44385,4.68,4.08,mansfield_bliss/mansfield_bliss_the_man_without_a_temperament.txt
+mansfield_bliss_the_wind_blows,mansfield_bliss,The Wind Blows,1661,short_story,1920,44385,4.3,3.42,mansfield_bliss/mansfield_bliss_the_wind_blows.txt
+mansfield_garden_an_ideal_family,mansfield_garden,An Ideal Family,2405,short_story,1922,1429,7.47,5.7,mansfield_garden/mansfield_garden_an_ideal_family.txt
+mansfield_garden_at_the_bay,mansfield_garden,At the Bay,13209,short_story,1922,1429,4.67,4.19,mansfield_garden/mansfield_garden_at_the_bay.txt
+mansfield_garden_bank_holiday,mansfield_garden,Bank Holiday,1223,short_story,1922,1429,2.35,1.7,mansfield_garden/mansfield_garden_bank_holiday.txt
+mansfield_garden_her_first_ball,mansfield_garden,Her First Ball,2556,short_story,1922,1429,3.86,3.74,mansfield_garden/mansfield_garden_her_first_ball.txt
+mansfield_garden_life_of_ma_parker,mansfield_garden,Life of Ma Parker,2524,short_story,1922,1429,4.83,4.21,mansfield_garden/mansfield_garden_life_of_ma_parker.txt
+mansfield_garden_marriage_a_la_mode,mansfield_garden,Marriage à la Mode,3771,short_story,1922,1429,6.46,6.51,mansfield_garden/mansfield_garden_marriage_a_la_mode.txt
+mansfield_garden_miss_brill,mansfield_garden,Miss Brill,1929,short_story,1922,1429,3.77,3.06,mansfield_garden/mansfield_garden_miss_brill.txt
+mansfield_garden_mr_and_mrs_dove,mansfield_garden,Mr. and Mrs. Dove,3343,short_story,1922,1429,4.63,4.0,mansfield_garden/mansfield_garden_mr_and_mrs_dove.txt
+mansfield_garden_the_daughters_of_the_late_colonel,mansfield_garden,The Daughters of the Late Colonel,6937,short_story,1922,1429,7.66,6.99,mansfield_garden/mansfield_garden_the_daughters_of_the_late_colonel.txt
+mansfield_garden_the_garden_party,mansfield_garden,The Garden-Party,5303,short_story,1922,1429,5.79,4.59,mansfield_garden/mansfield_garden_the_garden_party.txt
+mansfield_garden_the_ladys_maid,mansfield_garden,The Lady’s Maid,2084,short_story,1922,1429,4.98,4.6,mansfield_garden/mansfield_garden_the_ladys_maid.txt
+mansfield_garden_the_singing_lesson,mansfield_garden,The Singing Lesson,2073,short_story,1922,1429,11.47,9.88,mansfield_garden/mansfield_garden_the_singing_lesson.txt
+mansfield_garden_the_stranger,mansfield_garden,The Stranger,4422,short_story,1922,1429,5.86,5.24,mansfield_garden/mansfield_garden_the_stranger.txt
+mansfield_garden_the_voyage,mansfield_garden,The Voyage,3131,short_story,1922,1429,4.53,3.7,mansfield_garden/mansfield_garden_the_voyage.txt
+mansfield_garden_the_young_girl,mansfield_garden,The Young Girl,2133,short_story,1922,1429,4.21,2.79,mansfield_garden/mansfield_garden_the_young_girl.txt
+o_henry_a_cosmopolite_in_a_cafe,o_henry,A COSMOPOLITE IN A CAFÉ,1973,short_story,1906,2776,8.32,8.77,o_henry/o_henry_a_cosmopolite_in_a_cafe.txt
+o_henry_a_service_of_love,o_henry,A SERVICE OF LOVE,2078,short_story,1906,2776,7.73,7.31,o_henry/o_henry_a_service_of_love.txt
+o_henry_after_twenty_years,o_henry,AFTER TWENTY YEARS,1261,short_story,1906,2776,4.75,4.28,o_henry/o_henry_after_twenty_years.txt
+o_henry_an_adjustment_of_nature,o_henry,AN ADJUSTMENT OF NATURE,1864,short_story,1906,2776,7.58,7.63,o_henry/o_henry_an_adjustment_of_nature.txt
+o_henry_an_unfinished_story,o_henry,AN UNFINISHED STORY,2310,short_story,1906,2776,6.22,5.57,o_henry/o_henry_an_unfinished_story.txt
+o_henry_between_rounds,o_henry,BETWEEN ROUNDS,2025,short_story,1906,2776,11.32,8.51,o_henry/o_henry_between_rounds.txt
+o_henry_by_courier,o_henry,BY COURIER,1415,short_story,1906,2776,2.96,3.17,o_henry/o_henry_by_courier.txt
+o_henry_from_the_cabbys_seat,o_henry,FROM THE CABBY’S SEAT,1709,short_story,1906,2776,5.13,4.08,o_henry/o_henry_from_the_cabbys_seat.txt
+o_henry_lost_on_dress_parade,o_henry,LOST ON DRESS PARADE,2331,short_story,1906,2776,4.43,4.6,o_henry/o_henry_lost_on_dress_parade.txt
+o_henry_mammon_and_the_archer,o_henry,MAMMON AND THE ARCHER,2294,short_story,1906,2776,6.82,6.2,o_henry/o_henry_mammon_and_the_archer.txt
+o_henry_man_about_town,o_henry,MAN ABOUT TOWN,1724,short_story,1906,2776,7.16,7.45,o_henry/o_henry_man_about_town.txt
+o_henry_memoirs_of_a_yellow_dog,o_henry,MEMOIRS OF A YELLOW DOG,1774,short_story,1906,2776,5.1,5.61,o_henry/o_henry_memoirs_of_a_yellow_dog.txt
+o_henry_sisters_of_the_golden_circle,o_henry,SISTERS OF THE GOLDEN CIRCLE,2149,short_story,1906,2776,6.73,6.63,o_henry/o_henry_sisters_of_the_golden_circle.txt
+o_henry_springtime_a_la_carte,o_henry,SPRINGTIME À LA CARTE,2176,short_story,1906,2776,5.29,5.89,o_henry/o_henry_springtime_a_la_carte.txt
+o_henry_the_brief_debut_of_tildy,o_henry,THE BRIEF DÉBUT OF TILDY,2167,short_story,1906,2776,7.54,6.66,o_henry/o_henry_the_brief_debut_of_tildy.txt
+o_henry_the_caliph_cupid_and_the_clock,o_henry,"THE CALIPH, CUPID AND THE CLOCK",2228,short_story,1906,2776,5.48,5.21,o_henry/o_henry_the_caliph_cupid_and_the_clock.txt
+o_henry_the_coming_out_of_maggie,o_henry,THE COMING-OUT OF MAGGIE,2497,short_story,1906,2776,9.27,9.62,o_henry/o_henry_the_coming_out_of_maggie.txt
+o_henry_the_cop_and_the_anthem,o_henry,THE COP AND THE ANTHEM,2264,short_story,1906,2776,6.2,5.32,o_henry/o_henry_the_cop_and_the_anthem.txt
+o_henry_the_furnished_room,o_henry,THE FURNISHED ROOM,2451,short_story,1906,2776,3.73,3.73,o_henry/o_henry_the_furnished_room.txt
+o_henry_the_gift_of_the_magi,o_henry,THE GIFT OF THE MAGI,2061,short_story,1906,2776,6.0,5.27,o_henry/o_henry_the_gift_of_the_magi.txt
+o_henry_the_green_door,o_henry,THE GREEN DOOR,2733,short_story,1906,2776,2.88,3.2,o_henry/o_henry_the_green_door.txt
+o_henry_the_love_philtre_of_ikey_schoenstein,o_henry,THE LOVE-PHILTRE OF IKEY SCHOENSTEIN,1729,short_story,1906,2776,8.03,8.15,o_henry/o_henry_the_love_philtre_of_ikey_schoenstein.txt
+o_henry_the_romance_of_a_busy_broker,o_henry,THE ROMANCE OF A BUSY BROKER,1368,short_story,1906,2776,5.02,5.68,o_henry/o_henry_the_romance_of_a_busy_broker.txt
+o_henry_the_skylight_room,o_henry,THE SKYLIGHT ROOM,2270,short_story,1906,2776,11.3,9.27,o_henry/o_henry_the_skylight_room.txt
+o_henry_tobins_palm,o_henry,TOBIN’S PALM,2876,short_story,1906,2776,4.27,3.75,o_henry/o_henry_tobins_palm.txt
+o_henry_heart_west_a_call_loan,o_henry_heart_west,A Call Loan,2029,short_story,1907,1725,8.23,9.27,o_henry_heart_west/o_henry_heart_west_a_call_loan.txt
+o_henry_heart_west_a_chaparral_prince,o_henry_heart_west,A Chaparral Prince,3499,short_story,1907,1725,6.86,6.6,o_henry_heart_west/o_henry_heart_west_a_chaparral_prince.txt
+o_henry_heart_west_an_afternoon_miracle,o_henry_heart_west,An Afternoon Miracle,4201,short_story,1907,1725,5.66,5.85,o_henry_heart_west/o_henry_heart_west_an_afternoon_miracle.txt
+o_henry_heart_west_christmas_by_injunction,o_henry_heart_west,Christmas by Injunction,4042,short_story,1907,1725,8.73,8.16,o_henry_heart_west/o_henry_heart_west_christmas_by_injunction.txt
+o_henry_heart_west_cupid_a_la_carte,o_henry_heart_west,Cupid à la Carte,6719,short_story,1907,1725,5.29,5.2,o_henry_heart_west/o_henry_heart_west_cupid_a_la_carte.txt
+o_henry_heart_west_hearts_and_crosses,o_henry_heart_west,Hearts and Crosses,4217,short_story,1907,1725,7.45,8.04,o_henry_heart_west/o_henry_heart_west_hearts_and_crosses.txt
+o_henry_heart_west_hygeia_at_the_solito,o_henry_heart_west,Hygeia at the Solito,5203,short_story,1907,1725,4.5,4.69,o_henry_heart_west/o_henry_heart_west_hygeia_at_the_solito.txt
+o_henry_heart_west_seats_of_the_haughty,o_henry_heart_west,Seats of the Haughty,5023,short_story,1907,1725,6.65,6.83,o_henry_heart_west/o_henry_heart_west_seats_of_the_haughty.txt
+o_henry_heart_west_telemachus_friend,o_henry_heart_west,"Telemachus, Friend",2875,short_story,1907,1725,7.33,6.48,o_henry_heart_west/o_henry_heart_west_telemachus_friend.txt
+o_henry_heart_west_the_caballeros_way,o_henry_heart_west,The Caballero’s Way,4626,short_story,1907,1725,5.42,5.62,o_henry_heart_west/o_henry_heart_west_the_caballeros_way.txt
+o_henry_heart_west_the_handbook_of_hymen,o_henry_heart_west,The Handbook of Hymen,4393,short_story,1907,1725,6.93,6.03,o_henry_heart_west/o_henry_heart_west_the_handbook_of_hymen.txt
+o_henry_heart_west_the_higher_abdication,o_henry_heart_west,The Higher Abdication,7331,short_story,1907,1725,5.63,6.05,o_henry_heart_west/o_henry_heart_west_the_higher_abdication.txt
+o_henry_heart_west_the_indian_summer_of_dry_valley_johnson,o_henry_heart_west,The Indian Summer of Dry Valley Johnson,2831,short_story,1907,1725,7.34,6.81,o_henry_heart_west/o_henry_heart_west_the_indian_summer_of_dry_valley_johnson.txt
+o_henry_heart_west_the_missing_chord,o_henry_heart_west,The Missing Chord,3180,short_story,1907,1725,6.32,6.1,o_henry_heart_west/o_henry_heart_west_the_missing_chord.txt
+o_henry_heart_west_the_pimienta_pancakes,o_henry_heart_west,The Pimienta Pancakes,3776,short_story,1907,1725,8.01,7.68,o_henry_heart_west/o_henry_heart_west_the_pimienta_pancakes.txt
+o_henry_heart_west_the_princess_and_the_puma,o_henry_heart_west,The Princess and the Puma,2314,short_story,1907,1725,6.64,6.47,o_henry_heart_west/o_henry_heart_west_the_princess_and_the_puma.txt
+o_henry_heart_west_the_ransom_of_mack,o_henry_heart_west,The Ransom of Mack,2195,short_story,1907,1725,6.87,6.46,o_henry_heart_west/o_henry_heart_west_the_ransom_of_mack.txt
+o_henry_heart_west_the_reformation_of_calliope,o_henry_heart_west,The Reformation of Calliope,3257,short_story,1907,1725,3.98,4.77,o_henry_heart_west/o_henry_heart_west_the_reformation_of_calliope.txt
+o_henry_heart_west_the_sphinx_apple,o_henry_heart_west,The Sphinx Apple,5834,short_story,1907,1725,6.49,6.61,o_henry_heart_west/o_henry_heart_west_the_sphinx_apple.txt
+o_henry_sixes_sevens_a_ghost_of_a_chance,o_henry_sixes_sevens,A Ghost of a Chance,2716,short_story,1911,2851,8.43,6.54,o_henry_sixes_sevens/o_henry_sixes_sevens_a_ghost_of_a_chance.txt
+o_henry_sixes_sevens_at_arms_with_morpheus,o_henry_sixes_sevens,At Arms with Morpheus,1619,short_story,1911,2851,3.85,3.91,o_henry_sixes_sevens/o_henry_sixes_sevens_at_arms_with_morpheus.txt
+o_henry_sixes_sevens_holding_up_a_train,o_henry_sixes_sevens,Holding Up a Train,4592,short_story,1911,2851,2.65,3.06,o_henry_sixes_sevens/o_henry_sixes_sevens_holding_up_a_train.txt
+o_henry_sixes_sevens_jimmy_hayes_and_muriel,o_henry_sixes_sevens,Jimmy Hayes and Muriel,1875,short_story,1911,2851,5.08,5.4,o_henry_sixes_sevens/o_henry_sixes_sevens_jimmy_hayes_and_muriel.txt
+o_henry_sixes_sevens_law_and_order,o_henry_sixes_sevens,Law and Order,5497,short_story,1911,2851,5.71,5.96,o_henry_sixes_sevens/o_henry_sixes_sevens_law_and_order.txt
+o_henry_sixes_sevens_let_me_feel_your_pulse,o_henry_sixes_sevens,Let Me Feel Your Pulse,4334,short_story,1911,2851,3.05,3.58,o_henry_sixes_sevens/o_henry_sixes_sevens_let_me_feel_your_pulse.txt
+o_henry_sixes_sevens_makes_the_whole_world_kin,o_henry_sixes_sevens,Makes the Whole World Kin,1481,short_story,1911,2851,4.02,6.3,o_henry_sixes_sevens/o_henry_sixes_sevens_makes_the_whole_world_kin.txt
+o_henry_sixes_sevens_new_york_by_camp_fire_light,o_henry_sixes_sevens,New York by Camp Fire Light,1588,short_story,1911,2851,7.28,7.47,o_henry_sixes_sevens/o_henry_sixes_sevens_new_york_by_camp_fire_light.txt
+o_henry_sixes_sevens_october_and_june,o_henry_sixes_sevens,October and June,885,short_story,1911,2851,4.38,4.6,o_henry_sixes_sevens/o_henry_sixes_sevens_october_and_june.txt
+o_henry_sixes_sevens_the_adventures_of_shamrock_jolnes,o_henry_sixes_sevens,The Adventures of Shamrock Jolnes,2069,short_story,1911,2851,6.17,7.18,o_henry_sixes_sevens/o_henry_sixes_sevens_the_adventures_of_shamrock_jolnes.txt
+o_henry_sixes_sevens_the_caliph_and_the_cad,o_henry_sixes_sevens,The Caliph and the Cad,1405,short_story,1911,2851,5.99,5.85,o_henry_sixes_sevens/o_henry_sixes_sevens_the_caliph_and_the_cad.txt
+o_henry_sixes_sevens_the_champion_of_the_weather,o_henry_sixes_sevens,The Champion of the Weather,1611,short_story,1911,2851,5.28,5.83,o_henry_sixes_sevens/o_henry_sixes_sevens_the_champion_of_the_weather.txt
+o_henry_sixes_sevens_the_church_with_an_overshot_wheel,o_henry_sixes_sevens,The Church with an Overshot-Wheel,4471,short_story,1911,2851,9.53,7.33,o_henry_sixes_sevens/o_henry_sixes_sevens_the_church_with_an_overshot_wheel.txt
+o_henry_sixes_sevens_the_day_we_celebrate,o_henry_sixes_sevens,The Day We Celebrate,2027,short_story,1911,2851,6.57,6.04,o_henry_sixes_sevens/o_henry_sixes_sevens_the_day_we_celebrate.txt
+o_henry_sixes_sevens_the_diamond_of_kali,o_henry_sixes_sevens,The Diamond of Kali,2130,short_story,1911,2851,5.99,7.25,o_henry_sixes_sevens/o_henry_sixes_sevens_the_diamond_of_kali.txt
+o_henry_sixes_sevens_the_door_of_unrest,o_henry_sixes_sevens,The Door of Unrest,3773,short_story,1911,2851,7.15,7.07,o_henry_sixes_sevens/o_henry_sixes_sevens_the_door_of_unrest.txt
+o_henry_sixes_sevens_the_duplicity_of_hargraves,o_henry_sixes_sevens,The Duplicity of Hargraves,4728,short_story,1911,2851,8.42,7.62,o_henry_sixes_sevens/o_henry_sixes_sevens_the_duplicity_of_hargraves.txt
+o_henry_sixes_sevens_the_greater_coney,o_henry_sixes_sevens,The Greater Coney,1621,short_story,1911,2851,8.4,8.1,o_henry_sixes_sevens/o_henry_sixes_sevens_the_greater_coney.txt
+o_henry_sixes_sevens_the_lady_higher_up,o_henry_sixes_sevens,The Lady Higher Up,1405,short_story,1911,2851,10.02,10.16,o_henry_sixes_sevens/o_henry_sixes_sevens_the_lady_higher_up.txt
+o_henry_sixes_sevens_the_last_of_the_troubadours,o_henry_sixes_sevens,The Last of the Troubadours,4256,short_story,1911,2851,7.53,8.11,o_henry_sixes_sevens/o_henry_sixes_sevens_the_last_of_the_troubadours.txt
+o_henry_sixes_sevens_the_pride_of_the_cities,o_henry_sixes_sevens,The Pride of the Cities,1598,short_story,1911,2851,11.45,13.45,o_henry_sixes_sevens/o_henry_sixes_sevens_the_pride_of_the_cities.txt
+o_henry_sixes_sevens_the_sleuths,o_henry_sixes_sevens,The Sleuths,2262,short_story,1911,2851,7.5,7.24,o_henry_sixes_sevens/o_henry_sixes_sevens_the_sleuths.txt
+o_henry_sixes_sevens_transformation_of_martin_burney,o_henry_sixes_sevens,Transformation of Martin Burney,1768,short_story,1911,2851,4.51,4.34,o_henry_sixes_sevens/o_henry_sixes_sevens_transformation_of_martin_burney.txt
+o_henry_sixes_sevens_ulysses_and_the_dogman,o_henry_sixes_sevens,Ulysses and the Dogman,1953,short_story,1911,2851,5.88,5.77,o_henry_sixes_sevens/o_henry_sixes_sevens_ulysses_and_the_dogman.txt
+o_henry_sixes_sevens_witches_loaves,o_henry_sixes_sevens,Witches' Loaves,1251,short_story,1911,2851,8.43,5.25,o_henry_sixes_sevens/o_henry_sixes_sevens_witches_loaves.txt
+o_henry_strictly_business_a_bird_of_bagdad,o_henry_strictly_business,A Bird of Bagdad,2641,short_story,1910,2141,7.59,8.12,o_henry_strictly_business/o_henry_strictly_business_a_bird_of_bagdad.txt
+o_henry_strictly_business_a_municipal_report,o_henry_strictly_business,A Municipal Report,6028,short_story,1910,2141,6.12,5.87,o_henry_strictly_business/o_henry_strictly_business_a_municipal_report.txt
+o_henry_strictly_business_a_night_in_new_arabia,o_henry_strictly_business,A Night in New Arabia,5106,short_story,1910,2141,7.58,7.67,o_henry_strictly_business/o_henry_strictly_business_a_night_in_new_arabia.txt
+o_henry_strictly_business_a_ramble_in_aphasia,o_henry_strictly_business,A Ramble in Aphasia,4148,short_story,1910,2141,4.61,4.72,o_henry_strictly_business/o_henry_strictly_business_a_ramble_in_aphasia.txt
+o_henry_strictly_business_babes_in_the_jungle,o_henry_strictly_business,Babes in the Jungle,2147,short_story,1910,2141,10.57,9.77,o_henry_strictly_business/o_henry_strictly_business_babes_in_the_jungle.txt
+o_henry_strictly_business_compliments_of_the_season,o_henry_strictly_business,Compliments of the Season,3361,short_story,1910,2141,7.05,7.26,o_henry_strictly_business/o_henry_strictly_business_compliments_of_the_season.txt
+o_henry_strictly_business_past_one_at_rooney_s,o_henry_strictly_business,Past One at Rooney's,4740,short_story,1910,2141,6.57,6.42,o_henry_strictly_business/o_henry_strictly_business_past_one_at_rooney_s.txt
+o_henry_strictly_business_proof_of_the_pudding,o_henry_strictly_business,Proof of the Pudding,3424,short_story,1910,2141,6.38,7.42,o_henry_strictly_business/o_henry_strictly_business_proof_of_the_pudding.txt
+o_henry_strictly_business_psyche_and_the_pskyscraper,o_henry_strictly_business,Psyche and the Pskyscraper,2393,short_story,1910,2141,5.4,5.9,o_henry_strictly_business/o_henry_strictly_business_psyche_and_the_pskyscraper.txt
+o_henry_strictly_business_strictly_business,o_henry_strictly_business,Strictly Business,4326,short_story,1910,2141,8.99,9.18,o_henry_strictly_business/o_henry_strictly_business_strictly_business.txt
+o_henry_strictly_business_the_call_of_the_tame,o_henry_strictly_business,The Call of the Tame,1906,short_story,1910,2141,8.45,8.7,o_henry_strictly_business/o_henry_strictly_business_the_call_of_the_tame.txt
+o_henry_strictly_business_the_day_resurgent,o_henry_strictly_business,The Day Resurgent,2359,short_story,1910,2141,8.96,7.39,o_henry_strictly_business/o_henry_strictly_business_the_day_resurgent.txt
+o_henry_strictly_business_the_duel,o_henry_strictly_business,The Duel,1856,short_story,1910,2141,6.66,7.47,o_henry_strictly_business/o_henry_strictly_business_the_duel.txt
+o_henry_strictly_business_the_fifth_wheel,o_henry_strictly_business,The Fifth Wheel,4225,short_story,1910,2141,6.44,6.99,o_henry_strictly_business/o_henry_strictly_business_the_fifth_wheel.txt
+o_henry_strictly_business_the_girl_and_the_graft,o_henry_strictly_business,The Girl and the Graft,2220,short_story,1910,2141,7.86,7.99,o_henry_strictly_business/o_henry_strictly_business_the_girl_and_the_graft.txt
+o_henry_strictly_business_the_girl_and_the_habit,o_henry_strictly_business,The Girl and the Habit,1985,short_story,1910,2141,10.61,9.51,o_henry_strictly_business/o_henry_strictly_business_the_girl_and_the_habit.txt
+o_henry_strictly_business_the_gold_that_glittered,o_henry_strictly_business,The Gold That Glittered,2888,short_story,1910,2141,12.52,12.52,o_henry_strictly_business/o_henry_strictly_business_the_gold_that_glittered.txt
+o_henry_strictly_business_the_poet_and_the_peasant,o_henry_strictly_business,The Poet and the Peasant,2191,short_story,1910,2141,5.88,6.06,o_henry_strictly_business/o_henry_strictly_business_the_poet_and_the_peasant.txt
+o_henry_strictly_business_the_robe_of_peace,o_henry_strictly_business,The Robe of Peace,1584,short_story,1910,2141,5.64,5.96,o_henry_strictly_business/o_henry_strictly_business_the_robe_of_peace.txt
+o_henry_strictly_business_the_thing_s_the_play,o_henry_strictly_business,The Thing's the Play,2703,short_story,1910,2141,3.74,4.14,o_henry_strictly_business/o_henry_strictly_business_the_thing_s_the_play.txt
+o_henry_strictly_business_the_unknown_quantity,o_henry_strictly_business,The Unknown Quantity,1951,short_story,1910,2141,7.96,7.34,o_henry_strictly_business/o_henry_strictly_business_the_unknown_quantity.txt
+o_henry_strictly_business_the_venturers,o_henry_strictly_business,The Venturers,4413,short_story,1910,2141,5.1,5.35,o_henry_strictly_business/o_henry_strictly_business_the_venturers.txt
+o_henry_strictly_business_what_you_want,o_henry_strictly_business,"""What You Want""",1971,short_story,1910,2141,7.27,7.83,o_henry_strictly_business/o_henry_strictly_business_what_you_want.txt
+o_henry_trimmed_lamp_a_harlem_tragedy,o_henry_trimmed_lamp,A HARLEM TRAGEDY,2148,short_story,1907,3707,9.83,7.58,o_henry_trimmed_lamp/o_henry_trimmed_lamp_a_harlem_tragedy.txt
+o_henry_trimmed_lamp_a_madison_square_arabian_night,o_henry_trimmed_lamp,A MADISON SQUARE ARABIAN NIGHT,2308,short_story,1907,3707,4.94,5.8,o_henry_trimmed_lamp/o_henry_trimmed_lamp_a_madison_square_arabian_night.txt
+o_henry_trimmed_lamp_a_midsummer_knights_dream,o_henry_trimmed_lamp,A MIDSUMMER KNIGHT’S DREAM,1881,short_story,1907,3707,5.74,5.69,o_henry_trimmed_lamp/o_henry_trimmed_lamp_a_midsummer_knights_dream.txt
+o_henry_trimmed_lamp_according_to_their_lights,o_henry_trimmed_lamp,ACCORDING TO THEIR LIGHTS,2193,short_story,1907,3707,7.97,8.11,o_henry_trimmed_lamp/o_henry_trimmed_lamp_according_to_their_lights.txt
+o_henry_trimmed_lamp_brickdust_row,o_henry_trimmed_lamp,BRICKDUST ROW,2897,short_story,1907,3707,4.4,4.57,o_henry_trimmed_lamp/o_henry_trimmed_lamp_brickdust_row.txt
+o_henry_trimmed_lamp_elsie_in_new_york,o_henry_trimmed_lamp,ELSIE IN NEW YORK,2754,short_story,1907,3707,7.61,7.36,o_henry_trimmed_lamp/o_henry_trimmed_lamp_elsie_in_new_york.txt
+o_henry_trimmed_lamp_the_assessor_of_success,o_henry_trimmed_lamp,THE ASSESSOR OF SUCCESS,2297,short_story,1907,3707,5.84,5.37,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_assessor_of_success.txt
+o_henry_trimmed_lamp_the_badge_of_policeman_oroon,o_henry_trimmed_lamp,THE BADGE OF POLICEMAN O’ROON,1809,short_story,1907,3707,6.3,6.08,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_badge_of_policeman_oroon.txt
+o_henry_trimmed_lamp_the_buyer_from_cactus_city,o_henry_trimmed_lamp,THE BUYER FROM CACTUS CITY,2305,short_story,1907,3707,9.93,8.89,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_buyer_from_cactus_city.txt
+o_henry_trimmed_lamp_the_count_and_the_wedding_guest,o_henry_trimmed_lamp,THE COUNT AND THE WEDDING GUEST,2342,short_story,1907,3707,10.05,8.36,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_count_and_the_wedding_guest.txt
+o_henry_trimmed_lamp_the_country_of_elusion,o_henry_trimmed_lamp,THE COUNTRY OF ELUSION,3029,short_story,1907,3707,7.2,6.88,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_country_of_elusion.txt
+o_henry_trimmed_lamp_the_ferry_of_unfulfilment,o_henry_trimmed_lamp,THE FERRY OF UNFULFILMENT,1482,short_story,1907,3707,8.39,7.72,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_ferry_of_unfulfilment.txt
+o_henry_trimmed_lamp_the_foreign_policy_of_company_99,o_henry_trimmed_lamp,THE FOREIGN POLICY OF COMPANY 99,2269,short_story,1907,3707,7.6,8.69,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_foreign_policy_of_company_99.txt
+o_henry_trimmed_lamp_the_guilty_partyan_east_side_tragedy,o_henry_trimmed_lamp,“THE GUILTY PARTY”—AN EAST SIDE TRAGEDY,2264,short_story,1907,3707,6.8,6.93,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_guilty_partyan_east_side_tragedy.txt
+o_henry_trimmed_lamp_the_last_leaf,o_henry_trimmed_lamp,THE LAST LEAF,2346,short_story,1907,3707,4.32,4.54,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_last_leaf.txt
+o_henry_trimmed_lamp_the_lost_blend,o_henry_trimmed_lamp,THE LOST BLEND,1940,short_story,1907,3707,5.76,5.35,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_lost_blend.txt
+o_henry_trimmed_lamp_the_making_of_a_new_yorker,o_henry_trimmed_lamp,THE MAKING OF A NEW YORKER,1931,short_story,1907,3707,3.04,4.64,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_making_of_a_new_yorker.txt
+o_henry_trimmed_lamp_the_pendulum,o_henry_trimmed_lamp,THE PENDULUM,1717,short_story,1907,3707,5.47,5.29,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_pendulum.txt
+o_henry_trimmed_lamp_the_purple_dress,o_henry_trimmed_lamp,THE PURPLE DRESS,1921,short_story,1907,3707,6.2,5.58,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_purple_dress.txt
+o_henry_trimmed_lamp_the_rubaiyat_of_a_scotch_highball,o_henry_trimmed_lamp,THE RUBAIYAT OF A SCOTCH HIGHBALL,2167,short_story,1907,3707,6.45,6.54,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_rubaiyat_of_a_scotch_highball.txt
+o_henry_trimmed_lamp_the_social_triangle,o_henry_trimmed_lamp,THE SOCIAL TRIANGLE,1868,short_story,1907,3707,7.79,7.58,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_social_triangle.txt
+o_henry_trimmed_lamp_the_tale_of_a_tainted_tenner,o_henry_trimmed_lamp,THE TALE OF A TAINTED TENNER,2153,short_story,1907,3707,5.32,5.64,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_tale_of_a_tainted_tenner.txt
+o_henry_trimmed_lamp_the_trimmed_lamp,o_henry_trimmed_lamp,THE TRIMMED LAMP,4297,short_story,1907,3707,5.64,5.8,o_henry_trimmed_lamp/o_henry_trimmed_lamp_the_trimmed_lamp.txt
+o_henry_trimmed_lamp_two_thanksgiving_day_gentlemen,o_henry_trimmed_lamp,TWO THANKSGIVING DAY GENTLEMEN,1984,short_story,1907,3707,7.43,8.44,o_henry_trimmed_lamp/o_henry_trimmed_lamp_two_thanksgiving_day_gentlemen.txt
+o_henry_trimmed_lamp_vanity_and_some_sables,o_henry_trimmed_lamp,VANITY AND SOME SABLES,2217,short_story,1907,3707,7.61,7.93,o_henry_trimmed_lamp/o_henry_trimmed_lamp_vanity_and_some_sables.txt
+o_henry_voice_city_a_comedy_in_rubber,o_henry_voice_city,A COMEDY IN RUBBER,1677,short_story,1908,1444,6.27,6.69,o_henry_voice_city/o_henry_voice_city_a_comedy_in_rubber.txt
+o_henry_voice_city_a_lickpenny_lover,o_henry_voice_city,A LICKPENNY LOVER,2128,short_story,1908,1444,4.99,5.93,o_henry_voice_city/o_henry_voice_city_a_lickpenny_lover.txt
+o_henry_voice_city_a_philistine_in_bohemia,o_henry_voice_city,A PHILISTINE IN BOHEMIA,1904,short_story,1908,1444,7.36,6.89,o_henry_voice_city/o_henry_voice_city_a_philistine_in_bohemia.txt
+o_henry_voice_city_dougherty_s_eye_opener,o_henry_voice_city,DOUGHERTY'S EYE-OPENER,1972,short_story,1908,1444,7.45,7.0,o_henry_voice_city/o_henry_voice_city_dougherty_s_eye_opener.txt
+o_henry_voice_city_extradited_from_bohemia,o_henry_voice_city,EXTRADITED FROM BOHEMIA,2234,short_story,1908,1444,9.53,9.66,o_henry_voice_city/o_henry_voice_city_extradited_from_bohemia.txt
+o_henry_voice_city_from_each_according_to_his_ability,o_henry_voice_city,FROM EACH ACCORDING TO HIS ABILITY,2290,short_story,1908,1444,7.02,6.98,o_henry_voice_city/o_henry_voice_city_from_each_according_to_his_ability.txt
+o_henry_voice_city_little_speck_in_garnered_fruit,o_henry_voice_city,"""LITTLE SPECK IN GARNERED FRUIT""",1891,short_story,1908,1444,4.55,4.71,o_henry_voice_city/o_henry_voice_city_little_speck_in_garnered_fruit.txt
+o_henry_voice_city_nemesis_and_the_candy_man,o_henry_voice_city,NEMESIS AND THE CANDY MAN,2106,short_story,1908,1444,4.74,3.8,o_henry_voice_city/o_henry_voice_city_nemesis_and_the_candy_man.txt
+o_henry_voice_city_one_thousand_dollars,o_henry_voice_city,ONE THOUSAND DOLLARS,2143,short_story,1908,1444,8.98,7.47,o_henry_voice_city/o_henry_voice_city_one_thousand_dollars.txt
+o_henry_voice_city_roses_ruses_and_romance,o_henry_voice_city,"ROSES, RUSES AND ROMANCE",1817,short_story,1908,1444,6.05,6.6,o_henry_voice_city/o_henry_voice_city_roses_ruses_and_romance.txt
+o_henry_voice_city_squaring_the_circle,o_henry_voice_city,SQUARING THE CIRCLE,1579,short_story,1908,1444,5.64,6.27,o_henry_voice_city/o_henry_voice_city_squaring_the_circle.txt
+o_henry_voice_city_the_city_of_dreadful_night,o_henry_voice_city,THE CITY OF DREADFUL NIGHT,1929,short_story,1908,1444,7.81,7.96,o_henry_voice_city/o_henry_voice_city_the_city_of_dreadful_night.txt
+o_henry_voice_city_the_clarion_call,o_henry_voice_city,THE CLARION CALL,2705,short_story,1908,1444,5.64,6.28,o_henry_voice_city/o_henry_voice_city_the_clarion_call.txt
+o_henry_voice_city_the_complete_life_of_john_hopkins,o_henry_voice_city,THE COMPLETE LIFE OF JOHN HOPKINS,2086,short_story,1908,1444,6.91,7.19,o_henry_voice_city/o_henry_voice_city_the_complete_life_of_john_hopkins.txt
+o_henry_voice_city_the_defeat_of_the_city,o_henry_voice_city,THE DEFEAT OF THE CITY,2315,short_story,1908,1444,4.96,5.05,o_henry_voice_city/o_henry_voice_city_the_defeat_of_the_city.txt
+o_henry_voice_city_the_easter_of_the_soul,o_henry_voice_city,THE EASTER OF THE SOUL,1775,short_story,1908,1444,8.89,7.6,o_henry_voice_city/o_henry_voice_city_the_easter_of_the_soul.txt
+o_henry_voice_city_the_fool_killer,o_henry_voice_city,THE FOOL-KILLER,2824,short_story,1908,1444,5.81,5.99,o_henry_voice_city/o_henry_voice_city_the_fool_killer.txt
+o_henry_voice_city_the_harbinger,o_henry_voice_city,THE HARBINGER,1956,short_story,1908,1444,11.26,8.5,o_henry_voice_city/o_henry_voice_city_the_harbinger.txt
+o_henry_voice_city_the_memento,o_henry_voice_city,THE MEMENTO,3298,short_story,1908,1444,5.3,4.82,o_henry_voice_city/o_henry_voice_city_the_memento.txt
+o_henry_voice_city_the_plutonian_fire,o_henry_voice_city,THE PLUTONIAN FIRE,2267,short_story,1908,1444,5.3,5.87,o_henry_voice_city/o_henry_voice_city_the_plutonian_fire.txt
+o_henry_voice_city_the_rathskeller_and_the_rose,o_henry_voice_city,THE RATHSKELLER AND THE ROSE,1892,short_story,1908,1444,10.57,10.15,o_henry_voice_city/o_henry_voice_city_the_rathskeller_and_the_rose.txt
+o_henry_voice_city_the_shocks_of_doom,o_henry_voice_city,THE SHOCKS OF DOOM,2178,short_story,1908,1444,3.81,4.27,o_henry_voice_city/o_henry_voice_city_the_shocks_of_doom.txt
+o_henry_voice_city_the_voice_of_the_city,o_henry_voice_city,THE VOICE OF THE CITY,1792,short_story,1908,1444,5.45,6.17,o_henry_voice_city/o_henry_voice_city_the_voice_of_the_city.txt
+o_henry_voice_city_transients_in_arcadia,o_henry_voice_city,TRANSIENTS IN ARCADIA,2018,short_story,1908,1444,8.87,8.13,o_henry_voice_city/o_henry_voice_city_transients_in_arcadia.txt
+o_henry_voice_city_while_the_auto_waits,o_henry_voice_city,WHILE THE AUTO WAITS,1864,short_story,1908,1444,3.48,3.32,o_henry_voice_city/o_henry_voice_city_while_the_auto_waits.txt
+saki_beasts_a_defensive_diamond,saki_beasts,A DEFENSIVE DIAMOND,1680,short_story,1914,269,6.11,6.35,saki_beasts/saki_beasts_a_defensive_diamond.txt
+saki_beasts_a_holiday_task,saki_beasts,A HOLIDAY TASK,1965,short_story,1914,269,5.87,6.33,saki_beasts/saki_beasts_a_holiday_task.txt
+saki_beasts_a_touch_of_realism,saki_beasts,A TOUCH OF REALISM,1930,short_story,1914,269,10.46,9.79,saki_beasts/saki_beasts_a_touch_of_realism.txt
+saki_beasts_clovis_on_parental_responsibilities,saki_beasts,CLOVIS ON PARENTAL RESPONSIBILITIES,1022,short_story,1914,269,6.92,6.04,saki_beasts/saki_beasts_clovis_on_parental_responsibilities.txt
+saki_beasts_cousin_teresa,saki_beasts,COUSIN TERESA,1542,short_story,1914,269,6.76,7.34,saki_beasts/saki_beasts_cousin_teresa.txt
+saki_beasts_down_pens,saki_beasts,“DOWN PENS”,1408,short_story,1914,269,7.84,7.35,saki_beasts/saki_beasts_down_pens.txt
+saki_beasts_dusk,saki_beasts,DUSK,1702,short_story,1914,269,3.17,2.99,saki_beasts/saki_beasts_dusk.txt
+saki_beasts_fur,saki_beasts,FUR,1757,short_story,1914,269,4.82,4.94,saki_beasts/saki_beasts_fur.txt
+saki_beasts_laura,saki_beasts,LAURA,1655,short_story,1914,269,6.27,5.79,saki_beasts/saki_beasts_laura.txt
+saki_beasts_on_approval,saki_beasts,ON APPROVAL,1994,short_story,1914,269,7.76,7.36,saki_beasts/saki_beasts_on_approval.txt
+saki_beasts_the_blind_spot,saki_beasts,THE BLIND SPOT,1632,short_story,1914,269,5.99,5.75,saki_beasts/saki_beasts_the_blind_spot.txt
+saki_beasts_the_boar_pig,saki_beasts,THE BOAR-PIG,1744,short_story,1914,269,6.59,5.56,saki_beasts/saki_beasts_the_boar_pig.txt
+saki_beasts_the_brogue,saki_beasts,THE BROGUE,1934,short_story,1914,269,7.02,6.24,saki_beasts/saki_beasts_the_brogue.txt
+saki_beasts_the_byzantine_omelette,saki_beasts,THE BYZANTINE OMELETTE,1516,short_story,1914,269,7.37,7.37,saki_beasts/saki_beasts_the_byzantine_omelette.txt
+saki_beasts_the_cobweb,saki_beasts,THE COBWEB,2110,short_story,1914,269,3.04,2.66,saki_beasts/saki_beasts_the_cobweb.txt
+saki_beasts_the_dreamer,saki_beasts,THE DREAMER,1465,short_story,1914,269,4.56,3.95,saki_beasts/saki_beasts_the_dreamer.txt
+saki_beasts_the_elk,saki_beasts,THE ELK,1854,short_story,1914,269,8.13,7.27,saki_beasts/saki_beasts_the_elk.txt
+saki_beasts_the_feast_of_nemesis,saki_beasts,THE FEAST OF NEMESIS,1500,short_story,1914,269,7.29,6.1,saki_beasts/saki_beasts_the_feast_of_nemesis.txt
+saki_beasts_the_forbidden_buzzards,saki_beasts,THE FORBIDDEN BUZZARDS,1598,short_story,1914,269,5.58,5.96,saki_beasts/saki_beasts_the_forbidden_buzzards.txt
+saki_beasts_the_hen,saki_beasts,THE HEN,1836,short_story,1914,269,7.56,7.29,saki_beasts/saki_beasts_the_hen.txt
+saki_beasts_the_lull,saki_beasts,THE LULL,1816,short_story,1914,269,4.62,4.46,saki_beasts/saki_beasts_the_lull.txt
+saki_beasts_the_lumber_room,saki_beasts,THE LUMBER ROOM,2194,short_story,1914,269,2.28,2.19,saki_beasts/saki_beasts_the_lumber_room.txt
+saki_beasts_the_name_day,saki_beasts,THE NAME-DAY,2031,short_story,1914,269,4.38,4.23,saki_beasts/saki_beasts_the_name_day.txt
+saki_beasts_the_open_window,saki_beasts,THE OPEN WINDOW,1208,short_story,1914,269,3.8,3.22,saki_beasts/saki_beasts_the_open_window.txt
+saki_beasts_the_philanthropist_and_the_happy_cat,saki_beasts,THE PHILANTHROPIST AND THE HAPPY CAT,1805,short_story,1914,269,3.65,3.32,saki_beasts/saki_beasts_the_philanthropist_and_the_happy_cat.txt
+saki_beasts_the_quince_tree,saki_beasts,THE QUINCE TREE,1339,short_story,1914,269,7.23,5.37,saki_beasts/saki_beasts_the_quince_tree.txt
+saki_beasts_the_romancers,saki_beasts,THE ROMANCERS,1354,short_story,1914,269,4.13,4.2,saki_beasts/saki_beasts_the_romancers.txt
+saki_beasts_the_schartz_metterklume_method,saki_beasts,THE SCHARTZ-METTERKLUME METHOD,1785,short_story,1914,269,7.24,6.79,saki_beasts/saki_beasts_the_schartz_metterklume_method.txt
+saki_beasts_the_seventh_pullet,saki_beasts,THE SEVENTH PULLET,2242,short_story,1914,269,4.45,4.36,saki_beasts/saki_beasts_the_seventh_pullet.txt
+saki_beasts_the_she_wolf,saki_beasts,THE SHE-WOLF,2246,short_story,1914,269,7.91,7.43,saki_beasts/saki_beasts_the_she_wolf.txt
+saki_beasts_the_stake,saki_beasts,THE STAKE,1453,short_story,1914,269,7.75,7.41,saki_beasts/saki_beasts_the_stake.txt
+saki_beasts_the_stalled_ox,saki_beasts,THE STALLED OX,1783,short_story,1914,269,6.5,6.67,saki_beasts/saki_beasts_the_stalled_ox.txt
+saki_beasts_the_story_teller,saki_beasts,THE STORY-TELLER,1961,short_story,1914,269,2.09,2.04,saki_beasts/saki_beasts_the_story_teller.txt
+saki_beasts_the_treasure_ship,saki_beasts,THE TREASURE SHIP,1306,short_story,1914,269,5.34,5.42,saki_beasts/saki_beasts_the_treasure_ship.txt
+saki_beasts_the_unkindest_blow,saki_beasts,THE UNKINDEST BLOW,1502,short_story,1914,269,5.32,5.71,saki_beasts/saki_beasts_the_unkindest_blow.txt
+saki_beasts_the_yarkand_manner,saki_beasts,THE YARKAND MANNER,1711,short_story,1914,269,6.4,7.27,saki_beasts/saki_beasts_the_yarkand_manner.txt
+saki_clovis_a_matter_of_sentiment,saki_clovis,A MATTER OF SENTIMENT,1398,short_story,1911,3688,8.15,8.22,saki_clovis/saki_clovis_a_matter_of_sentiment.txt
+saki_clovis_adrian,saki_clovis,ADRIAN,1352,short_story,1911,3688,7.39,7.16,saki_clovis/saki_clovis_adrian.txt
+saki_clovis_esme,saki_clovis,ESMÉ,1686,short_story,1911,3688,3.53,4.05,saki_clovis/saki_clovis_esme.txt
+saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped,saki_clovis,"FILBOID STUDGE, THE STORY OF A MOUSE THAT HELPED",1035,short_story,1911,3688,5.51,6.28,saki_clovis/saki_clovis_filboid_studge_the_story_of_a_mouse_that_helped.txt
+saki_clovis_hermann_the_irascible_a_story_of_the_great_weep,saki_clovis,HERMANN THE IRASCIBLE--A STORY OF THE GREAT WEEP,969,short_story,1911,3688,7.86,8.27,saki_clovis/saki_clovis_hermann_the_irascible_a_story_of_the_great_weep.txt
+saki_clovis_ministers_of_grace,saki_clovis,"""MINISTERS OF GRACE""",3587,short_story,1911,3688,7.25,7.05,saki_clovis/saki_clovis_ministers_of_grace.txt
+saki_clovis_mrs_packletide_s_tiger,saki_clovis,MRS. PACKLETIDE'S TIGER,1313,short_story,1911,3688,8.94,7.42,saki_clovis/saki_clovis_mrs_packletide_s_tiger.txt
+saki_clovis_sredni_vashtar,saki_clovis,SREDNI VASHTAR,1784,short_story,1911,3688,4.88,4.37,saki_clovis/saki_clovis_sredni_vashtar.txt
+saki_clovis_the_background,saki_clovis,THE BACKGROUND,1223,short_story,1911,3688,8.52,9.25,saki_clovis/saki_clovis_the_background.txt
+saki_clovis_the_chaplet,saki_clovis,THE CHAPLET,1386,short_story,1911,3688,4.81,4.88,saki_clovis/saki_clovis_the_chaplet.txt
+saki_clovis_the_easter_egg,saki_clovis,THE EASTER EGG,1444,short_story,1911,3688,6.51,5.96,saki_clovis/saki_clovis_the_easter_egg.txt
+saki_clovis_the_hounds_of_fate,saki_clovis,THE HOUNDS OF FATE,2827,short_story,1911,3688,2.76,3.04,saki_clovis/saki_clovis_the_hounds_of_fate.txt
+saki_clovis_the_jesting_of_arlington_stringham,saki_clovis,THE JESTING OF ARLINGTON STRINGHAM,1265,short_story,1911,3688,6.17,5.69,saki_clovis/saki_clovis_the_jesting_of_arlington_stringham.txt
+saki_clovis_the_match_maker,saki_clovis,THE MATCH-MAKER,926,short_story,1911,3688,2.48,2.27,saki_clovis/saki_clovis_the_match_maker.txt
+saki_clovis_the_music_on_the_hill,saki_clovis,THE MUSIC ON THE HILL,2149,short_story,1911,3688,3.21,3.16,saki_clovis/saki_clovis_the_music_on_the_hill.txt
+saki_clovis_the_peace_of_mowsle_barton,saki_clovis,THE PEACE OF MOWSLE BARTON,2568,short_story,1911,3688,3.12,3.0,saki_clovis/saki_clovis_the_peace_of_mowsle_barton.txt
+saki_clovis_the_peace_offering,saki_clovis,THE PEACE OFFERING,1655,short_story,1911,3688,5.57,6.72,saki_clovis/saki_clovis_the_peace_offering.txt
+saki_clovis_the_quest,saki_clovis,THE QUEST,1635,short_story,1911,3688,7.15,5.87,saki_clovis/saki_clovis_the_quest.txt
+saki_clovis_the_recessional,saki_clovis,THE RECESSIONAL,1491,short_story,1911,3688,8.37,8.77,saki_clovis/saki_clovis_the_recessional.txt
+saki_clovis_the_remoulding_of_groby_lington,saki_clovis,THE REMOULDING OF GROBY LINGTON,2934,short_story,1911,3688,3.65,3.82,saki_clovis/saki_clovis_the_remoulding_of_groby_lington.txt
+saki_clovis_the_secret_sin_of_septimus_brope,saki_clovis,THE SECRET SIN OF SEPTIMUS BROPE,2888,short_story,1911,3688,7.24,6.79,saki_clovis/saki_clovis_the_secret_sin_of_septimus_brope.txt
+saki_clovis_the_stampeding_of_lady_bastable,saki_clovis,THE STAMPEDING OF LADY BASTABLE,1117,short_story,1911,3688,6.38,6.21,saki_clovis/saki_clovis_the_stampeding_of_lady_bastable.txt
+saki_clovis_the_story_of_st_vespaluus,saki_clovis,THE STORY OF ST. VESPALUUS,2951,short_story,1911,3688,5.13,6.07,saki_clovis/saki_clovis_the_story_of_st_vespaluus.txt
+saki_clovis_the_talking_out_of_tarrington,saki_clovis,THE TALKING-OUT OF TARRINGTON,972,short_story,1911,3688,4.21,4.62,saki_clovis/saki_clovis_the_talking_out_of_tarrington.txt
+saki_clovis_the_unrest_cure,saki_clovis,THE UNREST-CURE,2218,short_story,1911,3688,7.59,7.64,saki_clovis/saki_clovis_the_unrest_cure.txt
+saki_clovis_the_way_to_the_dairy,saki_clovis,THE WAY TO THE DAIRY,2458,short_story,1911,3688,5.58,5.74,saki_clovis/saki_clovis_the_way_to_the_dairy.txt
+saki_clovis_tobermory,saki_clovis,TOBERMORY,2717,short_story,1911,3688,7.87,6.99,saki_clovis/saki_clovis_tobermory.txt
+saki_clovis_wratislav,saki_clovis,WRATISLAV,947,short_story,1911,3688,6.57,7.85,saki_clovis/saki_clovis_wratislav.txt
+scott_viger_josephine_labrosse,scott_viger,Josephine Labrosse,2560,short_story,1896,48998,7.21,5.88,scott_viger/scott_viger_josephine_labrosse.txt
+scott_viger_no_68_rue_alfred_de_musset,scott_viger,No. 68 Rue Alfred de Musset,3182,short_story,1896,48998,2.91,2.72,scott_viger/scott_viger_no_68_rue_alfred_de_musset.txt
+scott_viger_paul_farlotte,scott_viger,Paul Farlotte,4018,short_story,1896,48998,5.28,4.49,scott_viger/scott_viger_paul_farlotte.txt
+scott_viger_sedan,scott_viger,Sedan,2920,short_story,1896,48998,5.5,5.33,scott_viger/scott_viger_sedan.txt
+scott_viger_the_bobolink,scott_viger,The Bobolink,1383,short_story,1896,48998,2.82,2.82,scott_viger/scott_viger_the_bobolink.txt
+scott_viger_the_desjardins,scott_viger,The Desjardins,1920,short_story,1896,48998,4.47,4.36,scott_viger/scott_viger_the_desjardins.txt
+scott_viger_the_little_milliner,scott_viger,The Little Milliner,3560,short_story,1896,48998,6.55,5.47,scott_viger/scott_viger_the_little_milliner.txt
+scott_viger_the_pedler,scott_viger,The Pedler,1341,short_story,1896,48998,2.74,2.97,scott_viger/scott_viger_the_pedler.txt
+scott_viger_the_tragedy_of_the_seigniory,scott_viger,The Tragedy of the Seigniory,3588,short_story,1896,48998,4.39,4.36,scott_viger/scott_viger_the_tragedy_of_the_seigniory.txt
+scott_viger_the_wooing_of_monsieur,scott_viger,The Wooing of Monsieur,2708,short_story,1896,48998,5.33,5.04,scott_viger/scott_viger_the_wooing_of_monsieur.txt
+tolstoy_stories_children_a_fairy_tale,tolstoy_stories_children,A Fairy-Tale,10045,translation,1904,38025,4.59,5.05,tolstoy_stories_children/tolstoy_stories_children_a_fairy_tale.txt
+tolstoy_stories_children_a_prisoner_of_the_caucasus,tolstoy_stories_children,A Prisoner of the Caucasus,10207,translation,1904,38025,3.71,4.03,tolstoy_stories_children/tolstoy_stories_children_a_prisoner_of_the_caucasus.txt
+tolstoy_stories_children_bulka,tolstoy_stories_children,Búlka,393,translation,1904,38025,1.78,1.78,tolstoy_stories_children/tolstoy_stories_children_bulka.txt
+tolstoy_stories_children_bulka_and_the_wild_boar,tolstoy_stories_children,Búlka and the Wild Boar,856,translation,1904,38025,1.4,1.52,tolstoy_stories_children/tolstoy_stories_children_bulka_and_the_wild_boar.txt
+tolstoy_stories_children_bulka_and_the_wolf,tolstoy_stories_children,Búlka and the Wolf,720,translation,1904,38025,1.66,2.64,tolstoy_stories_children/tolstoy_stories_children_bulka_and_the_wolf.txt
+tolstoy_stories_children_bulka_s_and_milton_s_end,tolstoy_stories_children,Búlka's and Milton's End,390,translation,1904,38025,1.54,1.54,tolstoy_stories_children/tolstoy_stories_children_bulka_s_and_milton_s_end.txt
+tolstoy_stories_children_ermak,tolstoy_stories_children,Ermák,2962,translation,1904,38025,8.97,9.92,tolstoy_stories_children/tolstoy_stories_children_ermak.txt
+tolstoy_stories_children_god_sees_the_truth_but_does_not_tell_at_once,tolstoy_stories_children,"God Sees the Truth, but Does Not Tell at Once",3115,translation,1904,38025,4.73,5.5,tolstoy_stories_children/tolstoy_stories_children_god_sees_the_truth_but_does_not_tell_at_once.txt
+tolstoy_stories_children_how_i_learned_to_ride,tolstoy_stories_children,How I Learned to Ride,870,translation,1904,38025,3.21,5.17,tolstoy_stories_children/tolstoy_stories_children_how_i_learned_to_ride.txt
+tolstoy_stories_children_hunting_worse_than_slavery,tolstoy_stories_children,Hunting Worse than Slavery,3303,translation,1904,38025,1.33,1.72,tolstoy_stories_children/tolstoy_stories_children_hunting_worse_than_slavery.txt
+tolstoy_stories_children_ilyas,tolstoy_stories_children,Ilyás,1716,translation,1904,38025,3.48,3.77,tolstoy_stories_children/tolstoy_stories_children_ilyas.txt
+tolstoy_stories_children_little_girls_wiser_than_old_people,tolstoy_stories_children,Little Girls Wiser than Old People,714,translation,1904,38025,3.78,3.08,tolstoy_stories_children/tolstoy_stories_children_little_girls_wiser_than_old_people.txt
+tolstoy_stories_children_milton_and_bulka,tolstoy_stories_children,Milton and Búlka,351,translation,1904,38025,6.27,6.27,tolstoy_stories_children/tolstoy_stories_children_milton_and_bulka.txt
+tolstoy_stories_children_neglect_the_fire,tolstoy_stories_children,Neglect the Fire,5990,translation,1904,38025,4.2,4.28,tolstoy_stories_children/tolstoy_stories_children_neglect_the_fire.txt
+tolstoy_stories_children_pheasants,tolstoy_stories_children,Pheasants,582,translation,1904,38025,0.34,1.54,tolstoy_stories_children/tolstoy_stories_children_pheasants.txt
+tolstoy_stories_children_the_candle,tolstoy_stories_children,The Candle,3356,translation,1904,38025,2.91,4.21,tolstoy_stories_children/tolstoy_stories_children_the_candle.txt
+tolstoy_stories_children_the_fiend_persists_but_god_resists,tolstoy_stories_children,"The Fiend Persists, but God Resists",922,translation,1904,38025,1.73,4.44,tolstoy_stories_children/tolstoy_stories_children_the_fiend_persists_but_god_resists.txt
+tolstoy_stories_children_the_fire,tolstoy_stories_children,The Fire,472,translation,1904,38025,4.24,3.6,tolstoy_stories_children/tolstoy_stories_children_the_fire.txt
+tolstoy_stories_children_the_foundling,tolstoy_stories_children,The Foundling,186,translation,1904,38025,5.38,3.23,tolstoy_stories_children/tolstoy_stories_children_the_foundling.txt
+tolstoy_stories_children_the_gray_hare,tolstoy_stories_children,The Gray Hare,535,translation,1904,38025,0.0,0.75,tolstoy_stories_children/tolstoy_stories_children_the_gray_hare.txt
+tolstoy_stories_children_the_old_horse,tolstoy_stories_children,The Old Horse,641,translation,1904,38025,3.74,4.36,tolstoy_stories_children/tolstoy_stories_children_the_old_horse.txt
+tolstoy_stories_children_the_peasant_and_the_cucumbers,tolstoy_stories_children,The Peasant and the Cucumbers,180,translation,1904,38025,0.55,2.21,tolstoy_stories_children/tolstoy_stories_children_the_peasant_and_the_cucumbers.txt
+tolstoy_stories_children_the_three_hermits,tolstoy_stories_children,The Three Hermits,2607,translation,1904,38025,4.9,5.97,tolstoy_stories_children/tolstoy_stories_children_the_three_hermits.txt
+tolstoy_stories_children_the_turtle,tolstoy_stories_children,The Turtle,514,translation,1904,38025,1.36,1.17,tolstoy_stories_children/tolstoy_stories_children_the_turtle.txt
+tolstoy_stories_children_the_two_brothers_and_the_gold,tolstoy_stories_children,The Two Brothers and the Gold,912,translation,1904,38025,4.39,5.04,tolstoy_stories_children/tolstoy_stories_children_the_two_brothers_and_the_gold.txt
+tolstoy_stories_children_the_two_old_men,tolstoy_stories_children,The Two Old Men,8596,translation,1904,38025,3.63,3.85,tolstoy_stories_children/tolstoy_stories_children_the_two_old_men.txt
+tolstoy_stories_children_the_willow,tolstoy_stories_children,The Willow,540,translation,1904,38025,0.56,1.67,tolstoy_stories_children/tolstoy_stories_children_the_willow.txt
+tolstoy_stories_children_what_happened_to_bulka_in_pyatigorsk,tolstoy_stories_children,What Happened to Búlka in Pyatigórsk,833,translation,1904,38025,3.48,4.68,tolstoy_stories_children/tolstoy_stories_children_what_happened_to_bulka_in_pyatigorsk.txt
+tolstoy_stories_children_what_men_live_by,tolstoy_stories_children,What Men Live By,8342,translation,1904,38025,4.22,3.71,tolstoy_stories_children/tolstoy_stories_children_what_men_live_by.txt
+tolstoy_stories_children_where_love_is_there_god_is_also,tolstoy_stories_children,"Where Love Is, There God Is Also",4953,translation,1904,38025,4.76,4.44,tolstoy_stories_children/tolstoy_stories_children_where_love_is_there_god_is_also.txt
+twain_a_couple_of_poems_by_twain_and_moore,twain,A Couple Of Poems By Twain And Moore,175,sketch,1875,3189,16.57,16.57,twain/twain_a_couple_of_poems_by_twain_and_moore.txt
+twain_a_curious_dream,twain,A Curious Dream,3587,sketch,1875,3189,1.51,1.78,twain/twain_a_curious_dream.txt
+twain_a_curious_pleasure_excursion,twain,A Curious Pleasure Excursion,1566,sketch,1875,3189,5.78,6.68,twain/twain_a_curious_pleasure_excursion.txt
+twain_a_fashion_item,twain,A Fashion Item,261,sketch,1875,3189,4.21,3.07,twain/twain_a_fashion_item.txt
+twain_a_fine_old_man,twain,A Fine Old Man,1122,sketch,1875,3189,7.03,6.32,twain/twain_a_fine_old_man.txt
+twain_a_ghost_story,twain,A Ghost Story,2423,sketch,1875,3189,1.24,1.57,twain/twain_a_ghost_story.txt
+twain_a_medieval_romance,twain,A Medieval Romance,2614,sketch,1875,3189,6.64,6.68,twain/twain_a_medieval_romance.txt
+twain_a_mysterious_visit,twain,A Mysterious Visit,1797,sketch,1875,3189,2.39,2.11,twain/twain_a_mysterious_visit.txt
+twain_a_new_crime,twain,A New Crime,1660,sketch,1875,3189,2.53,3.31,twain/twain_a_new_crime.txt
+twain_a_true_story,twain,A True Story,2123,sketch,1875,3189,4.78,5.2,twain/twain_a_true_story.txt
+twain_about_barbers,twain,About Barbers,1571,sketch,1875,3189,1.53,2.17,twain/twain_about_barbers.txt
+twain_after_dinner_speech,twain,After-Dinner Speech,885,sketch,1875,3189,5.89,5.89,twain/twain_after_dinner_speech.txt
+twain_after_jenkins,twain,“After” Jenkins,307,sketch,1875,3189,8.12,6.17,twain/twain_after_jenkins.txt
+twain_answers_to_correspondents,twain,Answers To Correspondents,3449,sketch,1875,3189,4.25,4.11,twain/twain_answers_to_correspondents.txt
+twain_aurelia_s_unfortunate_young_man,twain,Aurelia's Unfortunate Young Man,1089,sketch,1875,3189,3.03,3.21,twain/twain_aurelia_s_unfortunate_young_man.txt
+twain_cannibalism_in_the_cars,twain,Cannibalism In The Cars,3233,sketch,1875,3189,7.54,7.23,twain/twain_cannibalism_in_the_cars.txt
+twain_concerning_chambermaids,twain,Concerning Chambermaids,770,sketch,1875,3189,0.39,0.78,twain/twain_concerning_chambermaids.txt
+twain_curing_a_cold,twain,Curing A Cold,1679,sketch,1875,3189,2.2,2.14,twain/twain_curing_a_cold.txt
+twain_disgraceful_persecution_of_a_boy,twain,Disgraceful Persecution Of A Boy,1303,sketch,1875,3189,6.37,6.75,twain/twain_disgraceful_persecution_of_a_boy.txt
+twain_experience_of_the_mcwilliamses_with_membranous_croup,twain,Experience Of The Mcwilliamses With Membranous Croup,2421,sketch,1875,3189,3.31,3.55,twain/twain_experience_of_the_mcwilliamses_with_membranous_croup.txt
+twain_first_interview_with_artemus_ward,twain,First Interview With Artemus Ward,1224,sketch,1875,3189,2.2,1.88,twain/twain_first_interview_with_artemus_ward.txt
+twain_history_repeats_itself,twain,History Repeats Itself,399,sketch,1875,3189,3.98,2.74,twain/twain_history_repeats_itself.txt
+twain_honored_as_a_curiosity,twain,Honored As A Curiosity,405,sketch,1875,3189,5.93,8.15,twain/twain_honored_as_a_curiosity.txt
+twain_how_i_edited_an_agricultural_paper,twain,How I Edited An Agricultural Paper,2191,sketch,1875,3189,1.41,1.6,twain/twain_how_i_edited_an_agricultural_paper.txt
+twain_how_the_author_was_sold_in_newark,twain,How The Author Was Sold In Newark,563,sketch,1875,3189,1.24,1.95,twain/twain_how_the_author_was_sold_in_newark.txt
+twain_john_chinaman_in_new_york,twain,John Chinaman In New York,528,sketch,1875,3189,3.79,3.41,twain/twain_john_chinaman_in_new_york.txt
+twain_johnny_greer,twain,Johnny Greer,192,sketch,1875,3189,4.52,3.52,twain/twain_johnny_greer.txt
+twain_journalism_in_tennessee,twain,Journalism In Tennessee,2275,sketch,1875,3189,5.18,5.97,twain/twain_journalism_in_tennessee.txt
+twain_lionizing_murderers,twain,Lionizing Murderers,1560,sketch,1875,3189,4.23,4.75,twain/twain_lionizing_murderers.txt
+twain_mr_bloke_s_item,twain,Mr. Bloke's Item,1284,sketch,1875,3189,3.81,3.5,twain/twain_mr_bloke_s_item.txt
+twain_my_bloody_massacre,twain,My Bloody Massacre,1064,sketch,1875,3189,4.51,5.45,twain/twain_my_bloody_massacre.txt
+twain_my_first_literary_venture,twain,My First Literary Venture,820,sketch,1875,3189,3.78,4.14,twain/twain_my_first_literary_venture.txt
+twain_my_late_senatorial_secretaryship,twain,My Late Senatorial Secretaryship,1762,sketch,1875,3189,6.64,7.04,twain/twain_my_late_senatorial_secretaryship.txt
+twain_my_watch,twain,My Watch,1206,sketch,1875,3189,0.83,1.49,twain/twain_my_watch.txt
+twain_niagara,twain,Niagara,2506,sketch,1875,3189,4.74,5.06,twain/twain_niagara.txt
+twain_party_cries_in_ireland,twain,“Party Cries” In Ireland,355,sketch,1875,3189,6.48,5.92,twain/twain_party_cries_in_ireland.txt
+twain_petition_concerning_copyright,twain,Petition Concerning Copyright,256,sketch,1875,3189,14.45,15.23,twain/twain_petition_concerning_copyright.txt
+twain_political_economy,twain,Political Economy,2329,sketch,1875,3189,2.19,2.57,twain/twain_political_economy.txt
+twain_riley_newspaper_correspondent,twain,Riley-Newspaper Correspondent,1374,sketch,1875,3189,3.92,4.06,twain/twain_riley_newspaper_correspondent.txt
+twain_running_for_governor,twain,Running For Governor,1770,sketch,1875,3189,8.75,8.47,twain/twain_running_for_governor.txt
+twain_some_learned_fables_for_good_old_boys_and_girls,twain,"Some Learned Fables, For Good Old Boys And Girls",7297,sketch,1875,3189,5.82,6.64,twain/twain_some_learned_fables_for_good_old_boys_and_girls.txt
+twain_speech_at_the_scottish_banquet_in_london,twain,Speech At The Scottish Banquet In London,987,sketch,1875,3189,10.18,9.78,twain/twain_speech_at_the_scottish_banquet_in_london.txt
+twain_speech_on_accident_insurance,twain,Speech On Accident Insurance,550,sketch,1875,3189,4.17,5.07,twain/twain_speech_on_accident_insurance.txt
+twain_the_capitoline_venus,twain,The Capitoline Venus,1755,sketch,1875,3189,9.18,9.47,twain/twain_the_capitoline_venus.txt
+twain_the_case_of_george_fisher,twain,The Case Of George Fisher,2460,sketch,1875,3189,11.58,12.05,twain/twain_the_case_of_george_fisher.txt
+twain_the_facts_concerning_the_recent_resignation,twain,The Facts Concerning The Recent Resignation,2645,sketch,1875,3189,5.63,6.61,twain/twain_the_facts_concerning_the_recent_resignation.txt
+twain_the_facts_in_the_case_of_the_great_beef_contract,twain,The Facts In The Case Of The Great Beef Contract,2395,sketch,1875,3189,13.01,12.8,twain/twain_the_facts_in_the_case_of_the_great_beef_contract.txt
+twain_the_judges_spirited_woman,twain,The Judges “Spirited Woman”,1360,sketch,1875,3189,2.94,2.87,twain/twain_the_judges_spirited_woman.txt
+twain_the_jumping_frog,twain,The Jumping Frog,7020,sketch,1875,3189,4.28,4.71,twain/twain_the_jumping_frog.txt
+twain_the_killing_of_julius_caesar_localized,twain,The Killing Of Julius Caesar “Localized”,2140,sketch,1875,3189,6.9,7.04,twain/twain_the_killing_of_julius_caesar_localized.txt
+twain_the_late_benjamin_franklin,twain,The Late Benjamin Franklin,1139,sketch,1875,3189,3.33,2.63,twain/twain_the_late_benjamin_franklin.txt
+twain_the_office_bore,twain,The Office Bore,690,sketch,1875,3189,0.87,2.03,twain/twain_the_office_bore.txt
+twain_the_petrified_man,twain,The Petrified Man,1135,sketch,1875,3189,2.99,2.81,twain/twain_the_petrified_man.txt
+twain_the_scriptural_panoramist,twain,The Scriptural Panoramist,927,sketch,1875,3189,3.42,4.71,twain/twain_the_scriptural_panoramist.txt
+twain_the_siamese_twins,twain,The Siamese Twins,1477,sketch,1875,3189,4.2,3.99,twain/twain_the_siamese_twins.txt
+twain_the_story_of_the_bad_little_boy,twain,The Story Of The Bad Little Boy,1347,sketch,1875,3189,4.75,3.64,twain/twain_the_story_of_the_bad_little_boy.txt
+twain_the_story_of_the_good_little_boy,twain,The Story Of The Good Little Boy,1884,sketch,1875,3189,3.02,2.86,twain/twain_the_story_of_the_good_little_boy.txt
+twain_the_undertaker_s_chat,twain,The Undertaker's Chat,898,sketch,1875,3189,1.0,1.0,twain/twain_the_undertaker_s_chat.txt
+twain_to_raise_poultry,twain,To Raise Poultry,978,sketch,1875,3189,2.55,2.86,twain/twain_to_raise_poultry.txt
+wilde_happy_prince_the_devoted_friend,wilde_happy_prince,The Devoted Friend,4334,fairy_tale,1888,30120,4.67,5.42,wilde_happy_prince/wilde_happy_prince_the_devoted_friend.txt
+wilde_happy_prince_the_happy_prince,wilde_happy_prince,The Happy Prince,3478,fairy_tale,1888,30120,7.17,7.46,wilde_happy_prince/wilde_happy_prince_the_happy_prince.txt
+wilde_happy_prince_the_nightingale_and_the_rose,wilde_happy_prince,The Nightingale and the Rose,2329,fairy_tale,1888,30120,4.0,4.56,wilde_happy_prince/wilde_happy_prince_the_nightingale_and_the_rose.txt
+wilde_happy_prince_the_remarkable_rocket,wilde_happy_prince,The Remarkable Rocket,4372,fairy_tale,1888,30120,6.04,6.18,wilde_happy_prince/wilde_happy_prince_the_remarkable_rocket.txt
+wilde_happy_prince_the_selfish_giant,wilde_happy_prince,The Selfish Giant,1657,fairy_tale,1888,30120,4.54,4.3,wilde_happy_prince/wilde_happy_prince_the_selfish_giant.txt

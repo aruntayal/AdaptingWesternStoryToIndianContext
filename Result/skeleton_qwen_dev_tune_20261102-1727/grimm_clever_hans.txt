@@ -1,0 +1,29 @@
+CHARACTERS:
+- Hans (C1): a young man who repeatedly misuses advice; mother of the mother; person he visits who gives him gifts of Gretel. Arc: begins as naive and literal-minded; fails to learn from repeated mistakes despite feedback; ends unchanged but suffers consequences
+- the mother (C2): Hans's caregiver who gives corrective advice; son of Hans. Arc: repeatedly tries to guide Hans; becomes increasingly frustrated; ends resigned to his behavior
+- Gretel (C3): a person who gives gifts to Hans; acquaintance who gives him items of Hans. Arc: begins generous and friendly; becomes offended and leaves after being mistreated
+EVENTS:
+- E1 [grimm_clever_hans_01] Hans tells his mother he is going to visit Gretel.
+- E2 [grimm_clever_hans_01] Gretel gives Hans a needle as a gift. (because of E1)
+- E3 [grimm_clever_hans_01] Hans sticks the needle into a hay-cart and loses it. (because of E2)
+- E4 [grimm_clever_hans_01] Hans returns home and his mother tells him he should have kept the needle in his sleeve. (because of E3)
+- E5 [grimm_clever_hans_01] Hans visits Gretel again and receives a knife. (because of E4)
+- E6 [grimm_clever_hans_01] Hans puts the knife in his sleeve, damaging it and nearly harming himself. (because of E5)
+- E7 [grimm_clever_hans_01] Hans returns home and his mother tells him he should have put the knife in his pocket. (because of E6)
+- E8 [grimm_clever_hans_02] Hans visits Gretel again and receives a young goat. (because of E7)
+- E9 [grimm_clever_hans_02] Hans puts the goat in his pocket, causing it to suffocate. (because of E8)
+- E10 [grimm_clever_hans_02] Hans returns home and his mother tells him he should have tied the goat with a rope. (because of E9)
+- E11 [grimm_clever_hans_02] Hans visits Gretel again and receives a piece of bacon. (because of E10)
+- E12 [grimm_clever_hans_02] Hans drags the bacon behind him on a rope, and dogs eat it. (because of E11)
+- E13 [grimm_clever_hans_02] Hans returns home and his mother tells him he should have carried the bacon on his head. (because of E12)
+- E14 [grimm_clever_hans_03] Hans visits Gretel again and receives a calf. (because of E13)
+- E15 [grimm_clever_hans_03] Hans carries the calf on his head, and it kicks him. (because of E14)
+- E16 [grimm_clever_hans_03] Hans returns home and his mother tells him he should have led the calf to a stall. (because of E15)
+- E17 [grimm_clever_hans_03] Hans visits Gretel again, and she agrees to go with him. (because of E16)
+- E18 [grimm_clever_hans_03] Hans ties Gretel to a rack and leaves her there with grass. (because of E17)
+- E19 [grimm_clever_hans_03] Hans throws animal eyes at Gretel’s face, mistaking it for proper treatment. (because of E18)
+- E20 [grimm_clever_hans_03] Gretel becomes angry, frees herself, and leaves, ending the relationship. (because of E19)
+CONFLICT: Hans repeatedly fails to understand how to properly handle gifts and relationships, despite receiving corrective feedback.
+RESOLUTION: Gretel, after being mistreated, leaves and refuses to be with Hans.
+THEME: Literal obedience without understanding leads to failure in social and practical situations.
+TONE: satirical and cautionary, highlighting absurdity through repeated mistakes

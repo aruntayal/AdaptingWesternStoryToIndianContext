@@ -1,0 +1,68 @@
+STORY: saki_clovis_wratislav
+
+== SKELETON ==
+CHARACTERS:
+- Gräfin (C1): a noblewoman, mother of Wratislav; mother of Wratislav. Arc: remains cynical and detached throughout
+- Baroness (C2): a noblewoman, mother of Elsa; mother of Elsa. Arc: shifts from shock to defensiveness about her daughter's actions
+- Wratislav (C3): the youngest son, a disreputable nobleman; son of Gräfin
+- Elsa (C4): the daughter, considered plain and unremarkable; daughter of Baroness
+EVENTS:
+- E1 [saki_clovis_wratislav_01] the Gräfin remarks that her youngest son has not yet married, unlike her elder sons who made poor matches
+- E2 [saki_clovis_wratislav_01] the Baroness claims her daughter said a clever witticism about a political alliance
+- E3 [saki_clovis_wratislav_01] the Gräfin dismisses the witticism as overused and unoriginal (because of E2)
+- E4 [saki_clovis_wratislav_02] the Gräfin suggests a marriage between the daughter and her son (because of E1)
+- E5 [saki_clovis_wratislav_02] the Baroness objects to the match due to the son's bad reputation (because of E4)
+- E6 [saki_clovis_wratislav_02] the Gräfin counters the objection with cynical justifications, not insisting on suitability (because of E5)
+- E7 [saki_clovis_wratislav_02] the Baroness considers the match possible after noting the son's handsomeness and the idea that her daughter might reform him (because of E6)
+- E8 [saki_clovis_wratislav_03] the Gräfin visits the Baroness in a foreign bookseller's shop to report on a meeting between the daughter and the son (because of E7)
+- E9 [saki_clovis_wratislav_03] the Gräfin reports that the son told an inappropriate story about a nun and a mousetrap (because of E8)
+- E10 [saki_clovis_wratislav_03] the Gräfin reports that the daughter repeated the overused witticism about the political alliance (because of E8)
+- E11 [saki_clovis_wratislav_03] the Baroness reveals that her daughter has eloped with the employer's chauffeur
+- E12 [saki_clovis_wratislav_03] the Gräfin reveals that her son fled abroad the previous night (because of E11)
+- E13 [saki_clovis_wratislav_03] the Gräfin implies the son fled to avoid consequences, not because of conscience (because of E12)
+CONFLICT: a proposed marriage between two young nobles is undermined by their flaws and ultimately prevented by their separate acts of evasion
+RESOLUTION: both the daughter and the son avoid the match by fleeing their expected roles—one through elopement, the other through sudden departure abroad
+THEME: the emptiness of social expectations and the futility of attempting to control personal destiny through arranged alliances
+TONE: witty, cynical, and detached, with irony directed at social conventions and character pretensions
+
+== CSIs (19) ==
+scene | span | category | foreignness
+01 | Gräfin | names | 3
+01 | Clovis | names | 3
+01 | Wratislav | names | 3
+01 | Baroness Sophie | names | 3
+01 | Triple Alliance | institutions | 3
+02 | Gräfin | names | 3
+02 | Baroness | names | 3
+02 | Elsa | names | 3
+03 | Gräfin | names | 3
+03 | Baroness Sophie | names | 3
+03 | Graben | names | 3
+03 | Rodenstahls | names | 3
+03 | Toni | names | 3
+03 | English clothes | material_culture | 2
+03 | nun | institutions | 2
+03 | chauffeur | social_culture | 2
+03 | Kolossal | slang_idiom | 3
+03 | Mexico | names | 1
+03 | The English have a proverb, 'Conscience makes cowboys of us all.' | slang_idiom | 3
+
+== PLAN ==
+- Gräfin (Gräfin) -> Begum [localization] (job: noble title indicating high status and social authority)
+- Wratislav (Wratislav) -> Ayaan [localization] (job: name of disreputable noble son)
+- Elsa (Elsa) -> Zohra [localization] (job: name of plain, unremarkable daughter)
+- Clovis: leave out
+- Triple Alliance (Triple Alliance) -> Indo-Pacific Quad [transformation] (job: foreign political reference for witticism)
+- Graben (Graben) -> Civil Lines [localization] (job: foreign bookseller location in city)
+- Rodenstahls (Rodenstahls) -> Khans [localization] (job: aristocratic family hosting meeting)
+- Toni (Toni) -> chowkidar [localization] (job: servant or staff member overhearing story)
+- English clothes (English clothes) -> branded jeans [localization] (job: symbol of modernity and social ease)
+- nun (nun) -> mission school headmistress [transformation] (job: religious figure in scandalous joke)
+- chauffeur (chauffeur) -> driver [localization] (job: lower-class man enabling scandalous elopement)
+- Kolossal (Kolossal) -> Wah! [transformation] (job: exclamation of ironic approval)
+- Mexico (Mexico) -> Dubai [localization] (job: distant, exotic escape destination)
+- Conscience makes cowboys (The English have a proverb, 'Conscience makes cowboys of us all.') -> Guilt sends boys abroad [transformation] (job: mock proverb justifying flight)
+- Christian: leave out
+- Providence (Providence) -> taqdeer [transformation] (job: ironic reference to fate or divine will)
+- Ugh (Ugh) -> Arre! [transformation] (job: interjection of disdain or distaste)
+- Baroness Sophie: keep

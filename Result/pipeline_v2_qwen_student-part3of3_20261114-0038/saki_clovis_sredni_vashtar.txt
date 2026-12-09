@@ -1,0 +1,82 @@
+STORY: saki_clovis_sredni_vashtar
+
+== SKELETON ==
+CHARACTERS:
+- Conradin (C1): the sickly boy; ward of Mrs. de Ropp. Arc: transforms from passive suffering to quiet triumph through imagined power and ultimate retribution
+- Mrs. de Ropp (C2): the guardian; guardian of Conradin
+EVENTS:
+- E1 [saki_clovis_sredni_vashtar_01] the doctor pronounces that the boy will not live another five years
+- E2 [saki_clovis_sredni_vashtar_01] the guardian enforces restrictions on the boy for his supposed good (because of E1)
+- E3 [saki_clovis_sredni_vashtar_02] the boy finds refuge in a disused tool-shed (because of E2)
+- E4 [saki_clovis_sredni_vashtar_02] the boy keeps a hen and a ferret in the shed (because of E3)
+- E5 [saki_clovis_sredni_vashtar_02] the boy invents a god named Sredni Vashtar and worships the ferret as a divine being (because of E4)
+- E6 [saki_clovis_sredni_vashtar_03] the guardian sells and removes the hen (because of E4)
+- E7 [saki_clovis_sredni_vashtar_03] the boy silently grieves and begins to pray to Sredni Vashtar for a boon (because of E6)
+- E8 [saki_clovis_sredni_vashtar_04] the guardian discovers the locked hutch and threatens to remove its contents (because of E7)
+- E9 [saki_clovis_sredni_vashtar_05] the guardian finds the key and goes to open the hutch (because of E8)
+- E10 [saki_clovis_sredni_vashtar_05] the boy prays one final time to Sredni Vashtar as the guardian enters the shed (because of E9)
+- E11 [saki_clovis_sredni_vashtar_05] the boy chants the hymn of Sredni Vashtar in defiance (because of E10)
+- E12 [saki_clovis_sredni_vashtar_06] the boy sees the shed door remain ajar for an unusually long time (because of E11)
+- E13 [saki_clovis_sredni_vashtar_06] the boy begins to hope as minutes pass without the guardian emerging (because of E12)
+- E14 [saki_clovis_sredni_vashtar_06] a ferret emerges from the shed with blood on its fur (because of E13)
+- E15 [saki_clovis_sredni_vashtar_07] the maid asks where the guardian is (because of E14)
+- E16 [saki_clovis_sredni_vashtar_07] the boy calmly makes himself a piece of toast (because of E15)
+- E17 [saki_clovis_sredni_vashtar_07] the household reacts with panic and grief to a death (because of E14)
+- E18 [saki_clovis_sredni_vashtar_07] the boy eats his toast slowly, showing quiet satisfaction (because of E17)
+CONFLICT: a powerless boy resists a domineering guardian through a secret religion centered on a ferret, culminating in a wish for retribution.
+RESOLUTION: the guardian is killed by the ferret, and the boy silently acknowledges his victory.
+THEME: the triumph of imagination and repressed will over oppressive authority.
+TONE: darkly ironic, restrained, and quietly triumphant.
+
+== CSIs (25) ==
+scene | span | category | foreignness
+01 | Conradin | names | 3
+01 | Mrs. de Ropp | names | 3
+02 | Houdan hen | ecology | 3
+02 | polecat-ferret | ecology | 3
+02 | butcher-boy | names | 3
+02 | Sredni Vashtar | names | 3
+02 | church | institutions | 2
+02 | House of Rimmon | institutions | 3
+02 | Thursday | festivals_rituals | 2
+03 | nutmeg | material_culture | 2
+03 | ten shillings | currency_units | 3
+03 | Anabaptist | institutions | 3
+03 | Mrs. de Ropp | names | 3
+03 | toast | material_culture | 2
+04 | Mrs. de Ropp | names | 3
+04 | guinea-pigs | ecology | 3
+05 | Mrs. de Ropp | names | 3
+06 | starlings | ecology | 3
+06 | brook | ecology | 2
+06 | plank bridge | material_culture | 2
+06 | sour-faced maid | names | 2
+07 | toasting-fork | material_culture | 3
+07 | sideboard | material_culture | 2
+07 | butter | material_culture | 1
+07 | much butter | social_norms | 2
+
+== PLAN ==
+- Conradin (Conradin) -> Arvind [localization] (job: name of the sickly boy)
+- Mrs. de Ropp (Mrs. de Ropp) -> Maiya [localization] (job: name of the domineering guardian)
+- Houdan hen (Houdan hen) -> desi murgi [localization] (job: beloved pet bird, symbol of freedom)
+- polecat-ferret (polecat-ferret) -> neelgai [localization] (job: secretly worshipped animal, divine avatar)
+- butcher-boy (butcher-boy) -> khalasi [localization] (job: helps bring the animal into the shed)
+- Sredni Vashtar: keep
+- church (church) -> temple [localization] (job: institution of imposed religion)
+- House of Rimmon (House of Rimmon) -> temple of Kali [transformation] (job: symbol of alien religious space)
+- Thursday (Thursday) -> Tuesday [localization] (job: fixed day of secret ritual)
+- nutmeg (nutmeg) -> jaiphal [localization] (job: stolen spice used in ritual offering)
+- shilling (ten shillings) -> fifty rupees [localization] (job: currency representing saved value)
+- Anabaptist (Anabaptist) -> strict Kayastha matron [transformation] (job: label for guardian's rigid beliefs)
+- toast (toast) -> buttered paratha [localization] (job: forbidden luxury, symbol of defiance)
+- starlings (starlings) -> maina [localization] (job: birds observed during anxious wait)
+- brook (brook) -> nal [localization] (job: natural water feature in garden)
+- plank bridge (plank bridge) -> kacha pul [localization] (job: crossing over brook, part of escape route)
+- toasting-fork (toasting-fork) -> tawa [localization] (job: tool for making forbidden food)
+- sideboard (sideboard) -> almirah [localization] (job: furniture storing kitchen tools)
+- butter (butter) -> makhan [localization] (job: rich ingredient, symbol of indulgence)
+- eating with much butter (much butter) -> with generous makhan [localization] (job: act of quiet triumph and indulgence)
+- Heaven: keep
+- maid: keep
+- guinea-pig: keep

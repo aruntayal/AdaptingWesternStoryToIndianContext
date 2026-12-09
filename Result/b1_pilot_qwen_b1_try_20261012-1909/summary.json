@@ -1,0 +1,17 @@
+{
+ "label": "pilot_qwen_b1_try",
+ "model": "openrouter/qwen/qwen3-235b-a22b-2507",
+ "prompt": "b1",
+ "items": 2,
+ "examples": [
+  "grimm_the_old_man_and_his_grandson",
+  "andersen_the_real_princess",
+  "synthetic_b1_garage_sale",
+  "synthetic_b1_thanksgiving"
+ ],
+ "examples_approved": false,
+ "cost_usd": 0.0,
+ "mean_length_ratio": 0.836,
+ "title_missing": 0,
+ "hit_token_cap": 0
+}

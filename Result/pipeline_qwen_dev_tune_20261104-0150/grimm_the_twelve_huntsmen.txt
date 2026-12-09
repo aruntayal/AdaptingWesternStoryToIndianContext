@@ -1,0 +1,57 @@
+STORY: grimm_the_twelve_huntsmen
+
+== SKELETON ==
+CHARACTERS:
+- the prince (C1): the king's son; betrothed lover of the king's daughter. Arc: learns the truth about his first love and chooses her over duty
+- the king's daughter (C2): the prince's first betrothed; betrothed lover of the prince; father of the father. Arc: takes bold action to reunite with her lost love and succeeds through courage and loyalty
+- the father (C3): king of a kingdom; daughter of the king's daughter
+- the other king's daughter (C4): the bride chosen by the dying king; arranged bride of the prince
+- the lion (C5): the king's animal with special knowledge. Arc: is proven truthful and regains favor
+- the servant (C6): a helpful court servant; ally of the king's daughter
+- the eleven girls (C7): companions of the king's daughter; companions of the king's daughter
+EVENTS:
+- E1 [grimm_the_twelve_huntsmen_01] The prince is called away from his beloved when his father falls gravely ill.
+- E2 [grimm_the_twelve_huntsmen_01] The dying king demands his son promise to marry a certain princess, and the prince agrees in distress. (because of E1)
+- E3 [grimm_the_twelve_huntsmen_01] The king dies, and the prince becomes king. (because of E2)
+- E4 [grimm_the_twelve_huntsmen_01] The new king arranges to marry the princess his father chose. (because of E3)
+- E5 [grimm_the_twelve_huntsmen_01] The king's first betrothed hears of the marriage and is heartbroken. (because of E4)
+- E6 [grimm_the_twelve_huntsmen_01] The king's daughter asks her father for eleven look-alike girls, which he provides. (because of E5)
+- E7 [grimm_the_twelve_huntsmen_02] The king's daughter and the eleven girls dress as huntsmen and go to the king's court. (because of E6)
+- E8 [grimm_the_twelve_huntsmen_02] The king hires them as his twelve huntsmen, not recognizing the woman he once loved. (because of E7)
+- E9 [grimm_the_twelve_huntsmen_02] The lion claims the huntsmen are actually girls and suggests a test with peas. (because of E8)
+- E10 [grimm_the_twelve_huntsmen_02] The king spreads peas in the antechamber to test the huntsmen's steps. (because of E9)
+- E11 [grimm_the_twelve_huntsmen_03] A servant warns the huntsmen about the test, and they walk firmly to hide their identity. (because of E10)
+- E12 [grimm_the_twelve_huntsmen_03] The lion proposes a second test with spinning-wheels to reveal feminine interests. (because of E11)
+- E13 [grimm_the_twelve_huntsmen_03] The king places spinning-wheels in the antechamber. (because of E12)
+- E14 [grimm_the_twelve_huntsmen_03] The servant warns the huntsmen again, and they resist looking at the spinning-wheels. (because of E13)
+- E15 [grimm_the_twelve_huntsmen_04] The king continues to trust the huntsmen, doubting the lion's claims. (because of E14)
+- E16 [grimm_the_twelve_huntsmen_04] While hunting, news arrives that the arranged bride is approaching. (because of E4)
+- E17 [grimm_the_twelve_huntsmen_04] The true bride faints upon hearing the news, drawing the king's attention. (because of E16)
+- E18 [grimm_the_twelve_huntsmen_04] The king removes the huntsman's glove, sees the ring, and recognizes his first love. (because of E17)
+- E19 [grimm_the_twelve_huntsmen_04] The king sends the arranged bride away and declares his true love for the first betrothed. (because of E18)
+- E20 [grimm_the_twelve_huntsmen_04] The king marries his first betrothed, and the lion is restored to favor. (because of E19)
+CONFLICT: The king must choose between a promise made under pressure and his true love, while the woman he loves hides her identity to stay near him.
+RESOLUTION: The king discovers the truth and chooses his first love, rejecting the arranged marriage.
+THEME: True love endures separation and deception, and honesty ultimately prevails.
+TONE: Fairy tale with elements of wonder, tension, and emotional resolution.
+
+== CSIs (8) ==
+scene | span | category | foreignness
+01 | king’s son | institutions | 2
+01 | king | institutions | 2
+01 | king’s daughter | institutions | 2
+02 | lion | ecology | 1
+02 | ante-chamber | material_culture | 3
+02 | peas | ecology | 2
+03 | spinning-wheels | material_culture | 1
+04 | glove | material_culture | 2
+
+== PLAN ==
+- king’s son: keep
+- king: keep
+- king’s daughter: keep
+- lion: keep
+- ante-chamber (ante-chamber) -> divan-khana antarala [localization]
+- peas (peas) -> tur dal [localization]
+- spinning-wheels (spinning-wheels) -> charkha [localization]
+- glove (glove) -> moli mittai [localization]

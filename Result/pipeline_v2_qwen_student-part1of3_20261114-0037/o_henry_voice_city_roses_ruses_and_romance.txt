@@ -1,0 +1,140 @@
+STORY: o_henry_voice_city_roses_ruses_and_romance
+
+== SKELETON ==
+CHARACTERS:
+- Ravenel (C1): the poet. Arc: from cynic about romance to believer, then disillusioned
+- Sammy Brown (C2): the broker's clerk; fiancé of the young woman. Arc: remains unchanged, practical and modern
+- the young woman (C3): the young woman in the window; fiancée of Sammy Brown
+EVENTS:
+- E1 [o_henry_voice_city_roses_ruses_and_romance_01] the poet throws down a magazine and declares romance dead
+- E2 [o_henry_voice_city_roses_ruses_and_romance_03] the poet reads his published poem about four roses to the broker's clerk (because of E1)
+- E3 [o_henry_voice_city_roses_ruses_and_romance_04] the poet sees the young woman in the window for the first time while she is leaning in flowing white and singing (because of E1)
+- E4 [o_henry_voice_city_roses_ruses_and_romance_05] the poet sees four roses placed in the window and believes they are a romantic message meant for him (because of E3)
+- E5 [o_henry_voice_city_roses_ruses_and_romance_05] the poet uses opera glasses to see a nutmeg geranium beside the roses and looks up its meaning (because of E4)
+- E6 [o_henry_voice_city_roses_ruses_and_romance_06] the broker's clerk arrives and explains that the roses and geranium are signals for a secret meeting with his fiancée (because of E4, E5)
+- E7 [o_henry_voice_city_roses_ruses_and_romance_06] the broker's clerk reveals that the young woman in the window is his fiancée and the signals are for their rendezvous (because of E6)
+- E8 [o_henry_voice_city_roses_ruses_and_romance_06] the poet realizes his romantic interpretation was mistaken and his illusion is shattered (because of E7)
+CONFLICT: the poet believes a romantic message has been sent to him through floral symbols, but it is actually a practical signal between a couple in secret
+RESOLUTION: the misunderstanding is revealed when the broker's clerk explains the true meaning of the flowers
+THEME: the persistence of romantic illusion in a modern, practical world
+TONE: ironic and gently mocking, with a touch of wistfulness
+
+== CSIs (56) ==
+scene | span | category | foreignness
+01 | Ravenel | names | 2
+01 | Sammy Brown | names | 2
+01 | broker's clerk | social_culture | 2
+01 | Poe | names | 2
+01 | Lowell | names | 2
+01 | Whitman | names | 2
+01 | Bret Harte | names | 2
+01 | Du Maurier | names | 2
+01 | Lanier | names | 2
+01 | stokers and coal bunkers | material_culture | 3
+01 | battleships | material_culture | 2
+01 | liverwurst | material_culture | 3
+01 | Standard Preferred International Baking Powder | material_culture | 3
+01 | Wall Street | names | 2
+01 | Cupid | names | 2
+01 | Chauffeur | social_culture | 2
+01 | garage | material_culture | 2
+01 | automobile | material_culture | 2
+01 | naval strategy | institutions | 2
+01 | Spanish Armada | names | 3
+01 | Staten Island ferry-boats | material_culture | 3
+01 | Fifth Avenue | names | 2
+01 | Street-Cleaning Department | institutions | 3
+01 | Congress | institutions | 2
+02 | leather armchair | material_culture | 2
+02 | apartment | material_culture | 2
+02 | apartment-house | material_culture | 2
+02 | mansion | material_culture | 2
+02 | drawbridge | material_culture | 3
+02 | chivalry | social_norms | 3
+02 | poet's club | institutions | 3
+02 | ticker | material_culture | 3
+02 | equine | social_culture | 2
+02 | batting scores | social_culture | 2
+02 | pink edition | slang_idiom | 3
+03 | Wall Street | names | 2
+03 | woman's club | institutions | 3
+03 | crackerjack | slang_idiom | 3
+03 | terminal facilities | slang_idiom | 3
+04 | roofless farce comedy | social_culture | 3
+04 | cabs | material_culture | 2
+04 | electric cars | material_culture | 3
+04 | Capulets | names | 2
+04 | ogre | social_norms | 2
+04 | knight | social_norms | 2
+04 | sword | material_culture | 2
+04 | lance | material_culture | 2
+04 | lute | material_culture | 3
+05 | opera-glasses | material_culture | 3
+05 | The Language of Flowers | material_culture | 3
+05 | Nutmeg--I expect a meeting | material_culture | 3
+06 | horseshoe pin | material_culture | 3
+06 | By grabs | slang_idiom | 3
+06 | Edith | names | 2
+06 | Broadway | names | 2
+06 | Twenty-third | names | 2
+
+== PLAN ==
+- Ravenel (Ravenel) -> Arvind [localization] (job: name of the poet, used throughout)
+- Sammy Brown (Sammy Brown) -> Amitabh [localization] (job: name of the broker's clerk)
+- Poe (Poe) -> Premchand [localization] (job: famous poet cited as literary standard)
+- Lowell (Lowell) -> Maithili Sharan Gupt [localization] (job: famous poet cited as literary standard)
+- Whitman (Whitman) -> Harivansh Rai Bachchan [localization] (job: famous poet cited as literary standard)
+- Bret Harte (Bret Harte) -> Suryakant Tripathi Nirala [localization] (job: famous poet cited as literary standard)
+- Du Maurier (Du Maurier) -> Phanishwarnath Renu [localization] (job: famous writer cited as literary standard)
+- Lanier (Lanier) -> Jaishankar Prasad [localization] (job: famous poet cited as literary standard)
+- coal bunkers (stokers and coal bunkers) -> brick kilns [localization] (job: industrial topic in magazine, symbol of dull content)
+- battleships (battleships) -> border outposts [localization] (job: military topic in magazine)
+- liverwurst (liverwurst) -> papad [localization] (job: odd food topic in magazine)
+- baking powder (Standard Preferred International Baking Powder) -> sattu [localization] (job: commercial food product in magazine story)
+- Wall Street (Wall Street) -> Dalal Street [localization] (job: financial hub, symbol of commerce)
+- Cupid (Cupid) -> Kamadeva [localization] (job: symbol of romance in magazine title)
+- chauffeur (Chauffeur) -> taxi driver [localization] (job: modern job in romantic title)
+- garage (garage) -> auto repair shop [localization] (job: modern place in city life)
+- automobile: keep
+- naval strategy (naval strategy) -> border security [localization] (job: serious military topic in magazine)
+- Spanish Armada (Spanish Armada) -> 1857 Rebellion [localization] (job: historical military reference)
+- ferry-boats (Staten Island ferry-boats) -> Ganga ferries [localization] (job: transport in city)
+- Fifth Avenue (Fifth Avenue) -> Cantonment Road [localization] (job: prestigious urban street)
+- Street-Cleaning Department (Street-Cleaning Department) -> Nagar Nigam [localization] (job: municipal service, bureaucratic topic)
+- Congress (Congress) -> elections [localization] (job: political institution in satire)
+- armchair (leather armchair) -> wooden chair [localization] (job: furniture where clerk sits)
+- apartment (apartment) -> flat [localization] (job: poet's residence)
+- apartment-house (apartment-house) -> residential block [localization] (job: modern building opposite garden)
+- mansion (mansion) -> haveli [localization] (job: old house with garden)
+- drawbridge (drawbridge) -> fort gate [transformation] (job: medieval image in poet's fantasy)
+- chivalry (chivalry) -> veer ras [localization] (job: romantic ideal in poet's mind)
+- poet's club (poet's club) -> kavi sammelan [localization] (job: literary society the clerk is excluded from)
+- ticker (ticker) -> stock ticker app [localization] (job: financial news device clerk follows)
+- equine (equine) -> horse racing [localization] (job: topic of interest to clerk)
+- batting scores (batting scores) -> cricket scores [localization] (job: sports topic clerk follows)
+- pink edition (pink edition) -> sports supplement [localization] (job: slang for sports news)
+- woman's club (woman's club) -> mahila mandal [localization] (job: social institution in satire)
+- crackerjack (crackerjack) -> top class [localization] (job: slang for excellent poem)
+- terminal facilities (terminal facilities) -> line breaks [transformation] (job: joke about poem structure)
+- farce comedy (roofless farce comedy) -> nautanki [localization] (job: popular entertainment clerk whistles)
+- cabs (cabs) -> auto-rickshaws [localization] (job: noisy city transport)
+- electric cars (electric cars) -> e-rickshaws [localization] (job: modern city transport noise)
+- Capulets (Capulets) -> Shiva Parvati [localization] (job: romantic literary reference)
+- ogre (ogre) -> rakshasa [localization] (job: fantasy villain in poet's mind)
+- knight (knight) -> warrior [localization] (job: romantic self-image of poet)
+- sword (sword) -> talwar [localization] (job: weapon of knight)
+- lance (lance) -> barchhi [localization] (job: weapon of knight)
+- lute (lute) -> veena [localization] (job: romantic musical instrument)
+- opera-glasses (opera-glasses) -> binoculars [localization] (job: device to spy on window)
+- Language of Flowers (The Language of Flowers; Nutmeg--I expect a meeting) -> floral symbolism [localization] (job: book used to interpret flower meaning)
+- horseshoe pin (horseshoe pin) -> brass cufflinks [localization] (job: dandy accessory of clerk)
+- By grabs (By grabs) -> Arre yaar [localization] (job: exclamation of surprise)
+- Edith (Edith) -> Pooja [localization] (job: name of clerk's fiancée)
+- Broadway (Broadway) -> Godowlia [localization] (job: famous street in rendezvous code)
+- Twenty-third (Twenty-third) -> Clock Tower [localization] (job: street in rendezvous code)
+- Achilles (Achilles) -> Arjuna [localization] (job: heroic comparison for poet)
+- Browns (Browns) -> Khans [localization] (job: clerk's family name, social status)
+- President (President) -> Chief Minister [localization] (job: political figure in magazine)
+- Ravvy (Ravvy) -> Arvu [localization] (job: nickname for poet)
+- broker's clerk: keep
+- Philistine: keep

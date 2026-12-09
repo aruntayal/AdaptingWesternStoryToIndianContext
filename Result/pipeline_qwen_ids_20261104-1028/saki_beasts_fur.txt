@@ -1,0 +1,100 @@
+STORY: saki_beasts_fur
+
+== SKELETON ==
+CHARACTERS:
+- Suzanne (C1): a young woman expecting a birthday present from a wealthy relative; friend of Eleanor; cousin of Bertram. Arc: begins hopeful and calculating, ends disappointed and resentful
+- Eleanor (C2): Suzanne's friend; friend of Suzanne. Arc: begins helpful, shifts to manipulative, ends satisfied with her gain
+- Bertram (C3): a wealthy distant relative; cousin of Suzanne
+EVENTS:
+- E1 [saki_beasts_fur_01] Suzanne expresses anxiety about what to request from her wealthy cousin for her upcoming birthday.
+- E2 [saki_beasts_fur_01] Suzanne considers asking for a small item but worries it would be too modest given her cousin's wealth. (because of E1)
+- E3 [saki_beasts_fur_02] Eleanor warns that wealthy people may have limited ideas about gift-giving. (because of E2)
+- E4 [saki_beasts_fur_02] Suzanne reveals she most desires fur clothing, which she cannot afford. (because of E3)
+- E5 [saki_beasts_fur_03] Eleanor suggests arranging a chance meeting with Bertram near a store selling furs. (because of E4)
+- E6 [saki_beasts_fur_03] Suzanne and Eleanor plan to guide Bertram past the fur department during his daily walk. (because of E5)
+- E7 [saki_beasts_fur_04] Eleanor asks Suzanne to cover for her at a social event so she can talk to someone she likes. (because of E6)
+- E8 [saki_beasts_fur_04] Suzanne refuses to help Eleanor, prioritizing her own comfort over Eleanor's request. (because of E7)
+- E9 [saki_beasts_fur_04] Suzanne, Eleanor, and Bertram meet and enter the store together. (because of E6)
+- E10 [saki_beasts_fur_05] Eleanor tells Bertram that Suzanne would like a fan for her birthday. (because of E9)
+- E11 [saki_beasts_fur_05] Eleanor shares a personal story about missing out on a fur gift, making her desire seem poignant. (because of E10)
+- E12 [saki_beasts_fur_05] Eleanor directs Bertram to the fan counter, suggesting a suitable gift for Suzanne. (because of E11)
+- E13 [saki_beasts_fur_06] Suzanne loses track of Bertram in the crowded store and fails to guide him to the furs. (because of E12)
+- E14 [saki_beasts_fur_06] Suzanne and Eleanor fail to find Bertram and abandon their plan. (because of E13)
+- E15 [saki_beasts_fur_06] Suzanne receives a fan from Bertram, not the fur she wanted. (because of E12)
+- E16 [saki_beasts_fur_06] Eleanor reveals that Bertram gave her a silver-fox stole. (because of E15)
+- E17 [saki_beasts_fur_06] Suzanne realizes Bertram was directed to Eleanor's address and suspects betrayal. (because of E16)
+- E18 [saki_beasts_fur_06] The friendship between Suzanne and Eleanor becomes strained. (because of E17)
+CONFLICT: Suzanne wants a valuable gift from her wealthy cousin but is undermined by her friend Eleanor, who manipulates the situation to benefit herself.
+RESOLUTION: Eleanor successfully receives a valuable fur stole from Bertram, while Suzanne gets only a fan, leading to a breakdown in their friendship.
+THEME: Appearances and manipulation can lead to unintended consequences in relationships.
+TONE: ironic and subtly critical of social ambition and friendship
+
+== CSIs (36) ==
+scene | span | category | foreignness
+01 | Eleanor | names | 1
+01 | Suzanne | names | 1
+01 | Bertram Kneyght | names | 1
+01 | England | names | 1
+01 | the Argentine | names | 2
+01 | Kensington | names | 2
+01 | thirty-six shillings | currency_units | 3
+01 | thirty-six pounds | currency_units | 3
+01 | a bunch of violets | material_culture | 2
+02 | Davos | names | 2
+02 | Russians | names | 1
+02 | sables | material_culture | 3
+03 | Goliath and Mastodon’s | names | 2
+03 | his club | institutions | 2
+03 | twenty to three | currency_units | 1
+04 | Eleanor | names | 1
+04 | Adela | names | 1
+04 | the aunts | social_norms | 2
+04 | bridge | social_culture | 2
+04 | three-pence | currency_units | 3
+04 | Harry Scarisbrooke | names | 1
+04 | nine-fifteen | currency_units | 1
+04 | plate-glass doors | material_culture | 2
+05 | Eleanor | names | 1
+05 | Bertram Kneyght | names | 1
+05 | Wednesday next | festival_rituals | 1
+05 | silver-fox stole | material_culture | 3
+05 | fan | material_culture | 2
+05 | Davos | names | 2
+05 | legacy | institutions | 2
+06 | Eleanor | names | 1
+06 | Suzanne | names | 1
+06 | tea | material_culture | 2
+06 | photograph frame | material_culture | 2
+06 | telephone | material_culture | 1
+06 | ’phone | slang_idiom | 2
+
+== PLAN ==
+- Eleanor (Eleanor) -> Anjali [localization]
+- Suzanne (Suzanne) -> Sneha [localization]
+- Bertram Kneyght (Bertram Kneyght) -> Basant Agarwal [localization]
+- England: leave out
+- the Argentine: leave out
+- Kensington: leave out
+- shilling (thirty-six shillings) -> rupees [localization]
+- pound (thirty-six pounds) -> thousand rupees [localization]
+- violets (a bunch of violets) -> jasmine garland [localization]
+- Davos: leave out
+- Russians: leave out
+- sables (sables) -> silk brocade shawl [localization]
+- Goliath and Mastodon’s (Goliath and Mastodon’s) -> Kashi Silk House [localization]
+- gentlemen's club (his club) -> business association meeting [transformation]
+- time: keep
+- Adela (Adela) -> Aarti [localization]
+- aunts in household: keep
+- bridge (bridge) -> card game at home [transformation]
+- penny (three-pence) -> rupee coins [localization]
+- Harry Scarisbrooke (Harry Scarisbrooke) -> Harish Malhotra [localization]
+- plate-glass doors (plate-glass doors) -> glass storefront [localization]
+- Wednesday: keep
+- silver-fox stole (silver-fox stole) -> zari-embroidered silk stole [localization]
+- fan (fan) -> hand fan (pankha) [localization]
+- legacy: keep
+- tea (tea) -> benaras tea [localization]
+- photograph frame (photograph frame) -> photo in wooden frame [localization]
+- telephone (telephone) -> mobile phone [localization]
+- ’phone: keep

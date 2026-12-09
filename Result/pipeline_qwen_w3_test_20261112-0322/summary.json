@@ -1,0 +1,12 @@
+{
+ "system": "pipeline",
+ "label": "qwen_w3",
+ "model": "openrouter/qwen/qwen3-235b-a22b-2507",
+ "set": "test",
+ "items": 20,
+ "cost_usd": 0.1871,
+ "mean_length_ratio": 0.983,
+ "mean_targets_present": 0.739,
+ "source_left": 22,
+ "major_problems_left": 0
+}

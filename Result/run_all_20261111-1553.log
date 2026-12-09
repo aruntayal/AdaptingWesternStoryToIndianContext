@@ -1,0 +1,378 @@
+=== 2026-11-11 15:53:52  Src/runZeroShot.py --label qwen --model openrouter/qwen/qwen3-235b-a22b-2507 --set dev_heldout --limit 0 --held-out
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+/mnt/c/Users/Lenovo/Downloads/mtech/latest/StoryAdaptation/Result/zero_shot_qwen_dev_heldout_20261111-1602 {"label": "qwen", "set": "dev_heldout", "model": "openrouter/qwen/qwen3-235b-a22b-2507", "prompt": "b0/v2", "items": 10, "cost_usd": 0.0164, "mean_length_ratio": 0.823, "title_missing": 0, "hit_token_cap": 0}
+--- OK
+=== 2026-11-11 16:02:39  Src/runFewShot.py --label qwen --model openrouter/qwen/qwen3-235b-a22b-2507 --set dev_heldout --limit 0 --held-out
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+/mnt/c/Users/Lenovo/Downloads/mtech/latest/StoryAdaptation/Result/few_shot_qwen_dev_heldout_20261111-1610 {"label": "qwen", "set": "dev_heldout", "system": "few_shot", "model": "openrouter/qwen/qwen3-235b-a22b-2507", "prompt": "b1", "items": 10, "examples": ["grimm_the_old_man_and_his_grandson", "andersen_the_real_princess", "synthetic_b1_garage_sale", "synthetic_b1_thanksgiving"], "examples_approved": true, "cost_usd": 0.0198, "mean_length_ratio": 0.792, "title_missing": 0, "hit_token_cap": 0}
+--- OK
+=== 2026-11-11 16:10:37  Src/runFewShot.py --rules --label qwen --model openrouter/qwen/qwen3-235b-a22b-2507 --set dev_heldout --limit 0 --held-out
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+/mnt/c/Users/Lenovo/Downloads/mtech/latest/StoryAdaptation/Result/few_shot_rules_qwen_dev_heldout_20261111-1618 {"label": "qwen", "set": "dev_heldout", "system": "few_shot_rules", "model": "openrouter/qwen/qwen3-235b-a22b-2507", "prompt": "few_shot_rules/v1", "items": 10, "examples": ["grimm_the_old_man_and_his_grandson", "andersen_the_real_princess", "synthetic_b1_garage_sale", "synthetic_b1_thanksgiving"], "examples_approved": true, "cost_usd": 0.0199, "mean_length_ratio": 0.828, "title_missing": 0, "hit_token_cap": 0}
+--- OK
+=== 2026-11-11 16:18:54  Src/runPipeline.py --system pipeline --label qwen --model openrouter/qwen/qwen3-235b-a22b-2507 --set dev_heldout --limit 0 --held-out
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 1604.97it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+barrie_auld_licht_the_schoolhouse: 56 CSIs, length ratio 0.90, 0 critic rounds, targets present 0.921
+grimm_king_grisly_beard: 14 CSIs, length ratio 1.02, 0 critic rounds, targets present 1.0
+grimm_sweetheart_roland: 17 CSIs, length ratio 0.98, 0 critic rounds, targets present 1.0
+grimm_the_turnip: 26 CSIs, length ratio 0.98, 0 critic rounds, targets present 0.737
+lawson_billy_boils_an_old_mate_of_your_father_s: 77 CSIs, length ratio 0.96, 0 critic rounds, targets present 0.787
+o_henry_the_love_philtre_of_ikey_schoenstein: 49 CSIs, length ratio 0.95, 0 critic rounds, targets present 0.658
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+o_henry_trimmed_lamp_the_pendulum: 77 CSIs, length ratio 0.96, 0 critic rounds, targets present 0.849
+o_henry_voice_city_the_easter_of_the_soul: 62 CSIs, length ratio 1.02, 0 critic rounds, targets present 0.851
+saki_beasts_laura: 31 CSIs, length ratio 0.90, 0 critic rounds, targets present 0.704
+saki_beasts_the_quince_tree: 23 CSIs, length ratio 0.96, 0 critic rounds, targets present 0.7
+{'system': 'pipeline', 'label': 'qwen', 'model': 'openrouter/qwen/qwen3-235b-a22b-2507', 'set': 'dev_heldout', 'items': 10, 'cost_usd': 0.1131, 'mean_length_ratio': 0.963, 'mean_targets_present': 0.821, 'source_left': 17, 'major_problems_left': 0} 
+written /mnt/c/Users/Lenovo/Downloads/mtech/latest/StoryAdaptation/Result/pipeline_qwen_dev_heldout_20261111-1620
+--- OK
+=== 2026-11-11 16:20:34  Src/runPipeline.py --system pipeline_critic --label qwen --model openrouter/qwen/qwen3-235b-a22b-2507 --set dev_heldout --limit 0 --held-out
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6191.96it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+barrie_auld_licht_the_schoolhouse: 56 CSIs, length ratio 0.91, 3 critic rounds, targets present 0.842
+grimm_king_grisly_beard: 14 CSIs, length ratio 1.10, 3 critic rounds, targets present 1.0
+grimm_sweetheart_roland: 17 CSIs, length ratio 0.98, 1 critic rounds, targets present 1.0
+grimm_the_turnip: 26 CSIs, length ratio 0.98, 3 critic rounds, targets present 0.737
+lawson_billy_boils_an_old_mate_of_your_father_s: 77 CSIs, length ratio 0.96, 3 critic rounds, targets present 0.68
+o_henry_the_love_philtre_of_ikey_schoenstein: 49 CSIs, length ratio 0.95, 3 critic rounds, targets present 0.658
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+o_henry_trimmed_lamp_the_pendulum: 77 CSIs, length ratio 0.92, 3 critic rounds, targets present 0.83
+o_henry_voice_city_the_easter_of_the_soul: 62 CSIs, length ratio 0.93, 3 critic rounds, targets present 0.809
+saki_beasts_laura: 31 CSIs, length ratio 1.03, 3 critic rounds, targets present 0.481
+saki_beasts_the_quince_tree: 23 CSIs, length ratio 0.98, 3 critic rounds, targets present 0.55
+{'system': 'pipeline_critic', 'label': 'qwen', 'model': 'openrouter/qwen/qwen3-235b-a22b-2507', 'set': 'dev_heldout', 'items': 10, 'cost_usd': 0.2244, 'mean_length_ratio': 0.975, 'mean_targets_present': 0.759, 'source_left': 16, 'major_problems_left': 67} 
+written /mnt/c/Users/Lenovo/Downloads/mtech/latest/StoryAdaptation/Result/pipeline_critic_qwen_dev_heldout_20261111-1624
+--- OK
+Done. Log: Result/run_all_20261111-1553.log

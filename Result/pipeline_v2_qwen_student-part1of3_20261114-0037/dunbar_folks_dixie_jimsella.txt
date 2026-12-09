@@ -1,0 +1,96 @@
+STORY: dunbar_folks_dixie_jimsella
+
+== SKELETON ==
+CHARACTERS:
+- Mandy (C1): the wife; wife of Jim; mother of Jimsella. Arc: grows from discouraged and dependent to resilient and defiant, then finds quiet strength in motherhood
+- Jim (C2): the husband; husband of Mandy; father of Jimsella. Arc: begins as resentful and detached, briefly returns with hostility, then shifts toward responsibility after seeing the child
+- Jimsella (C3): the newborn child; child of Mandy; child of Jim
+EVENTS:
+- E1 [dunbar_folks_dixie_jimsella_01] the wife lives in poverty and discouragement in a city tenement after moving from a rural home
+- E2 [dunbar_folks_dixie_jimsella_01] the husband blames the wife for their hardships and compares her unfavourably to other women (because of E1)
+- E3 [dunbar_folks_dixie_jimsella_01] the wife challenges the husband to provide for her, leading to a threat of abandonment (because of E2)
+- E4 [dunbar_folks_dixie_jimsella_01] the husband abandons the wife, who weeps but resolves to survive alone (because of E3)
+- E5 [dunbar_folks_dixie_jimsella_02] the husband returns in poor condition and is forgiven by the wife (because of E4)
+- E6 [dunbar_folks_dixie_jimsella_02] the husband's absences become more frequent and longer due to lack of consequences (because of E5)
+- E7 [dunbar_folks_dixie_jimsella_03] the husband returns after a long absence and announces he will leave for good (because of E6)
+- E8 [dunbar_folks_dixie_jimsella_03] the wife protests, revealing she has given birth during his absence (because of E7)
+- E9 [dunbar_folks_dixie_jimsella_03] the husband expresses anger and rejection of the child (because of E8)
+- E10 [dunbar_folks_dixie_jimsella_04] the wife threatens to kill herself and the child rather than endure abandonment (because of E9)
+- E11 [dunbar_folks_dixie_jimsella_04] the husband denies pursuing another woman, but his words imply guilt (because of E10)
+- E12 [dunbar_folks_dixie_jimsella_05] the child wakes and cries, prompting the wife to comfort her with love and defiance (because of E11)
+- E13 [dunbar_folks_dixie_jimsella_05] the wife names the child after the husband, asserting the child's legitimacy and connection to him (because of E12)
+- E14 [dunbar_folks_dixie_jimsella_06] the husband mocks the child's name but shows curiosity about her appearance (because of E13)
+- E15 [dunbar_folks_dixie_jimsella_06] the wife challenges the husband's fear of facing the child, provoking his pride (because of E14)
+- E16 [dunbar_folks_dixie_jimsella_06] the husband takes the child in his arms for the first time, visibly moved (because of E15)
+- E17 [dunbar_folks_dixie_jimsella_06] the husband leaves without saying goodbye but returns later with food for the family (because of E16)
+- E18 [dunbar_folks_dixie_jimsella_06] the husband announces he is working and will return for meals, signaling his decision to stay (because of E17)
+CONFLICT: the husband rejects his family out of pride and shame, while the wife struggles to survive and assert the child's worth
+RESOLUTION: the husband confronts his child, experiences a change of heart, and resumes his role in the family
+THEME: recognition of kinship and responsibility can overcome resentment and abandonment
+TONE: realistic and emotionally charged, with moments of tenderness amid hardship
+
+== CSIs (28) ==
+scene | span | category | foreignness
+01 | North | names | 2
+01 | Jim | names | 1
+01 | down there at home | names | 2
+01 | shanty | material_culture | 3
+01 | coop | material_culture | 3
+01 | tenement house | material_culture | 2
+01 | Sixth or Seventh Avenue | names | 2
+01 | coloured women | names | 2
+02 | Mandy | names | 1
+02 | git up erbout you | slang_idiom | 3
+02 | waih | slang_idiom | 3
+02 | nev’ min’ | slang_idiom | 3
+02 | lit out | slang_idiom | 3
+02 | deserted wife | social_norms | 3
+02 | walk the avenue | social_culture | 2
+03 | Gawd | slang_idiom | 2
+03 | No’f | names | 2
+03 | colo’ed ooman | names | 2
+04 | niggah | offensive | 3
+05 | Jimsella | names | 1
+05 | mammy | names | 3
+05 | pappy | names | 2
+05 | hush-a-bye | gestures_habits | 2
+06 | James | names | 1
+06 | two bits | currency_units | 3
+06 | shoulder-meat | material_culture | 3
+06 | cabbage | material_culture | 2
+06 | dinnah | slang_idiom | 3
+
+== PLAN ==
+- North (North; No’f) -> Delhi [localization] (job: marks migration from rural south to urban north)
+- Jim (Jim) -> Jagat [localization] (job: husband's name, echoed in child's name)
+- South (down there at home) -> Bhojpur region [localization] (job: rural origin contrasted with city life)
+- shanty (shanty) -> kutcha house [localization] (job: rural home structure)
+- coop (coop) -> chicken pen [localization] (job: source of food in rural life)
+- tenement house (tenement house) -> chawl [localization] (job: overcrowded urban housing)
+- Sixth Avenue (Sixth or Seventh Avenue) -> Dashashwamedh Road [localization] (job: urban street symbolizing temptation)
+- coloured: leave out
+- Mandy (Mandy) -> Mamta [localization] (job: wife's name)
+- git up erbout you (git up erbout you) -> have some guts [transformation] (job: insult about laziness)
+- waih (waih) -> sari [localization] (job: clothing need)
+- nev’ min’ (nev’ min’) -> never mind [transformation] (job: dismissive retort)
+- lit out (lit out) -> walk out [transformation] (job: threat of sudden departure)
+- deserted wife: keep
+- walk the avenue (walk the avenue) -> go for a stroll in the market [transformation] (job: social outing with moral judgment)
+- Gawd (Gawd) -> bhagwan [transformation] (job: emphatic oath)
+- niggah: leave out
+- Jimsella (Jimsella) -> Jagatsella [localization] (job: name echoing father, asserts paternity)
+- mammy (mammy) -> maa [transformation] (job: mother addressing child)
+- pappy (pappy) -> papa [transformation] (job: father reference in child's presence)
+- hush-a-bye (hush-a-bye) -> sush sush [transformation] (job: lullaby phrase)
+- James (James) -> Jagat [localization] (job: full form of Jim for pun)
+- two bits (two bits) -> ten rupees [localization] (job: small bet on child's appearance)
+- shoulder-meat (shoulder-meat) -> mutton pieces [localization] (job: cheap cut of meat brought home)
+- cabbage (cabbage) -> gobhi [localization] (job: vegetable brought with meat)
+- dinnah (dinnah) -> dinner [transformation] (job: evening meal)
+- Cain (Cain) -> can't [transformation] (job: slurred 'can't' showing hesitation)
+- Doggone (Doggone) -> chhod do [transformation] (job: mild curse of frustration)
+- Jamsella (Jamsella) -> Jagatsella [transformation] (job: mock version of child's name)
+- Lawd (Lawd) -> bhagwan [transformation] (job: oath invoking divine witness)
+- Mason (Mason) -> Yadav [localization] (job: surname, not critical)
+- Oomph: keep
+- Whyn: keep

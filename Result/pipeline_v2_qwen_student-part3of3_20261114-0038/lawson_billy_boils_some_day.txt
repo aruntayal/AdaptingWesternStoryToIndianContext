@@ -1,0 +1,76 @@
+STORY: lawson_billy_boils_some_day
+
+== SKELETON ==
+CHARACTERS:
+- Mitchell (C1): a travelling worker; sister of Mitchell's sister; love interest of Edie. Arc: moves from repressed longing to bitter resignation, then quiet sorrow
+- Mitchell's sister (C2): the sister of the traveller; brother of Mitchell
+- Edie (C3): a young visitor; unacknowledged love of Mitchell. Arc: remains unchanged; exists only in memory
+- Mitchell's mate (C4): a fellow traveller; companion of Mitchell. Arc: moves from casual listener to silent witness of sorrow
+EVENTS:
+- E1 [lawson_billy_boils_some_day_01] the travelling worker speaks sentimentally about a young visitor he once loved
+- E2 [lawson_billy_boils_some_day_01] the travelling worker avoids showing his feelings because he fears mockery (because of E1)
+- E3 [lawson_billy_boils_some_day_02] the travelling worker accepts a distant job to escape his emotions (because of E2)
+- E4 [lawson_billy_boils_some_day_02] the sister prompts the travelling worker to say goodbye to the young visitor (because of E3)
+- E5 [lawson_billy_boils_some_day_02] the travelling worker says a formal goodbye to the young visitor (because of E4)
+- E6 [lawson_billy_boils_some_day_02] the young visitor breaks down in tears and calls out to the travelling worker (because of E5)
+- E7 [lawson_billy_boils_some_day_02] the travelling worker embraces the young visitor before leaving (because of E6)
+- E8 [lawson_billy_boils_some_day_03] the companion asks if the travelling worker will marry the young visitor (because of E7)
+- E9 [lawson_billy_boils_some_day_04] the travelling worker expresses despair over lost time and broken hopes (because of E8)
+- E10 [lawson_billy_boils_some_day_04] the travelling worker declares he will never return home without money (because of E9)
+- E11 [lawson_billy_boils_some_day_04] the travelling worker compares his life to that of a beast of burden (because of E10)
+- E12 [lawson_billy_boils_some_day_04] the travelling worker curses the world in bitterness (because of E11)
+- E13 [lawson_billy_boils_some_day_04] the travelling worker admits he is troubled by memories (because of E12)
+- E14 [lawson_billy_boils_some_day_04] the companions prepare to sleep in the open (because of E13)
+- E15 [lawson_billy_boils_some_day_04] the travelling worker covers his face to block out the light and wind (because of E14)
+CONFLICT: a man struggles with the loss of love and dignity due to self-imposed exile and hardship
+RESOLUTION: the man remains trapped in regret, with no return to the past or hope for the future
+THEME: the erosion of hope and identity through prolonged isolation and unfulfilled dreams
+TONE: melancholic, bitter, and introspective
+
+== CSIs (22) ==
+scene | span | category | foreignness
+01 | yarned | slang_idiom | 3
+01 | mulga | ecology | 3
+01 | Mitchell | names | 1
+01 | Edie | names | 2
+01 | Miss Brown | names | 1
+01 | Jack | names | 1
+02 | noodle | slang_idiom | 3
+02 | the train was ready to start | social_culture | 2
+02 | platform | material_culture | 2
+02 | held up her arms | gestures_habits | 3
+02 | a good hug then, and a kiss | taboo | 3
+03 | shove on one of the billies | material_culture | 3
+03 | billy | material_culture | 3
+03 | drink of tea | material_culture | 2
+04 | swags | material_culture | 3
+04 | swag | material_culture | 3
+04 | calico | material_culture | 2
+04 | lignum | ecology | 3
+04 | tramps | social_culture | 3
+04 | tucker | slang_idiom | 3
+04 | live like a Christian | institutions | 3
+04 | the track | social_culture | 3
+
+== PLAN ==
+- yarned (yarned) -> charcha karte rahe [localization] (job: conveys casual, intimate storytelling between companions)
+- mulga (mulga) -> scrubland near the Ganga floodplains [localization] (job: sets remote, arid outdoor camp setting)
+- Mitchell (Mitchell) -> Raju [localization] (job: name of the travelling worker, central character)
+- Edie (Edie) -> Pooja [localization] (job: name of the young visitor, love interest)
+- Miss Brown (Miss Brown) -> Pooja didi [localization] (job: formal address showing emotional distance)
+- Jack (Jack) -> Raju [localization] (job: name used in emotional outburst)
+- noodle (noodle) -> bewakoof [localization] (job: insult implying foolishness, comic tone)
+- train departure scene: keep
+- platform: keep
+- woman holding up arms (held up her arms) -> stretched out her hands, weeping [transformation] (job: implies desire for embrace, emotional collapse)
+- public hug and kiss (a good hug then, and a kiss) -> held her close for a long moment [transformation] (job: taboo gesture implying deep affection)
+- billy can (shove on one of the billies; billy) -> kettle [localization] (job: cooking vessel for tea, symbol of itinerant life)
+- drinking tea (drink of tea) -> chai [localization] (job: ritual of comfort, companionship before sleep)
+- swag (swags; swag) -> bedrolls and thin blankets [localization] (job: bedroll symbolizing transient, rootless existence)
+- calico (calico) -> old cotton cloth [localization] (job: fabric used to block light and wind, shows discomfort)
+- lignum (lignum) -> dry riverbed of a tributary [localization] (job: desolate terrain symbolizing death and obscurity)
+- tramps (tramps) -> mazdoor bhikari [localization] (job: degrading label for itinerant workers)
+- tucker (tucker) -> roti [localization] (job: slang for food, emphasizes survival)
+- live like a Christian (live like a Christian) -> live like a man with self-respect [transformation] (job: phrase contrasting dignity with degradation)
+- the track (the track) -> the road [localization] (job: metaphor for endless, inescapable journey)
+- Lord (Lord) -> bhagwan [localization] (job: exclamation showing emotional weight and familiarity)

@@ -1,0 +1,87 @@
+STORY: jacobs_more_english_fairy_three_feathers
+
+== SKELETON ==
+CHARACTERS:
+- the girl (C1): the wife; husband of the husband. Arc: from a curious wife to a powerful, tested woman who earns her freedom and status
+- the husband (C2): the enchanted man; wife of the girl. Arc: from a hidden, enchanted being to a restored man who rewards loyalty
+- the butler (C3): a servant with romantic intentions; fellow servant of the girl
+- the coachman (C4): a servant with romantic intentions; fellow servant of the girl
+- the footman (C5): a servant with romantic intentions; fellow servant of the girl
+- the master (C6): the employer; employer of the girl; employer of the butler; employer of the coachman; employer of the footman
+- the mistress (C7): the employer's wife; employer of the girl; wife of the master
+EVENTS:
+- E1 [jacobs_more_english_fairy_three_feathers_01] the wife lives with a husband who only comes at night and forbids light
+- E2 [jacobs_more_english_fairy_three_feathers_01] the wife lights a candle and sees her husband, who then transforms into a bird (because of E1)
+- E3 [jacobs_more_english_fairy_three_feathers_01] the husband tells the wife she must serve seven years and a day to restore him (because of E2)
+- E4 [jacobs_more_english_fairy_three_feathers_01] the husband gives the wife three feathers that grant wishes (because of E3)
+- E5 [jacobs_more_english_fairy_three_feathers_01] the wife becomes a laundry-maid in a great house (because of E4)
+- E6 [jacobs_more_english_fairy_three_feathers_01] the wife uses the feathers to magically complete her laundry work (because of E5)
+- E7 [jacobs_more_english_fairy_three_feathers_02] the butler proposes to the wife and offers his savings
+- E8 [jacobs_more_english_fairy_three_feathers_02] the wife tricks the butler into returning to fix shutters, then uses the feathers to trap him (because of E7)
+- E9 [jacobs_more_english_fairy_three_feathers_02] the coachman proposes to the wife and offers his savings
+- E10 [jacobs_more_english_fairy_three_feathers_02] the wife tricks the coachman into returning for clothes, then uses the feathers to trap him (because of E9)
+- E11 [jacobs_more_english_fairy_three_feathers_03] the footman proposes to the wife and offers his savings
+- E12 [jacobs_more_english_fairy_three_feathers_03] the wife tricks the footman into going to the cellar, then uses the feathers to trap him (because of E11)
+- E13 [jacobs_more_english_fairy_three_feathers_03] the master suspects the wife is causing trouble because the servants act strangely (because of E8, E10, E12)
+- E14 [jacobs_more_english_fairy_three_feathers_04] the servants argue about the wife's tricks in the hall (because of E8, E10, E12)
+- E15 [jacobs_more_english_fairy_three_feathers_04] the wife uses the feathers to cause a fight that throws the master and servants into a pond (because of E14)
+- E16 [jacobs_more_english_fairy_three_feathers_04] the wife claims the men were about to attack her, deflecting blame (because of E15)
+- E17 [jacobs_more_english_fairy_three_feathers_04] the husband arrives in human form after seven years and a day (because of E3)
+- E18 [jacobs_more_english_fairy_three_feathers_04] the husband reveals the wife's service is complete and takes her from servitude (because of E17)
+- E19 [jacobs_more_english_fairy_three_feathers_04] the husband orders the wife to return the servants' savings (because of E18)
+- E20 [jacobs_more_english_fairy_three_feathers_04] the wife returns the money and leaves with her husband to live in a castle (because of E19)
+CONFLICT: the wife must endure seven years of servitude to restore her enchanted husband, while resisting other suitors and using magic to protect herself without revealing her power.
+RESOLUTION: the husband returns in human form, takes the wife from servitude, and ensures justice by making her return the servants' money before they leave together.
+THEME: loyalty, endurance, and the clever use of power to survive trials lead to transformation and reward.
+TONE: magical, folkloric, with moments of humor and quiet triumph
+
+== CSIs (24) ==
+scene | span | category | foreignness
+01 | husband | social_norms | 1
+01 | candle | material_culture | 1
+01 | bird | ecology | 1
+01 | three feathers | material_culture | 3
+01 | copper | material_culture | 3
+01 | mangled | material_culture | 3
+01 | missus | gestures_habits | 2
+01 | butler | social_culture | 2
+01 | £70 | currency_units | 2
+01 | master | institutions | 2
+02 | shutters | material_culture | 3
+02 | John | names | 2
+02 | coachman | social_culture | 2
+02 | £40 | currency_units | 2
+02 | William | names | 2
+02 | cold frost night | ecology | 3
+03 | footman | social_culture | 2
+03 | James | names | 2
+03 | cellar | material_culture | 3
+03 | brandy | material_culture | 2
+03 | drop of brandy | material_culture | 2
+04 | hall door | material_culture | 3
+04 | pond | ecology | 3
+04 | castle | material_culture | 3
+
+== PLAN ==
+- husband: keep
+- candle (candle) -> diya [localization] (job: source of light that reveals the husband's true form)
+- bird (bird) -> peacock [localization] (job: enchanted form of the husband after transformation)
+- three feathers (three feathers) -> three peacock feathers [localization] (job: magic object enabling wishes; refrain anchor)
+- copper (copper) -> copper cauldron [localization] (job: boiler for washing clothes; must be lit magically)
+- mangled (mangled) -> pressed and folded [transformation] (job: mechanical finishing of laundry; implies speed and order)
+- missus (missus) -> mistress [localization] (job: employer woman; authority over servant's work)
+- butler (butler) -> majordomo [localization] (job: male servant with status; suitor offering savings)
+- pound (£70; £40) -> rupees [localization] (job: currency representing savings; stakes of proposal)
+- master (master) -> master [localization] (job: employer; holds servants' savings; authority figure)
+- shutters (shutters) -> jharokha shutters [localization] (job: object used to trick butler back outside)
+- John (John) -> Ramu [localization] (job: butler's name; personal address in dialogue)
+- coachman (coachman) -> charioteer [localization] (job: servant suitor; offers savings; tricked with clothes)
+- William (William) -> Gopal [localization] (job: coachman's name; personal address in dialogue)
+- frost (cold frost night) -> chill of early morning [transformation] (job: weather condition justifying return for clothes)
+- footman (footman) -> bearer [localization] (job: servant suitor; tricked into cellar)
+- James (James) -> Chotu [localization] (job: footman's name; personal address in dialogue)
+- cellar (cellar) -> underground storeroom [localization] (job: place to trap footman; underground storage)
+- brandy (brandy; drop of brandy) -> desi daru [localization] (job: alcoholic drink used to justify cellar trip)
+- hall (hall door) -> central courtyard [localization] (job: place where servants argue; public space in house)
+- pond (pond) -> temple pond [localization] (job: body of water where men fall; comic punishment)
+- castle (castle) -> riverside palace [localization] (job: final home; symbol of reward and transformation)

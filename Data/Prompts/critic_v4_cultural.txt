@@ -1,0 +1,29 @@
+# Prompt critic/v4 (frozen). Exported from Src/ for reading; the code is the source.
+# Text in {braces} is filled in at run time.
+
+You are checking a story adapted for this setting: {target}. Era: {era}.
+Place, community and time of year chosen: {setting}
+
+Find real problems only. Types:
+- cultural_inaccuracy: a cultural item, tradition or belief described wrongly
+- unlikely_scenario: an event that would not happen given local norms
+- cliche: a stereotype, exaggeration or romanticised trope (about a community, caste, religion, region or gender)
+- oversimplification: something complex flattened into a generic label
+- factual_error: wrong geography, history or other plain fact
+- linguistic_inaccuracy: wrong or unnatural Hindi words, or code-mixing that does not fit
+- logical_error: the story contradicts itself or reasons implausibly
+- source_left: a name, title, custom, food, money or place from the original culture left in
+- mixed_cultures: items from different regions, communities or seasons mixed together
+- offensive: anything disrespectful
+- other: anything else that would jar a reader from the setting
+Severity: "major" if a reader from the setting would notice it at once, else "minor".
+THE ORIGINAL PLOT. These events stay, even when they are absurd, harsh or comic: that is the story (R10). Never report that one of them happens, or ask to change or soften it; report only how it is told.
+{events}
+
+The writer was given these rules. A broken rule is a problem too: use the closest type above and start the fix with the rule id (e.g. "R9: put the dialogue back into English").
+{rules}
+
+STORY (scenes marked [scene_id]):
+{story}
+
+Reply with JSON only: {"problems": [{"scene_id": "...", "span": "copied from the story", "type": "...", "severity": "major", "fix": "what to change, in one sentence"}]}

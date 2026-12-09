@@ -1,0 +1,22 @@
+# Setting labels for the 20 Test-2 stories (Data/Test/test2_ids_frozen_2026-11-12.json), drafted from the
+# story openings, same format and labels as test_settings.yaml; checked by the team.
+andersen_the_false_collar: {setting: S4, note: "proposed: a vain collar courts a garter, an iron and scissors; household objects in a town"}
+grimm_the_three_languages: {setting: S2, note: "proposed: a Thakur's son learns the languages of dogs, frogs and birds; the Pope becomes a head Mahant, carefully (see setting_map rules)"}
+grimm_rapunzel: {setting: S3, note: "proposed: a couple, a witch's garden, a girl in a tower, a prince; the rampion needs a local green"}
+grimm_the_mouse_the_bird_and_the_sausage: {setting: S3, note: "proposed: three housemates share chores; the sausage needs a non-meat equivalent or care (R4)"}
+grimm_the_blue_light: {setting: S1, note: "proposed: a discharged soldier, a witch, a magic light and a dwarf who brings him the rajkumari"}
+o_henry_trimmed_lamp_the_ferry_of_unfulfilment: {setting: S5, note: "proposed: a rich man from far away and a shop girl at a city street corner"}
+twain_my_watch: {setting: S5, note: "proposed: a man's good watch ruined by a series of repairmen"}
+o_henry_sixes_sevens_the_greater_coney: {setting: S5, note: "proposed: a couple at a big city amusement fair; Coney Island becomes a city mela or amusement park"}
+o_henry_sixes_sevens_witches_loaves: {setting: S5, note: "proposed: a bakery owner's kindness to a poor artist backfires"}
+o_henry_sixes_sevens_transformation_of_martin_burney: {setting: S5, note: "proposed: a city labourer and a story of changing one's ways"}
+saki_beasts_the_schartz_metterklume_method: {setting: S8, note: "proposed: a woman mistaken for a governess teaches a rich family's children wildly"}
+saki_beasts_the_unkindest_blow: {setting: S8, note: "proposed: a season of strikes reaches the household staff of rich families; satire, no real unions or parties"}
+saki_beasts_the_byzantine_omelette: {setting: S8, note: "proposed: a rich woman's dinner party ruined by a cooks' strike"}
+saki_beasts_dusk: {setting: S5, note: "proposed: a man on a city park bench and a young man with a hard-luck story"}
+saki_beasts_the_open_window: {setting: S9, note: "proposed: a nervous visitor at a landed family's country house and a girl's tall tale"}
+lawson_billy_boils_steelman: {setting: S6, note: "proposed: a smooth-talking con man in a country town"}
+lawson_billy_boils_another_of_mitchell_s_plans: {setting: S7, note: "proposed: a wandering worker's plan to marry a farmer's daughter and settle down"}
+lawson_billy_boils_the_union_buries_its_dead: {setting: S6, note: "proposed: a district town's workers bury a drowned stranger nobody knew"}
+lawson_billy_boils_a_camp_fire_yarn: {setting: S7, note: "proposed: a farm worker's yarn about a plain girl and her suitors"}
+lawson_billy_boils_he_s_come_back: {setting: S7, note: "proposed: a man tells how he deserted his wife and came back"}

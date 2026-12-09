@@ -1,0 +1,23 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+grimm_the_miser_in_the_bush_01,threepence,currency_units,3,Word,Currency / Coinage,orig_foreignness=2
+grimm_the_miser_in_the_bush_01,penny,currency_units,3,Word,Currency / Coinage,orig_foreignness=2
+grimm_the_miser_in_the_bush_01,dwarf,institutions,2,Word,Folk belief / Supernatural creature,traditional magical creature granting wishes; orig_foreignness=2
+grimm_the_miser_in_the_bush_01,three wishes,festivals_rituals,1,Word,Folklore motif / Wish-granting,standard fairy-tale wish-granting motif; orig_foreignness=2
+grimm_the_miser_in_the_bush_01,fiddle,material_culture,2,Word,Musical instrument,magical instrument forcing listeners to dance; orig_foreignness=2
+grimm_the_miser_in_the_bush_02,fiddle,material_culture,2,Word,Musical instrument,magical instrument forcing listeners to dance; orig_foreignness=2
+grimm_the_miser_in_the_bush_02,shaved many a poor soul close enough,slang_idiom,3,Word,Idiom / Figure of speech,idiom meaning to fleece or extort money unfairly; orig_foreignness=3
+grimm_the_miser_in_the_bush_02,florins,currency_units,3,Word,Historical currency / Gold coin,historical European currency unit; orig_foreignness=3
+grimm_the_miser_in_the_bush_02,"The miser crept into the bush to find it; but directly he had got into the middle, his companion took up his fiddle and played away, and the miser began to dance and spring about, capering higher and higher in the air.",humour,2,Situation,Slapstick torment / Magical punishment,comic physical torment by forcing someone to dance in thorns; orig_foreignness=3
+grimm_the_miser_in_the_bush_03,judge,institutions,1,Word,Legal authority / Magistrate,orig_foreignness=1
+grimm_the_miser_in_the_bush_03,gallows,institutions,2,Word,Capital punishment / Execution site,orig_foreignness=2
+grimm_the_miser_in_the_bush_03,My Lord Judge,social_norms,1,Word,Honorific / Courtroom form of address,formal judicial honorific; orig_foreignness=2
+grimm_the_miser_in_the_bush_03,fiddle,material_culture,2,Word,Musical instrument,magical instrument forcing listeners to dance; orig_foreignness=2
+grimm_the_miser_in_the_bush_03,dwarf,institutions,2,Word,Folk belief / Supernatural creature,auto-repeat from scene 01; orig_foreignness=2
+grimm_the_miser_in_the_bush_04,fiddle,material_culture,2,Word,Musical instrument,magical instrument forcing listeners to dance; orig_foreignness=2
+grimm_the_miser_in_the_bush_04,"judge, clerks, and jailer",institutions,1,Word,Judicial officers / Court personnel,court and penal officials; orig_foreignness=2
+grimm_the_miser_in_the_bush_04,hangman,institutions,2,Word,Executioner / Public officer,orig_foreignness=2
+grimm_the_miser_in_the_bush_04,hundred florins,currency_units,3,Word,Historical currency,orig_foreignness=3
+grimm_the_miser_in_the_bush_04,vagabond,social_culture,2,Word,Social outcast / Pejorative class label,orig_foreignness=2
+grimm_the_miser_in_the_bush_04,gallows,institutions,2,Word,Capital punishment / Execution site,orig_foreignness=2
+grimm_the_miser_in_the_bush_04,"At the second note the hangman let his prisoner go, and danced also, and by the time he had played the first bar of the tune, all were dancing together--judge, court, and miser, and all the people who had followed to look on.",humour,2,Situation,Subversive carnival comedy / Social inversion,grotesque disruption of solemn legal execution into frantic public dancing; orig_foreignness=3
+grimm_the_miser_in_the_bush_04,left the miser to take his place at the gallows,social_norms,2,Situation,Poetic justice / Retributive punishment,substituting the corrupt accuser on the gallows; orig_foreignness=3

@@ -1,0 +1,133 @@
+STORY: saki_beasts_a_touch_of_realism
+
+== SKELETON ==
+CHARACTERS:
+- Lady Blonze (C1): the hostess; wife of Sir Nicholas. Arc: becomes determined to host an original party, then faces consequences of her decision
+- Sir Nicholas (C2): the host; husband of Lady Blonze. Arc: shifts from skeptical to vindicated after the game spirals
+- Blanche Boveal (C3): a guest. Arc: introduces the game and later imitates a famous dancer
+- Bertie van Tahn (C4): a guest. Arc: plays a character seriously and later guesses another's role correctly
+- Vera Durmot (C5): a young guest. Arc: participates in extreme impersonation and refuses to explain
+- Cyril Skatterly (C6): a guest. Arc: commits an abduction as part of a character act
+- Rachel Klammerstein (C7): a guest; mother of Moritz Klammerstein; mother of Augusta Klammerstein. Arc: offers a prize and suggests a musical break
+- Moritz Klammerstein (C8): a child guest; son of Rachel Klammerstein
+- Augusta Klammerstein (C9): a child guest; daughter of Rachel Klammerstein
+- Waldo Plubley (C10): a guest. Arc: is sleep-deprived and furious after a night intrusion
+EVENTS:
+- E1 [saki_beasts_a_touch_of_realism_01] the hostess asks a guest for original Christmas ideas
+- E2 [saki_beasts_a_touch_of_realism_01] a guest describes a character impersonation game with a prize (because of E1)
+- E3 [saki_beasts_a_touch_of_realism_01] the hostess decides to adopt the game for the house party (because of E2)
+- E4 [saki_beasts_a_touch_of_realism_02] the host warns the hostess privately that the game may go too far (because of E3)
+- E5 [saki_beasts_a_touch_of_realism_03] a guest offers a prize for the best character impersonation (because of E3)
+- E6 [saki_beasts_a_touch_of_realism_03] the same guest suggests a break for musical entertainment
+- E7 [saki_beasts_a_touch_of_realism_03] two children perform music after dinner (because of E6)
+- E8 [saki_beasts_a_touch_of_realism_04] a guest imitates a famous dancer when leaving the room
+- E9 [saki_beasts_a_touch_of_realism_04] another guest departs early to follow a strict hygienic routine
+- E10 [saki_beasts_a_touch_of_realism_05] a guest invades another guest's room claiming to search for lost sheep (because of E9)
+- E11 [saki_beasts_a_touch_of_realism_06] the invaded guest reports a sleepless night and a headache the next day (because of E10)
+- E12 [saki_beasts_a_touch_of_realism_06] the hostess notes the absence of some guests at lunch (because of E11)
+- E13 [saki_beasts_a_touch_of_realism_07] two guests admit they abandoned another family on a remote moor
+- E14 [saki_beasts_a_touch_of_realism_07] the abductors refuse to explain their actions but give a clue about Spanish history (because of E13)
+- E15 [saki_beasts_a_touch_of_realism_07] a guest guesses the abductors are playing Ferdinand and Isabella deporting the Jews (because of E14)
+- E16 [saki_beasts_a_touch_of_realism_07] the host expresses regret over allowing the game (because of E15)
+CONFLICT: The hostess introduces a character impersonation game that leads to extreme and harmful behavior, challenging social norms and personal boundaries.
+RESOLUTION: The consequences of the game are revealed through abductions and sleepless nights, and the host regrets allowing it, while others celebrate the extremity.
+THEME: The danger of blurring fiction and reality in pursuit of entertainment.
+TONE: Satirical and darkly humorous, with a tone of escalating absurdity and social critique.
+
+== CSIs (46) ==
+scene | span | category | foreignness
+01 | Lady Blonze | names | 2
+01 | Christmas | festivals_rituals | 2
+01 | Blanche Boveal | names | 2
+01 | Mathesons | names | 2
+01 | St. Francis of Assisi | names | 3
+01 | Tuileries Gardens | names | 3
+01 | Colonel Pentley | names | 2
+01 | Jolly Miller on the banks of Dee | slang_idiom | 3
+01 | Bertie van Tahn | names | 2
+01 | morn till night | slang_idiom | 2
+01 | Mary-fashion | slang_idiom | 3
+01 | sands of Dee | names | 3
+01 | Yarrow | names | 3
+02 | Sir Nicholas | names | 2
+02 | Durmot flapper | names | 2
+02 | Cyril Skatterly | names | 2
+02 | Bull of Bashan | names | 3
+03 | Rachel Klammerstein | names | 2
+03 | Moritz | names | 2
+03 | Augusta | names | 2
+03 | Christmas Day | festivals_rituals | 2
+03 | New Year | festivals_rituals | 1
+03 | shillings | currency_units | 3
+03 | guineas | currency_units | 3
+04 | Blanche Boveal | names | 2
+04 | Pavlova | names | 3
+04 | Vera Durmot | names | 2
+04 | Mark Twain’s famous jumping frog | names | 3
+04 | Waldo Plubley | names | 2
+04 | Bertie van Tahn | names | 2
+05 | Bertie van Tahn | names | 2
+05 | pyjama-clad | material_culture | 1
+05 | Little Bo-Peep | names | 3
+06 | Waldo Plubley | names | 2
+06 | Vera Durmot | names | 2
+06 | Le Malade Imaginaire | names | 3
+06 | A.B.C. | material_culture | 3
+07 | Lady Blonze | names | 2
+07 | Bertie van Tahn | names | 2
+07 | Klammersteins | names | 2
+07 | Cyril Skatterly | names | 2
+07 | Slogberry Moor | names | 3
+07 | moor | ecology | 3
+07 | snowing | ecology | 2
+07 | Ferdinand and Isabella | names | 3
+07 | deporting the Jews | social_culture | 3
+
+== PLAN ==
+- Lady Blonze (Lady Blonze) -> Sushila Verma [localization] (job: hostess introducing a game at a festive gathering)
+- Sir Nicholas (Sir Nicholas) -> Rajiv Verma [localization] (job: host expressing concern about social boundaries)
+- Blanche Boveal (Blanche Boveal) -> Kavita Mehta [localization] (job: guest suggesting a game idea with theatrical flair)
+- Bertie van Tahn (Bertie van Tahn) -> Arvind Kapoor [localization] (job: guest involved in extreme impersonation and abduction)
+- Vera Durmot (Vera Durmot) -> Neha Malhotra [localization] (job: young guest mocking others with sharp wit)
+- Cyril Skatterly (Cyril Skatterly) -> Devang Patel [localization] (job: guest with eccentric family history, potential for madness)
+- Rachel Klammerstein (Rachel Klammerstein) -> Anita Desai [localization] (job: mother guest offering music break and prize)
+- Waldo Plubley (Waldo Plubley) -> Siddharth Iyer [localization] (job: guest with rigid hygiene routine, room invaded)
+- Christmas (Christmas; Christmas Day) -> Makar Sankranti [localization] (job: festive occasion prompting new traditions)
+- Mathesons (Mathesons) -> Chowdharys [localization] (job: reference to previous host family with game experience)
+- St. Francis of Assisi (St. Francis of Assisi) -> saint feeding crows at temple [transformation] (job: religious figure associated with feeding birds)
+- Tuileries Gardens (Tuileries Gardens) -> Sankat Mochan Temple grounds [localization] (job: foreign park associated with feeding sparrows)
+- Colonel Pentley (Colonel Pentley) -> Uncle Baldev [localization] (job: guest impersonating a jolly miller)
+- Jolly Miller on the banks of Dee (Jolly Miller on the banks of Dee) -> Lalla Rookh song about dancing washerman [transformation] (job: song reference for comic impersonation)
+- morn till night: keep
+- Mary-fashion (Mary-fashion) -> like a goatherd calling goats across Ganga [transformation] (job: idiom for calling livestock across a river)
+- sands of Dee (sands of Dee) -> banks of Ganga [localization] (job: poetic river reference for calling livestock)
+- Yarrow (Yarrow) -> river Varuna [localization] (job: poetic river name for drowning reference)
+- Willie (Willie) -> Chhotu [localization] (job: name of drowned boy in poetic reference)
+- Durmot flapper (Durmot flapper) -> Neha, the modern girl [localization] (job: young woman who defies norms)
+- Bull of Bashan (Bull of Bashan) -> Rakshasa from Ramayana [transformation] (job: biblical monster suggesting dangerous impersonation)
+- Bulls (Bulls) -> Rakshasas [localization] (job: plural reference to Bull of Bashan)
+- Hungarian (Hungarian) -> Northeastern [localization] (job: exotic ancestry suggesting unpredictability)
+- Bountiful (Bountiful) -> Dadi Maa [localization] (job: character of charitable lady)
+- Millie (Millie) -> Rekha [localization] (job: name of hostess who played Lady Bountiful)
+- Rachel Klammerstein (Rachel Klammerstein) -> Anita Desai [localization] (job: mother offering music break and prize)
+- New Year (New Year) -> Makar Sankranti [localization] (job: time of gift-giving)
+- shilling (shillings) -> rupees [localization] (job: unit of modest prize value)
+- guinea (guineas) -> thousand rupees [localization] (job: unit of high prize value)
+- Pavlova (Pavlova) -> Mrinalini Sarabhai [transformation] (job: famous dancer for imitation)
+- Mark Twain’s jumping frog (Mark Twain’s famous jumping frog) -> monkey jumping on temple roof [transformation] (job: misidentified comic imitation)
+- pyjama: keep
+- Little Bo-Peep (Little Bo-Peep) -> goatherd from village tale [transformation] (job: nursery rhyme character for lost sheep)
+- Le Malade Imaginaire (Le Malade Imaginaire) -> Bharatendu Harishchandra’s play [transformation] (job: play title misremembered for comic effect)
+- A.B.C. (A.B.C.) -> butter and jam [transformation] (job: brand of food or drink for breakfast)
+- Slogberry Moor (Slogberry Moor) -> Chunar hills [localization] (job: remote place for abandonment)
+- moor (moor) -> scrubland [localization] (job: wild, remote landscape)
+- snow (snowing) -> fog [transformation] (job: weather indicating harsh conditions)
+- Ferdinand and Isabella (Ferdinand and Isabella) -> Mughal governors expelling rebels [transformation] (job: historical rulers deporting Jews)
+- deporting the Jews (deporting the Jews) -> exiling rebels to frontier [transformation] (job: historical event clue for character roles)
+- Spanish (Spanish) -> Mughal [transformation] (job: nationality clue for historical event)
+- Bible (Bible) -> epics [transformation] (job: source of characters banned from game)
+- Blonzecourt (Blonzecourt) -> Vrindavan Villa [localization] (job: name of house where breakfast is served)
+- Augusta: keep
+- Manx: keep
+- Moritz: keep
+- Klammersteins: keep

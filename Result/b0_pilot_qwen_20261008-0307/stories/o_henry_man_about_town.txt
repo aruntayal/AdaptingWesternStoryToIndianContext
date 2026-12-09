@@ -1,0 +1,157 @@
+STORY: o_henry_man_about_town
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b0/v2
+SETTING: S5 · a Hindi-belt city (e.g. Lucknow, Kanpur, Varanasi) · present-day
+WORDS: source 1724, adapted 1741   COST: $0.0014
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Adapt the story below for this cultural setting.
+
+Setting: a Hindi-belt city (e.g. Lucknow, Kanpur, Varanasi). Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: MAN ABOUT TOWN
+
+STORY:
+There were two or three things that I wanted to know. I do not care about a mystery. So I began to inquire.
+
+It took me two weeks to find out what women carry in dress suit cases. And then I began to ask why a mattress is made in two pieces. This serious query was at first received with suspicion because it sounded like a conundrum. I was at last assured that its double form of construction was designed to make lighter the burden of woman, who makes up beds. I was so foolish as to persist, begging to know why, then, they were not made in two equal pieces; whereupon I was shunned.
+
+The third draught that I craved from the fount of knowledge was enlightenment concerning the character known as A Man About Town. He was more vague in my mind than a type should be. We must have a concrete idea of anything, even if it be an imaginary idea, before we can comprehend it. Now, I have a mental picture of John Doe that is as clear as a steel engraving. His eyes are weak blue; he wears a brown vest and a shiny black serge coat. He stands always in the sunshine chewing something; and he keeps half-shutting his pocket knife and opening it again with his thumb. And, if the Man Higher Up is ever found, take my assurance for it, he will be a large, pale man with blue wristlets showing under his cuffs, and he will be sitting to have his shoes polished within sound of a bowling alley, and there will be somewhere about him turquoises.
+
+But the canvas of my imagination, when it came to limning the Man About Town, was blank. I fancied that he had a detachable sneer (like the smile of the Cheshire cat) and attached cuffs; and that was all. Whereupon I asked a newspaper reporter about him.
+
+“Why,” said he, “a ‘Man About Town’ is something between a ‘rounder’ and a ‘clubman.’ He isn’t exactly—well, he fits in between Mrs. Fish’s receptions and private boxing bouts. He doesn’t—well, he doesn’t belong either to the Lotos Club or to the Jerry McGeogheghan Galvanised Iron Workers’ Apprentices’ Left Hook Chowder Association. I don’t exactly know how to describe him to you. You’ll see him everywhere there’s anything doing. Yes, I suppose he’s a type. Dress clothes every evening; knows the ropes; calls every policeman and waiter in town by their first names. No; he never travels with the hydrogen derivatives. You generally see him alone or with another man.”
+
+My friend the reporter left me, and I wandered further afield. By this time the 3126 electric lights on the Rialto were alight. People passed, but they held me not. Paphian eyes rayed upon me, and left me unscathed. Diners, heimgangers, shop-girls, confidence men, panhandlers, actors, highwaymen, millionaires and outlanders hurried, skipped, strolled, sneaked, swaggered and scurried by me; but I took no note of them. I knew them all; I had read their hearts; they had served. I wanted my Man About Town. He was a type, and to drop him would be an error—a typograph—but no! let us continue.
+
+Let us continue with a moral digression. To see a family reading the Sunday paper gratifies. The sections have been separated. Papa is earnestly scanning the page that pictures the young lady exercising before an open window, and bending—but there, there! Mamma is interested in trying to guess the missing letters in the word N_w Yo_k. The oldest girls are eagerly perusing the financial reports, for a certain young man remarked last Sunday night that he had taken a flyer in Q., X. & Z. Willie, the eighteen-year-old son, who attends the New York public school, is absorbed in the weekly article describing how to make over an old skirt, for he hopes to take a prize in sewing on graduation day.
+
+Grandma is holding to the comic supplement with a two-hours’ grip; and little Tottie, the baby, is rocking along the best she can with the real estate transfers. This view is intended to be reassuring, for it is desirable that a few lines of this story be skipped. For it introduces strong drink.
+
+I went into a café to—and while it was being mixed I asked the man who grabs up your hot Scotch spoon as soon as you lay it down what he understood by the term, epithet, description, designation, characterisation or appellation, viz.: a “Man About Town.”
+
+“Why,” said he, carefully, “it means a fly guy that’s wise to the all-night push—see? It’s a hot sport that you can’t bump to the rail anywhere between the Flatirons—see? I guess that’s about what it means.”
+
+I thanked him and departed.
+
+On the sidewalk a Salvation lassie shook her contribution receptacle gently against my waistcoat pocket.
+
+“Would you mind telling me,” I asked her, “if you ever meet with the character commonly denominated as ‘A Man About Town’ during your daily wanderings?”
+
+“I think I know whom you mean,” she answered, with a gentle smile. “We see them in the same places night after night. They are the devil’s body guard, and if the soldiers of any army are as faithful as they are, their commanders are well served. We go among them, diverting a few pennies from their wickedness to the Lord’s service.”
+
+She shook the box again and I dropped a dime into it.
+
+In front of a glittering hotel a friend of mine, a critic, was climbing from a cab. He seemed at leisure; and I put my question to him. He answered me conscientiously, as I was sure he would.
+
+“There is a type of ‘Man About Town’ in New York,” he answered. “The term is quite familiar to me, but I don’t think I was ever called upon to define the character before. It would be difficult to point you out an exact specimen. I would say, offhand, that it is a man who had a hopeless case of the peculiar New York disease of wanting to see and know. At 6 o’clock each day life begins with him. He follows rigidly the conventions of dress and manners; but in the business of poking his nose into places where he does not belong he could give pointers to a civet cat or a jackdaw. He is the man who has chased Bohemia about the town from rathskeller to roof garden and from Hester street to Harlem until you can’t find a place in the city where they don’t cut their spaghetti with a knife. Your ‘Man About Town’ has done that. He is always on the scent of something new. He is curiosity, impudence and omnipresence. Hansoms were made for him, and gold-banded cigars; and the curse of music at dinner. There are not so many of him; but his minority report is adopted everywhere.
+
+“I’m glad you brought up the subject; I’ve felt the influence of this nocturnal blight upon our city, but I never thought to analyse it before. I can see now that your ‘Man About Town’ should have been classified long ago. In his wake spring up wine agents and cloak models; and the orchestra plays ‘Let’s All Go Up to Maud’s’ for him, by request, instead of Händel. He makes his rounds every evening; while you and I see the elephant once a week. When the cigar store is raided, he winks at the officer, familiar with his ground, and walks away immune, while you and I search among the Presidents for names, and among the stars for addresses to give the desk sergeant.”
+
+My friend, the critic, paused to acquire breath for fresh eloquence. I seized my advantage.
+
+“You have classified him,” I cried with joy. “You have painted his portrait in the gallery of city types. But I must meet one face to face. I must study the Man About Town at first hand. Where shall I find him? How shall I know him?”
+
+Without seeming to hear me, the critic went on. And his cab-driver was waiting for his fare, too.
+
+“He is the sublimated essence of Butt-in; the refined, intrinsic extract of Rubber; the concentrated, purified, irrefutable, unavoidable spirit of Curiosity and Inquisitiveness. A new sensation is the breath in his nostrils; when his experience is exhausted he explores new fields with the indefatigability of a—”
+
+“Excuse me,” I interrupted, “but can you produce one of this type? It is a new thing to me. I must study it. I will search the town over until I find one. Its habitat must be here on Broadway.”
+
+“I am about to dine here,” said my friend. “Come inside, and if there is a Man About Town present I will point him out to you. I know most of the regular patrons here.”
+
+“I am not dining yet,” I said to him. “You will excuse me. I am going to find my Man About Town this night if I have to rake New York from the Battery to Little Coney Island.”
+
+I left the hotel and walked down Broadway. The pursuit of my type gave a pleasant savour of life and interest to the air I breathed. I was glad to be in a city so great, so complex and diversified. Leisurely and with something of an air I strolled along with my heart expanding at the thought that I was a citizen of great Gotham, a sharer in its magnificence and pleasures, a partaker in its glory and prestige.
+
+I turned to cross the street. I heard something buzz like a bee, and then I took a long, pleasant ride with Santos-Dumont.
+
+When I opened my eyes I remembered a smell of gasoline, and I said aloud: “Hasn’t it passed yet?”
+
+A hospital nurse laid a hand that was not particularly soft upon my brow that was not at all fevered. A young doctor came along, grinned, and handed me a morning newspaper.
+
+“Want to see how it happened?” he asked cheerily. I read the article. Its headlines began where I heard the buzzing leave off the night before. It closed with these lines:
+
+“—Bellevue Hospital, where it was said that his injuries were not serious. He appeared to be a typical Man About Town.”
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+MAN ABOUT TOWN
+
+======================================================================
+ADAPTED STORY
+======================================================================
+There were two or three things that I wanted to know. I do not care about a mystery. So I began to inquire.
+
+It took me two weeks to find out what women carry in their tiffin boxes. And then I began to ask why a charpai is made with crisscross ropes instead of a solid base. This serious query was at first received with suspicion because it sounded like a riddle. I was at last assured that its woven structure was designed to keep the body cool in summer and to be light enough for a woman to move easily. I was so foolish as to persist, begging to know why, then, they weren’t made with wooden planks; whereupon I was shunned.
+
+The third draught that I craved from the fount of knowledge was enlightenment concerning the character known as A Man About Town. He was more vague in my mind than a type should be. We must have a concrete idea of anything, even if it be an imaginary idea, before we can comprehend it. Now, I have a mental picture of Ramu Kaka that is as clear as a calendar lithograph. His eyes are dull brown; he wears a faded mustard vest and a shiny black coat that hasn’t seen the dhobi in months. He stands always under the banyan tree at the corner, chewing paan; and he keeps spitting and adjusting his spectacles with one finger. And, if the Babuji Above is ever found, take my assurance for it, he will be a tall, fair man with white socks showing under his trousers, and he will be sitting at a tea stall near a carrom board, and there will be somewhere about him gold-rimmed spectacles and a gold chain.
+
+But the canvas of my imagination, when it came to limning the Man About Town, was blank. I fancied that he had a detachable smirk (like the grin of a film villain) and polished shoes; and that was all. Whereupon I asked a newspaper reporter about him.
+
+“Why,” said he, “a ‘Man About Town’ is something between a ‘lounge lizard’ and a ‘clubwallah.’ He isn’t exactly—well, he fits in between Diwali parties at the Collector’s bungalow and private cricket matches at the Gymkhana. He doesn’t—well, he doesn’t belong either to the Rotary Club or to the Kabadiwalas’ Union. I don’t exactly know how to describe him to you. You’ll see him everywhere there’s anything going on. Yes, I suppose he’s a type. Shirt tucked in, always on time for dinner; knows every waiter, peon, and taxi driver in the city by name. No; he never hangs out with the babus from the electricity office. You generally see him alone or with another man.”
+
+My friend the reporter left me, and I wandered further afield. By this time the 3126 electric lights on the Chowk were alight. People passed, but they held me not. Coquettish eyes glanced at me, and left me unscathed. Diners, office clerks, shopgirls, confidence tricksters, panhandlers, actors, local dons, businessmen and outsiders hurried, skipped, strolled, sneaked, swaggered and scurried by me; but I took no note of them. I knew them all; I had read their hearts; they had served. I wanted my Man About Town. He was a type, and to drop him would be an error—a typograph—but no! let us continue.
+
+Let us continue with a moral digression. To see a family reading the Sunday paper gratifies. The sections have been separated. Papa is earnestly scanning the page that pictures the young lady in a saree doing yoga before a window, and bending—but there, there! Mamma is interested in trying to guess the missing letters in the word B_n_r_s_. The oldest girls are eagerly perusing the financial reports, for a certain young man remarked last Sunday night that he had put money in Reliance. Golu, the eighteen-year-old son, who attends the city’s government college, is absorbed in the weekly article describing how to repair a scooter engine, for he hopes to win a prize in the technical fest. Dadi is holding to the comic supplement with a two-hours’ grip; and little Bittu, the baby, is chewing on the property ads.
+
+This view is intended to be reassuring, for it is desirable that a few lines of this story be skipped. For it introduces strong drink.
+
+I went into a café to—and while it was being mixed I asked the man who grabs up your hot tea spoon as soon as you lay it down what he understood by the term, epithet, description, designation, characterisation or appellation, viz.: a “Man About Town.”
+
+“Why,” said he, carefully, “it means a sharp guy who knows the late-night scene—see? It’s a cool fellow that you can’t fool anywhere between the railway station and the university—see? I guess that’s about what it means.”
+
+I thanked him and departed.
+
+On the sidewalk a missionary sister shook her donation box gently against my shirt pocket.
+
+“Would you mind telling me,” I asked her, “if you ever meet with the character commonly denominated as ‘A Man About Town’ during your daily wanderings?”
+
+“I think I know whom you mean,” she answered, with a gentle smile. “We see them in the same places night after night. They are the devil’s foot soldiers, and if the soldiers of any army are as faithful as they are, their commanders are well served. We go among them, diverting a few rupees from their sins to the Lord’s service.”
+
+She shook the box again and I dropped a twenty-rupee note into it.
+
+In front of a glittering hotel a friend of mine, a theatre critic, was climbing from an auto-rickshaw. He seemed at leisure; and I put my question to him. He answered me conscientiously, as I was sure he would.
+
+“There is a type of ‘Man About Town’ in cities like this,” he answered. “The term is quite familiar to me, but I don’t think I was ever called upon to define the character before. It would be difficult to point you out an exact specimen. I would say, offhand, that it is a man with a hopeless case of the peculiar city disease of wanting to see and know everything. At 7 o’clock each evening life begins with him. He follows rigidly the conventions of dress and manners; but in the business of poking his nose into places where he does not belong he could give lessons to a myna bird or a chowkidar’s son. He is the man who has chased the city’s nightlife from dhabas to rooftop bars and from the old market to the new mall until you can’t find a corner where they don’t serve pizza with extra cheese. Your ‘Man About Town’ has done that. He is always on the scent of something new. He is curiosity, impudence and omnipresence. Auto-rickshaws were made for him, and imported cigarettes; and the curse of loud music at dinner. There are not so many of him; but his minority report is adopted everywhere.
+
+“I’m glad you brought up the subject; I’ve felt the influence of this nocturnal blight upon our city, but I never thought to analyse it before. I can see now that your ‘Man About Town’ should have been classified long ago. In his wake spring up wine shops and fashion models; and the DJ plays ‘Chaiyya Chaiyya’ for him, by request, instead of classical ragas. He makes his rounds every evening; while you and I go to a wedding once a month. When the police raid a gambling den, he nods at the inspector, familiar with his ground, and walks away untouched, while you and I fumble for our voter ID cards and PAN numbers to give the station officer.”
+
+My friend, the critic, paused to acquire breath for fresh eloquence. I seized my advantage.
+
+“You have classified him,” I cried with joy. “You have painted his portrait in the gallery of city types. But I must meet one face to face. I must study the Man About Town at first hand. Where shall I find him? How shall I know him?”
+
+Without seeming to hear me, the critic went on. And his auto driver was waiting for his fare, too.
+
+“He is the sublimated essence of Butt-in; the refined, intrinsic extract of Rubber; the concentrated, purified, irrefutable, unavoidable spirit of Curiosity and Inquisitiveness. A new sensation is the breath in his nostrils; when his experience is exhausted he explores new fields with the indefatigability of a—”
+
+“Excuse me,” I interrupted, “but can you produce one of this type? It is a new thing to me. I must study it. I will search the town over until I find one. Its habitat must be here on the Chowk.”
+
+“I am about to dine here,” said my friend. “Come inside, and if there is a Man About Town present I will point him out to you. I know most of the regulars here.”
+
+“I am not dining yet,” I said to him. “You will excuse me. I am going to find my Man About Town this night if I have to scour this city from the bus stand to the Ganga ghat.”
+
+I left the hotel and walked down the Chowk. The pursuit of my type gave a pleasant savour of life and interest to the air I breathed. I was glad to be in a city so great, so complex and diversified. Leisurely and with something of an air I strolled along with my heart expanding at the thought that I was a citizen of this grand city, a sharer in its magnificence and pleasures, a partaker in its glory and prestige.
+
+I turned to cross the street. I heard something buzz like a bee, and then I took a long, pleasant ride with the wind.
+
+When I opened my eyes I remembered a smell of petrol, and I said aloud: “Hasn’t it passed yet?”
+
+A hospital nurse laid a hand that was not particularly soft upon my brow that was not at all fevered. A young doctor came along, grinned, and handed me a morning newspaper.
+
+“Want to see how it happened?” he asked cheerily. I read the article. Its headlines began where I heard the buzzing leave off the night before. It closed with these lines:
+
+“—Sarojini Hospital, where it was said that his injuries were not serious. He appeared to be a typical Man About Town.”

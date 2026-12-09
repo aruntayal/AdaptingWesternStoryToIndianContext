@@ -1,0 +1,67 @@
+STORY: grimm_old_sultan
+
+== SKELETON ==
+CHARACTERS:
+- Sultan (C1): an old dog; master of the shepherd; friend of the shepherd's wife. Arc: goes from fearing abandonment to being valued and confident in his loyalty
+- the wolf (C2): a wild animal and friend to the dog; friend of Sultan. Arc: goes from helpful ally to vengeful enemy to humbled peacemaker
+- the shepherd (C3): the dog's owner; owner of Sultan; spouse of the shepherd's wife. Arc: changes from wanting to discard the dog to appreciating and caring for him
+- the shepherd's wife (C4): the dog's defender; spouse of the shepherd. Arc: remains consistent in compassion but sees her values affirmed
+- the boar (C5): an animal ally of the wolf; ally of the wolf
+- the cat (C6): a disabled farm animal; ally of Sultan. Arc: gains unexpected respect through mistaken perception
+EVENTS:
+- E1 [grimm_old_sultan_01] The shepherd decides to kill his old dog because the dog can no longer work.
+- E2 [grimm_old_sultan_01] The shepherd's wife argues to spare the dog due to his past service. (because of E1)
+- E3 [grimm_old_sultan_01] The shepherd insists the dog will be killed the next morning. (because of E2)
+- E4 [grimm_old_sultan_02] The dog overhears the plan and becomes afraid for his life. (because of E3)
+- E5 [grimm_old_sultan_02] The dog seeks help from the wolf, his friend in the woods. (because of E4)
+- E6 [grimm_old_sultan_02] The wolf suggests a plan for the dog to appear to save the child from a fake attack. (because of E5)
+- E7 [grimm_old_sultan_02] The wolf pretends to steal the child, and the dog rescues it. (because of E6)
+- E8 [grimm_old_sultan_02] The shepherd and his wife thank the dog and decide to care for him. (because of E7)
+- E9 [grimm_old_sultan_03] The wolf returns and asks the dog to ignore future thefts of sheep. (because of E8)
+- E10 [grimm_old_sultan_03] The dog refuses to betray his master and warns him of the wolf's plan. (because of E9)
+- E11 [grimm_old_sultan_03] The shepherd ambushes the wolf and beats him when he tries to steal a sheep. (because of E10)
+- E12 [grimm_old_sultan_03] The wolf becomes angry and vows revenge on the dog. (because of E11)
+- E13 [grimm_old_sultan_03] The wolf sends the boar to challenge the dog to a fight in the woods. (because of E12)
+- E14 [grimm_old_sultan_03] The dog brings the cat as his second, who walks with a limp and holds her tail up. (because of E13)
+- E15 [grimm_old_sultan_04] The wolf and boar mistake the cat's tail for a weapon and her limp for throwing stones. (because of E14)
+- E16 [grimm_old_sultan_04] The boar hides in a bush and the wolf climbs a tree out of fear. (because of E15)
+- E17 [grimm_old_sultan_04] The cat attacks the boar's ear, mistaking it for a mouse, causing the boar to flee. (because of E16)
+- E18 [grimm_old_sultan_04] The boar reveals the wolf's location by shouting from the ground. (because of E17)
+- E19 [grimm_old_sultan_04] The dog and cat find the wolf in the tree and confront him. (because of E18)
+- E20 [grimm_old_sultan_04] The wolf is forced to apologize and agree to peace with the dog. (because of E19)
+CONFLICT: The dog must save himself from being killed due to old age and later defend his loyalty against betrayal and revenge.
+RESOLUTION: The dog proves his worth by saving the child and defeats the wolf's schemes, securing his safety and the wolf's surrender.
+THEME: Loyalty and integrity lead to lasting security and respect, even in old age.
+TONE: Folktale-like, with moral clarity and elements of humor and suspense
+
+== CSIs (14) ==
+scene | span | category | foreignness
+01 | shepherd | social_culture | 2
+01 | Sultan | names | 2
+02 | wolf | ecology | 3
+02 | wood | ecology | 2
+02 | hedge | material_culture | 3
+02 | run away with it | slang_idiom | 2
+02 | patted him on the head | gestures_habits | 2
+02 | cushion | material_culture | 2
+03 | boar | ecology | 3
+03 | cudgel | material_culture | 3
+03 | three-legged cat | material_culture | 3
+04 | boar | ecology | 3
+04 | tree | ecology | 1
+04 | branches | ecology | 1
+
+== PLAN ==
+- shepherd (shepherd) -> gochara (herder) from a Yadav or Ahir community [localization]
+- Sultan (Sultan) -> Ramu [localization]
+- wolf: keep
+- wood (wood) -> sarjam ki chhaon (shade of sacred grove) [localization]
+- hedge (hedge) -> bhed-bakari ki baadi (livestock enclosure with thorny kathal branches) [localization]
+- run away with it (run away with it) -> chura ke le jaunga (I'll carry it off silently) [transformation]
+- patted him on the head: keep
+- cushion (cushion) -> gudri (cotton-stuffed floor mat) [localization]
+- boar: keep
+- cudgel (cudgel) -> lathi (bamboo staff) [localization]
+- three-legged cat (three-legged cat) -> teen-paiya billi (three-legged cat) [localization]
+- tree (tree) -> pipal tree [localization]
+- branches (branches) -> pipal ke dalaan [localization]

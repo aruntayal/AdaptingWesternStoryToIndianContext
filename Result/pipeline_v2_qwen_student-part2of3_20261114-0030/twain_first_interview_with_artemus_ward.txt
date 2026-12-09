@@ -1,0 +1,59 @@
+STORY: twain_first_interview_with_artemus_ward
+
+== SKELETON ==
+CHARACTERS:
+- Artemus (C1): the visitor. Arc: reveals a playful, deceptive side beneath a serious demeanor
+- the host (C2): the narrator and host. Arc: moves from confidence to confusion to realization and embarrassment
+- Hingston (C3): the observer
+EVENTS:
+- E1 [twain_first_interview_with_artemus_ward_01] the host agrees to breakfast with the visitor despite reservations about drinking
+- E2 [twain_first_interview_with_artemus_ward_01] the visitor insists the host drink a strong cocktail, which the host consumes reluctantly (because of E1)
+- E3 [twain_first_interview_with_artemus_ward_01] the host feels his thoughts becoming clouded and fears confusion (because of E2)
+- E4 [twain_first_interview_with_artemus_ward_02] the visitor makes unimportant remarks before posing a complex question (because of E3)
+- E5 [twain_first_interview_with_artemus_ward_02] the visitor asks a long, convoluted question about mineral deposits that appears technical but is meaningless (because of E4)
+- E6 [twain_first_interview_with_artemus_ward_03] the host admits internal confusion and requests the visitor to repeat the question (because of E5)
+- E7 [twain_first_interview_with_artemus_ward_03] the visitor uses finger-counting to emphasize points while rephrasing the same meaningless question (because of E6)
+- E8 [twain_first_interview_with_artemus_ward_04] the host expresses shame and blames the drink for his inability to understand (because of E7)
+- E9 [twain_first_interview_with_artemus_ward_04] the visitor prepares to explain again with exaggerated seriousness (because of E8)
+- E10 [twain_first_interview_with_artemus_ward_04] the host resolves to comprehend or perish as the visitor begins to re-explain (because of E9)
+- E11 [twain_first_interview_with_artemus_ward_05] the host gives up, declaring he cannot understand even the plainer explanation (because of E10)
+- E12 [twain_first_interview_with_artemus_ward_05] the host notices the observer laughing behind a newspaper (because of E11)
+- E13 [twain_first_interview_with_artemus_ward_05] the host sees the visitor laughing, realizing he has been deceived (because of E12)
+- E14 [twain_first_interview_with_artemus_ward_05] the host recognizes the question was a meaningless string of plausible words, a deliberate swindle (because of E13)
+CONFLICT: the host struggles to understand a seemingly complex question while suspecting his own judgment is impaired, unaware he is being tricked.
+RESOLUTION: the host realizes the visitor's question was a meaningless farce designed to amuse at his expense.
+THEME: the illusion of understanding can be manipulated by language and performance, and confusion is often mistaken for personal failure.
+TONE: humorous, ironic, and subtly mocking, with a tone of self-deprecating reflection.
+
+== CSIs (14) ==
+scene | span | category | foreignness
+01 | San Francisco | names | 2
+01 | breakfasted | social_culture | 2
+01 | whisky cocktails | material_culture | 3
+01 | Artemus | names | 3
+01 | Hingston | names | 3
+02 | Silver land | names | 3
+02 | Nevada | names | 2
+02 | daily press | institutions | 2
+02 | sandwiched in between casings of granite | slang_idiom | 3
+02 | curb stone | material_culture | 3
+03 | drifts | material_culture | 3
+03 | sulphurets | material_culture | 3
+04 | Mr. Ward | names | 2
+05 | newspaper | material_culture | 1
+
+== PLAN ==
+- San Francisco (San Francisco) -> London [localization] (job: establishes foreign, cosmopolitan connection)
+- breakfast (breakfasted) -> morning tea with snacks [transformation] (job: social meal setting with slight foreign formality)
+- whisky cocktail (whisky cocktails) -> thandai [localization] (job: scapegoat for confusion, socially awkward drink)
+- Artemus (Artemus) -> Aryan [localization] (job: name of the visitor, sounds foreign and pretentious)
+- Hingston (Hingston) -> Harish [localization] (job: observer with foreign-sounding name)
+- Silver land (Silver land) -> Khetri [localization] (job: fictional mining region implying exotic expertise)
+- Nevada (Nevada) -> Rajasthan [localization] (job: foreign mining location, adds false credibility)
+- daily press (daily press) -> local newspaper [localization] (job: gives host supposed professional authority on mining)
+- sandwiched like granite (sandwiched in between casings of granite) -> trapped between layers of stone [transformation] (job: pseudoscientific description masking nonsense)
+- curb stone (curb stone) -> marble slab [localization] (job: visual metaphor for mineral vein, sounds technical)
+- drifts (drifts) -> shafts [localization] (job: mining term used to feign technical depth)
+- sulphurets (sulphurets) -> sulfi [localization] (job: plausible-sounding jargon with no real meaning)
+- Mr. Ward: leave out
+- newspaper: keep

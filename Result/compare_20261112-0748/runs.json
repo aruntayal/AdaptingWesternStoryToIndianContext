@@ -1,0 +1,7 @@
+{
+ "dev_tune": {
+  "few_shot_rules": "few_shot_rules_qwen_dev_tune_20261112-0731",
+  "pipeline_v3": "pipeline_qwen_w3_dev_tune_20261112-0231",
+  "hybrid": "hybrid_qwen_dev_tune_20261112-0747"
+ }
+}

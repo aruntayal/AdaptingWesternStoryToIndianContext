@@ -1,0 +1,24 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+o_henry_sixes_sevens_october_and_june_01,The Captain,names,2,Word,Title / Military rank used as a name,orig_foreignness=3
+o_henry_sixes_sevens_october_and_june_01,In declining the honour you have done me in asking me to be your wife,social_norms,2,Situation,Marriage proposal and polite refusal by letter,orig_foreignness=3
+o_henry_sixes_sevens_october_and_june_01,the great difference between our ages,social_norms,2,Situation,Refusal of marriage because of age gap,orig_foreignness=3
+o_henry_sixes_sevens_october_and_june_02,light marching order,slang_idiom,3,Word,Military idiom / Travelling light,orig_foreignness=4
+o_henry_sixes_sevens_october_and_june_02,Tennessee,names,2,Word,Place name / American state,orig_foreignness=3
+o_henry_sixes_sevens_october_and_june_02,Theodora Deming,names,2,Word,Personal name / Southern American woman,orig_foreignness=3
+o_henry_sixes_sevens_october_and_june_02,porticoed old mansion,material_culture,2,Word,Architecture / Southern mansion with columned porch,orig_foreignness=3
+o_henry_sixes_sevens_october_and_june_02,Theo,names,2,Word,Nickname / Short form of Theodora,orig_foreignness=3
+o_henry_sixes_sevens_october_and_june_02,I like you a whole lot,slang_idiom,3,Word,American colloquialism / Like very much,orig_foreignness=4
+o_henry_sixes_sevens_october_and_june_02,boys in blue,slang_idiom,3,Word,American idiom / Union soldiers in the Civil War,orig_foreignness=5
+o_henry_sixes_sevens_october_and_june_02,Father Time,slang_idiom,2,Word,Personification of time,orig_foreignness=3
+o_henry_sixes_sevens_october_and_june_02,The Captain,names,2,Word,Title / Military rank used as a name,orig_foreignness=3
+o_henry_sixes_sevens_october_and_june_03,balls and theatres and late suppers,social_culture,2,Word,Leisure / High society entertainment,orig_foreignness=3
+o_henry_sixes_sevens_october_and_june_03,it’s a clear case of October and pretty early in June,slang_idiom,3,Situation,Idiom / Seasons as ages in a marriage,"echoes ""January and May""; story title; orig_foreignness=5"
+o_henry_sixes_sevens_october_and_june_03,adieu,slang_idiom,3,Word,French loanword / Goodbye,orig_foreignness=4
+o_henry_sixes_sevens_october_and_june_03,white tie,material_culture,3,Word,Clothing / Formal evening neckwear,orig_foreignness=4
+o_henry_sixes_sevens_october_and_june_03,dressing for dinner,social_norms,3,Situation,Dressing formally for the evening meal,orig_foreignness=4
+o_henry_sixes_sevens_october_and_june_03,’Pon my honour,slang_idiom,3,Word,Archaic oath / Upon my honour,orig_foreignness=5
+o_henry_sixes_sevens_october_and_june_03,a peach,slang_idiom,3,Word,American slang / Attractive person,orig_foreignness=5
+o_henry_sixes_sevens_october_and_june_03,Chattanooga,names,3,Word,Place name / Tennessee city and army camp,orig_foreignness=5
+o_henry_sixes_sevens_october_and_june_03,Spanish-American War,names,3,Word,History / War of 1898,orig_foreignness=5
+o_henry_sixes_sevens_october_and_june_03,"the Captain was only nineteen, and his sword had never been drawn except on the parade ground at Chattanooga",humour,3,Situation,Twist / Boy-captain who thought a 28-year-old too old,reverses the age-gap complaint; orig_foreignness=4
+o_henry_sixes_sevens_october_and_june_03,Theo,names,2,Word,Nickname / Short form of Theodora,orig_foreignness=3

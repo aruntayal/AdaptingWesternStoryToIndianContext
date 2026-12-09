@@ -1,0 +1,31 @@
+# Source setting -> target setting. Era follows the source.
+settings:
+  S1: {source: "fairy-tale royalty (king, queen, castle, court)", target: "a raja's or maharaja's kingdom in the Hindi belt, with a palace", era: folk-tale}
+  S2: {source: "fairy-tale nobility below royalty (count, lord, baron)", target: "a folk-tale Thakur's family with lands and a haveli", era: folk-tale}
+  S3: {source: "fairy-tale village, farm, forest, peasants", target: "a Hindi-belt village and its fields and forest", era: folk-tale}
+  S4: {source: "fairy-tale town", target: "a town in a raja's kingdom", era: folk-tale}
+  S5: {source: "realistic big city", target: "a Hindi-belt city (e.g. Lucknow, Kanpur, Varanasi)", era: present-day}
+  S6: {source: "realistic small town", target: "a district town in Uttar Pradesh", era: present-day}
+  S7: {source: "realistic village or farm", target: "a village in Uttar Pradesh", era: present-day}
+  S8: {source: "realistic wealthy society (rich families, clubs, dinner parties)", target: "a Sethji's family in the city", era: present-day}
+  S9: {source: "realistic landed gentry (country house, estate, squire)", target: "an old Thakur or zamindar family with land near a village", era: present-day}
+roles:
+  "king, emperor": "raja, maharaja"
+  "queen": "rani, maharani"
+  "prince, princess": "rajkumar, rajkumari"
+  "count, lord, baron": "Thakur sahab"
+  "squire, landowner": "zamindar, Thakur sahab"
+  "rich merchant, banker, society host": "Sethji, Sethani"
+  "moneylender (only when the plot depends on lending)": "sahukaar"
+  "servants, footman, maid": "household staff named by job (cook, driver, house help)"
+  "soldier (fairy tale)": "sipahi in the raja's army"
+  "peasant, woodcutter, miller": "kisan, lakadhaara, chakki-wala or the closest village trade"
+  "priest, vicar, parson": "Panditji (Hindu family) or Maulvi sahab (Muslim family), by the family's community; imam if the role is leading prayers; kept respectful"
+rules:
+  - "Mixed settings: use the setting where most of the story happens, and record the choice."
+  - "Characters abroad: keep 'away from home'; they become visitors from another Indian city or state."
+  - "One kingdom, one community: a raja's court or a nawab's court, never a mix."
+  - "Sahukaar only for a moneylending role."
+  - "Thakur and Sethji: no caricature, no behaviour tied to caste."
+  - "High religious offices: bishop and pope become a Mahant (Hindu family) or a Maulana (Muslim family), by the family's community. When both appear in one story, the pope becomes the head Mahant or the chief Maulana so the two stay distinct. Flag the story for a careful, reader-approved transformation."
+  - "Era follows the source: fairy tales to folk-tale time, realistic stories to the present day."

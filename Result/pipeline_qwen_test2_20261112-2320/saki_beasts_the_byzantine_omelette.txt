@@ -1,0 +1,135 @@
+STORY: saki_beasts_the_byzantine_omelette
+
+== SKELETON ==
+CHARACTERS:
+- Sophie (C1): the hostess. Arc: She begins confident in her ideals and social control but ends broken and withdrawn after losing both her authority and her ideals due to events she cannot control.
+- Richardson (C2): the maid. Arc: She remains consistent in her loyalty to union rules, showing no change.
+- Catherine (C3): a guest; spouse of Henry. Arc: She shifts from outrage over personal inconvenience to bitter sarcasm, but does not fundamentally change.
+- Henry (C4): Catherine's husband; spouse of Catherine
+- Gaspare (C5): the chef. Arc: He is dismissed and then reinstated, but his personal stance does not change.
+- The Duke of Syria (C6): an honored guest
+- The Butler (C7): a household servant
+EVENTS:
+- E1 [saki_beasts_the_byzantine_omelette_01] Sophie prepares for a dinner with important guests, feeling satisfied with her status and influence.
+- E2 [saki_beasts_the_byzantine_omelette_01] Sophie expresses the need to look her best for the event, emphasizing the importance of appearances. (because of E1)
+- E3 [saki_beasts_the_byzantine_omelette_02] The household staff go on strike to protest the employment of Gaspare, a worker with a controversial past. (because of E1)
+- E4 [saki_beasts_the_byzantine_omelette_02] Richardson informs Sophie that she cannot continue working due to union rules. (because of E3)
+- E5 [saki_beasts_the_byzantine_omelette_03] Catherine arrives, distressed because she cannot appear in public without her maid's help. (because of E4)
+- E6 [saki_beasts_the_byzantine_omelette_04] Catherine reveals that her husband is trapped in a steam bath because his valet is on strike and cannot assist him. (because of E5)
+- E7 [saki_beasts_the_byzantine_omelette_04] Sophie decides to dismiss Gaspare to end the strike and restore service. (because of E6)
+- E8 [saki_beasts_the_byzantine_omelette_05] The kitchen staff go on strike in response to Gaspare's dismissal. (because of E7)
+- E9 [saki_beasts_the_byzantine_omelette_05] The butler informs Sophie that there will be no dinner because the kitchen staff have stopped working. (because of E8)
+- E10 [saki_beasts_the_byzantine_omelette_05] Sophie faces total social and personal collapse as the event she prepared for fails completely. (because of E9)
+- E11 [saki_beasts_the_byzantine_omelette_05] The guests are left without a meal, despite preparations being nearly complete. (because of E9)
+- E12 [saki_beasts_the_byzantine_omelette_05] The household's rigid adherence to union rules overrides personal loyalty or social obligation. (because of E3, E8)
+CONFLICT: The hostess loses control of her household when workers strike over a controversial employee, exposing the limits of her ideals and authority.
+RESOLUTION: The dinner fails completely as both household and kitchen staff refuse to work, leaving the hostess socially ruined.
+THEME: Ideals and systems can collapse when rigidly applied without regard for context or human need.
+TONE: Satirical and ironic, highlighting the absurdity of inflexible principles in social situations.
+
+== CSIs (51) ==
+scene | span | category | foreignness
+01 | Sophie Chattel-Monkheim | names | 3
+01 | Socialist | institutions | 2
+01 | Fabian conferences | institutions | 3
+01 | drawing-room meetings | social_culture | 2
+01 | Duke of Syria | names | 3
+01 | her dining-table | material_culture | 2
+01 | spring evening | ecology | 2
+01 | dinner-hour | social_norms | 2
+01 | her mirror | material_culture | 1
+01 | her maid | social_culture | 2
+01 | prevailing fashion | social_culture | 2
+01 | beneath her roof | slang_idiom | 2
+01 | house-party | social_culture | 3
+01 | princely caste | institutions | 3
+01 | hostesses | social_culture | 2
+02 | Richardson | names | 3
+02 | wine | material_culture | 2
+02 | downed tools | slang_idiom | 3
+02 | gone on strike | institutions | 2
+02 | Gaspare | names | 3
+02 | emergency chef | material_culture | 2
+02 | omelette specialist | material_culture | 3
+02 | valet | social_culture | 3
+02 | strike-breakers | institutions | 3
+02 | Lord Grimford’s | names | 3
+02 | union | institutions | 2
+02 | Byzantine omelette | material_culture | 3
+02 | Paris | names | 1
+03 | half-minute’s work | currency_units | 2
+03 | hair-pin | material_culture | 2
+03 | strike permit | institutions | 3
+03 | Catherine Malsom | names | 3
+03 | in public | social_norms | 2
+04 | Henry | names | 3
+04 | Turkish bath | material_culture | 2
+04 | hot steam | material_culture | 2
+04 | bearable | slang_idiom | 2
+04 | scarcely bearable | slang_idiom | 2
+04 | widow | social_norms | 1
+05 | library | material_culture | 3
+05 | Grand Salon | material_culture | 3
+05 | formal march | social_culture | 3
+05 | butler | social_culture | 3
+05 | dinner rolls | material_culture | 2
+05 | Union of Cooks and Kitchen Employees | institutions | 3
+05 | summary dismissal | institutions | 3
+05 | apology to the union | institutions | 3
+05 | eighteen months | currency_units | 1
+05 | doctors | institutions | 1
+05 | drawing-room meeting | social_culture | 2
+05 | Fabian conference | institutions | 3
+
+== PLAN ==
+- Sophie Chattel-Monkheim (Sophie Chattel-Monkheim) -> Sushila Agarwal [localization]
+- Socialist (Socialist) -> Socialist ideals [localization]
+- Fabian conferences: leave out
+- drawing-room meetings (drawing-room meetings) -> baithak gatherings [transformation]
+- Duke of Syria (Duke of Syria) -> Nawab of Awadh [localization]
+- dining-table (her dining-table) -> dining dastarkhwan [localization]
+- spring: keep
+- dinner-hour (dinner-hour) -> raat ka khana [localization]
+- mirror (her mirror) -> shisha [localization]
+- maid (her maid) -> ayah [localization]
+- fashion (prevailing fashion) -> lehenga-choli [localization]
+- beneath her roof (beneath her roof) -> apne ghar mein [transformation]
+- house-party (house-party) -> mehmaan nawazi [transformation]
+- princely caste (princely caste) -> thikana families [localization]
+- hostess (hostesses) -> maa-beti ki mehmaan nawazi [localization]
+- Richardson (Richardson) -> Rukmini Devi [localization]
+- wine (wine) -> sharbat [localization]
+- downed tools (downed tools) -> kaam bandh [transformation]
+- strike (gone on strike) -> hartaal [localization]
+- Gaspare (Gaspare) -> Ghasiram [localization]
+- emergency chef (emergency chef) -> mehman wala bhojan vyavastha [localization]
+- omelette specialist (omelette specialist) -> nashta pakwan expert [localization]
+- valet (valet) -> bhisti [localization]
+- strike-breakers: leave out
+- Lord Grimford: leave out
+- union (union) -> sangh [localization]
+- Byzantine omelette (Byzantine omelette) -> kheema paratha [localization]
+- Paris (Paris) -> Delhi [localization]
+- half-minute (half-minute’s work) -> thodi der [transformation]
+- hair-pin (hair-pin) -> bichhua [localization]
+- strike permit (strike permit) -> sangh ka adesh [transformation]
+- Catherine Malsom (Catherine Malsom) -> Kamala Mehra [localization]
+- in public: keep
+- Henry (Henry) -> Harish Mehra [localization]
+- Turkish bath (Turkish bath) -> hammam [localization]
+- hot steam (hot steam) -> garam bhaap [localization]
+- bearable (bearable) -> sahneya [transformation]
+- scarcely bearable (scarcely bearable) -> bahut mushkil se sahneya [transformation]
+- widow: keep
+- library (library) -> kitaab ghar [localization]
+- Grand Salon (Grand Salon) -> baithak [localization]
+- formal march (formal march) -> baraat [transformation]
+- butler (butler) -> mali [localization]
+- dinner rolls (dinner rolls) -> naan [localization]
+- Union of Cooks (Union of Cooks and Kitchen Employees) -> Rasoiya Sangh [localization]
+- summary dismissal (summary dismissal) -> turant nikaal dena [localization]
+- apology to the union (apology to the union) -> sangh ko manane ki baat [localization]
+- eighteen months: keep
+- doctors: keep
+- drawing-room meeting (drawing-room meeting) -> baithak gathering [transformation]
+- Fabian conference: leave out

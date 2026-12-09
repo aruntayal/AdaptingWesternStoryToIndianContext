@@ -1,0 +1,80 @@
+STORY: lawson_billy_boils_an_unfinished_love_story
+
+== SKELETON ==
+CHARACTERS:
+- Brook (C1): a man returning to his childhood home after many years; interacts with her romantically of Lizzie. Arc: moves from detached curiosity to emotional involvement, then returns to his old life, changed by a brief connection
+- Lizzie (C2): a young woman living and working on the farm; develops a romantic connection with him of Brook. Arc: moves from emotional reserve to deep feeling, experiencing love and loss for the first time
+EVENTS:
+- E1 [lawson_billy_boils_an_unfinished_love_story_01] Brook returns to his family's former farm after fifteen years, prompted by curiosity and a desire for rest.
+- E2 [lawson_billy_boils_an_unfinished_love_story_01] Brook lets cattle through a gate, an action that triggers memories of his difficult past on the farm. (because of E1)
+- E3 [lawson_billy_boils_an_unfinished_love_story_02] Lizzie observes Brook struggling with a difficult gate and asks if he is hurt. (because of E2)
+- E4 [lawson_billy_boils_an_unfinished_love_story_03] Brook and Lizzie sit together in silence, then talk about his upcoming departure. (because of E3)
+- E5 [lawson_billy_boils_an_unfinished_love_story_04] Brook questions Lizzie about love and kisses her, initiating a physical and emotional connection. (because of E4)
+- E6 [lawson_billy_boils_an_unfinished_love_story_04] Lizzie agrees to go on a walk with Brook after being pressured by his emotional appeal. (because of E5)
+- E7 [lawson_billy_boils_an_unfinished_love_story_05] Brook helps Lizzie with morning farm chores, and they share quiet, intimate moments. (because of E6)
+- E8 [lawson_billy_boils_an_unfinished_love_story_06] Brook delays his departure for two extra days to spend more time with Lizzie. (because of E7)
+- E9 [lawson_billy_boils_an_unfinished_love_story_06] Brook and Lizzie say goodbye in private, having grown emotionally attached. (because of E8)
+- E10 [lawson_billy_boils_an_unfinished_love_story_06] As the coach leaves, Brook sees Lizzie break down emotionally for the first time. (because of E9)
+- E11 [lawson_billy_boils_an_unfinished_love_story_06] Brook returns to the city and goes to a bar, resuming his old life. (because of E10)
+- E12 [lawson_billy_boils_an_unfinished_love_story_06] It is said that Lizzie never recovered emotionally from Brook's departure. (because of E10)
+CONFLICT: A man reconnects with a simple rural life and forms a deep emotional bond with a young woman, but must choose between staying and returning to his established life.
+RESOLUTION: Brook leaves, resuming his city life, while Lizzie is left heartbroken and emotionally shattered.
+THEME: The fleeting nature of human connection and the lasting impact of brief, intense emotional experiences.
+TONE: Melancholic and reflective, with a sense of quiet longing and unresolved emotion.
+
+== CSIs (26) ==
+scene | span | category | foreignness
+01 | sliprails | material_culture | 3
+01 | native apple-trees | ecology | 3
+01 | sidling | ecology | 3
+01 | red poley cow | ecology | 3
+01 | stringy-bark | ecology | 3
+01 | selection | institutions | 3
+02 | print frock | material_culture | 2
+02 | 'lastic-sides | material_culture | 3
+02 | school-teacher | social_culture | 2
+03 | homestead | material_culture | 3
+03 | saplings | ecology | 2
+03 | log | ecology | 2
+04 | tea | material_culture | 2
+04 | boy | names | 1
+05 | bails | material_culture | 3
+05 | yard | material_culture | 2
+05 | bark dairy | material_culture | 3
+05 | cloth | material_culture | 1
+06 | slop-buckets | material_culture | 3
+06 | pigsty | material_culture | 2
+06 | poddy | social_culture | 3
+06 | oil-drum | material_culture | 2
+06 | skim milk | material_culture | 2
+06 | coach | material_culture | 2
+06 | kitchen window | material_culture | 2
+06 | private bar | institutions | 3
+
+== PLAN ==
+- sliprails (sliprails) -> bamboo fencing [localization]
+- native apple-trees (native apple-trees) -> mango trees [localization]
+- sidling (sidling) -> goat [localization]
+- red poley cow (red poley cow) -> Sahiwal cow [localization]
+- stringy-bark (stringy-bark) -> neem wood [localization]
+- selection (selection) -> land inheritance [transformation]
+- print frock (print frock) -> cotton kurti with block print [localization]
+- elastic-sides ('lastic-sides) -> rubber-chappals [localization]
+- school-teacher (school-teacher) -> village schoolteacher [localization]
+- homestead (homestead) -> walled courtyard house [localization]
+- saplings (saplings) -> mango saplings [localization]
+- log (log) -> neem log [localization]
+- tea (tea) -> chai [localization]
+- boy: keep
+- bails (bails) -> jute sacks [localization]
+- yard (yard) -> aangan [localization]
+- bark dairy (bark dairy) -> dairy shed [localization]
+- cloth (cloth) -> cotton cloth [localization]
+- slop-buckets (slop-buckets) -> metal pails [localization]
+- pigsty: leave out
+- poddy: leave out
+- oil-drum (oil-drum) -> plastic drum [localization]
+- skim milk (skim milk) -> toned milk [localization]
+- coach (coach) -> bus [localization]
+- kitchen window (kitchen window) -> khidki [localization]
+- private bar (private bar) -> liquor shop [localization]

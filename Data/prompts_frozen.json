@@ -1,0 +1,39 @@
+{
+ "note": "All prompts frozen before any Test-set run. Tuned only on the 20 Dev tune stories; the 10 held-out Dev stories and the 20 Test stories were not used.",
+ "model": "openrouter/qwen/qwen3-235b-a22b-2507",
+ "systems": {
+  "zero_shot": "b0/v2",
+  "few_shot": "b1",
+  "few_shot_rules": "few_shot_rules/v1",
+  "pipeline": {
+   "skeleton": "skeleton/v1",
+   "csi": "csi/v3 (one retry when the reply has no items)",
+   "plan": "plan/v6",
+   "write": "write/v2"
+  },
+  "pipeline_critic": {
+   "same as pipeline": true,
+   "critic": "critic/v4",
+   "max_rounds": 2,
+   "keeps": "the draft with the fewest major problems"
+  }
+ },
+ "rules": "Data/Guide/guide_rules.csv (R1-R11), the same text for write/v2, critic/v4 and few_shot_rules/v1",
+ "knowledge_base": {
+  "items": "Data/KB/kb_items.csv (DIWALI + DOSA), 5 closest per CSI by all-MiniLM-L6-v2, Hindi belt only, only for material_culture, social_culture, festivals_rituals; a kb_id is kept only when the target is that item",
+  "norms": "Data/KB/kb_norms.csv (CultureBank, India, agreement >= 0.7), shown only at cosine similarity >= 0.45, at most 2 per behaviour entity and 8 per story"
+ },
+ "prompt_files": "Data/CSI/detector_prompts/csi_v1.txt, csi_v2.txt, csi_v3.txt (detector history)",
+ "post_freeze_fixes": {
+  "why": "Bug found while judging the Test outputs (Src/cultureJudge.py): the write/v2 writer often wrote the preview of the next scene, so the next scene told it again; unnamed characters appeared by their outline id (C2).",
+  "systems": {
+   "pipeline_fix": "pipeline with write/v2b and the outline fix",
+   "pipeline_critic_fix": "pipeline_critic with the same"
+  },
+  "changed": {
+   "write": "write/v2b (Data/Prompts/write_v2b.txt)",
+   "skeleton.outline_text": "unnamed character shown by role, not id (code only)"
+  },
+  "procedure": "Checked on dev_tune only, then run once on test and dev_heldout. The frozen v2 systems stay in the comparison and are reported too."
+ }
+}

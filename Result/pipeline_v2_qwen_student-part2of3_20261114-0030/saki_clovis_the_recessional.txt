@@ -1,0 +1,108 @@
+STORY: saki_clovis_the_recessional
+
+== SKELETON ==
+CHARACTERS:
+- Clovis (C1): a witty young man; benefactor of Mrs. Packletide. Arc: proves his ability to write poetry effortlessly, asserting his superiority over a rival
+- Mrs. Packletide (C2): a wealthy woman; benefactor of Clovis
+- Loona Bimberton (C3): a rival poet. Arc: suffers a psychological collapse after being bested
+- Bertie van Tahn (C4): a friend and observer. Arc: reacts with discomfort and withdraws from the scene
+EVENTS:
+- E1 [saki_clovis_the_recessional_01] the young man writes poetry in a hot room while ignoring a friend's attempt to talk.
+- E2 [saki_clovis_the_recessional_02] the young man reveals that the wealthy woman financially supports him.
+- E3 [saki_clovis_the_recessional_02] the young man explains that he made a bet with the rival poet after she claimed only the gifted few could write Coronation Odes.
+- E4 [saki_clovis_the_recessional_02] the young man states the poem must be published in a real publication, not a local newspaper, to fulfill the bet. (because of E3)
+- E5 [saki_clovis_the_recessional_03] the young man declares the poem is a Durbar Recessional, not a Coronation Ode, to make it timeless. (because of E3)
+- E6 [saki_clovis_the_recessional_03] the friend guesses the young man chose the hot room to capture local atmosphere. (because of E1)
+- E7 [saki_clovis_the_recessional_03] the young man reads a line about elephants returning to Himalayan heights. (because of E1)
+- E8 [saki_clovis_the_recessional_05] the young man reads a description of dawn over a river with vivid, jewel-like imagery. (because of E1)
+- E9 [saki_clovis_the_recessional_06] the young man reads a line about a punkah being patient like a pendulum. (because of E1)
+- E10 [saki_clovis_the_recessional_06] the friend reacts to the punkah line and leaves for the steam room. (because of E9)
+- E11 [saki_clovis_the_recessional_07] the poem is published in a magazine. (because of E4)
+- E12 [saki_clovis_the_recessional_07] the magazine ceases publication after printing the poem, though causation is not confirmed. (because of E11)
+- E13 [saki_clovis_the_recessional_07] the rival poet cancels her attendance at the Durbar. (because of E11)
+- E14 [saki_clovis_the_recessional_07] the rival poet suffers a nervous breakdown, triggered by the entire poem, especially the dawn imagery. (because of E8, E11)
+CONFLICT: A young man bets he can write a ceremonial poem as well as a rival who claims such work is only for the gifted few, leading him to compose a poem to prove her wrong.
+RESOLUTION: The poem is published, the rival poet cancels her plans and suffers a breakdown, and the young man wins the bet.
+THEME: The power of satire and artifice to undermine pretension and cause unintended psychological consequences.
+TONE: Witty, ironic, and subtly cruel.
+
+== CSIs (31) ==
+scene | span | category | foreignness
+01 | Turkish bath | material_culture | 2
+01 | Clovis | names | 2
+01 | Bertie van Tahn | names | 2
+01 | fountain-pen | material_culture | 2
+01 | by Jove | slang_idiom | 3
+02 | Mrs. Packletide | names | 2
+02 | Loona Bimberton | names | 2
+02 | Coronation Ode | festivals_rituals | 3
+02 | NEW INFANCY | names | 3
+02 | NEW AGE | names | 3
+02 | SMOKY CHIMNEY | names | 3
+03 | Durbar Recessional | festivals_rituals | 3
+03 | Cutch Behar | names | 2
+04 | Ascot | names | 3
+04 | Smolensk | names | 3
+04 | Tobolsk | names | 3
+04 | Minsk | names | 3
+04 | Omsk | names | 3
+04 | Tomsk | names | 3
+05 | gloaming | slang_idiom | 3
+05 | Brahma-putra | names | 2
+05 | amber dawn-drenched East | slang_idiom | 3
+05 | sanguine apricot | slang_idiom | 3
+05 | amethyst | material_culture | 2
+05 | opal | material_culture | 2
+05 | chalcedon | material_culture | 3
+05 | chrysoprase | material_culture | 3
+06 | punkah | material_culture | 2
+06 | polo | social_culture | 2
+07 | Sussex Downs | names | 3
+07 | nursing-home | institutions | 2
+
+== PLAN ==
+- Turkish bath (Turkish bath) -> steam room in a public bathhouse [localization] (job: hot, enclosed space where writing happens)
+- Clovis (Clovis) -> Arjun Mehra [localization] (job: witty young poet)
+- Bertie van Tahn (Bertie van Tahn) -> Rohan Kapoor [localization] (job: friend and observer)
+- fountain-pen: keep
+- by Jove (by Jove) -> by Krishna [transformation] (job: exclamation of surprise)
+- Mrs. Packletide (Mrs. Packletide) -> Mrs. Shalini Malhotra [localization] (job: wealthy benefactor)
+- Loona Bimberton (Loona Bimberton) -> Kavita Desai [localization] (job: rival poet)
+- Coronation Ode (Coronation Ode) -> Republic Day poem [transformation] (job: ceremonial poem for royal event)
+- NEW INFANCY (NEW INFANCY) -> Kavita Darshan [localization] (job: avant-garde literary magazine)
+- NEW AGE (NEW AGE) -> Sahitya Samachar [localization] (job: establishment publication being mocked)
+- SMOKY CHIMNEY (SMOKY CHIMNEY) -> Dhuan [localization] (job: magazine for publishing poem)
+- Durbar Recessional (Durbar Recessional) -> Kumbh Mela closing verse [transformation] (job: timeless ceremonial poem)
+- Cutch Behar (Cutch Behar) -> Chunar [localization] (job: geographic name for poetic rhyme)
+- Ascot (Ascot) -> Delhi Horse Show [localization] (job: prestigious event with foreign elements)
+- Smolensk: leave out
+- Tobolsk: leave out
+- Minsk: leave out
+- Omsk: leave out
+- Tomsk: leave out
+- gloaming (gloaming) -> dusk [transformation] (job: poetic time of day)
+- Brahma-putra (Brahma-putra) -> Ganga [localization] (job: river in poetic imagery)
+- amber dawn-drenched East: keep
+- sanguine apricot: keep
+- amethyst (amethyst) -> amethyst [localization] (job: jewel colour in imagery)
+- opal (opal) -> opal [localization] (job: jewel colour in imagery)
+- chalcedon (chalcedon) -> chalcedony [localization] (job: rare gemstone in imagery)
+- chrysoprase (chrysoprase) -> chrysoprase [localization] (job: rare gemstone in imagery)
+- punkah (punkah) -> punkah [localization] (job: ceiling fan, source of pun)
+- polo (polo) -> polo [localization] (job: elite sport reference)
+- Sussex Downs (Sussex Downs) -> Mussoorie hills [localization] (job: location for nursing home)
+- nursing-home: keep
+- Academy (Academy) -> Lalit Kala Akademi [localization] (job: art exhibition space)
+- Cobras: keep
+- Esq (Esq) -> ji [transformation] (job: title of formality)
+- Himalayan: keep
+- Himalayas: keep
+- Indian: keep
+- Irish (Irish) -> Australian [transformation] (job: foreign origin for horses)
+- Jermyn (Jermyn) -> Lahore [localization] (job: street name in joke)
+- Street (Street) -> Gate [localization] (job: part of place name)
+- Orpheus (Orpheus) -> Narada [transformation] (job: mythological reference)
+- Nude: keep
+- Russia: leave out
+- Russian (Russian) -> Tibetan [transformation] (job: language for rhyme obscurity)
+- Sangrail: keep

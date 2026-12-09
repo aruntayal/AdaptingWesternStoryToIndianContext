@@ -1,0 +1,113 @@
+STORY: mansfield_bliss_the_wind_blows
+
+== SKELETON ==
+CHARACTERS:
+- Matilda (C1): the young music student; mother of Mother; younger sibling of Bogey; music teacher of Mr. Bullen. Arc: moves from anxiety and rebellion to a moment of emotional release, then to a sense of connection and fleeting transcendence
+- Mother (C2): parent; daughter of Matilda; child of Bogey
+- Bogey (C3): younger sibling; sibling of Matilda; child of Mother. Arc: shares in a moment of shared experience that offers temporary escape
+- Mr. Bullen (C4): music teacher; student of Matilda
+- Marie Swainson (C5): another student
+EVENTS:
+- E1 [mansfield_bliss_the_wind_blows_01] Matilda wakes up startled by the strong wind shaking the house.
+- E2 [mansfield_bliss_the_wind_blows_01] Matilda prepares for her music lesson while feeling overwhelmed by the weather and her surroundings. (because of E1)
+- E3 [mansfield_bliss_the_wind_blows_01] Matilda's mother complains about damage caused by the wind and the burnt porridge. (because of E1)
+- E4 [mansfield_bliss_the_wind_blows_02] Matilda breaks her hat elastic and decides to wear an old hat instead. (because of E2)
+- E5 [mansfield_bliss_the_wind_blows_02] Matilda's mother criticizes her appearance and demands she return home. (because of E4)
+- E6 [mansfield_bliss_the_wind_blows_02] Matilda refuses to obey, shouts at her mother, and runs off to her lesson. (because of E5)
+- E7 [mansfield_bliss_the_wind_blows_02] Matilda arrives at her music teacher's house and waits for her turn. (because of E6)
+- E8 [mansfield_bliss_the_wind_blows_03] Mr. Bullen helps the previous student with her playing.
+- E9 [mansfield_bliss_the_wind_blows_03] Matilda struggles to open her music satchel due to nervousness. (because of E7)
+- E10 [mansfield_bliss_the_wind_blows_03] Mr. Bullen sits beside Matilda and gently guides her to play Beethoven. (because of E9)
+- E11 [mansfield_bliss_the_wind_blows_04] Matilda begins to play but feels overwhelmed and emotionally vulnerable. (because of E10)
+- E12 [mansfield_bliss_the_wind_blows_04] Mr. Bullen comforts Matilda as she expresses that life feels dreadful. (because of E11)
+- E13 [mansfield_bliss_the_wind_blows_04] Marie Swainson arrives early, interrupting the moment between Matilda and Mr. Bullen. (because of E12)
+- E14 [mansfield_bliss_the_wind_blows_05] Matilda and her sibling Bogey decide to go for a walk to escape the tense atmosphere at home. (because of E13)
+- E15 [mansfield_bliss_the_wind_blows_05] Matilda and Bogey walk along the esplanade, braving the strong wind and feeling a sense of freedom. (because of E14)
+- E16 [mansfield_bliss_the_wind_blows_06] They watch a large ship leave the harbor, imagining the passengers' lives. (because of E15)
+- E17 [mansfield_bliss_the_wind_blows_06] The ship disappears into the distance, and the siblings feel a sense of loss and farewell. (because of E16)
+CONFLICT: The protagonist struggles with inner emotional turmoil and external family tension, intensified by a chaotic environment.
+RESOLUTION: She finds brief emotional relief in a moment of human connection and later experiences a shared moment of reflection that brings a sense of release.
+THEME: Emotional awakening and fleeting moments of connection can provide temporary escape from personal and environmental chaos.
+TONE: Tense, introspective, and lyrical, with moments of quiet tenderness and emotional intensity.
+
+== CSIs (39) ==
+scene | span | category | foreignness
+01 | Chinamen | offensive | 3
+01 | pigtails | material_culture | 3
+01 | blue blouses | material_culture | 2
+01 | Teneriffe-work teacloth | material_culture | 3
+01 | porridge | material_culture | 2
+01 | music lesson | social_culture | 2
+01 | Beethoven | names | 2
+01 | chrysanths | material_culture | 3
+01 | Marie Swainson | names | 3
+01 | skirt | material_culture | 2
+02 | Bogey | names | 3
+02 | telephone | material_culture | 1
+02 | butcher | institutions | 2
+02 | hat-elastic | material_culture | 3
+02 | tam | material_culture | 3
+02 | Matilda | names | 3
+02 | Go to hell | slang_idiom | 3
+02 | Mr. Bullen | names | 3
+02 | drawing-room | material_culture | 2
+02 | blinds | material_culture | 2
+02 | Rubinstein | names | 3
+02 | à mon ami Robert Bullen | slang_idiom | 3
+02 | art serge | material_culture | 3
+02 | chrysanthemums | material_culture | 2
+02 | Solitude | names | 3
+03 | MacDowell | names | 3
+03 | arpeggios | social_culture | 3
+03 | crotchets and quavers | social_culture | 3
+04 | stockings | material_culture | 2
+04 | knotted up on the quilt | social_habits | 3
+05 | ulster | material_culture | 3
+05 | esplanade | material_culture | 2
+05 | fennel | ecology | 2
+05 | pahutukawas | ecology | 3
+05 | breakwater | material_culture | 2
+06 | coal hulks | material_culture | 3
+06 | steamer | material_culture | 2
+06 | portholes | material_culture | 2
+06 | post office clock | material_culture | 2
+
+== PLAN ==
+- Chinamen: leave out
+- pigtails (pigtails) -> plaited hair with ribbon [localization]
+- blue blouses (blue blouses) -> cotton kurtas [localization]
+- Teneriffe-work teacloth (Teneriffe-work teacloth) -> chunri cloth [localization]
+- porridge (porridge) -> poha [localization]
+- music lesson (music lesson) -> ghazal singing lesson [localization]
+- Beethoven (Beethoven) -> Raag Bhairavi [transformation]
+- chrysanthemums (chrysanths; chrysanthemums) -> marigolds [localization]
+- Marie Swainson (Marie Swainson) -> Meera Verma [localization]
+- skirt (skirt) -> salwar [localization]
+- Bogey (Bogey) -> Bunty [localization]
+- telephone: keep
+- butcher: leave out
+- hat-elastic (hat-elastic) -> turban string [transformation]
+- tam (tam) -> turban (safa) [localization]
+- Matilda (Matilda) -> Manjari [localization]
+- Go to hell (Go to hell) -> Chhod do mujhe! [transformation]
+- Mr. Bullen (Mr. Bullen) -> Pandit Dwivedi [localization]
+- drawing-room (drawing-room) -> aangan [localization]
+- blinds (blinds) -> bamboo chhaj [localization]
+- Rubinstein (Rubinstein) -> Bade Ghulam Ali Khan [transformation]
+- à mon ami (à mon ami Robert Bullen) -> mere guruji [transformation]
+- art serge (art serge) -> cotton dhoti [localization]
+- Solitude (Solitude) -> Alap section of Raag [transformation]
+- MacDowell (MacDowell) -> Vishnu Narayan Bhatkhande [transformation]
+- arpeggios (arpeggios) -> meend and gamak practice [localization]
+- crotchets and quavers (crotchets and quavers) -> taal notation (theka) [localization]
+- stockings (stockings) -> cotton socks [localization]
+- knotted stockings on quilt (knotted up on the quilt) -> knotted dupattas on charpai [localization]
+- ulster (ulster) -> woolen shawl [localization]
+- esplanade (esplanade) -> ghat path [localization]
+- fennel (fennel) -> saunf [localization]
+- pahutukawas: leave out
+- breakwater (breakwater) -> ghat steps [localization]
+- coal hulks (coal hulks) -> cargo boats [localization]
+- steamer (steamer) -> river ferry [localization]
+- portholes (portholes) -> boat windows [localization]
+- post office clock (post office clock) -> ghat clock tower [localization]

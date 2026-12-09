@@ -1,0 +1,64 @@
+STORY: grimm_rapunzel
+
+== SKELETON ==
+CHARACTERS:
+- Rapunzel (C1): the youngest daughter; daughter of C2; child of C3. Arc: from innocence and isolation to resilience and reunion
+- C2 (C2): the husband; husband of C3; father of Rapunzel. Arc: from desperation to submission
+- C3 (C3): the wife; wife of C2; mother of Rapunzel. Arc: from longing to loss
+- C4 (C4): the enchantress; guardian of Rapunzel. Arc: from control to vengeance and defeat
+- C5 (C5): the king's son; lover of Rapunzel. Arc: from longing to despair to restoration
+EVENTS:
+- E1 [grimm_rapunzel_01] the wife sees a plant in the garden and longs for it so strongly that she becomes ill
+- E2 [grimm_rapunzel_01] the husband climbs into the garden at twilight and takes a handful of the plant (because of E1)
+- E3 [grimm_rapunzel_01] the husband climbs into the garden a second time at twilight (because of E2)
+- E4 [grimm_rapunzel_01] the enchantress catches the husband in the garden and accuses him of theft (because of E3)
+- E5 [grimm_rapunzel_01] the husband agrees to give the enchantress the child in exchange for the plant (because of E4)
+- E6 [grimm_rapunzel_01] the wife gives birth to a daughter (because of E5)
+- E7 [grimm_rapunzel_01] the enchantress takes the newborn child (because of E6)
+- E8 [grimm_rapunzel_02] the enchantress locks the girl in a tower when she turns twelve (because of E7)
+- E9 [grimm_rapunzel_02] the king's son hears the girl singing and is enchanted (because of E8)
+- E10 [grimm_rapunzel_02] the king's son returns daily to listen to the singing (because of E9)
+- E11 [grimm_rapunzel_02] the king's son hides behind a tree and sees the enchantress enter the tower by calling for the girl to let down her hair (because of E10)
+- E12 [grimm_rapunzel_03] the king's son uses the same call to make the girl let down her hair and climbs up (because of E11)
+- E13 [grimm_rapunzel_04] the king's son begins visiting the girl every evening in secret (because of E12)
+- E14 [grimm_rapunzel_04] the girl asks the king's son to bring silk so she can weave a ladder to escape (because of E13)
+- E15 [grimm_rapunzel_04] the girl speaks aloud a comparison between the weight of the king's son and the enchantress (because of E13)
+- E16 [grimm_rapunzel_04] the enchantress discovers the betrayal because the girl let the king's son climb up repeatedly and because of the weight comment (because of E15, E13)
+- E17 [grimm_rapunzel_04] the enchantress cuts off the girl's hair and banishes her to a desert (because of E16)
+- E18 [grimm_rapunzel_05] the enchantress uses the cut hair to lure the king's son into the tower (because of E17)
+- E19 [grimm_rapunzel_05] the king's son leaps from the tower in despair and is blinded by thorns (because of E18)
+- E20 [grimm_rapunzel_05] the girl gives birth to twins while living in the desert (because of E17)
+- E21 [grimm_rapunzel_05] the king's son finds the girl in the desert and her tears restore his sight (because of E19, E20)
+- E22 [grimm_rapunzel_05] the king's son leads the girl and the twins to his kingdom where they are welcomed (because of E21)
+CONFLICT: A young woman is imprisoned by a powerful guardian and must escape with the help of a lover, but their secret is discovered, leading to separation and suffering.
+RESOLUTION: After years of hardship and blindness, the lovers reunite and are restored through love and forgiveness, returning to a life of happiness.
+THEME: The power of love and perseverance to overcome isolation, control, and despair.
+TONE: Fairy-tale wonder tinged with sorrow, danger, and eventual redemption.
+
+== CSIs (12) ==
+scene | span | category | foreignness
+01 | rampion | material_culture | 3
+01 | rapunzel | material_culture | 3
+01 | enchantress | institutions | 2
+02 | Rapunzel, Rapunzel, Let down your hair to me | slang_idiom | 2
+02 | twenty ells | currency_units | 3
+02 | king’s son | names | 2
+03 | Rapunzel, Rapunzel, Let down your hair to me | slang_idiom | 2
+04 | Dame Gothel | names | 3
+04 | skein of silk | material_culture | 2
+05 | twins to which she had given birth | taboo | 2
+05 | a boy and a girl | social_norms | 2
+05 | kingdom | institutions | 2
+
+== PLAN ==
+- rampion (rampion; rapunzel) -> tulsi leaves from a walled garden [localization] (job: causes intense longing that leads to illness and theft)
+- enchantress (enchantress) -> dadi-maa, a widow with knowledge of tantra and healing [localization] (job: powerful guardian who controls access and punishes theft)
+- ell (twenty ells) -> gaz [localization] (job: unit of measure for fabric to build a ladder)
+- king’s son (king’s son) -> ruler's son from a nearby thakur haveli [localization] (job: royal lover who visits in secret and rescues the girl)
+- Dame Gothel (Dame Gothel) -> Dadi Maa [localization] (job: name of the enchantress, used mockingly by the girl)
+- skein of silk (skein of silk) -> silk floss from a kosa silk cocoon [localization] (job: material to weave a ladder for escape)
+- unmarried motherhood (twins to which she had given birth) -> woman living apart with twins after dishonour [transformation] (job: explains the girl’s exile and hardship in the desert)
+- twin birth mention (a boy and a girl) -> a son and a daughter [localization] (job: shows fertility and family restoration at the end)
+- kingdom (kingdom) -> the ruler's estate [localization] (job: destination of safety, acceptance, and happy life)
+- Aha (Aha) -> Arre! [localization] (job: mocking exclamation when betrayal is discovered)
+- magic hair summoning: keep

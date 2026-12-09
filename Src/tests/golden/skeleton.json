@@ -1,0 +1,22 @@
+{
+  "characters": [
+    {
+      "id": "c1",
+      "role": "protagonist",
+      "relations": [],
+      "arc": "curious to hurt"
+    }
+  ],
+  "events": [
+    {
+      "id": "e1",
+      "scene_id": "s001_01",
+      "summary": "Monkey removes the wedge",
+      "causes": []
+    }
+  ],
+  "conflict": "curiosity vs danger",
+  "resolution": "monkey is caught",
+  "theme": "do not meddle",
+  "tone": "cautionary"
+}

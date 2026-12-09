@@ -1,0 +1,122 @@
+STORY: grimm_the_golden_goose
+
+== SKELETON ==
+CHARACTERS:
+- Dummling (C1): the youngest son; older brother of the eldest son; older brother of the second son; father of the father; mother of the mother; wife of the king's daughter. Arc: goes from being mocked and underestimated to becoming a respected and successful leader through kindness and humility
+- the eldest son (C2): the eldest son; younger brother of Dummling; brother of the second son; father of the father; mother of the mother
+- the second son (C3): the second son; younger brother of Dummling; brother of the eldest son; father of the father; mother of the mother
+- the father (C4): the father; son of Dummling; son of the eldest son; son of the second son; spouse of the mother
+- the mother (C5): the mother; son of Dummling; son of the eldest son; son of the second son; spouse of the father
+- the king's daughter (C6): the king's daughter; father of the king. Arc: goes from being unable to laugh to finding joy, leading to a change in her emotional state
+- the king (C7): the king; daughter of the king's daughter. Arc: goes from resisting Dummling's claim to accepting it, forced by events beyond his control
+- a magical old man (C8): a magical old man. Arc: helps Dummling in return for kindness, fulfilling a role of rewarder
+- a man who can drink greatly (C9): a man who can drink greatly
+- a man who can eat greatly (C10): a man who can eat greatly
+- the innkeeper's eldest daughter (C11): the innkeeper's eldest daughter; sister of the innkeeper's second daughter; sister of the innkeeper's third daughter
+- the innkeeper's second daughter (C12): the innkeeper's second daughter; sister of the innkeeper's eldest daughter; sister of the innkeeper's third daughter
+- the innkeeper's third daughter (C13): the innkeeper's third daughter; sister of the innkeeper's eldest daughter; sister of the innkeeper's second daughter
+- the parson (C14): the parson; sexton of the sexton
+- the sexton (C15): the sexton; parson of the parson
+EVENTS:
+- E1 [grimm_the_golden_goose_01] The eldest son prepares to go into the forest to cut wood and is given food and drink by his mother.
+- E2 [grimm_the_golden_goose_01] The eldest son refuses to share his food and drink with a small old man in the forest. (because of E1)
+- E3 [grimm_the_golden_goose_01] The eldest son is injured while cutting wood, forcing him to return home. (because of E2)
+- E4 [grimm_the_golden_goose_01] The second son goes to the forest with food and drink, meets the old man, and also refuses to share. (because of E1)
+- E5 [grimm_the_golden_goose_01] The second son is injured while cutting wood and must return home. (because of E4)
+- E6 [grimm_the_golden_goose_02] Dummling asks to go into the forest, and after persuasion, his father allows him to go. (because of E3, E5)
+- E7 [grimm_the_golden_goose_02] Dummling meets the old man in the forest and offers to share his simple food and drink. (because of E6)
+- E8 [grimm_the_golden_goose_02] The food and drink are magically transformed, and the old man rewards Dummling by telling him where to find a golden goose. (because of E7)
+- E9 [grimm_the_golden_goose_02] Dummling cuts down the tree and finds a golden goose at its roots. (because of E8)
+- E10 [grimm_the_golden_goose_02] Dummling takes the golden goose to an inn for the night. (because of E9)
+- E11 [grimm_the_golden_goose_03] The innkeeper's three daughters each try to pluck a feather from the goose and become stuck to it one after another. (because of E10)
+- E12 [grimm_the_golden_goose_03] The parson tries to stop the girls and becomes stuck to the last one. (because of E11)
+- E13 [grimm_the_golden_goose_04] The sexton tries to help the parson and becomes stuck to him. (because of E12)
+- E14 [grimm_the_golden_goose_04] Two laborers try to help and become stuck to the sexton. (because of E13)
+- E15 [grimm_the_golden_goose_04] Dummling arrives at a city where the king's daughter has never laughed, and her sight of the procession makes her laugh loudly. (because of E14)
+- E16 [grimm_the_golden_goose_04] Dummling asks for the princess's hand, but the king sets a condition that someone must drink all the wine in a cellar. (because of E15)
+- E17 [grimm_the_golden_goose_05] Dummling finds a man who can drink all the wine and brings him to fulfill the king's condition. (because of E16)
+- E18 [grimm_the_golden_goose_05] The king sets another condition requiring a man who can eat a mountain of bread, which Dummling fulfills with another man he finds. (because of E17)
+- E19 [grimm_the_golden_goose_06] The king sets a final condition for a ship that can sail on land and water, which the old man gives to Dummling. (because of E18)
+- E20 [grimm_the_golden_goose_06] Dummling returns with the ship, marries the princess, and eventually inherits the kingdom. (because of E19)
+CONFLICT: Dummling, though kind and willing, is underestimated and blocked by others who doubt his worth, and must overcome a series of challenges set by the king to prove himself.
+RESOLUTION: Through the help of those he previously aided and his own persistent kindness, Dummling fulfills all the king's conditions and wins the princess's hand and future rule.
+THEME: Kindness and humility are ultimately rewarded more than pride and selfishness.
+TONE: Folktale-like, with a tone of quiet justice and moral clarity.
+
+== CSIs (37) ==
+scene | span | category | foreignness
+01 | Dummling | names | 3
+01 | cake | material_culture | 2
+01 | wine | material_culture | 2
+01 | bottle | material_culture | 1
+01 | hew wood | social_culture | 2
+01 | little grey-haired old man | gestures_habits | 2
+01 | good day | gestures_habits | 1
+01 | draught | slang_idiom | 2
+01 | be off with you | slang_idiom | 3
+02 | cinder-cake | material_culture | 3
+02 | sour beer | material_culture | 3
+02 | good wine | material_culture | 2
+02 | cut down the tree | social_culture | 2
+02 | goose | ecology | 2
+02 | feathers of pure gold | material_culture | 2
+02 | inn | material_culture | 2
+02 | host | institutions | 2
+03 | for goodness’ sake | slang_idiom | 2
+03 | parson | institutions | 3
+03 | For shame | gestures_habits | 2
+03 | good-for-nothing girls | slang_idiom | 2
+03 | Is that seemly? | social_norms | 2
+04 | sexton | institutions | 3
+04 | your reverence | gestures_habits | 3
+04 | christening | festivals_rituals | 3
+04 | labourers | social_culture | 1
+04 | hoes | material_culture | 1
+04 | king | institutions | 1
+04 | decree | institutions | 1
+04 | cellarful of wine | material_culture | 2
+05 | barrel | material_culture | 2
+05 | loins | slang_idiom | 2
+05 | ovenful of rolls | material_culture | 2
+05 | rolls | material_culture | 2
+05 | ship which could sail on land and on water | material_culture | 3
+06 | wedding | festivals_rituals | 1
+06 | king’s death | institutions | 1
+
+== PLAN ==
+- Dummling (Dummling) -> Chhote [localization]
+- cake (cake) -> pua [localization]
+- wine (wine; good wine) -> bhang ki thandai [localization]
+- bottle (bottle) -> kullarh [localization]
+- hew wood (hew wood) -> cut wood for chulha [localization]
+- grey-haired old man: keep
+- good day (good day) -> namaste [localization]
+- draught (draught) -> pyala [localization]
+- be off with you (be off with you) -> jao ab [localization]
+- cinder-cake (cinder-cake) -> bhaang ke pua [localization]
+- sour beer (sour beer) -> handia [localization]
+- cutting tree (cut down the tree) -> cut neem tree [localization]
+- goose (goose) -> hans [localization]
+- golden feathers (feathers of pure gold) -> sona ke patwa [localization]
+- inn (inn) -> dhaam [localization]
+- host (host) -> dhaam keeper [localization]
+- for goodness’ sake (for goodness’ sake) -> bhagwan ke liye [localization]
+- parson (parson) -> pujari [localization]
+- For shame (For shame) -> sharam karo [localization]
+- good-for-nothing (good-for-nothing girls) -> bekar ladkiyan [localization]
+- seemly behavior (Is that seemly?) -> sharam aur haya [localization]
+- sexton (sexton) -> bhandari [localization]
+- your reverence (your reverence) -> aap jaisa [localization]
+- christening (christening) -> janam kundali [transformation]
+- labourers (labourers) -> kisan majdoor [localization]
+- hoes (hoes) -> khurpi [localization]
+- king: keep
+- decree (decree) -> hukum [localization]
+- cellarful of wine (cellarful of wine) -> godam bhar thandai [localization]
+- barrel (barrel) -> matka [localization]
+- loins (loins) -> kamar [localization]
+- ovenful of rolls (ovenful of rolls) -> tandoor bhar litti [localization]
+- rolls (rolls) -> litti [localization]
+- magic ship (ship which could sail on land and on water) -> udne wali palki [localization]
+- wedding (wedding) -> shaadi [localization]
+- king’s death: keep

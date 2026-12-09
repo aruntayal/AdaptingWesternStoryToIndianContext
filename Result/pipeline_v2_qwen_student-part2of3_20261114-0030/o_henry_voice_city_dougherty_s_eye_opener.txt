@@ -1,0 +1,188 @@
+STORY: o_henry_voice_city_dougherty_s_eye_opener
+
+== SKELETON ==
+CHARACTERS:
+- Big Jim Dougherty (C1): the husband; husband of Delia Dougherty. Arc: shifts from prioritizing his social circle to valuing his wife
+- Delia Dougherty (C2): the wife; wife of Big Jim Dougherty. Arc: reveals her suppressed charm and social grace, gaining recognition
+- Honorable Patrick Corrigan (C3): a friend and political figure; friend of Big Jim Dougherty
+EVENTS:
+- E1 [o_henry_voice_city_dougherty_s_eye_opener_01] the husband belongs to a social group that values male camaraderie over domestic life
+- E2 [o_henry_voice_city_dougherty_s_eye_opener_02] the husband lives separately from his wife in daily routine, showing little attention to her (because of E1)
+- E3 [o_henry_voice_city_dougherty_s_eye_opener_03] the wife asks the husband to take her out to dinner, a request he has never heard before (because of E2)
+- E4 [o_henry_voice_city_dougherty_s_eye_opener_03] the husband agrees to take the wife out, treating it as a casual favor (because of E3)
+- E5 [o_henry_voice_city_dougherty_s_eye_opener_04] the husband tells the wife he will return to his friends after taking her home (because of E4)
+- E6 [o_henry_voice_city_dougherty_s_eye_opener_04] the husband changes his plan and decides to show his wife at a prestigious restaurant (because of E5)
+- E7 [o_henry_voice_city_dougherty_s_eye_opener_05] the husband and wife dine at an elegant restaurant, where she displays unexpected sophistication (because of E6)
+- E8 [o_henry_voice_city_dougherty_s_eye_opener_05] a friend of the husband joins them and praises the wife effusively (because of E7)
+- E9 [o_henry_voice_city_dougherty_s_eye_opener_06] other men gather around the wife, admiring her wit and charm (because of E8)
+- E10 [o_henry_voice_city_dougherty_s_eye_opener_06] the husband retrieves the wife's cloak before the friend can, in a possessive gesture (because of E9)
+- E11 [o_henry_voice_city_dougherty_s_eye_opener_07] the friend tells the husband his wife is a jewel and he is lucky (because of E10)
+- E12 [o_henry_voice_city_dougherty_s_eye_opener_07] the wife assumes the husband will return to his friends after taking her home (because of E11)
+- E13 [o_henry_voice_city_dougherty_s_eye_opener_07] the husband refuses to go back to his friends and stays with his wife (because of E12)
+CONFLICT: the husband must choose between his loyalty to his male social circle and recognizing his wife's worth
+RESOLUTION: the husband rejects his former priorities and chooses to stay with his wife
+THEME: the awakening to the value of a neglected relationship through recognition of the other's hidden qualities
+TONE: ironic and observant, with a touch of warmth in the resolution
+
+== CSIs (79) ==
+scene | span | category | foreignness
+01 | Big Jim Dougherty | names | 1
+01 | Manhattan | names | 1
+01 | Caribs | names | 3
+01 | Cornwall | names | 3
+01 | tin mines | material_culture | 3
+01 | lobby | material_culture | 2
+01 | combination restaurants and cafés | material_culture | 2
+01 | blue-black cheek and chin | gestures_habits | 2
+01 | black velvet collars | material_culture | 3
+01 | Cupid | names | 2
+01 | Hymen | names | 3
+01 | queen of hearts | social_culture | 2
+01 | chowder picnics | festivals_rituals | 3
+01 | Mrs. Sport | names | 3
+01 | little Sports | names | 3
+01 | glazed hats | material_culture | 3
+01 | tin pails | material_culture | 3
+01 | Oriental | social_norms | 3
+01 | grilles or flower-ornamented fire escapes | material_culture | 3
+01 | Teheran | names | 1
+01 | bulbul | ecology | 1
+01 | dulcimer | material_culture | 3
+01 | sweetmeats | material_culture | 2
+01 | fluttering laces and high heels | material_culture | 2
+01 | evening parade | social_culture | 3
+01 | Carib lingo | slang_idiom | 3
+02 | button portrait | material_culture | 3
+02 | brown-stone, iron-railed streets | material_culture | 3
+02 | Pompeii | names | 3
+02 | twelve, meridian | material_culture | 2
+02 | monogamistic harem | slang_idiom | 3
+02 | Spot | names | 1
+02 | canary | ecology | 2
+02 | Uncle Amos | names | 3
+02 | up-state | names | 3
+02 | Eden Musée | names | 3
+03 | Dele | names | 3
+03 | primp | slang_idiom | 2
+03 | dinner gown | material_culture | 2
+03 | spiders must have woven | slang_idiom | 3
+03 | capes and ribbons | material_culture | 2
+03 | ostrich-tip industry | material_culture | 3
+04 | Seltzer's | names | 3
+04 | Anaconda | names | 3
+04 | chuck | slang_idiom | 2
+04 | gilded oats | slang_idiom | 3
+04 | table d'hôte | material_culture | 3
+04 | broad and shining way | names | 3
+04 | Hoogley's | names | 3
+04 | swellest slow-lunch warehouse | slang_idiom | 3
+04 | smooth-faced tribal gentlemen | gestures_habits | 2
+04 | removed their hats | gestures_habits | 2
+04 | casino | social_culture | 2
+05 | Hoogley's | names | 3
+05 | electric lights | material_culture | 1
+05 | napery | material_culture | 3
+05 | glassware | material_culture | 2
+05 | truffles | material_culture | 3
+05 | wine list | material_culture | 2
+05 | Honorable Patrick Corrigan | names | 3
+05 | district | institutions | 2
+05 | Blarney stone | names | 3
+06 | Honorable Mr. Corrigan | names | 3
+06 | clapped Dougherty on the back | gestures_habits | 2
+06 | third chair | material_culture | 2
+06 | wineglasses | material_culture | 2
+06 | selfish old rascal | slang_idiom | 2
+06 | arch finger | gestures_habits | 3
+06 | repartee | social_culture | 2
+06 | salon | social_culture | 3
+06 | courtiers | social_culture | 3
+07 | Honorable Patrick | names | 3
+07 | smote Dougherty mightily between the shoulders | gestures_habits | 2
+07 | giant whisper | gestures_habits | 2
+07 | jewel of the first water | slang_idiom | 3
+07 | madam | names | 2
+07 | lucky dog | slang_idiom | 2
+07 | To ---- with Seltzer's | offensive | 2
+07 | d---- Pat Corrigan | offensive | 2
+
+== PLAN ==
+- Big Jim Dougherty (Big Jim Dougherty) -> Rameshwar 'Ramu' Chaube [localization] (job: name of the husband, central character, part of male social group)
+- Honorable Patrick Corrigan (Honorable Patrick Corrigan; Honorable Mr. Corrigan) -> Shankar 'Shankarji' Dubey [localization] (job: respected political friend who praises the wife and triggers husband's realization)
+- Manhattan (Manhattan) -> Varanasi [localization] (job: setting for male camaraderie and social separation)
+- Caribs (Caribs) -> the ghatwalas [transformation] (job: metaphor for insular, clannish male group)
+- Cornwall: leave out
+- tin mines: leave out
+- lobby (lobby) -> tea stall near Assi Ghat [localization] (job: male gathering place, symbol of public male space)
+- combination restaurants and cafés (combination restaurants and cafés) -> dhaba near the university [localization] (job: casual public eating place for men)
+- shaved look (blue-black cheek and chin) -> clean-shaven face with oil-slicked hair [localization] (job: sign of male grooming and group identity)
+- black velvet collars (black velvet collars) -> dark wool shawl over kurta [transformation] (job: symbol of male fashion and group conformity)
+- Cupid (Cupid) -> Kamadeva [localization] (job: mythical figure for romantic interference)
+- Hymen: leave out
+- queen of hearts (queen of hearts) -> losing one's wife in a game of rummy [transformation] (job: symbol of romantic loss in metaphor)
+- chowder picnics (chowder picnics) -> mela at Sankat Mochan Temple [localization] (job: male social event where wives appear unexpectedly)
+- Mrs. Sport (Mrs. Sport) -> the wife who stays at home [localization] (job: generic term for neglected wife)
+- little Sports (little Sports) -> the children with school bags [localization] (job: children of the male group)
+- glazed hats (glazed hats) -> school caps [transformation] (job: child's fashion item, part of picnic image)
+- tin pails (tin pails) -> tiffin boxes [localization] (job: child's accessory at picnic)
+- women behind grilles (Oriental) -> women behind jharokhas [localization] (job: image of secluded, unseen women)
+- fire escapes (grilles or flower-ornamented fire escapes) -> balconies with jaali work [transformation] (job: part of building where women wait)
+- Teheran (Teheran) -> Benaras silk [localization] (job: exotic place for imagined luxury)
+- bulbul (bulbul) -> koel [localization] (job: exotic bird symbolizing domestic pleasure)
+- dulcimer (dulcimer) -> sitar [localization] (job: exotic musical instrument)
+- sweetmeats (sweetmeats) -> sheermal [localization] (job: luxury food in imagined domestic life)
+- women in heels (fluttering laces and high heels) -> women in sandals with ankle bells [transformation] (job: image of fashionable women in public)
+- evening parade (evening parade) -> ghat walk at dusk [localization] (job: romantic public stroll)
+- Carib lingo (Carib lingo) -> Bania slang mixed with Urdu [localization] (job: coded male speech among friends)
+- button portrait (button portrait) -> no photo in wallet [localization] (job: symbol of not wearing wife's photo)
+- brown-stone streets (brown-stone, iron-railed streets) -> old haveli with stone courtyard [localization] (job: architectural image of home)
+- Pompeii (Pompeii) -> like an old temple courtyard [transformation] (job: metaphor for ancient, excavated look)
+- twelve meridian: keep
+- monogamistic harem (monogamistic harem) -> single wife in the inner rooms [transformation] (job: ironic term for solitary wife)
+- Spot (Spot) -> pet myna [localization] (job: pet canary, symbol of wife's small world)
+- canary (canary) -> myna [localization] (job: pet bird)
+- Uncle Amos (Uncle Amos) -> Uncle from Prayagraj [localization] (job: rare visitor from outside)
+- up-state (up-state) -> Prayagraj [localization] (job: distant place in state)
+- Eden Musée (Eden Musée) -> Ramleela grounds [localization] (job: public entertainment place)
+- Dele (Dele) -> Sushila [localization] (job: nickname for wife)
+- primp: keep
+- dinner gown (dinner gown) -> silk sari with zari border [localization] (job: elegant dress showing sophistication)
+- spider-woven fabric (spiders must have woven) -> silk as fine as spider's thread [transformation] (job: poetic description of fine fabric)
+- capes and ribbons (capes and ribbons) -> pallu and gota trim [localization] (job: feminine fashion detail)
+- ostrich-tip industry (ostrich-tip industry) -> zari and embroidery industry [transformation] (job: joke about spending on women's fashion)
+- Seltzer's (Seltzer's) -> tea stall near Dashashwamedh Ghat [localization] (job: male hangout place)
+- Anaconda (Anaconda) -> Reliance shares [localization] (job: stock for gambling win)
+- chuck (chuck) -> food [localization] (job: slang for food)
+- gilded oats (gilded oats) -> rich kheer [transformation] (job: slang for fancy food)
+- table d'hôte (table d'hôte) -> fixed-menu dhaba [localization] (job: casual restaurant option)
+- broad and shining way (broad and shining way) -> Dashashwamedh Road [localization] (job: main city street)
+- Hoogley's (Hoogley's) -> Ganga Mahal Restaurant [localization] (job: prestigious restaurant)
+- slow-lunch warehouse (swellest slow-lunch warehouse) -> fine-dining restaurant [transformation] (job: slang for fancy restaurant)
+- shaved men (smooth-faced tribal gentlemen) -> smooth-faced men at tea stall [localization] (job: image of groomed male group)
+- hat removal (removed their hats) -> nodding heads in surprise [transformation] (job: gesture of surprise and respect)
+- casino (casino) -> rummy game [localization] (job: game of chance metaphor)
+- electric lights: keep
+- napery (napery) -> white tablecloth [localization] (job: table setting detail)
+- glassware (glassware) -> glass tumblers [localization] (job: elegant dining item)
+- truffles (truffles) -> morel mushrooms [localization] (job: exotic food showing wife's knowledge)
+- wine list (wine list) -> juice menu [localization] (job: symbol of sophisticated choice)
+- district (district) -> ward [localization] (job: political jurisdiction)
+- Blarney stone (Blarney stone) -> gift of gab like a pandit [localization] (job: symbol of eloquence)
+- back clapping: keep
+- third chair (third chair) -> extra chair brought by waiter [localization] (job: extra seat for guest)
+- wineglasses (wineglasses) -> glasses [localization] (job: dining item)
+- selfish old rascal: keep
+- shaking arch finger: keep
+- repartee: keep
+- salon (salon) -> drawing a crowd [transformation] (job: gathering around a charming person)
+- courtiers (courtiers) -> men gathered around her [transformation] (job: men admiring the wife)
+- back slap: keep
+- loud whisper: keep
+- jewel of first water (jewel of the first water) -> gem of the highest quality [localization] (job: praise for wife's value)
+- madam (madam) -> the lady [localization] (job: formal address for wife)
+- lucky dog: keep
+- curse phrase (To ---- with Seltzer's; d---- Pat Corrigan) -> To hell with the tea stall [transformation] (job: rejection of former priorities)
+- Cullen (Cullen) -> Verma [localization] (job: wife's maiden name)
+- Delia (Delia) -> Sushila [localization] (job: wife's name)
+- Jimmy (Jimmy) -> Ramu [localization] (job: nickname for husband)
+- Pompeian (Pompeian) -> like an old haveli [transformation] (job: adjective for ancient home)

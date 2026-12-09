@@ -1,0 +1,103 @@
+STORY: saki_beasts_the_elk
+
+== SKELETON ==
+CHARACTERS:
+- Teresa (C1): the wealthy grandmother; grandmother of Bertie. Arc: becomes increasingly isolated in her control, and her plans are ultimately thwarted by events beyond her manipulation
+- Bertie (C2): the younger grandson and heir; grandson of Teresa. Arc: remains passive and compliant throughout, ultimately marrying not by choice but by circumstance
+- Mrs. Yonelet (C3): a mother promoting her daughter for marriage; mother of Dora. Arc: shifts from hopeful scheming to disillusionment when her plans fail
+- Dora (C4): a marriageable young woman; daughter of Mrs. Yonelet. Arc: breaks off a prior engagement and marries the heir, embracing the narrative that fate brought them together
+- the vicar's wife (C5): an observer and commentator; mother of Sybil. Arc: gains insight into the grandmother's intentions and correctly predicts the thwarting of her plans
+- Sybil (C6): a previously rescued young woman; daughter of the vicar's wife
+- the German governess (C7): an assertive employee of a neighboring family. Arc: is killed by the elk, becoming the final obstacle in the grandmother's plan
+- the mother of the gardener's boy (C8): a working-class woman whose child was previously rescued
+EVENTS:
+- E1 [saki_beasts_the_elk_01] the wealthy grandmother hosts a house-party with eligible young women to influence her grandson's marriage
+- E2 [saki_beasts_the_elk_02] a mother believes the smaller house-party increases her daughter's chances of being chosen (because of E1)
+- E3 [saki_beasts_the_elk_02] the vicar's wife reveals her daughter was previously rescued by the grandson from the elk
+- E4 [saki_beasts_the_elk_03] the mother orchestrates time alone for her daughter and the grandson (because of E2)
+- E5 [saki_beasts_the_elk_03] the elk is described as solitary and dangerous, a recurring threat
+- E6 [saki_beasts_the_elk_04] the mother announces the grandson saved her daughter from the elk (because of E4)
+- E7 [saki_beasts_the_elk_05] the grandmother dismisses the rescue as routine, noting the grandson has rescued others before (because of E6)
+- E8 [saki_beasts_the_elk_05] the grandmother bribes the mother of a previously rescued child with a valuable garment to avoid conflict
+- E9 [saki_beasts_the_elk_06] the vicar's wife speculates the grandmother intends the grandson to marry the German governess (because of E7)
+- E10 [saki_beasts_the_elk_06] the German governess is known for being confrontational with local figures
+- E11 [saki_beasts_the_elk_07] the elk kills the German governess in a fit of exceptional moroseness (because of E5)
+- E12 [saki_beasts_the_elk_07] the elk is destroyed after killing the German governess (because of E11)
+- E13 [saki_beasts_the_elk_07] the grandmother dies not long after the failure of her plan (because of E11)
+- E14 [saki_beasts_the_elk_07] the young woman breaks off her engagement to another man
+- E15 [saki_beasts_the_elk_07] the grandson marries the young woman after the grandmother's death (because of E13, E14)
+- E16 [saki_beasts_the_elk_07] the new wife decorates the elk's horns annually with evergreens (because of E12, E15)
+CONFLICT: The grandmother seeks to control her grandson's marriage to assert her power, but her plans are undermined by a recurring threat and the unpredictability of fate.
+RESOLUTION: After the elk kills the woman the grandmother intended for her grandson, the grandmother dies, and the grandson marries another woman who retrospectively frames the elk as a force that brought them together.
+THEME: The illusion of control in the face of chaotic fate, and how narratives are reshaped to justify outcomes.
+TONE: Ironic and subtly satirical, with a detached, wry observation of human pretensions and social maneuvering.
+
+== CSIs (29) ==
+scene | span | category | foreignness
+01 | Woldshire | names | 3
+01 | Mistress of the Robes | institutions | 3
+01 | Master of Foxhounds | social_culture | 3
+01 | American political Boss | institutions | 2
+01 | landed property | institutions | 2
+02 | Christmas week | festivals_rituals | 2
+02 | vicar’s wife | institutions | 3
+02 | Indian civilian | institutions | 2
+03 | parish church | institutions | 3
+03 | swans | ecology | 2
+03 | billiards | social_culture | 2
+03 | almshouses | material_culture | 3
+03 | elk | ecology | 3
+03 | bicycle ride | social_culture | 1
+03 | spin | slang_idiom | 2
+04 | golf ball | material_culture | 2
+04 | stable fork | material_culture | 3
+04 | niblick | material_culture | 3
+04 | hoofs | ecology | 1
+04 | lady elk | ecology | 3
+05 | black silk skirt | material_culture | 2
+05 | Sir Laurence | names | 3
+05 | Mastership | institutions | 3
+06 | German governess | institutions | 3
+06 | Bickelbys | names | 3
+06 | tennis | social_culture | 2
+07 | evergreens | ecology | 2
+07 | elk horns | material_culture | 3
+07 | hall | material_culture | 2
+
+== PLAN ==
+- Woldshire: leave out
+- Mistress of the Robes (Mistress of the Robes) -> chairperson of a large charitable trust [transformation] (job: conveys elite authority and formality in governance of household)
+- Master of Foxhounds (Master of Foxhounds; Mastership) -> head of a district sports club [localization] (job: symbolizes traditional rural English authority and social control)
+- American political Boss (American political Boss) -> family matriarch with strong influence in business decisions [transformation] (job: evokes domineering, behind-the-scenes political control in domestic sphere)
+- landed property (landed property) -> industrial land and factory holdings [localization] (job: indicates source of inherited wealth and social status)
+- Christmas (Christmas week) -> Makar Sankranti [localization] (job: marks festive season when house-party occurs)
+- vicar (vicar’s wife) -> temple priest [localization] (job: represents local religious figure; source of moral observation)
+- Indian civilian (Indian civilian) -> government school teacher [localization] (job: denotes respectable but non-elite match; dismissed by grandmother)
+- parish church (parish church) -> temple courtyard [localization] (job: location for community decoration and shared activity)
+- swans (swans) -> peacocks [localization] (job: exotic park animals; part of romantic couple's shared activity)
+- billiards: keep
+- almshouses (almshouses) -> old dharamshala [localization] (job: rural charitable structure; subject of photography)
+- elk (elk; lady elk) -> leopard [localization] (job: solitary, dangerous animal; recurring threat and symbol of fate)
+- bicycle ride: keep
+- spin (spin) -> outing [transformation] (job: euphemism for a romantic outing; adds light tone)
+- golf ball (golf ball) -> kite reel [localization] (job: object that leads to dangerous encounter with animal)
+- stable fork (stable fork) -> sickle [localization] (job: improvised weapon used in rescue)
+- niblick (niblick) -> stone [localization] (job: golf club thrown at animal; shows desperation)
+- hoofs: keep
+- black silk skirt (black silk skirt) -> Banarasi silk sari [localization] (job: valuable garment used as bribe to silence claim)
+- Sir Laurence: leave out
+- governess (German governess) -> private tutor [localization] (job: foreign, assertive female employee; intended match)
+- Bickelbys (Bickelbys) -> Jaiswals [localization] (job: neighboring family name; shows social connection)
+- tennis: keep
+- evergreens (evergreens) -> marigold garlands [localization] (job: decoration symbolizing renewal and memory)
+- hall (hall) -> drawing room [localization] (job: space where trophy is displayed)
+- Bertie (Bertie) -> Arjun [localization] (job: name of grandson; conveys youth and familiarity)
+- Dora (Dora) -> Pooja [localization] (job: name of marriageable young woman)
+- Emily (Emily) -> Lata [localization] (job: name of working-class woman; recipient of bribe)
+- Hicks (Hicks) -> Yadav [localization] (job: surname of rescued girl; shows lower class)
+- Mirabel (Mirabel) -> Sunita [localization] (job: name of another rescued girl)
+- Sybil (Sybil) -> Anjali [localization] (job: name of vicar's daughter; previously rescued)
+- Teresa (Teresa) -> Savitri [localization] (job: name of wealthy grandmother; conveys authority)
+- Theodore (Theodore) -> Ramesh [localization] (job: name of late grandfather; source of wealth)
+- Thropplestance (Thropplestance) -> Seth [localization] (job: family name; denotes elite English lineage)
+- Yonelet (Yonelet) -> Verma [localization] (job: surname of mother promoting daughter)

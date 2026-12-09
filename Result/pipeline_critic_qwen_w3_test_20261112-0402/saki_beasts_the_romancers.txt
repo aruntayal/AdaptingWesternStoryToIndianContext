@@ -1,0 +1,65 @@
+STORY: saki_beasts_the_romancers
+
+== SKELETON ==
+CHARACTERS:
+- Morton Crosby (C1): a man in a park. Arc: maintains his playful deception throughout the encounter and remains in control of the interaction
+- a beggar (C2): a beggar. Arc: shifts from cautious approach to frustrated anger after failing to obtain money
+EVENTS:
+- E1 [saki_beasts_the_romancers_01] A man sits on a bench in a park, observing geese and noticing another person passing by repeatedly.
+- E2 [saki_beasts_the_romancers_01] The second person hesitates and eventually sits near the first, showing signs of wanting something. (because of E1)
+- E3 [saki_beasts_the_romancers_02] The second person tries to start a conversation by commenting on the strangeness of the world. (because of E2)
+- E4 [saki_beasts_the_romancers_02] The first person responds indifferently, expressing skepticism about extraordinary stories. (because of E3)
+- E5 [saki_beasts_the_romancers_02] The second person shifts the conversation to religion, trying to find common ground. (because of E4)
+- E6 [saki_beasts_the_romancers_03] The first person invents a fictional identity, claiming to be from a distant region. (because of E5)
+- E7 [saki_beasts_the_romancers_03] The second person persists, revealing his current financial hardship. (because of E6)
+- E8 [saki_beasts_the_romancers_03] The first person deflects by referencing a philosopher who valued being without money. (because of E7)
+- E9 [saki_beasts_the_romancers_04] The second person questions whether the philosopher truly lived without help. (because of E8)
+- E10 [saki_beasts_the_romancers_04] The first person describes a fictional town where strangers are helped as a custom. (because of E9)
+- E11 [saki_beasts_the_romancers_04] The second person becomes interested and asks if such help would be given to someone in need now. (because of E10)
+- E12 [saki_beasts_the_romancers_04] The first person explains that help involves a ritual, but implies it is still possible. (because of E11)
+- E13 [saki_beasts_the_romancers_05] The second person prepares to ask for a loan, growing eager and hopeful. (because of E12)
+- E14 [saki_beasts_the_romancers_05] The first person suddenly declares that giving loans is forbidden during a certain time of year. (because of E13)
+- E15 [saki_beasts_the_romancers_05] The second person protests that the time restriction does not yet apply. (because of E14)
+- E16 [saki_beasts_the_romancers_05] The first person insists the restriction is already in effect and leaves the bench. (because of E15)
+- E17 [saki_beasts_the_romancers_05] The second person remains behind, angry and muttering about the other's lies. (because of E16)
+CONFLICT: A beggar attempts to manipulate a man into giving him money, but the man resists by inventing elaborate cultural rules to justify refusal.
+RESOLUTION: The man successfully avoids giving money by claiming a temporary cultural prohibition on lending, leaving the beggar frustrated and defeated.
+THEME: The power of storytelling and invented rules to deflect manipulation and maintain personal boundaries.
+TONE: Wry and ironic, with subtle humor in the clash of deception and social maneuvering.
+
+== CSIs (16) ==
+scene | span | category | foreignness
+01 | autumn in London | ecology | 2
+01 | Hyde Park | names | 2
+01 | snow-geese | ecology | 3
+01 | cigarette | material_culture | 2
+02 | Aberdeens and chows and borzois | material_culture | 3
+02 | The Hound of the Baskervilles | names | 2
+02 | Mussulman | institutions | 2
+02 | Eastern Persia | names | 2
+03 | farthing | currency_units | 3
+03 | Yom | names | 3
+04 | wine-shop | material_culture | 2
+04 | measure of wine | material_culture | 2
+04 | five shillings | currency_units | 3
+05 | November and December | festivals_rituals | 2
+05 | Afghan November | festivals_rituals | 3
+05 | two of a trade never agree | slang_idiom | 2
+
+== PLAN ==
+- autumn in London (autumn in London) -> autumn in Varanasi [localization]
+- Hyde Park (Hyde Park) -> Ramakrishna Mission Park [localization]
+- snow-geese (snow-geese) -> parrots [localization]
+- cigarette (cigarette) -> hookah [localization]
+- Aberdeens and chows and borzois: leave out
+- The Hound of the Baskervilles: leave out
+- Mussulman (Mussulman) -> Hindu [transformation]
+- Eastern Persia (Eastern Persia) -> Kumaon region [localization]
+- farthing: leave out
+- Yom: leave out
+- wine-shop (wine-shop) -> tea stall [localization]
+- wine (measure of wine) -> lassi [localization]
+- shilling: leave out
+- November and December (November and December) -> Diwali season [localization]
+- Afghan November (Afghan November) -> Kartik month rituals [localization]
+- two of a trade never agree (two of a trade never agree) -> do dhal ke ek chammach [transformation]

@@ -1,0 +1,156 @@
+STORY: grimm_the_blue_light
+
+== SKELETON ==
+CHARACTERS:
+- soldier (C1): a former soldier who is dismissed and left without support. Arc: goes from helpless and desperate to powerful and in control, gaining justice and a new life
+- witch (C2): an old woman who lives in the forest and tricks the soldier. Arc: is defeated and punished for her betrayal
+- dwarf (C3): a magical being bound to serve the holder of the blue light. Arc: remains loyal to the soldier and carries out his commands without change
+- king (C4): the ruler who dismisses the soldier and later fears him; father of princess. Arc: goes from unjust and dismissive to fearful and submissive
+- princess (C5): the king's daughter who is taken to serve the soldier; daughter of king. Arc: goes from confused and passive to being part of a forced situation, then gains a new life
+EVENTS:
+- E1 [grimm_the_blue_light_01] The soldier is dismissed by the king due to his injuries and lack of further use.
+- E2 [grimm_the_blue_light_01] The soldier wanders until he finds a house in the forest and asks the witch for shelter and food. (because of E1)
+- E3 [grimm_the_blue_light_01] The witch agrees to shelter the soldier if he completes tasks for her. (because of E2)
+- E4 [grimm_the_blue_light_01] The soldier works for two days but fails to finish the tasks, so the witch sends him to retrieve a blue light from a well. (because of E3)
+- E5 [grimm_the_blue_light_01] The witch lowers the soldier into the well, takes the blue light, and abandons him when he refuses to give it up. (because of E4)
+- E6 [grimm_the_blue_light_02] The soldier lights his pipe using the blue light, summoning a magical dwarf who offers to serve him. (because of E5)
+- E7 [grimm_the_blue_light_02] The dwarf helps the soldier escape the well and gives him gold from the witch's hidden treasures. (because of E6)
+- E8 [grimm_the_blue_light_02] The soldier sends the dwarf to capture and punish the witch, who is hanged. (because of E7)
+- E9 [grimm_the_blue_light_03] The soldier settles in a town and uses the dwarf to bring the princess to his room at night to serve him. (because of E8)
+- E10 [grimm_the_blue_light_03] The princess is forced to do menial work until morning, then returned to the palace. (because of E9)
+- E11 [grimm_the_blue_light_04] The princess tells the king about her strange dream, and he plans to track her movements. (because of E10)
+- E12 [grimm_the_blue_light_04] The dwarf learns of the king's plan and foils it by scattering peas to hide the trail. (because of E11)
+- E13 [grimm_the_blue_light_04] The king changes his plan and has the princess hide a shoe in the place she is taken. (because of E12)
+- E14 [grimm_the_blue_light_04] The princess hides her shoe in the soldier's room before being returned. (because of E13)
+- E15 [grimm_the_blue_light_05] The king finds the shoe and has the soldier arrested and imprisoned. (because of E14)
+- E16 [grimm_the_blue_light_05] The soldier retrieves his pipe and blue light and summons the dwarf while in prison. (because of E15)
+- E17 [grimm_the_blue_light_05] The soldier is sentenced to death but asks to smoke one last pipe. (because of E16)
+- E18 [grimm_the_blue_light_05] The soldier lights his pipe and commands the dwarf to punish the king, judge, and constable. (because of E17)
+- E19 [grimm_the_blue_light_05] The king begs for mercy and gives the soldier his kingdom and daughter in marriage to save his life. (because of E18)
+CONFLICT: The soldier is abandoned and mistreated by those in power, and must use a magical object to gain justice and safety.
+RESOLUTION: The soldier uses the power of the blue light to force the king to surrender his kingdom and daughter, achieving justice and security.
+THEME: Power and justice can be reclaimed by the oppressed through courage and unexpected means.
+TONE: Fairy tale with elements of danger, magic, and moral retribution.
+
+== CSIs (62) ==
+scene | span | category | foreignness
+01 | the king | institutions | 2
+01 | the king | names | 1
+01 | witch | social_culture | 2
+01 | Oho! | slang_idiom | 3
+01 | run-away soldier | slang_idiom | 3
+01 | garden | material_culture | 2
+01 | chop me a load of wood | material_culture | 2
+01 | chop it small | material_culture | 2
+01 | dry well | material_culture | 2
+01 | blue light | material_culture | 3
+02 | tobacco pipe | material_culture | 2
+02 | half full | material_culture | 2
+02 | lit it at the blue light | material_culture | 3
+02 | little black dwarf | social_culture | 3
+02 | Lord | gestures_habits | 2
+02 | judge | institutions | 2
+02 | gallows | institutions | 2
+02 | wild tom-cat | ecology | 2
+03 | the town from which he came | names | 1
+03 | the best inn | material_culture | 2
+03 | handsome clothes | material_culture | 2
+03 | landlord | social_culture | 2
+03 | king’s daughter | institutions | 2
+03 | king’s daughter | names | 1
+03 | her sleep | social_norms | 2
+03 | servant’s work | social_culture | 2
+03 | Aha! are you there? | slang_idiom | 3
+03 | Fetch the broom | material_culture | 2
+03 | Pull off my boots | gestures_habits | 3
+03 | throw them in her face | gestures_habits | 2
+03 | clean and brighten them | material_culture | 2
+03 | first cock crowed | ecology | 2
+04 | dream | social_culture | 1
+04 | rapid as lightning | slang_idiom | 2
+04 | piece of advice | social_norms | 2
+04 | fill your pocket full of peas | material_culture | 2
+04 | small hole in the pocket | material_culture | 2
+04 | they will fall out and leave a track | social_culture | 2
+04 | poor children were sitting, picking up peas | social_culture | 2
+04 | keep your shoes on | social_norms | 2
+04 | hide one of them there | social_culture | 2
+05 | entire town | material_culture | 2
+05 | ducats | currency_units | 3
+05 | one ducat | currency_units | 3
+05 | tapped at the pane of glass | material_culture | 2
+05 | pane of glass | material_culture | 2
+05 | small bundle | material_culture | 2
+05 | lighted his pipe | material_culture | 2
+05 | tried | institutions | 2
+05 | judge | institutions | 2
+05 | condemned him to death | institutions | 2
+05 | last favour | social_norms | 2
+05 | smoke one more pipe | material_culture | 2
+05 | smoke three | slang_idiom | 3
+05 | lighted it at the blue light | material_culture | 3
+05 | small cudgel | material_culture | 3
+05 | false judge | institutions | 2
+05 | constable | institutions | 3
+05 | king who has treated me so ill | institutions | 2
+05 | threw himself on the soldier’s mercy | gestures_habits | 3
+05 | gave him his kingdom for his own | institutions | 2
+05 | his daughter to wife | social_norms | 2
+
+== PLAN ==
+- king: keep
+- witch (witch) -> daini [localization]
+- Oho! (Oho!) -> Arre! [localization]
+- run-away soldier (run-away soldier) -> fauzi [localization]
+- garden (garden) -> bagiya [localization]
+- chop wood (chop me a load of wood) -> laak ka jhadoo banane ke liye lakadi kaatna [localization]
+- chop wood small (chop it small) -> bukhar ke liye chhoti-chhoti lakadi [localization]
+- well (dry well) -> kuan [localization]
+- blue light (blue light) -> neela diya [localization]
+- tobacco pipe (tobacco pipe) -> hukka [localization]
+- tobacco pipe half full (half full) -> hukka thodi baki [localization]
+- light pipe from flame (lit it at the blue light; lighted it at the blue light) -> neela diya se hukka jalaana [localization]
+- dwarf (little black dwarf) -> chota sa ghar ka rakshak [localization]
+- Lord (Lord) -> Svami [localization]
+- judge (judge) -> panch [localization]
+- gallows (gallows) -> kala patt [transformation]
+- tom-cat (wild tom-cat) -> jungli billi [localization]
+- town (the town from which he came; entire town) -> nagar [localization]
+- inn (the best inn) -> sarai [localization]
+- handsome clothes (handsome clothes) -> suthri kurta-dhoti [localization]
+- landlord (landlord) -> saranjami [localization]
+- princess: keep
+- taken in sleep: keep
+- servant’s work (servant’s work) -> chakri ka kaam [localization]
+- Aha! are you there? (Aha! are you there?) -> Sun raha hai? [localization]
+- broom (Fetch the broom) -> jhadoo [localization]
+- pull off boots (Pull off my boots) -> jooti utarna [transformation]
+- throw boots in face (throw them in her face) -> jooti phainkna [transformation]
+- polish boots (clean and brighten them) -> jooti saaf karna [transformation]
+- cock crow: keep
+- dream: keep
+- rapid as lightning (rapid as lightning) -> bijli ke jaise [localization]
+- piece of advice (piece of advice) -> sallaah [localization]
+- peas in pocket (fill your pocket full of peas) -> mung ki daal jeb mein [localization]
+- hole in pocket (small hole in the pocket) -> jeb mein chhed [localization]
+- peas as trail (they will fall out and leave a track) -> daal ka nishaan [localization]
+- children pick peas (poor children were sitting, picking up peas) -> bachche daal sotey hain [localization]
+- sleep with shoes on (keep your shoes on) -> jooti pehen kar sone [transformation]
+- hide shoe as clue (hide one of them there) -> jooti chhupa dena [localization]
+- ducats (ducats; one ducat) -> sona ke sikke [localization]
+- tap window pane (tapped at the pane of glass) -> kanch ke shishe par thap thap [localization]
+- glass pane (pane of glass) -> kanch ka sisha [localization]
+- bundle (small bundle) -> basta [localization]
+- light pipe (lighted his pipe) -> hukka jalaana [localization]
+- trial (tried) -> adhikar ka faisla [localization]
+- death sentence (condemned him to death) -> phansi ki saza [localization]
+- last favour (last favour) -> aakhri vinati [localization]
+- smoke pipe (smoke one more pipe) -> ek hukka aur [localization]
+- smoke three: leave out
+- cudgel (small cudgel) -> lathi [localization]
+- false judge (false judge) -> koot panch [localization]
+- constable (constable) -> chowkidar [localization]
+- king unjust: keep
+- beg for mercy (threw himself on the soldier’s mercy) -> kshama maangna [localization]
+- kingdom given: keep
+- princess as wife (his daughter to wife) -> rani-putri se vivaah [localization]

@@ -1,0 +1,74 @@
+STORY: andersen_the_false_collar
+
+== SKELETON ==
+CHARACTERS:
+- collar (C1): a false collar that imagines itself noble and seeks love; admires of garter; admires of box-iron; admires of scissors. Arc: begins proud and boastful, imagines grand relationships, and ends humbled when transformed and exposed for lying
+- garter (C2): a garter washed with the collar; avoided by of collar
+- box-iron (C3): an iron used to press the collar; scorns of collar
+- scissors (C4): scissors that cut the collar; cuts of collar
+- hair-comb (C5): a comb already betrothed; rejected by of collar; betrothed to of boot-jack
+- boot-jack (C6): a boot-jack betrothed to the hair-comb; betrothed to of hair-comb
+EVENTS:
+- E1 [andersen_the_false_collar_01] The collar is washed with a garter and begins to admire it.
+- E2 [andersen_the_false_collar_01] The collar flatters the garter, but the garter refuses to speak and asks to be left alone. (because of E1)
+- E3 [andersen_the_false_collar_01] The collar falsely claims to be a fine gentleman with possessions. (because of E2)
+- E4 [andersen_the_false_collar_02] The collar is starched and ironed, during which it flatters the box-iron, calling it a widow. (because of E3)
+- E5 [andersen_the_false_collar_02] The box-iron scorns the collar and presses it harshly. (because of E4)
+- E6 [andersen_the_false_collar_02] Scissors cut the damaged edge of the collar, which interprets the act as a romantic gesture. (because of E5)
+- E7 [andersen_the_false_collar_02] The collar proposes to the scissors, who angrily cut it further. (because of E6)
+- E8 [andersen_the_false_collar_02] The collar turns to the hair-comb, proposing to it as well. (because of E7)
+- E9 [andersen_the_false_collar_02] The hair-comb rejects the collar, revealing it is already betrothed to the boot-jack. (because of E8)
+- E10 [andersen_the_false_collar_02] The collar, rejected by all, despairs and gives up on love. (because of E9)
+- E11 [andersen_the_false_collar_03] The collar ends up in a rag chest at a paper mill with other discarded items. (because of E10)
+- E12 [andersen_the_false_collar_03] The collar boasts about false romantic histories to the other rags. (because of E11)
+- E13 [andersen_the_false_collar_03] All the rags, including the collar, are turned into white paper. (because of E12)
+- E14 [andersen_the_false_collar_03] The paper made from the collar is used to print this story, exposing its lies. (because of E13)
+CONFLICT: The collar's desire to appear noble and loved leads it to lie and boast, despite being rejected and having no real status.
+RESOLUTION: The collar is transformed into paper and the truth of its false stories is printed for all to see, ending its deception.
+THEME: Pride and dishonesty lead to exposure and humility when the truth is revealed.
+TONE: Satirical and moralistic, with a tone of quiet irony
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | gentleman | social_norms | 2
+01 | moveables | material_culture | 3
+01 | boot-jack | material_culture | 3
+01 | hair-comb | material_culture | 2
+01 | false collars | material_culture | 3
+01 | garter | material_culture | 3
+01 | girdle | material_culture | 3
+02 | washing-tub | material_culture | 2
+02 | starched | material_culture | 3
+02 | ironing-blanket | material_culture | 3
+02 | box-iron | material_culture | 3
+02 | steam-engine | material_culture | 2
+02 | railroad | material_culture | 2
+02 | waggons | material_culture | 2
+02 | scissors | material_culture | 2
+02 | baroness | institutions | 3
+02 | barony | institutions | 3
+03 | rag chest | material_culture | 3
+03 | paper mill | material_culture | 2
+03 | white paper | material_culture | 2
+
+== PLAN ==
+- gentleman (gentleman) -> thakur [localization]
+- moveables: leave out
+- boot-jack (boot-jack) -> mojari puller [localization]
+- hair-comb (hair-comb) -> shikha-pinch [localization]
+- false collar (false collars) -> angavastram [localization]
+- garter (garter) -> gamchha [localization]
+- girdle: leave out
+- washing-tub (washing-tub) -> kund [localization]
+- starching clothes: keep
+- ironing-blanket (ironing-blanket) -> cotton cloth layer [transformation]
+- box-iron (box-iron) -> sadhir [localization]
+- steam-engine: leave out
+- railroad: leave out
+- wagons: leave out
+- scissors (scissors) -> kainchi [localization]
+- baroness (baroness) -> rani [localization]
+- barony (barony) -> raj [localization]
+- rag chest (rag chest) -> kapda dabba [localization]
+- paper mill (paper mill) -> kagaz ghar [localization]
+- white paper (white paper) -> safed kagaz [localization]

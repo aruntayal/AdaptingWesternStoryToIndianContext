@@ -1,0 +1,10 @@
+{
+ "teacher": "few_shot_rules_v2",
+ "teacher_stories": 150,
+ "kept": 150,
+ "train": 138,
+ "val": 12,
+ "dropped (too short or no title)": {},
+ "min_length": 0.0,
+ "test_prompts": 40
+}

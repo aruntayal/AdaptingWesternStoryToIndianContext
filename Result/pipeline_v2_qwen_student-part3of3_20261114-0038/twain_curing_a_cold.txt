@@ -1,0 +1,84 @@
+STORY: twain_curing_a_cold
+
+== SKELETON ==
+CHARACTERS:
+- the writer (C1): the narrator and main sufferer; comrade of Wilson. Arc: transforms from a hopeful patient seeking cures to a disillusioned survivor of excessive remedies
+- Wilson (C2): the writer's reportorial comrade; comrade of the writer. Arc: remains a source of dark humor and minor sabotage, unchanged
+EVENTS:
+- E1 [twain_curing_a_cold_01] the writer loses his trunk and his constitution during a fire
+- E2 [twain_curing_a_cold_02] the writer follows a friend's advice to bathe his feet in hot water and go to bed (because of E1)
+- E3 [twain_curing_a_cold_02] the writer follows another friend's advice to take a cold shower-bath (because of E2)
+- E4 [twain_curing_a_cold_02] the writer eats heartily to feed his cold while starving his fever (because of E3)
+- E5 [twain_curing_a_cold_02] the writer consumes warm salt-water and suffers violent vomiting (because of E4)
+- E6 [twain_curing_a_cold_03] the writer takes a strong decoction from an elderly woman and experiences moral collapse (because of E5)
+- E7 [twain_curing_a_cold_03] the writer's cold moves from his head to his lungs (because of E6)
+- E8 [twain_curing_a_cold_04] the writer begins to cough incessantly and speaks in a deep voice (because of E7)
+- E9 [twain_curing_a_cold_04] the writer travels to a lake with his comrade Wilson to improve his health (because of E8)
+- E10 [twain_curing_a_cold_04] the writer's condition continues to worsen despite the lake trip (because of E9)
+- E11 [twain_curing_a_cold_04] the writer undergoes a sheet-bath in freezing weather (because of E10)
+- E12 [twain_curing_a_cold_05] Wilson recounts an anecdote about a drowning negro during the sheet-bath (because of E11)
+- E13 [twain_curing_a_cold_05] the writer applies a mustard plaster to his chest (because of E11)
+- E14 [twain_curing_a_cold_05] Wilson eats the mustard plaster, mistaking it for food (because of E13)
+- E15 [twain_curing_a_cold_06] the writer travels to Steamboat Springs for steam-baths and strong medicines (because of E10)
+- E16 [twain_curing_a_cold_06] the writer returns to Virginia City and worsens his condition through exposure (because of E15)
+- E17 [twain_curing_a_cold_06] the writer travels to San Francisco for further treatment (because of E16)
+- E18 [twain_curing_a_cold_06] two people in San Francisco advise the writer to drink half a gallon of whisky daily (because of E17)
+- E19 [twain_curing_a_cold_06] the writer drinks half a gallon of whisky and survives (because of E18)
+CONFLICT: the writer struggles to cure a worsening cold through a series of increasingly extreme and contradictory remedies.
+RESOLUTION: the writer survives after consuming half a gallon of whisky daily, though the disease is never cured.
+THEME: medical futility and the absurdity of folk remedies in the face of illness.
+TONE: satirical and darkly humorous, masking personal suffering with irony
+
+== CSIs (24) ==
+scene | span | category | foreignness
+01 | White House | names | 3
+01 | Virginia City | names | 3
+02 | quart | currency_units | 3
+02 | restaurant | material_culture | 2
+03 | aquafortis | material_culture | 3
+03 | wine-glass | material_culture | 2
+04 | Plain gin | material_culture | 2
+04 | Lake Bigler | names | 3
+04 | Wilson | names | 3
+04 | Pioneer coach | material_culture | 3
+04 | silk handkerchiefs | material_culture | 2
+04 | daguerreotype | material_culture | 3
+04 | grandmother | names | 1
+05 | sheet-bath | social_culture | 3
+05 | Columbiad | material_culture | 3
+05 | negro | offensive | 3
+05 | parson | institutions | 2
+05 | baptized | festivals_rituals | 2
+06 | Steamboat Springs | names | 3
+06 | steam-baths | material_culture | 2
+06 | San Francisco | names | 3
+06 | quart | currency_units | 3
+06 | whisky | material_culture | 2
+06 | gallon | currency_units | 3
+
+== PLAN ==
+- White House (White House) -> haveli [localization] (job: symbolic home lost in fire)
+- Virginia City (Virginia City) -> Varanasi [localization] (job: location of fire and home)
+- quart (quart) -> glass [localization] (job: unit of liquid for remedy)
+- restaurant (restaurant) -> dhaba [localization] (job: place where writer eats heartily)
+- aquafortis (aquafortis) -> eucalyptus oil [transformation] (job: harsh chemical in folk remedy)
+- wine-glass (wine-glass) -> glass [localization] (job: measure for strong medicine)
+- gin (Plain gin) -> whisky [localization] (job: alcoholic drink taken as remedy)
+- Lake Bigler (Lake Bigler) -> Ram Sagar [localization] (job: destination for health improvement)
+- Wilson (Wilson) -> Amit [localization] (job: comrade who accompanies writer)
+- Pioneer coach (Pioneer coach) -> private tempo traveller [localization] (job: mode of stylish travel)
+- silk handkerchiefs (silk handkerchiefs) -> cotton handkerchiefs [localization] (job: comical personal baggage)
+- daguerreotype (daguerreotype) -> photo in locket [localization] (job: sentimental personal item)
+- grandmother: keep
+- sheet-bath (sheet-bath) -> cold water drape [transformation] (job: extreme cold-weather remedy)
+- Columbiad: leave out
+- negro (negro) -> tourist [transformation] (job: figure in darkly humorous anecdote)
+- parson (parson) -> priest [transformation] (job: religious figure in baptism anecdote)
+- baptism (baptized) -> Ganga snan [localization] (job: ritual where accident nearly occurs)
+- Steamboat Springs (Steamboat Springs) -> Sulabh Spa [localization] (job: destination for steam therapy)
+- steam-baths (steam-baths) -> steam therapy [localization] (job: therapeutic treatment)
+- San Francisco (San Francisco) -> Delhi [localization] (job: final destination for extreme remedy)
+- whisky: keep
+- gallon (gallon) -> half a liter [localization] (job: exaggerated quantity of whisky)
+- Christian (Christian) -> fellow sufferer [globalization] (job: moral appeal to readers)
+- Samaritans (Samaritans) -> neighbors [transformation] (job: helpers in time of need)

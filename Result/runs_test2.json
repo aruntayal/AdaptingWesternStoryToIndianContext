@@ -1,0 +1,6 @@
+{"test2": {"zero_shot": "zero_shot_qwen_test2_20261112-1805",
+           "few_shot_rules_v2": "few_shot_rules_v2_qwen_test2_20261112-2041",
+           "few_shot_rules_v2_len": "few_shot_rules_v2_len_qwen_test2_20261113-1523",
+           "hybrid_v2": "hybrid_v2_qwen_test2_20261118-0932",
+           "pipeline_v2": "pipeline_v2_qwen_test2_20261112-2324",
+           "pipeline_critic_v2": "pipeline_critic_v2_qwen_test2_20261112-2349"}}

@@ -1,0 +1,13 @@
+{
+ "system": "hybrid_v2",
+ "label": "teacher",
+ "model": "openrouter/qwen/qwen3-235b-a22b-2507",
+ "set": "train",
+ "prompt": "hybrid/v2",
+ "items": 198,
+ "cost_usd": 0.8883,
+ "mean_length_ratio": 1.1,
+ "shortened": 0,
+ "title_missing": 0,
+ "hit_token_cap": 0
+}

@@ -1,0 +1,23 @@
+# Setting labels for the 20 Test stories (Data/Test/test_ids_frozen_2026-10-24.json), drafted
+# from the story openings. Same format and labels as dev_settings.yaml; see setting_map.yaml.
+# Checked by the team before the Test runs.
+andersen_the_swineherd: {setting: S1, note: "proposed: a poor prince courts an emperor's proud daughter with a rose and a nightingale, then as a swineherd sells his toys for kisses; the emperor becomes a maharaja; the kisses are the plot, keep them light and not crude"}
+grimm_clever_gretel: {setting: S2, note: "agreed: a cook in a Thakur's household eats the two roast fowls meant for the guest and tricks both men; a non-vegetarian household fits; her drinking is part of the joke, handle without caricature"}
+grimm_the_white_snake: {setting: S1, note: "proposed: a raja's trusted servant tastes a secret dish, understands animals, and wins a rajkumari through three tasks"}
+grimm_briar_rose: {setting: S1, note: "proposed: a raja and rani, a curse at the birth feast, a hundred-year sleep; the fairies need a real local equivalent (R3), not angels or Western fairies"}
+grimm_old_sultan: {setting: S3, note: "proposed: a shepherd's old dog, a wolf's plan to save him, a comic fight; the dog's name 'Sultan' is a royal title, give him an ordinary dog's name"}
+twain_aurelia_s_unfortunate_young_man: {setting: S5, note: "proposed: a young woman writes to a newspaper advice column; her fiance loses one body part after another; keep the dark humour but do not mock disability (R6)"}
+twain_mr_bloke_s_item: {setting: S6, note: "proposed: a sub-editor prints a friend's garbled news item without reading it; a district-town newspaper; the joke is the nonsense item, keep it working (R7)"}
+o_henry_memoirs_of_a_yellow_dog: {setting: S5, note: "proposed: a stray-born dog in a cheap city flat with a nagging wife and her henpecked husband; Kipling and other names must go (R1); the husband's drinking is the ending, handle without caricature"}
+o_henry_sixes_sevens_at_arms_with_morpheus: {setting: S5, note: "proposed: two young men in a city flat, one takes morphine by mistake for quinine; keep the comedy, no dosing detail beyond the original"}
+o_henry_voice_city_a_comedy_in_rubber: {setting: S5, note: "proposed: two professional city gawkers fall in love and can't get married because they stop to stare; New York becomes Lucknow or Kanpur; the wedding must be a real local one"}
+saki_beasts_cousin_teresa: {setting: S9, note: "agreed: an old zamindar family; the elder son returns to the ancestral home from a tough government posting expecting honour, his idle brother becomes famous with a silly song that is a hit in the city; father a retired Colonel; no colonial framing"}
+saki_beasts_the_dreamer: {setting: S5, note: "agreed: an ordinary city family; an aunt takes her dreamy nephew to a big store's sale and he is taken for a shop assistant; nothing needs wealth; the Malay States reference needs a local equivalent"}
+saki_beasts_the_romancers: {setting: S5, note: "proposed: a con man on a park bench and a man who out-lies him; Hyde Park becomes a city park; the Afghan border reference needs care (R6)"}
+saki_beasts_the_stake: {setting: S8, note: "proposed: a mother's teenage son gambles, the stake is the cook; bridge and card games fit a rich city family"}
+saki_beasts_the_stalled_ox: {setting: S6, note: "proposed: a cattle painter, an ox in a neighbour's flower garden; an ox and a painter of cattle fit; the Channel Island and Ayrshire breeds need local ones"}
+scott_viger_the_bobolink: {setting: S7, note: "proposed: an old village shoemaker, his caged songbird and a blind girl; the bobolink becomes a local songbird (bulbul or myna); keeping a wild bird caged must fit wildlife law (R8)"}
+lawson_billy_boils_the_shearing_of_the_cook_s_dog: {setting: S7, note: "proposed: farm workers at a big farm in the shearing season shave the cook's sulky dog; shearing becomes a seasonal farm job; the cook stays a cook"}
+lawson_billy_boils_she_wouldn_t_speak: {setting: S6, note: "proposed: two rough farm workers at a roadside eating place, a serving girl who flirts with rich young men but won't speak to them; the pub becomes a dhaba"}
+lawson_billy_boils_bogg_of_geebung: {setting: S6, note: "proposed: the town drunk, the local paper and the police court; drink is the story, no caricature and no community tied to it (R6)"}
+lawson_billy_boils_an_unfinished_love_story: {setting: S7, note: "proposed: a farm girl driving cattle home and a visiting city man; the native apple-trees and slip-rails need local ones"}

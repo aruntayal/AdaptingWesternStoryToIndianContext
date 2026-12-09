@@ -1,0 +1,86 @@
+STORY: jacobs_english_fairy_tales_tom_tit_tot
+
+== SKELETON ==
+CHARACTERS:
+- the daughter (C1): the youngest daughter; daughter of the mother. Arc: transforms from a deceitful, helpless girl into a clever, self-reliant woman who outwits a supernatural threat
+- the mother (C2): a woman; mother of the daughter
+- the king (C3): a ruler; husband of the daughter
+- the imp (C4): a small supernatural being. Arc: revealed as a threatening figure, then defeated through exposure of its true name
+EVENTS:
+- E1 [jacobs_english_fairy_tales_tom_tit_tot_01] the woman bakes five pies with hard crusts and tells her daughter to put them on the shelf to soften.
+- E2 [jacobs_english_fairy_tales_tom_tit_tot_01] the daughter eats all five pies, knowing they will not return, and lies to her mother when asked about them. (because of E1)
+- E3 [jacobs_english_fairy_tales_tom_tit_tot_01] the mother sings a song about her daughter eating the pies out of frustration. (because of E2)
+- E4 [jacobs_english_fairy_tales_tom_tit_tot_02] the king hears the mother singing but cannot understand the words and asks her what she sang. (because of E3)
+- E5 [jacobs_english_fairy_tales_tom_tit_tot_02] the mother lies and says she sang about her daughter spinning five skeins in a day. (because of E4)
+- E6 [jacobs_english_fairy_tales_tom_tit_tot_02] the king proposes marriage to the daughter, promising luxury for eleven months and a deadly spinning task in the twelfth. (because of E5)
+- E7 [jacobs_english_fairy_tales_tom_tit_tot_03] the daughter is locked in a room with flax and threatened with death if she fails to spin five skeins by nightfall. (because of E6)
+- E8 [jacobs_english_fairy_tales_tom_tit_tot_03] the daughter cries in despair, and a small black imp appears at the door and demands to know why she is crying. (because of E7)
+- E9 [jacobs_english_fairy_tales_tom_tit_tot_03] the daughter tells the imp the full truth about the pies and the spinning task. (because of E8)
+- E10 [jacobs_english_fairy_tales_tom_tit_tot_03] the imp offers to spin the flax daily in exchange for three nightly guesses at its name, with failure meaning the daughter becomes its possession. (because of E9)
+- E11 [jacobs_english_fairy_tales_tom_tit_tot_04] the imp collects flax each morning and returns it spun each evening, entering through the window and interacting more boldly with the room. (because of E10)
+- E12 [jacobs_english_fairy_tales_tom_tit_tot_05] as the month progresses, the imp grows increasingly menacing, and on the second-to-last night declares the daughter will be its after the final guess. (because of E11)
+- E13 [jacobs_english_fairy_tales_tom_tit_tot_05] the king decides to have supper with the daughter on the second-to-last night after seeing the spun skeins. (because of E12)
+- E14 [jacobs_english_fairy_tales_tom_tit_tot_06] during supper, the king recounts seeing a small black creature spinning in a chalk-pit and singing a strange rhyme. (because of E13)
+- E15 [jacobs_english_fairy_tales_tom_tit_tot_06] the daughter recognizes the rhyme as the key to the imp's name but keeps silent. (because of E14)
+- E16 [jacobs_english_fairy_tales_tom_tit_tot_07] on the final night, the imp enters the room through the window and demands the last guess. (because of E15)
+- E17 [jacobs_english_fairy_tales_tom_tit_tot_07] the daughter correctly guesses the imp's name, saying 'Nimmy Nimmy Not, your name's Tom Tit Tot'. (because of E16)
+- E18 [jacobs_english_fairy_tales_tom_tit_tot_07] the imp shrieks and flees into the darkness, never to be seen again. (because of E17)
+CONFLICT: the daughter must spin five skeins a day or be killed, but cannot spin and is bound by a deal with a supernatural imp that will claim her if she fails to guess its name.
+RESOLUTION: the daughter learns the imp's name from the king's accidental revelation and defeats it by speaking the name aloud during the final guess.
+THEME: truth and identity hold power, and cleverness can overcome seemingly inescapable threats.
+TONE: darkly whimsical, with escalating tension and a triumphant resolution
+
+== CSIs (25) ==
+scene | span | category | foreignness
+01 | pies | material_culture | 2
+01 | darter | slang_idiom | 3
+01 | come again | slang_idiom | 3
+01 | span | social_culture | 2
+02 | king | institutions | 1
+02 | gowns | material_culture | 2
+02 | Stars o' mine | slang_idiom | 3
+02 | skeins | material_culture | 2
+03 | spinning-wheel | material_culture | 2
+03 | stool | material_culture | 2
+03 | victuals | material_culture | 3
+03 | flax | material_culture | 3
+03 | small little black thing with a long tail | ecology | 3
+04 | Bill | names | 2
+04 | Ned | names | 2
+04 | Mark | names | 2
+05 | Nicodemus | names | 3
+05 | Sammle | names | 3
+05 | Methusalem | names | 3
+06 | hobby | material_culture | 3
+06 | chalk-pit | ecology | 3
+06 | Nimmy nimmy not My name's Tom Tit Tot | slang_idiom | 3
+07 | Solomon | names | 2
+07 | Zebedee | names | 3
+07 | Tom Tit Tot | names | 3
+
+== PLAN ==
+- pie (pies) -> kachori [localization] (job: food item with hard crust that softens; daughter eats them)
+- darter (darter) -> beti [localization] (job: term of address for daughter, affectionate)
+- come again (come again) -> thoda namkeen ho jayenge [transformation] (job: phrase meaning pies will soften; misheard as returning)
+- spinning: keep
+- king (king) -> raja [localization] (job: ruler who overhears song and proposes)
+- gown (gowns) -> lehenga-choli [localization] (job: luxury clothing offered as marital promise)
+- Stars o' mine (Stars o' mine) -> Maharaj ji [localization] (job: exclamation of surprise)
+- skein (skeins) -> bundli [localization] (job: unit of spun thread; task measure)
+- spinning-wheel (spinning-wheel) -> charkha [localization] (job: tool for spinning flax; only furnishing)
+- stool (stool) -> piroj [localization] (job: seat for spinner; part of room's sparse furnishing)
+- victuals (victuals) -> roti-dal [localization] (job: food provided during confinement)
+- flax (flax) -> kapaas [localization] (job: raw fiber to be spun into skeins)
+- imp: keep
+- Bill (Bill) -> Ramu [localization] (job: first guess at imp's name)
+- Ned (Ned) -> Shyamu [localization] (job: second guess at imp's name)
+- Mark (Mark) -> Bablu [localization] (job: third guess at imp's name)
+- Nicodemus (Nicodemus) -> Nakul [localization] (job: fourth guess, exotic-sounding name)
+- Sammle (Sammle) -> Sahdev [localization] (job: fifth guess, odd-sounding name)
+- Methusalem (Methusalem) -> Vishwamitra [localization] (job: sixth guess, long biblical name)
+- hobby (hobby) -> ghoda [localization] (job: horse the king rides)
+- chalk-pit (chalk-pit) -> kuein [localization] (job: remote place where imp spins and sings)
+- Tom Tit Tot (Nimmy nimmy not My name's Tom Tit Tot; Tom Tit Tot) -> Titli Tonki [transformation] (job: imp's real name, revealed in rhyme)
+- Solomon (Solomon) -> Bharat [localization] (job: penultimate guess, wise king's name)
+- Zebedee (Zebedee) -> Kartik [localization] (job: final guess before correct name)
+- Noo (Noo) -> nahi [localization] (job: negation, response to 'come again')

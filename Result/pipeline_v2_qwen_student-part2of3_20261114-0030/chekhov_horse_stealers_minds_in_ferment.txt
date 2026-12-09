@@ -1,0 +1,109 @@
+STORY: chekhov_horse_stealers_minds_in_ferment
+
+== SKELETON ==
+CHARACTERS:
+- Potcheshihin (C1): a treasury clerk
+- Optimov (C2): a newspaper correspondent
+- Akim Danilitch (C3): the head constable
+- the Father Prebendary (C4): a clergyman
+- the sexton (C5): assistant to the clergyman; assistant of the Father Prebendary
+- the fireman (C6): a watchman
+- a blind beggar (C7): a beggar led by a boy
+- a small boy (C8): a guide; guide of a blind beggar
+- a peasant (C9): a fish carrier
+- Kuzma (C10): a peasant
+- Sidorov (C11): a townsman
+- Smirnov (C12): a townsman
+- Parfen (C13): a townsman
+- the major (C14): a fire brigade officer
+- Purov (C15): a factory owner
+- three pilgrim women (C16): pilgrims
+- workmen (C17): factory workers
+- shopmen (C18): shop attendants
+- plasterers (C19): laborers
+EVENTS:
+- E1 [chekhov_horse_stealers_minds_in_ferment_01] The treasury clerk and the newspaper correspondent walk in silence through the market-place under intense heat.
+- E2 [chekhov_horse_stealers_minds_in_ferment_01] The treasury clerk notices starlings flying and speculates about shooting them in the clergyman's garden. (because of E1)
+- E3 [chekhov_horse_stealers_minds_in_ferment_01] The newspaper correspondent argues against killing the birds, calling them works of the Lord. (because of E2)
+- E4 [chekhov_horse_stealers_minds_in_ferment_02] Three pilgrim women pass by and stop to look where the two men are gazing. (because of E3)
+- E5 [chekhov_horse_stealers_minds_in_ferment_02] The clergyman and his assistant emerge from the garden and look up at the sky, copying the onlookers. (because of E4)
+- E6 [chekhov_horse_stealers_minds_in_ferment_02] Factory workers, returning from bathing, see the group looking up and stop to do the same. (because of E5)
+- E7 [chekhov_horse_stealers_minds_in_ferment_02] A boy leading a blind beggar and a peasant carrying fish also stop and look up. (because of E6)
+- E8 [chekhov_horse_stealers_minds_in_ferment_03] Shop attendants and laborers leave their work to join the growing crowd. (because of E7)
+- E9 [chekhov_horse_stealers_minds_in_ferment_03] The fireman descends from the watch-tower after observing the crowd and leaves it unattended. (because of E8)
+- E10 [chekhov_horse_stealers_minds_in_ferment_03] The head constable arrives and threatens to write down names of those in the crowd. (because of E9)
+- E11 [chekhov_horse_stealers_minds_in_ferment_04] The head constable orders the crowd to disperse and threatens punishment. (because of E10)
+- E12 [chekhov_horse_stealers_minds_in_ferment_04] The head constable excludes factory workers from being recorded because it is the factory owner's birthday. (because of E11)
+- E13 [chekhov_horse_stealers_minds_in_ferment_04] The starlings fly up again from the garden, but the two men do not notice them. (because of E12)
+- E14 [chekhov_horse_stealers_minds_in_ferment_04] A new organ from Moscow begins playing music in a nearby tavern. (because of E13)
+- E15 [chekhov_horse_stealers_minds_in_ferment_04] The crowd rushes to the tavern upon hearing the music, dispersing the gathering. (because of E14)
+- E16 [chekhov_horse_stealers_minds_in_ferment_05] The fireman returns to patrol the watch-tower after the crowd has dispersed. (because of E15)
+- E17 [chekhov_horse_stealers_minds_in_ferment_05] The head constable writes a formal report in a grocer's shop in the evening. (because of E15)
+CONFLICT: A growing crowd forms from collective curiosity, threatening order, but no actual danger exists.
+RESOLUTION: The crowd disperses when distracted by music from a newly arrived organ.
+THEME: Mass behavior is driven by imitation and distraction, not reason or threat.
+TONE: Satirical and observational, with understated irony.
+
+== CSIs (28) ==
+scene | span | category | foreignness
+01 | excise officer | institutions | 2
+01 | Son of the Fatherland | institutions | 3
+01 | Father Prebendary | institutions | 3
+01 | Father Deacon | institutions | 3
+01 | fowls of the air, works of the Lord | slang_idiom | 3
+01 | All ye fowls of the air, praise ye the Lord | slang_idiom | 3
+02 | bark shoes | material_culture | 3
+02 | Father Prebendary | names | 3
+02 | sexton | institutions | 3
+02 | The Lord be his succour | gestures_habits | 3
+03 | head constable | institutions | 2
+03 | Akim Danilitch | names | 3
+03 | Sidorov | names | 3
+03 | Parfen | names | 3
+03 | Smirnov | names | 3
+04 | Purov's | names | 3
+04 | Purov's birthday | festivals_rituals | 2
+04 | fire-brigade horses | material_culture | 2
+04 | organ | material_culture | 2
+04 | tavern | material_culture | 2
+05 | limonade gaseuse | material_culture | 3
+05 | brandy | material_culture | 2
+05 | your Excellency | social_norms | 2
+05 | virtuous spouse | social_norms | 2
+05 | salubrious villa | material_culture | 2
+05 | Krushensky | names | 3
+05 | major of the fire brigade | institutions | 2
+05 | bosom of my family | social_norms | 2
+
+== PLAN ==
+- excise officer (excise officer) -> revenue inspector [localization] (job: marks extreme heat with thermometer in official space)
+- Son of the Fatherland (Son of the Fatherland) -> Pratidin Samachar [localization] (job: newspaper affiliation showing outdated patriotism)
+- Father Prebendary (Father Prebendary) -> Pandit Ji [localization] (job: clergyman owning garden where birds gather)
+- Father Deacon (Father Deacon) -> Temple priest's assistant [localization] (job: alternative clergyman's garden, mistaken location)
+- fowls of the air (fowls of the air, works of the Lord) -> creatures of Bhagwan [transformation] (job: religious phrase defending birds as divine creation)
+- All ye fowls (All ye fowls of the air, praise ye the Lord) -> All beings praise the divine [transformation] (job: biblical quote reinforcing sacredness of birds)
+- bark shoes (bark shoes) -> wooden kada sandals [localization] (job: marks pilgrims as ascetic and traditional)
+- sexton (sexton) -> temple attendant [localization] (job: assistant to clergyman, appears with him)
+- The Lord be his succour (The Lord be his succour) -> Jai Shri Ram [transformation] (job: exclamation showing shared religious concern)
+- head constable (head constable) -> chowki in-charge [localization] (job: enforces order, represents state authority)
+- Akim Danilitch (Akim Danilitch) -> Ramesh Kumar [localization] (job: personal name of head constable)
+- Sidorov (Sidorov) -> Gopal [localization] (job: townsman called to fetch constable)
+- Parfen (Parfen) -> Babu [localization] (job: townsman addressed in crowd)
+- Smirnov (Smirnov) -> Chunnilal [localization] (job: townsman told to record names)
+- Purov (Purov's) -> Sharma [localization] (job: factory owner whose birthday exempts workers)
+- birthday: keep
+- fire-brigade horses (fire-brigade horses) -> fire brigade jeep [transformation] (job: shows neglect as horses taken for personal use)
+- organ (organ) -> musical lantern [localization] (job: new mechanical music causing mass distraction)
+- tavern (tavern) -> chai dhaba [localization] (job: public place where music distracts crowd)
+- limonade gaseuse (limonade gaseuse) -> soda [localization] (job: fancy drink showing bureaucratic pretension)
+- brandy (brandy) -> desi daru [localization] (job: alcohol consumed in report-writing scene)
+- your Excellency (your Excellency) -> Respected Sir [localization] (job: flattering address in official report)
+- virtuous spouse (virtuous spouse) -> devoted wife [transformation] (job: flatters superior with family piety)
+- villa (salubrious villa) -> haveli [localization] (job: suggests elite residence near town)
+- Krushensky (Krushensky) -> Inspector Tripathi [localization] (job: name praised in report, shows sycophancy)
+- major (major of the fire brigade) -> fire officer [localization] (job: fire officer whose neglect is praised)
+- Disperse (Disperse) -> Disperse [localization] (job: command to crowd, becomes ironic refrain)
+- Moscow (Moscow) -> Delhi [localization] (job: distant city giving prestige to new device)
+- Optimov (Optimov) -> Raju Verma [localization] (job: newspaper correspondent, debates morality)
+- Potcheshihin (Potcheshihin) -> Manoj Pandey [localization] (job: treasury clerk, wants to shoot birds)
+- bosom of my family: keep

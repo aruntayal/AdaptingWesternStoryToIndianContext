@@ -1,0 +1,79 @@
+STORY: andersen_the_happy_family
+
+== SKELETON ==
+CHARACTERS:
+- Father Snail (C1): an old snail of noble lineage; spouse of Mother Snail; adoptive parent of Little Snail. Arc: begins as content and passive, ends by withdrawing from life after fulfilling his role in passing on tradition
+- Mother Snail (C2): an old snail of noble lineage; spouse of Father Snail; adoptive parent of Little Snail. Arc: begins hopeful and ambitious for her family's future, ends by withdrawing from life after fulfilling her role in continuing the lineage
+- Little Snail (C3): an adopted common snail raised as noble; adoptive child of Father Snail; adoptive child of Mother Snail; spouse of Miss Snail. Arc: grows from a passive adopted child into a leader of a new generation, accepting inherited beliefs without question
+- Miss Snail (C4): a distant snail brought to marry the little snail; spouse of Little Snail. Arc: travels from isolation to marriage and leadership, integrating into a new family and environment
+EVENTS:
+- E1 [andersen_the_happy_family_01] An overgrown garden with burdocks provides food and shelter for two old snails of noble descent.
+- E2 [andersen_the_happy_family_01] The old snails believe their family was once valued by humans and that the burdock forest exists for their benefit. (because of E1)
+- E3 [andersen_the_happy_family_02] The old snails adopt a young common snail and raise him as their own. (because of E2)
+- E4 [andersen_the_happy_family_02] During a rainstorm, the family expresses gratitude for their shelter and reflects on their importance. (because of E3)
+- E5 [andersen_the_happy_family_03] Mother Snail expresses a desire to fulfill the family tradition of being taken to the manor-house. (because of E2)
+- E6 [andersen_the_happy_family_03] The old snails decide they must find a wife for their adopted son to continue the lineage. (because of E3)
+- E7 [andersen_the_happy_family_03] The ants are asked to find a suitable mate, but their suggestion is rejected for being too lowly. (because of E6)
+- E8 [andersen_the_happy_family_04] The gnats are commissioned to find a wife and locate a suitable female snail on a nearby bush. (because of E6)
+- E9 [andersen_the_happy_family_04] The female snail is invited to join the family, and she takes a week to arrive. (because of E8)
+- E10 [andersen_the_happy_family_05] The young snails are married in a quiet ceremony with earthworms as guests. (because of E9)
+- E11 [andersen_the_happy_family_05] The old snails give a speech about the importance of the forest and their noble destiny. (because of E10)
+- E12 [andersen_the_happy_family_05] The old snails retreat into their shells and die, having passed on their beliefs and home. (because of E11)
+- E13 [andersen_the_happy_family_05] The young couple takes over leadership of the burdock forest. (because of E12)
+- E14 [andersen_the_happy_family_05] The young snails have many offspring and believe they are continuing a noble tradition. (because of E13)
+- E15 [andersen_the_happy_family_05] The family concludes that humans no longer exist because they are never taken to the manor-house. (because of E14)
+- E16 [andersen_the_happy_family_05] The family remains happy, believing their world is the center of all existence. (because of E15)
+CONFLICT: The old snails struggle to preserve their perceived noble identity and pass on their traditions in a world that no longer acknowledges them.
+RESOLUTION: The young snails inherit the forest and continue the family's beliefs, finding happiness in their isolated world.
+THEME: Happiness and meaning can be found in tradition and belief, even when based on illusion or outdated ideas.
+TONE: Gentle and ironic, with a quiet humor underlying the characters' self-importance and isolation.
+
+== CSIs (24) ==
+scene | span | category | foreignness
+01 | dock-leaf | ecology | 2
+01 | burdock | ecology | 3
+01 | snails' food | ecology | 3
+01 | great white snails | ecology | 3
+01 | fricassees | material_culture | 3
+01 | manor-house | material_culture | 3
+01 | silver dish | material_culture | 2
+01 | chafers | ecology | 3
+02 | Dame Mother Snail | names | 2
+02 | Father Snail | names | 1
+02 | rain pours right down the stalk | ecology | 2
+03 | manorhouse | material_culture | 3
+03 | black snails | ecology | 3
+03 | ants | ecology | 1
+03 | white gnats | ecology | 2
+04 | palace | material_culture | 2
+04 | seven hundred passages | material_culture | 3
+04 | gooseberry bush | ecology | 2
+04 | hundred human paces | currency_units | 2
+05 | earth-worms | ecology | 1
+05 | brilliant speech | social_culture | 2
+05 | dowry and inheritance | social_norms | 2
+05 | increased and multiplied | festival_rituals | 2
+05 | silver dishes | material_culture | 2
+
+== PLAN ==
+- dock-leaf (dock-leaf) -> banana leaf [localization]
+- burdock (burdock) -> kachnar thicket [localization]
+- snails' food (snails' food) -> rotting jackfruit [localization]
+- great white snails (great white snails) -> white garden lizards [localization]
+- fricassees (fricassees) -> pandal feast [transformation]
+- manor-house (manor-house; manorhouse) -> haveli [localization]
+- silver dish (silver dish; silver dishes) -> brass thali [localization]
+- chafers (chafers) -> monsoon beetles [localization]
+- Dame Mother Snail (Dame Mother Snail) -> Mausi Maa [localization]
+- Father Snail: keep
+- rain pours right down the stalk (rain pours right down the stalk) -> rain streams down banana stem [localization]
+- black snails (black snails) -> black garden ants [localization]
+- ants: keep
+- white gnats (white gnats) -> dhol ghas midges [localization]
+- ant's palace (palace; seven hundred passages) -> termite mound [localization]
+- gooseberry bush (gooseberry bush) -> amla tree [localization]
+- human paces (hundred human paces) -> gaz [localization]
+- earth-worms: keep
+- brilliant speech (brilliant speech) -> baraat blessing [localization]
+- dowry (dowry and inheritance) -> varna and kanyadaan [transformation]
+- be fruitful (increased and multiplied) -> jay jaykar [localization]

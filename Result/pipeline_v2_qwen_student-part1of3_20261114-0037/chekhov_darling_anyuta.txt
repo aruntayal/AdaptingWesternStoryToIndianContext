@@ -1,0 +1,87 @@
+STORY: chekhov_darling_anyuta
+
+== SKELETON ==
+CHARACTERS:
+- Anyuta (C1): the girl who shares the student's room; partner of Stepan Klotchkov. Arc: moves from silent endurance to quiet resignation
+- Stepan Klotchkov (C2): a medical student; partner of Anyuta. Arc: moves from indifference to discomfort with his circumstances, then to decision and regret
+- Fetisov (C3): an artist; acquaintance of Stepan Klotchkov
+EVENTS:
+- E1 [chekhov_darling_anyuta_01] the student walks back and forth memorizing anatomy while the girl sits embroidering in a disordered room
+- E2 [chekhov_darling_anyuta_02] the student asks the girl to remove her blouse so he can practice identifying her ribs (because of E1)
+- E3 [chekhov_darling_anyuta_02] the student draws lines on the girl's chest to mark the ribs and practices sounding her lungs (because of E2)
+- E4 [chekhov_darling_anyuta_03] the girl sits shivering and thinking while the student continues studying (because of E3)
+- E5 [chekhov_darling_anyuta_04] the artist arrives and asks to borrow the girl as a model for a painting (because of E4)
+- E6 [chekhov_darling_anyuta_04] the student agrees to let the girl go with the artist (because of E5)
+- E7 [chekhov_darling_anyuta_04] the artist criticizes the student's living conditions as disgraceful for an educated man (because of E5)
+- E8 [chekhov_darling_anyuta_05] after the girl leaves with the artist, the student lies down and falls asleep (because of E6)
+- E9 [chekhov_darling_anyuta_05] the student wakes up and reflects on the artist's criticism, feeling ashamed of his surroundings (because of E8, E7)
+- E10 [chekhov_darling_anyuta_05] the student decides he must break up with the girl because she no longer fits his vision of a respectable future (because of E9)
+- E11 [chekhov_darling_anyuta_05] the girl returns from modeling, exhausted with a thin, sunken face and sharper chin (because of E6)
+- E12 [chekhov_darling_anyuta_05] the student tells the girl they must part as soon as she returns (because of E10, E11)
+- E13 [chekhov_darling_anyuta_06] the girl remains silent, her lips trembling, and begins gathering her belongings (because of E12)
+- E14 [chekhov_darling_anyuta_06] the girl returns the shared sugar to the table and turns away to hide her tears (because of E13)
+- E15 [chekhov_darling_anyuta_06] the student feels sorry for the girl and hesitates, considering letting her stay another week (because of E14)
+- E16 [chekhov_darling_anyuta_06] the student shouts at the girl to make a decision, offering her the choice to stay or go (because of E15)
+- E17 [chekhov_darling_anyuta_06] the girl silently takes off her coat and returns to her place by the window (because of E16)
+- E18 [chekhov_darling_anyuta_06] the student resumes pacing and reciting his anatomy lesson as if nothing happened (because of E17)
+CONFLICT: the student struggles between his ambition for a respectable future and his current life with a woman he now sees as incompatible with that future
+RESOLUTION: the student ends the relationship but immediately wavers, allowing the girl to stay, leaving the situation unresolved
+THEME: the cost of social aspiration and the dehumanizing effect of treating people as means to an end
+TONE: detached, melancholic, and quietly critical
+
+== CSIs (26) ==
+scene | span | category | foreignness
+01 | furnished apartments | material_culture | 2
+01 | Stepan Klotchkov | names | 3
+01 | medical student | institutions | 1
+01 | anatomy | institutions | 1
+01 | frost | ecology | 3
+01 | slop-pail | material_culture | 3
+01 | soap-suds | material_culture | 2
+01 | cigarette ends | material_culture | 1
+01 | thorax | institutions | 1
+01 | spina scapulæ | institutions | 3
+02 | blouse | material_culture | 1
+02 | crayon | material_culture | 2
+03 | quarter rouble | currency_units | 3
+03 | Paris | names | 2
+04 | Fetisov | names | 3
+04 | artist | social_culture | 2
+04 | Psyche | festivals_rituals | 3
+04 | blue legs | slang_idiom | 3
+04 | porridge | material_culture | 2
+04 | twelve roubles | currency_units | 3
+05 | sofa | material_culture | 2
+05 | consulting-room | material_culture | 2
+05 | real lady | social_norms | 2
+06 | screw of paper | material_culture | 3
+06 | Grigory | names | 3
+06 | samovar | material_culture | 3
+
+== PLAN ==
+- furnished apartments (furnished apartments) -> rented room in a chawl [localization] (job: cheap rented room in a shared building)
+- Stepan Klotchkov (Stepan Klotchkov) -> Arvind Verma [localization] (job: male medical student, ambitious and detached)
+- medical student: keep
+- anatomy: keep
+- frost (frost) -> condensation on window glass [transformation] (job: visual detail showing cold, isolation)
+- slop-pail (slop-pail) -> plastic bucket with soapy water [localization] (job: filthy container with dirty water and waste)
+- soap-suds: keep
+- cigarette ends (cigarette ends) -> beedi ends [localization] (job: litter showing squalor and carelessness)
+- thorax: keep
+- spina scapulæ: keep
+- blouse (blouse) -> choli [localization] (job: upper garment removed for anatomy practice)
+- crayon (crayon) -> kajal stick [localization] (job: tool to mark ribs on skin)
+- rouble (quarter rouble; twelve roubles) -> ten-rupee note [localization] (job: small sum of money for tea and tobacco)
+- Paris (Paris) -> Mumbai [localization] (job: foreign city symbolizing artistic success)
+- Fetisov (Fetisov) -> Rahul Mehta [localization] (job: artist acquaintance who critiques student's life)
+- artist: keep
+- Psyche (Psyche) -> Radha [localization] (job: mythological subject for painting)
+- blue legs (blue legs) -> green hands [transformation] (job: absurd artistic detail showing detachment from reality)
+- porridge (porridge) -> leftover dal-rice [localization] (job: leftover food showing poor living conditions)
+- sofa (sofa) -> charpai [localization] (job: furniture where student sleeps)
+- consulting-room (consulting-room) -> clinic [localization] (job: symbol of professional future and respectability)
+- real lady (real lady) -> respectable woman [localization] (job: idealized respectable wife in future vision)
+- screw of paper (screw of paper) -> folded newspaper scrap [localization] (job: small paper wrap holding sugar)
+- Grigory (Grigory) -> Ramesh [localization] (job: name shouted in passage, adds realism)
+- samovar (samovar) -> kettle [localization] (job: object shouted about, implies domestic urgency)
+- Anyuta (Anyuta) -> Anu [localization] (job: female partner, embroiderer, model)

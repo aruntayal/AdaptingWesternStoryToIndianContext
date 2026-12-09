@@ -1,0 +1,114 @@
+STORY: lawson_billy_boils_his_country_after_all
+
+== SKELETON ==
+CHARACTERS:
+- the man with the grey beard (C1): an Australian-born traveller. Arc: shifts from bitter rejection of his homeland to a quiet, involuntary reconnection with it
+- the bagman (C2): a commercial traveller
+- the driver (C3): coach driver
+- the rabbit trapper (C4): a local worker
+- the tourist (C5): a passenger in the coach
+EVENTS:
+- E1 [lawson_billy_boils_his_country_after_all_01] the man with the grey beard claims Australia is a worthless country compared to New Zealand
+- E2 [lawson_billy_boils_his_country_after_all_01] the bagman and the driver express surprise at the man with the grey beard's opinion (because of E1)
+- E3 [lawson_billy_boils_his_country_after_all_02] the man with the grey beard reveals he was born in Australia but left under bitter circumstances (because of E1)
+- E4 [lawson_billy_boils_his_country_after_all_03] the man with the grey beard denounces Australia as a land of hardship, exploitation, and false patriotism (because of E3)
+- E5 [lawson_billy_boils_his_country_after_all_04] the bagman challenges the man with the grey beard's lack of loyalty to his homeland (because of E4)
+- E6 [lawson_billy_boils_his_country_after_all_04] the man with the grey beard argues that patriotism is a destructive illusion (because of E5)
+- E7 [lawson_billy_boils_his_country_after_all_05] the man with the grey beard notices trees by the roadside and suspects they are from Australia (because of E6)
+- E8 [lawson_billy_boils_his_country_after_all_05] the driver confirms the trees are Australian gums grown in a foreign climate (because of E7)
+- E9 [lawson_billy_boils_his_country_after_all_05] the man with the grey beard smells burning gum leaves from a fire lit by the rabbit trapper (because of E8)
+- E10 [lawson_billy_boils_his_country_after_all_05] the man with the grey beard calls out 'Good day, mate!' to the rabbit trapper (because of E9)
+- E11 [lawson_billy_boils_his_country_after_all_06] the man with the grey beard sees a single twisted Australian gum tree grown in its native form (because of E10)
+- E12 [lawson_billy_boils_his_country_after_all_06] the man with the grey beard stares at the tree with deep emotion and falls into silence (because of E11)
+- E13 [lawson_billy_boils_his_country_after_all_06] the man with the grey beard says the smell of the gum leaves made him think of the past (because of E12)
+- E14 [lawson_billy_boils_his_country_after_all_06] the tourist dismisses Australia as unimpressive (because of E13)
+- E15 [lawson_billy_boils_his_country_after_all_06] the man with the grey beard angrily defends Australia against the tourist's insult (because of E14)
+- E16 [lawson_billy_boils_his_country_after_all_06] the bagman assumes the man with the grey beard will return directly to America (because of E15)
+- E17 [lawson_billy_boils_his_country_after_all_06] the man with the grey beard reveals he now plans to visit Australia before returning to America (because of E15)
+CONFLICT: an expatriate man publicly rejects his homeland out of bitterness, but is silently drawn back by involuntary emotional connections.
+RESOLUTION: the man abandons his declared intention never to return, revealing a plan to revisit Australia.
+THEME: the unconscious pull of homeland persists despite conscious rejection and rational condemnation.
+TONE: ironic, reflective, and subtly emotional beneath a surface of cynicism
+
+== CSIs (30) ==
+scene | span | category | foreignness
+01 | Blenheim | names | 3
+01 | Avetere River | names | 3
+01 | Taylor's Pass | names | 3
+01 | tussock hills | ecology | 3
+01 | native bush | ecology | 3
+01 | imported timber | ecology | 2
+02 | pub | material_culture | 2
+02 | bagman | social_culture | 3
+03 | Frisco | names | 2
+03 | United States of America | names | 1
+03 | foreign speculators | institutions | 2
+03 | humpies | material_culture | 3
+03 | dingoes | ecology | 3
+03 | Cockney dudes | slang_idiom | 3
+03 | razzle-dazzle | slang_idiom | 3
+03 | dams | material_culture | 2
+04 | bagman | social_culture | 3
+04 | soul so dead | slang_idiom | 3
+04 | stick up for | slang_idiom | 2
+04 | patriotism | institutions | 2
+05 | Government | institutions | 2
+05 | boil his billy | material_culture | 3
+05 | gum-leaves | ecology | 3
+05 | rabbit trapper | social_culture | 3
+06 | Good day, mate | gestures_habits | 3
+06 | blue-gum | ecology | 3
+06 | have a yarn | slang_idiom | 3
+06 | Christchurch | names | 3
+06 | whisky | material_culture | 2
+06 | Britishers | slang_idiom | 3
+
+== PLAN ==
+- Blenheim (Blenheim) -> Allahabad [localization] (job: name of coach origin, implies foreignness)
+- Avetere River (Avetere River) -> Ken River [localization] (job: geographic feature, foreign name)
+- Taylor's Pass (Taylor's Pass) -> Chitrakoot Ghat [localization] (job: named mountain pass, foreign)
+- tussock hills (tussock hills) -> scrubland hills [localization] (job: distinctive vegetation form, foreign)
+- native bush (native bush) -> dry deciduous forest [localization] (job: indigenous vegetation, contrast with imported)
+- imported timber (imported timber) -> eucalyptus plantation [localization] (job: non-native trees, planted in rows)
+- pub (pub) -> chai dhaba [localization] (job: stop for rest and drink, social space)
+- bagman (bagman) -> sales agent for agro-supplies [localization] (job: commercial traveller, sells goods)
+- Frisco (Frisco) -> California [globalization] (job: American city reference, implies US)
+- United States of America: keep
+- foreign speculators (foreign speculators) -> corporate land buyers [localization] (job: blame for exploitation, political critique)
+- humpies (humpies) -> kutcha houses [localization] (job: derogatory term for poor housing)
+- dingoes (dingoes) -> jackals [localization] (job: native animal, symbol of wildness)
+- Cockney dudes (Cockney dudes) -> Delhi wallahs [localization] (job: derogatory term for city people)
+- razzle-dazzle (razzle-dazzle) -> filmi style [localization] (job: mocking term for false glamour)
+- dams (dams) -> irrigation canals [localization] (job: infrastructure critique, national failure)
+- soul so dead (soul so dead) -> man who forgets his roots [transformation] (job: literary quote, sets up patriotism debate)
+- stick up for (stick up for) -> stand by your soil [localization] (job: idiom for defend one's country)
+- patriotism: keep
+- Government: keep
+- boil his billy (boil his billy) -> boil his kettle [localization] (job: cooking ritual, evokes nostalgia)
+- gum-leaves (gum-leaves) -> eucalyptus leaves [localization] (job: source of nostalgic scent, native plant)
+- rabbit trapper (rabbit trapper) -> goat herder [localization] (job: local worker, makes fire, triggers memory)
+- Good day, mate (Good day, mate) -> Arre bhai! [transformation] (job: greeting, emotional reflex, cultural marker)
+- blue-gum (blue-gum) -> eucalyptus [localization] (job: specific tree type, emotional trigger)
+- have a yarn (have a yarn) -> have a chat [localization] (job: casual talk, emotional connection)
+- Christchurch (Christchurch) -> Lucknow [localization] (job: foreign destination, business reason)
+- whisky (whisky) -> solan no.1 whisky [localization] (job: shared drink, intensifies mood)
+- Britishers (Britishers) -> outsiders [localization] (job: derogatory term for foreigners)
+- Adam (Adam) -> time immemorial [globalization] (job: hyperbolic reference to ancient times)
+- Australia: keep
+- Australian: keep
+- Australians: keep
+- Aveterry (Aveterry) -> Ken-er [localization] (job: local pronunciation, adds authenticity)
+- Baa (Baa) -> Meh [transformation] (job: mocking war cry, joke about sheep)
+- England: keep
+- European (European) -> city folk [localization] (job: comparison for slave-like life)
+- Grand (Grand) -> Solid [localization] (job: adjective for country praise)
+- Island (Island) -> state [localization] (job: geographic term in country praise)
+- Lord (Lord) -> God [localization] (job: divine reference in curse)
+- Napier (Napier) -> Jhansi [localization] (job: place name in foreign praise)
+- New: keep
+- Pahiatua (Pahiatua) -> Chitrakoot [localization] (job: foreign place name, exotic)
+- Paris (Paris) -> Mumbai [localization] (job: symbol of glamour, foreign city)
+- Sydney: keep
+- Wairarapa (Wairarapa) -> Bundelkhand [localization] (job: foreign region, praised)
+- Wales (Wales) -> Pradesh [localization] (job: part of place name)
+- Zealand (Zealand) -> Zeland [localization] (job: part of country name)

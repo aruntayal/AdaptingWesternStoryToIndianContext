@@ -1,0 +1,42 @@
+STORY: grimm_the_wolf_and_the_seven_little_kids
+
+== SKELETON ==
+CHARACTERS:
+- Old Goat (C1): mother; mother of of C2; mother of of C3; mother of of C4; mother of of C5; mother of of C6; mother of of C7; opponent of of C8. Arc: learns to act decisively after loss and saves her children
+- C2 (C2): one of the six older kids; child of of Old Goat; sibling of of C3; sibling of of C4; sibling of of C5; sibling of of C6; sibling of of C7
+- C3 (C3): one of the six older kids; child of of Old Goat; sibling of of C2; sibling of of C4; sibling of of C5; sibling of of C6; sibling of of C7
+- C4 (C4): one of the six older kids; child of of Old Goat; sibling of of C2; sibling of of C3; sibling of of C5; sibling of of C6; sibling of of C7
+- C5 (C5): one of the six older kids; child of of Old Goat; sibling of of C2; sibling of of C3; sibling of of C4; sibling of of C6; sibling of of C7
+- C6 (C6): one of the six older kids; child of of Old Goat; sibling of of C2; sibling of of C3; sibling of of C4; sibling of of C5; sibling of of C7
+- C7 (C7): the youngest kid; child of of Old Goat; sibling of of C2; sibling of of C3; sibling of of C4; sibling of of C5; sibling of of C6. Arc: grows from fearful survivor to active helper
+- C8 (C8): the wolf; opponent of of Old Goat; predator of of C2; predator of of C3; predator of of C4; predator of of C5; predator of of C6; predator of of C7. Arc: fails in deception and meets downfall
+EVENTS:
+- E1 [grimm_the_wolf_and_the_seven_little_kids_01] The mother leaves home to gather food and warns her children to beware of a predator who may try to trick them.
+- E2 [grimm_the_wolf_and_the_seven_little_kids_01] The children promise to stay alert while the mother is away. (because of E1)
+- E3 [grimm_the_wolf_and_the_seven_little_kids_02] A predator tries to enter the house by pretending to be the mother, but the children recognize his rough voice and refuse to open the door. (because of E2)
+- E4 [grimm_the_wolf_and_the_seven_little_kids_02] The predator changes his voice by consuming a substance that softens it. (because of E3)
+- E5 [grimm_the_wolf_and_the_seven_little_kids_02] The predator shows his dark feet through a window, but the children still refuse to open the door. (because of E4)
+- E6 [grimm_the_wolf_and_the_seven_little_kids_02] The predator forces others to help him disguise his feet to appear like the mother's. (because of E5)
+- E7 [grimm_the_wolf_and_the_seven_little_kids_03] The predator returns with a soft voice and disguised feet, and the children let him in. (because of E6)
+- E8 [grimm_the_wolf_and_the_seven_little_kids_03] The predator finds and swallows six of the children. (because of E7)
+- E9 [grimm_the_wolf_and_the_seven_little_kids_03] The youngest child remains hidden and is not found. (because of E8)
+- E10 [grimm_the_wolf_and_the_seven_little_kids_03] The predator falls asleep outside after eating. (because of E8)
+- E11 [grimm_the_wolf_and_the_seven_little_kids_03] The mother returns and discovers the house in disarray. (because of E10)
+- E12 [grimm_the_wolf_and_the_seven_little_kids_03] The mother finds the youngest child, who tells her what happened. (because of E11)
+- E13 [grimm_the_wolf_and_the_seven_little_kids_04] The mother and the youngest child find the sleeping predator with moving sounds in his stomach. (because of E12)
+- E14 [grimm_the_wolf_and_the_seven_little_kids_04] The mother cuts open the predator's stomach and rescues the six unharmed children. (because of E13)
+- E15 [grimm_the_wolf_and_the_seven_little_kids_04] The mother and children fill the predator's stomach with heavy objects and sew it shut. (because of E14)
+- E16 [grimm_the_wolf_and_the_seven_little_kids_04] The predator wakes and feels the weight in his stomach. (because of E15)
+- E17 [grimm_the_wolf_and_the_seven_little_kids_04] The predator goes to a water source to drink due to thirst caused by the weight. (because of E16)
+- E18 [grimm_the_wolf_and_the_seven_little_kids_04] The predator falls into the water and drowns because the heavy objects pull him down. (because of E17)
+- E19 [grimm_the_wolf_and_the_seven_little_kids_04] The children and mother celebrate the predator's death. (because of E18)
+CONFLICT: A predator tries to trick and eat defenseless children while their mother is away.
+RESOLUTION: The mother returns, rescues her children from the predator's stomach, and helps set a trap that leads to the predator's death.
+THEME: Vigilance, cleverness, and family unity can overcome deception and danger.
+TONE: Tense and suspenseful, with a shift to relief and joy at the end.
+
+== CSIs (0) ==
+scene | span | category | foreignness
+
+== PLAN ==
+

@@ -1,0 +1,63 @@
+STORY: twain_my_bloody_massacre
+
+== SKELETON ==
+CHARACTERS:
+- the writer (C1): a satirist and journalist; colleague of Dan. Arc: learns that the public cannot distinguish satire from reality when emotions are heightened
+- Dan (C2): a reportorial associate; colleague of the writer
+- the hayman (C3): a reader of the satire; comrade of Jim. Arc: shifts from hunger to shock, abandoning his meal
+- Jim (C4): a companion reader; comrade of the hayman. Arc: reacts with stunned silence to the story
+EVENTS:
+- E1 [twain_my_bloody_massacre_01] the writer creates a satirical story about a massacre to expose financial fraud
+- E2 [twain_my_bloody_massacre_01] the writer bases the satire on a real financial scandal involving false dividends (because of E1)
+- E3 [twain_my_bloody_massacre_01] the writer includes a false claim that a man murdered his family and himself due to financial ruin (because of E2)
+- E4 [twain_my_bloody_massacre_02] the writer fills the story with impossible details to signal it is satire (because of E3)
+- E5 [twain_my_bloody_massacre_02] the public ignores the absurdities and believes the massacre is real (because of E4)
+- E6 [twain_my_bloody_massacre_03] the writer and his colleague observe readers reacting to the story (because of E5)
+- E7 [twain_my_bloody_massacre_03] a hayman reads the story and becomes too disturbed to eat (because of E6)
+- E8 [twain_my_bloody_massacre_03] the hayman shares the gruesome details with his companion (because of E7)
+- E9 [twain_my_bloody_massacre_03] the hayman and his companion leave the restaurant without finishing their meal (because of E8)
+- E10 [twain_my_bloody_massacre_04] the writer realizes no one read the satirical explanation at the end (because of E9)
+- E11 [twain_my_bloody_massacre_04] the writer concludes that people skip explanations to focus on sensational details (because of E10)
+CONFLICT: the writer intends to expose financial fraud through satire, but the audience misinterprets the story as real due to its sensational details.
+RESOLUTION: the writer realizes that emotional impact overrides rational cues in public perception, rendering his satire ineffective.
+THEME: the public's preference for sensation over truth undermines the power of satire.
+TONE: ironic and self-reflective, with a tone of disillusioned humor
+
+== CSIs (16) ==
+scene | span | category | foreignness
+01 | Pacific coast | ecology | 2
+01 | Daney Silver-Mining Company | names | 3
+01 | San Francisco | names | 1
+01 | Spring Valley Water Company | names | 3
+02 | Empire City | names | 3
+02 | Dutch Nick's | names | 3
+02 | Nevada Territory | names | 3
+02 | great pine forest | ecology | 3
+02 | dressed-stone mansion | material_culture | 3
+02 | Carson City | names | 3
+02 | chief saloon | material_culture | 2
+03 | Dan | names | 1
+03 | Eagle Restaurant | names | 3
+03 | Truckee | names | 3
+03 | hay-mow | material_culture | 3
+04 | skelp | slang_idiom | 3
+
+== PLAN ==
+- Pacific coast (Pacific coast) -> Andaman Islands [localization] (job: distant, exotic location for scandal)
+- Daney Silver-Mining Company (Daney Silver-Mining Company) -> Ganga Minerals Ltd [localization] (job: fictional corrupt corporation)
+- San Francisco (San Francisco) -> Mumbai [localization] (job: distant city with financial influence)
+- Spring Valley Water Company (Spring Valley Water Company) -> Yamuna Urban Water Supply [localization] (job: fraudulent investment promoted as safe)
+- Empire City (Empire City) -> Shivgarh [localization] (job: fictional town with absurd geography)
+- Dutch Nick's (Dutch Nick's) -> Shivgarh [localization] (job: same place as Empire City, absurd duality)
+- Nevada Territory (Nevada Territory) -> Rajasthan mining belt [localization] (job: distant mining region)
+- pine forest (great pine forest) -> mango grove [localization] (job: impossible ecological feature)
+- dressed-stone mansion (dressed-stone mansion) -> haveli [localization] (job: improbable luxury structure)
+- Carson City (Carson City) -> Lucknow [localization] (job: administrative capital, distant authority)
+- saloon (chief saloon) -> dhaba [localization] (job: establishment with few buildings)
+- Dan (Dan) -> Amit [localization] (job: colleague's name)
+- Eagle Restaurant (Eagle Restaurant) -> Ganga View Restaurant [localization] (job: urban eating place)
+- Truckee (Truckee) -> Chunar [localization] (job: rural origin for haymen)
+- hay-mow (hay-mow) -> bail [localization] (job: rural laborer identity)
+- skelp (skelp) -> choti [transformation] (job: violent slang for scalp)
+- California (California) -> Delhi [localization] (job: source of misleading news)
+- Jim (Jim) -> Ramesh [localization] (job: comrade's name)

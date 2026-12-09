@@ -1,0 +1,146 @@
+STORY: o_henry_voice_city_squaring_the_circle
+
+== SKELETON ==
+CHARACTERS:
+- Sam Folwell (C1): the last surviving member of one feuding family. Arc: transforms from a man driven by ancestral vengeance to one who embraces urban connection and peace
+- Cal Harkness (C2): the last surviving member of the opposing feuding family. Arc: moves from evasion and isolation to unexpected reconciliation
+EVENTS:
+- E1 [o_henry_voice_city_squaring_the_circle_02] a family feud results in the deaths of nearly all members on both sides
+- E2 [o_henry_voice_city_squaring_the_circle_02] the last member of one family disappears to avoid further bloodshed (because of E1)
+- E3 [o_henry_voice_city_squaring_the_circle_03] the last member of the opposing family learns the survivor is living in the city (because of E2)
+- E4 [o_henry_voice_city_squaring_the_circle_03] the last family member prepares for vengeance and travels to the city (because of E3)
+- E5 [o_henry_voice_city_squaring_the_circle_04] the avenger enters the city armed and searching for his enemy (because of E4)
+- E6 [o_henry_voice_city_squaring_the_circle_04] the avenger is overwhelmed by the city's rigid, angular structure and ordered life (because of E5)
+- E7 [o_henry_voice_city_squaring_the_circle_05] the avenger attempts to speak to a stranger using rural talk, but is ignored and avoided (because of E6)
+- E8 [o_henry_voice_city_squaring_the_circle_05] the avenger fails to enter a drinking establishment due to unfamiliar door design (because of E6)
+- E9 [o_henry_voice_city_squaring_the_circle_05] the avenger is harassed and displaced by city dwellers and authorities (because of E8)
+- E10 [o_henry_voice_city_squaring_the_circle_06] the enemy recognizes the avenger in the city crowd (because of E5)
+- E11 [o_henry_voice_city_squaring_the_circle_06] the avenger sees his enemy and calls out in greeting (because of E10)
+- E12 [o_henry_voice_city_squaring_the_circle_06] the two enemies meet and shake hands instead of fighting (because of E11)
+CONFLICT: a man driven by generations of family vengeance enters a modern city to kill his last surviving enemy, but is disoriented by the city's artificial order and alien social codes.
+RESOLUTION: the two enemies meet in the city and, instead of fighting, greet each other and shake hands, ending the feud through unexpected human connection.
+THEME: the clash between natural human impulses and artificial societal structures can transform even the deepest hatred into peace.
+TONE: ironic, reflective, and gently humorous, with a melancholic undertone about loss and change
+
+== CSIs (57) ==
+scene | span | category | foreignness
+01 | golf ball | material_culture | 2
+01 | huckleberry pie | material_culture | 3
+01 | round of drinks | material_culture | 2
+01 | Republican Missouri | institutions | 3
+01 | cauliflower _au gratin_ | material_culture | 3
+01 | New Yorker | names | 2
+02 | Cumberland Mountains | names | 3
+02 | Folwell | names | 3
+02 | Harkness | names | 3
+02 | 'possum dog | material_culture | 3
+02 | Bill Harkness | names | 3
+02 | squirrel rifles | material_culture | 3
+02 | camp-meeting | festivals_rituals | 3
+02 | Cal Harkness | names | 3
+02 | Cumberlands | names | 3
+02 | Sam | names | 3
+03 | New York City | names | 1
+03 | wash-pot | material_culture | 2
+03 | butternut dyed black | material_culture | 3
+03 | carpet-sack | material_culture | 3
+03 | Spartan _lingerie_ | material_culture | 2
+03 | squirrel rifle | material_culture | 3
+03 | Colt's revolver | material_culture | 3
+03 | hunting-knife in a leather sheath | material_culture | 2
+03 | muleback | material_culture | 2
+03 | white-pine slabs | material_culture | 3
+03 | cedars | ecology | 2
+03 | Folwell burying-ground | material_culture | 3
+03 | cabby | social_culture | 2
+03 | hotel | material_culture | 1
+04 | express wagon | material_culture | 3
+04 | Frankfort | names | 3
+04 | Laurel City | names | 3
+04 | spirit level | material_culture | 2
+05 | mountain dew | material_culture | 3
+05 | roasted chestnuts | material_culture | 2
+05 | swinging doors | material_culture | 2
+05 | glistening bar | material_culture | 2
+05 | rectangular brass plate | material_culture | 2
+05 | bootless door | slang_idiom | 3
+05 | locust club | material_culture | 3
+05 | policeman | institutions | 1
+05 | whistle | material_culture | 1
+05 | peanuts heaped on a steaming machine | material_culture | 2
+05 | engine, running without mules | material_culture | 2
+05 | cab-driver | social_culture | 2
+05 | motorman | social_culture | 3
+05 | changeable silk waist | material_culture | 3
+05 | newsy | slang_idiom | 3
+05 | banana rinds | material_culture | 1
+06 | stabled | material_culture | 2
+06 | safety razor | material_culture | 2
+06 | Broadway | names | 2
+06 | Fifth Avenue | names | 2
+06 | Twenty-third Street | names | 2
+06 | Howdy, Cal! | gestures_habits | 2
+06 | shook hands | gestures_habits | 1
+
+== PLAN ==
+- golf ball (golf ball) -> brass lota [localization] (job: symbol of artificial circularity contrasted with natural beauty)
+- huckleberry pie (huckleberry pie) -> malai toast [localization] (job: exotic food representing foreignness)
+- round of drinks (round of drinks) -> chai ki pyali [localization] (job: urban social ritual of sharing drinks)
+- Republican: leave out
+- cauliflower au gratin (cauliflower _au gratin_) -> gobi ke pakode [localization] (job: foreign dish symbolizing cultural mismatch)
+- New Yorker (New Yorker) -> Delhiwaala [localization] (job: person from a distant, complex city)
+- Cumberland Mountains (Cumberland Mountains) -> Purvanchal hills [localization] (job: remote rural origin of feud)
+- Folwell (Folwell) -> Shrivastava [localization] (job: feuding family name)
+- Harkness (Harkness) -> Dubey [localization] (job: opposing feuding family name)
+- possum dog ('possum dog) -> murga [localization] (job: first victim of feud, rural pet)
+- Bill Harkness (Bill Harkness) -> Ramesh Dubey [localization] (job: family member owning the dog)
+- squirrel rifle (squirrel rifles; squirrel rifle) -> katta [localization] (job: rural hunting weapon)
+- camp meeting (camp-meeting) -> mela [localization] (job: rural social gathering where attacks occur)
+- Cal Harkness (Cal Harkness) -> Raju Dubey [localization] (job: last surviving member who disappears)
+- Cumberlands (Cumberlands) -> Purvanchal [localization] (job: home region from which avenger departs)
+- Sam (Sam) -> Vikram Shrivastava [localization] (job: last surviving member seeking vengeance)
+- New York City (New York City) -> Delhi [localization] (job: distant modern city where enemy hides)
+- wash pot (wash-pot) -> aluminium sabzi dabba [localization] (job: rustic container used for boot polish)
+- butternut dye (butternut dyed black) -> kattha-dyed dhoti [localization] (job: homemade clothing dye for mourning)
+- carpet sack (carpet-sack) -> gunny sack [localization] (job: rural luggage for journey)
+- lingerie (Spartan _lingerie_) -> spare gamcha and towel [transformation] (job: humorous term for minimal clothing in sack)
+- Colt revolver (Colt's revolver) -> katta [localization] (job: old firearm for vengeance)
+- hunting knife (hunting-knife in a leather sheath) -> churha [localization] (job: rural weapon carried for fight)
+- muleback (muleback) -> bullock cart [localization] (job: mode of transport to station)
+- white pine (white-pine slabs) -> sarkanda slabs [localization] (job: material of rural grave markers)
+- cedar (cedars) -> pipal tree [localization] (job: tree marking burial ground)
+- burying ground (Folwell burying-ground) -> gauchar kubra [localization] (job: family cemetery in rural setting)
+- cabby (cabby) -> auto-rickshaw driver [localization] (job: urban driver who picks up stranger)
+- hotel: keep
+- express wagon (express wagon) -> delivery scooter [localization] (job: urban job of enemy, delivery vehicle)
+- Frankfort (Frankfort) -> Ballia [localization] (job: rural town reference for expectation)
+- Laurel City (Laurel City) -> Ghazipur [localization] (job: rural town reference for expectation)
+- spirit level (spirit level) -> laser level [localization] (job: symbol of artificial urban geometry)
+- mountain dew (mountain dew) -> tharra [localization] (job: rural alcohol craving in city)
+- roasted chestnuts (roasted chestnuts) -> bhutta [localization] (job: urban snack used to avoid conversation)
+- swinging doors (swinging doors) -> jharokha-style doors [localization] (job: familiar door type the avenger expects)
+- bar (glistening bar) -> paan shop [localization] (job: drinking establishment with visible bar)
+- brass plate door (rectangular brass plate) -> push-plate glass door [localization] (job: modern door with no knob, confusing design)
+- bootless door (bootless door) -> bina haath ke darwaza [transformation] (job: pun on failed attempt to enter)
+- locust club (locust club) -> lathi [localization] (job: object used to prod the avenger)
+- policeman: keep
+- whistle: keep
+- steaming peanut machine (peanuts heaped on a steaming machine) -> chai boiler [localization] (job: urban machine that startles avenger)
+- engine without mules (engine, running without mules) -> motorcycle [localization] (job: vehicle that shocks as unnatural)
+- motorman (motorman) -> bus conductor [localization] (job: urban transport worker who reacts)
+- changeable silk (changeable silk waist) -> meenakari silk saree [localization] (job: flashy urban clothing)
+- newsy (newsy) -> chai boy [localization] (job: street vendor who throws trash)
+- banana rind: keep
+- stabled (stabled) -> parked [localization] (job: verb for parking vehicle)
+- safety razor (safety razor) -> glass facade [localization] (job: architectural metaphor for sharp building)
+- Broadway (Broadway) -> Godowlia Chowk [localization] (job: famous city intersection for meeting)
+- Fifth Avenue (Fifth Avenue) -> Cantonment Road [localization] (job: famous city street)
+- Twenty-third Street (Twenty-third Street) -> Rajghat Road [localization] (job: famous city street)
+- Howdy (Howdy, Cal!) -> Arre, Raju! [localization] (job: rural greeting that contrasts with city formality)
+- shook hands: keep
+- Beauty (Beauty) -> Sundarata [localization] (job: abstract concept linked to circularity)
+- Folwells (Folwells) -> Shrivastavas [localization] (job: feuding family name in plural)
+- Kentucky (Kentucky) -> Purvanchal [localization] (job: region associated with feuds)
+- Rankinses (Rankinses) -> Tripathis [localization] (job: rural family name in conversation)
+- Venus (Venus) -> Shukra [localization] (job: celestial body linked to circularity)
+- cab driver: keep

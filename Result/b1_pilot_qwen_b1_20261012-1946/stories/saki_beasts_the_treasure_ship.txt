@@ -1,0 +1,297 @@
+STORY: saki_beasts_the_treasure_ship
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b1
+SETTING: S8 · a Sethji's family in the city · present-day
+WORDS: source 1306, adapted 809   COST: $0.0000
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Here are 4 worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+EXAMPLE 1
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: THE OLD MAN AND HIS GRANDSON
+
+ORIGINAL STORY:
+There was once a very old man, whose eyes had become dim, his ears dull of hearing, his knees trembled, and when he sat at table he could hardly hold the spoon, and spilt the broth upon the table-cloth or let it run out of his mouth. His son and his son’s wife were disgusted at this, so the old grandfather at last had to sit in the corner behind the stove, and they gave him his food in an earthenware bowl, and not even enough of it. And he used to look towards the table with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they brought him a wooden bowl for a few half-pence, out of which he had to eat.
+
+They were once sitting thus when the little grandson of four years old began to gather together some bits of wood upon the ground. ‘What are you doing there?’ asked the father. ‘I am making a little trough,’ answered the child, ‘for father and mother to eat out of when I am big.’
+
+The man and his wife looked at each other for a while, and presently began to cry. Then they took the old grandfather to the table, and henceforth always let him eat with them, and likewise said nothing if he did spill a little of anything.
+
+ADAPTATION:
+TITLE: Dadaji and His Grandson
+
+There was once a very old man in a village in Uttar Pradesh, and everyone called him Dadaji. His eyes had grown dim, his ears dull of hearing, and his knees trembled. When he sat down to eat he could hardly hold the spoon, and he spilt the dal on the mat or let it run out of his mouth. His son and his son's wife were disgusted at this, so at last Dadaji had to sit in a corner near the chulha, and they gave him his food in an old clay bowl, and not even enough of it. He used to look towards the others with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they bought him a battered tin bowl for a few rupees, and he had to eat out of that.
+
+They were sitting like this one day when their little grandson, four years old, began to gather bits of wood and a little mud together on the ground. ‘What are you doing there?’ asked his father. ‘I am making a little trough,’ answered the child, ‘like the one for our buffalo. Papa and Mummy can eat from it when I am big.’
+
+The man and his wife looked at each other for a while, and then they began to cry. They took Dadaji to the mat and seated him between them, and from that day he always ate with them, and nobody said a word if he spilt a little.
+
+EXAMPLE 2
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Real Princess
+
+ORIGINAL STORY:
+There was once a Prince who wished to marry a Princess; but then she must be a real Princess. He travelled all over the world in hopes of finding such a lady; but there was always something wrong. Princesses he found in plenty; but whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a real Princess for his wife.
+
+One evening a fearful tempest arose, it thundered and lightened, and the rain poured down from the sky in torrents: besides, it was as dark as pitch. All at once there was heard a violent knocking at the door, and the old King, the Prince's father, went out himself to open it.
+
+It was a Princess who was standing outside the door. What with the rain and the wind, she was in a sad condition; the water trickled down from her hair, and her clothes clung to her body. She said she was a real Princess.
+
+“Ah! we shall soon see that!” thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead. She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+Upon this bed the Princess was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!”
+
+Now it was plain that the lady must be a real Princess, since she had been able to feel the three little peas through the twenty mattresses and twenty feather beds. None but a real Princess could have had such a delicate sense of feeling.
+
+The Prince accordingly made her his wife; being now convinced that he had found a real Princess. The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+Wasn't this a lady of real delicacy?
+
+ADAPTATION:
+TITLE: The True Rajkumari
+
+There was once a Rajkumar who wished to marry a rajkumari, but she must be a true rajkumari. He travelled through all the kingdoms of the land in the hope of finding such a lady, but there was always something wrong. Rajkumaris he found in plenty, but whether they were true rajkumaris he could not decide, for now one thing and now another seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a true rajkumari for his wife.
+
+One evening a fearful storm broke over the kingdom. It thundered and lightened, the monsoon rain poured down in torrents, and it was as dark as pitch. All at once there was a violent knocking at the palace gate, and the old Raja, the Rajkumar’s father, went out himself to open it.
+
+A young woman was standing outside. What with the rain and the wind she was in a sad condition: the water trickled down from her hair, and her dupatta and her clothes clung to her body. She said she was a true rajkumari.
+
+“Ah! we shall soon see that!” thought the old Rajmata. But she said not a word of what she meant to do. She went quietly into the guest chamber, took all the bedding off the bed, and laid three little peas on the bedstead. Over the peas she piled twenty gaddas, one upon another, and over the gaddas she spread twenty soft razais.
+
+On this bed the young woman was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night. I do not know what was in my bed, but there was something hard under me, and I am black and blue all over. It has hurt me so much!”
+
+Now it was plain that she must be a true rajkumari, since she had felt the three little peas through twenty gaddas and twenty razais. None but a true rajkumari could have such delicate skin.
+
+The Rajkumar accordingly made her his wife, being now sure that he had found a true rajkumari. The three peas were put away in the palace toshakhana, where they can still be seen, unless somebody has lost them.
+
+Was she not a lady of truly delicate feeling?
+
+EXAMPLE 3
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Garage Sale
+
+ORIGINAL STORY:
+Ellie Brooks had been planning the garage sale for two weeks. On Saturday morning she dragged a folding table to the end of the driveway, covered it with a checked cloth, and laid out everything her mother had agreed she could sell: three stuffed bears, a box of paperbacks, a lamp with a crooked shade, and a jar of pencils. She wrote a price on each thing in her neatest handwriting and put a pitcher of lemonade at the end for anyone who stopped. She needed twenty dollars. Her grandfather’s birthday was on Tuesday, and she wanted to buy him the book of bird pictures he had been admiring in the window of the bookshop on Main Street.
+
+By ten o’clock the neighbours were wandering past. Mrs. Pratt bought a bear for a dollar and said the lemonade was a bit sour. A boy from down the street haggled over the paperbacks until Ellie gave in at two dollars. By noon she had fifteen dollars and the cloth was nearly bare.
+
+Then her mother came out of the garage carrying an old record player in a worn brown case. “This was in the wrong box,” she said. “Let’s get it out of the way. Put five dollars on it.”
+
+Ellie did not look at it closely. A man walked up, Mr. Hollis from the corner house, who never smiled and always complained about the leaves from her family’s tree landing on his lawn. He paid the five dollars without a word, tucked the case under his arm, and went home.
+
+That evening Ellie counted her money and found twenty dollars. She did a little dance in the kitchen. Then her mother went pale. “That record player was your grandfather’s,” she said. “He has been looking for it for years.”
+
+The next morning, before breakfast, there was a knock at the door. Mr. Hollis stood on the porch holding the brown case. “I saw a name scratched inside the lid,” he said gruffly. “Thought someone would want it back.” Ellie held out the five dollars, but he would not take them. He left before she could thank him.
+
+ADAPTATION:
+TITLE: Pinki and Nanaji’s Gramophone
+
+Pinki Gupta had been waiting two weeks for the Diwali safai. Every year the storeroom was emptied, and every year Mummy let the children keep the raddi money. This year Pinki needed one hundred and fifty rupees. Nanaji’s birthday fell on Tuesday, and his eyes had grown too weak for the small print of his old Ramcharitmanas. She wanted to buy him the big-print one from the Gita Press shop near the clock tower.
+
+On Saturday she tied the old newspapers into bundles, collected the empty bottles, a broken pressure-cooker lid and a bent table lamp, and stacked her outgrown comics on top. Then she sat on the step to wait.
+
+The kabadiwala came down the lane at eleven, calling “Raddi-wala! Purana saaman!” from his cycle. Rafiq chacha was a thin, unsmiling man who had bought the Guptas’ newspapers for twelve years and complained every time about the stairs. He hung his scale from the verandah hook. “Twelve rupees a kilo,” he said. “Fourteen,” said Pinki, watching the needle as Mummy had taught her. He grunted and wrote six kilos in his notebook. When the bottles and the iron were weighed too, she had seventy rupees.
+
+Then Mummy came out of the storeroom with an old gramophone in a cracked brown case. “This is only taking up space,” she said. “Put it with the iron.” Rafiq chacha turned it over once, weighed it with the rest, counted out eighty rupees without a word, tied the case onto his carrier and pedalled away.
+
+That evening Pinki counted her money twice: exactly one hundred and fifty rupees. She was dancing round the kitchen when Mummy stopped, the rolling pin still in her hand. “That gramophone was Nanaji’s,” she said. “From his wedding. He asked about it only last Holi.”
+
+Next morning, before anyone had had tea, there was a knock. Rafiq chacha stood at the door with the brown case. “There is a name written inside the lid,” he said. “This is not kabad.” Pinki held out his eighty rupees. He would not take them. Mummy would not let him leave empty-handed either, and pressed a box of Diwali mithai into his hands. He took it, grumbled that the stairs got worse every year, and was gone before Pinki could say thank you.
+
+EXAMPLE 4
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Carving Knife
+
+ORIGINAL STORY:
+Every November, Margaret Cole wrote her son the same short letter: dinner at four, the usual table, the usual pie. For three years Daniel had not answered. He had walked out of the family hardware store in Ohio the day his father called his music “a hobby for children,” and he had been playing in a bar band in Chicago ever since.
+
+This year the letter was different. “Your father fell off the ladder in September,” his mother wrote. “He is all right, but his hands shake now. He says he will carve the turkey anyway. He won’t let anyone else do it.”
+
+Daniel read it twice and put it in a drawer.
+
+On Thanksgiving morning the snow came early. The highway was slow, and by the time he turned into the gravel drive the windows were lit and the family was already sitting down. Through the glass he saw his father stand, pick up the carving knife, and set it down again because his hand would not keep still.
+
+His sister Amy saw Daniel first. She did not say anything; she just got up and opened the door. The room went quiet. His mother put her napkin to her mouth.
+
+His father looked at him for a long moment. Then he held out the knife, handle first.
+
+Daniel carved. He made a mess of the first slices, the way his father always said he would, and nobody mentioned it.
+
+When the pie came out they went round the table, as they always did, each saying what they were thankful for. Amy was thankful for her new job. His mother could not finish her sentence. Daniel said he was thankful for the drive.
+
+His father went last. He cleared his throat and looked at his plate.
+
+“I’m thankful the roads were clear,” he said.
+
+The roads had not been clear. Everyone at the table knew exactly what he meant.
+
+ADAPTATION:
+TITLE: Papa’s Daura
+
+Every year, a week before Chhath, Maa sent Manish the same short message: the ghat, the dates, the thekua she would make. For three years Manish had not answered. He had walked out of the family hardware shop in Ballia the day Papa called his singing “naach-gaana for idle boys,” and he had been singing at weddings and stage shows in Delhi ever since.
+
+This year the message was different. “Your Papa fell from the ladder in the shop in Bhado,” Maa said. “He is all right, but his back is weak now. He says he will carry the daura to the ghat anyway. He won’t let anyone else touch it.”
+
+Manish listened to it twice and put the phone face down.
+
+On the day of the evening arghya the Chhath trains were packed to the doors. He stood most of the way from Delhi, and by the time he reached the Ganga ghat the sun was low and the family was already at the water. Through the crowd he saw Papa bend to lift the bamboo daura, heavy with sugarcane, fruit and thekua, and set it down again because his back would not straighten.
+
+His sister Rinki saw Manish first. She did not say anything; she just took his bag. Maa stood in the river with her hands folded and the end of her sari to her mouth.
+
+Papa looked at him for a long moment. Then he stepped back from the daura and nodded at it.
+
+Manish lifted it onto his head. He held it crooked at first, the sugarcane tipping, the way Papa always said he would, and nobody mentioned it.
+
+Next morning, after the dawn arghya, the family sat on the ghat steps sharing thekua, and the relatives asked each of them their news. Rinki had a new job at the bank. Maa could not finish her sentence. Manish said the train had been very crowded.
+
+Papa was asked last. He broke a thekua in half and looked at the river.
+
+“Train was on time this year,” he said.
+
+No train is on time at Chhath. Everyone on the steps knew exactly what he meant.
+
+Now the story to adapt.
+
+Adapt the story below for this cultural setting.
+
+Setting: a Sethji's family in the city, in the Hindi-speaking belt of northern India. Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: THE TREASURE SHIP
+
+STORY:
+The great galleon lay in semi-retirement under the sand and weed and water of the northern bay where the fortune of war and weather had long ago ensconced it.  Three and a quarter centuries had passed since the day when it had taken the high seas as an important unit of a fighting squadron—precisely which squadron the learned were not agreed.  The galleon had brought nothing into the world, but it had, according to tradition and report, taken much out of it.  But how much?  There again the learned were in disagreement.  Some were as generous in their estimate as an income-tax assessor, others applied a species of higher criticism to the submerged treasure chests, and debased their contents to the currency of goblin gold.  Of the former school was Lulu, Duchess of Dulverton.
+
+The Duchess was not only a believer in the existence of a sunken treasure of alluring proportions; she also believed that she knew of a method by which the said treasure might be precisely located and cheaply disembedded.  An aunt on her mother’s side of the family had been Maid of Honour at the Court of Monaco, and had taken a respectful interest in the deep-sea researches in which the Throne of that country, impatient perhaps of its terrestrial restrictions, was wont to immerse itself.  It was through the instrumentality of this relative that the Duchess learned of an invention, perfected and very nearly patented by a Monegaskan savant, by means of which the home-life of the Mediterranean sardine might be studied at a depth of many fathoms in a cold white light of more than ball-room brilliancy.  Implicated in this invention (and, in the Duchess’s eyes, the most attractive part of it) was an electric suction dredge, specially designed for dragging to the surface such objects of interest and value as might be found in the more accessible levels of the ocean-bed.  The rights of the invention were to be acquired for a matter of eighteen hundred francs, and the apparatus for a few thousand more. The Duchess of Dulverton was rich, as the world counted wealth; she nursed the hope, of being one day rich at her own computation.  Companies had been formed and efforts had been made again and again during the course of three centuries to probe for the alleged treasures of the interesting galleon; with the aid of this invention she considered that she might go to work on the wreck privately and independently.  After all, one of her ancestors on her mother’s side was descended from Medina Sidonia, so she was of opinion that she had as much right to the treasure as anyone.  She acquired the invention and bought the apparatus.
+
+Among other family ties and encumbrances, Lulu possessed a nephew, Vasco Honiton, a young gentleman who was blessed with a small income and a large circle of relatives, and lived impartially and precariously on both.  The name Vasco had been given him possibly in the hope that he might live up to its adventurous tradition, but he limited himself strictly to the home industry of adventurer, preferring to exploit the assured rather than to explore the unknown.  Lulu’s intercourse with him had been restricted of recent years to the negative processes of being out of town when he called on her, and short of money when he wrote to her.  Now, however, she bethought herself of his eminent suitability for the direction of a treasure-seeking experiment; if anyone could extract gold from an unpromising situation it would certainly be Vasco—of course, under the necessary safeguards in the way of supervision.  Where money was in question Vasco’s conscience was liable to fits of obstinate silence.
+
+Somewhere on the west coast of Ireland the Dulverton property included a few acres of shingle, rock, and heather, too barren to support even an agrarian outrage, but embracing a small and fairly deep bay where the lobster yield was good in most seasons.  There was a bleak little house on the property, and for those who liked lobsters and solitude, and were able to accept an Irish cook’s ideas as to what might be perpetrated in the name of mayonnaise, Innisgluther was a tolerable exile during the summer months.  Lulu seldom went there herself, but she lent the house lavishly to friends and relations.  She put it now at Vasco’s disposal.
+
+“It will be the very place to practise and experiment with the salvage apparatus,” she said; “the bay is quite deep in places, and you will be able to test everything thoroughly before starting on the treasure hunt.”
+
+In less than three weeks Vasco turned up in town to report progress.
+
+“The apparatus works beautifully,” he informed his aunt; “the deeper one got the clearer everything grew.  We found something in the way of a sunken wreck to operate on, too!”
+
+“A wreck in Innisgluther Bay!” exclaimed Lulu.
+
+“A submerged motor-boat, the _Sub-Rosa_,” said Vasco.
+
+“No! really?” said Lulu; “poor Billy Yuttley’s boat.  I remember it went down somewhere off that coast some three years ago.  His body was washed ashore at the Point.  People said at the time that the boat was capsized intentionally—a case of suicide, you know.  People always say that sort of thing when anything tragic happens.”
+
+“In this case they were right,” said Vasco.
+
+“What do you mean?” asked the Duchess hurriedly.  “What makes you think so?”
+
+“I know,” said Vasco simply.
+
+“Know?  How can you know?  How can anyone know?  The thing happened three years ago.”
+
+“In a locker of the _Sub-Rosa_ I found a water-tight strong-box.  It contained papers.”  Vasco paused with dramatic effect and searched for a moment in the inner breast-pocket of his coat.  He drew out a folded slip of paper.  The Duchess snatched at it in almost indecent haste and moved appreciably nearer the fireplace.
+
+“Was this in the _Sub-Rosa’s_ strong-box?” she asked.
+
+“Oh no,” said Vasco carelessly, “that is a list of the well-known people who would be involved in a very disagreeable scandal if the _Sub-Rosa’s_ papers were made public.  I’ve put you at the head of it, otherwise it follows alphabetical order.”
+
+The Duchess gazed helplessly at the string of names, which seemed for the moment to include nearly every one she knew.  As a matter of fact, her own name at the head of the list exercised an almost paralysing effect on her thinking faculties.
+
+“Of course you have destroyed the papers?” she asked, when she had somewhat recovered herself.  She was conscious that she made the remark with an entire lack of conviction.
+
+Vasco shook his head.
+
+“But you should have,” said Lulu angrily; “if, as you say, they are highly compromising—”
+
+“Oh, they are, I assure you of that,” interposed the young man.
+
+“Then you should put them out of harm’s way at once.  Supposing anything should leak out, think of all these poor, unfortunate people who would be involved in the disclosures,” and Lulu tapped the list with an agitated gesture.
+
+“Unfortunate, perhaps, but not poor,” corrected Vasco; “if you read the list carefully you’ll notice that I haven’t troubled to include anyone whose financial standing isn’t above question.”
+
+Lulu glared at her nephew for some moments in silence.  Then she asked hoarsely: “What are you going to do?”
+
+“Nothing—for the remainder of my life,” he answered meaningly.  “A little hunting, perhaps,” he continued, “and I shall have a villa at Florence. The Villa Sub-Rosa would sound rather quaint and picturesque, don’t you think, and quite a lot of people would be able to attach a meaning to the name.  And I suppose I must have a hobby; I shall probably collect Raeburns.”
+
+Lulu’s relative, who lived at the Court of Monaco, got quite a snappish answer when she wrote recommending some further invention in the realm of marine research.
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+The Treasure Ship
+
+======================================================================
+ADAPTED STORY
+======================================================================
+The great galleon lay buried under sand and seaweed in the northern bay, where war and storm had cast it centuries ago. Three hundred and twenty-five years had passed since it sailed as part of a royal fleet—though historians still argued which empire it had served. The ship had brought nothing into the world, but it was said to have carried away a fortune in gold, jewels, and royal gifts. How much exactly? That too was disputed. Some claimed it could fill a crore of rupees, others dismissed it as ghost stories spun by greedy dreamers. Among the believers was Lata Sethi, the wealthy widow of a steel magnate.
+
+Lata Sethi not only believed in the treasure’s existence—she believed she knew how to find it. A cousin on her mother’s side had once worked in the research wing of a Monaco-based marine institute, and through her, Lata had heard of a device invented by a French-Indian scientist. It used cold blue light to illuminate deep-sea life and came with an electric suction dredge, designed to pull valuables from the ocean floor. The patent rights cost eighteen lakh rupees, and the full apparatus, a few crores more. Lata was rich by public standards, but she dreamed of being rich on her own terms. Expeditions had searched for the galleon’s treasure for generations. Now, with this machine, she believed she could do it alone. After all, she claimed descent from a naval commander of Awadh—wasn’t that as good a claim as any? She bought the invention.
+
+Lata had a nephew, Viren Malhotra, a young man with a modest inheritance and a long list of relatives who expected favours. He had been named Viren in the hope he’d live up to its brave legacy, but he preferred the quiet courage of comfort—living off family goodwill and his own sharp instincts. Lata had mostly ignored him, avoiding his calls, delaying his requests. But now she saw his potential. If anyone could extract value from murky waters, it was Viren—provided there was someone watching. When money was involved, Viren’s conscience often went quiet.
+
+On the west coast of India, the Sethi family owned a rocky stretch of land near a deep bay in Karnataka—too barren for farming, but perfect for fishing. A small, windswept bungalow stood on the property. Locals called it *Samudra Vihar*. It was isolated, quiet, and the pomfret catch was good. Lata rarely visited, but she lent it freely. Now, she offered it to Viren.
+
+“It’s the perfect place to test the salvage machine,” she said. “The water’s deep enough. You can run trials before going after the main wreck.”
+
+Less than three weeks later, Viren arrived in Delhi to report.
+
+“The machine works perfectly,” he told his aunt. “The deeper we went, the clearer everything became. And we found something—a wreck to experiment on.”
+
+“A wreck near Samudra Vihar?” Lata asked.
+
+“A sunken speedboat, the *Sea Whisper*,” said Viren.
+
+“No! Really?” Lata’s voice rose. “That was Vikram Oberoi’s boat. It sank off the coast three years ago. His body washed up near Malpe. People said it was suicide. They always say that when someone rich disappears.”
+
+“In this case,” said Viren, “they were right.”
+
+“What do you mean?” Lata asked sharply.
+
+“I know,” said Viren simply.
+
+“Know? How can you know? It was three years ago.”
+
+“In the boat’s locker, I found a waterproof steel box. It had papers inside.” Viren paused, then reached into his coat. He pulled out a folded sheet. Lata snatched it, her hands trembling, and stepped closer to the AC vent.
+
+“Was this in the *Sea Whisper*?” she asked.
+
+“Oh no,” said Viren, smiling faintly. “That’s a list of people who’d be ruined if those papers ever came out. I’ve put you at the top. After that, it’s alphabetical.”
+
+Lata stared at the names—familiar faces from Delhi’s high society, business leaders, politicians, film stars. Her own name at the top seemed to freeze her thoughts.
+
+“You destroyed the papers, didn’t you?” she asked, though she already knew the answer.
+
+Viren shook his head.
+
+“You should have,” Lata snapped. “If they’re as damaging as you say—”
+
+“Oh, they are,” Viren assured her. “Very.”
+
+“Then you must destroy them at once. Think of all the innocent people who’d be dragged into this,” she said, tapping the list with a shaking finger.
+
+“Innocent, perhaps,” said Viren. “But not poor. I didn’t include anyone who isn’t worth at least fifty crores.”
+
+Lata stared at her nephew in silence. Then, hoarsely: “What do you want?”
+
+“Nothing,” he said softly. “For the rest of my life. A little travel. A house in Goa. The *Villa Sea Whisper*—don’t you think it has a nice ring? And I’ll need a hobby. Maybe I’ll collect vintage watches.”
+
+When her cousin from Monaco wrote again, suggesting another marine invention, Lata’s reply was short and sharp.

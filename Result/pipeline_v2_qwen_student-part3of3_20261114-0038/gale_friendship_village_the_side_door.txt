@@ -1,0 +1,164 @@
+STORY: gale_friendship_village_the_side_door
+
+== SKELETON ==
+CHARACTERS:
+- Calliope Marsh (C1): a music teacher and community figure. Arc: expresses resistance to abrupt change while adapting gently, symbolizing the village's integration of old and new
+- the new doctor (C2): a surgeon recently arrived
+- the stable owner (C3): a local stable owner and community member
+- Mis' Postmaster Sykes (C4): a village woman known for her housekeeping
+- the narrator (C5): an observer of village life. Arc: gains insight into the village's cultural balance through others' perspectives
+EVENTS:
+- E1 [gale_friendship_village_the_side_door_01] the narrator observes that the village adopts modern conveniences while maintaining traditional habits
+- E2 [gale_friendship_village_the_side_door_02] a villager requests the little black horses from the stable for travel (because of E1)
+- E3 [gale_friendship_village_the_side_door_02] the stable boy reports the little blacks are at the funeral (because of E2)
+- E4 [gale_friendship_village_the_side_door_02] the stable owner substitutes the black horses with bays already hitched to the hearse, judging the corpse will not care (because of E3)
+- E5 [gale_friendship_village_the_side_door_03] a village woman is reported to secretly clean her carpets the night before a public house cleaning to preserve her reputation (because of E1)
+- E6 [gale_friendship_village_the_side_door_04] the villagers recall the personal sacrifices of deceased women as a measure of their character (because of E1)
+- E7 [gale_friendship_village_the_side_door_05] the main street is named Daphne Street, evoking mythical and timeless associations (because of E1)
+- E8 [gale_friendship_village_the_side_door_06] the new doctor is said to require surgery within twelve hours of visiting any patient (because of E1)
+- E9 [gale_friendship_village_the_side_door_06] Calliope Marsh comments on the new doctor's habit, expressing skepticism and humor (because of E8)
+- E10 [gale_friendship_village_the_side_door_07] Calliope Marsh reveals she was named after a circus that passed through town on her birth day
+- E11 [gale_friendship_village_the_side_door_07] Calliope Marsh adds a print of the Mona Lisa to her sitting room
+- E12 [gale_friendship_village_the_side_door_07] Calliope Marsh interprets the Mona Lisa's smile as similar to her own forced expression during photographs (because of E11)
+- E13 [gale_friendship_village_the_side_door_08] Calliope Marsh compares the town to a side door, allowing quiet access to modernity without grand entrance or loss of identity (because of E9, E12)
+- E14 [gale_friendship_village_the_side_door_08] the narrator reflects that the village lives a quiet, blended existence between tradition and progress (because of E13)
+- E15 [gale_friendship_village_the_side_door_08] the narrator corrects Calliope Marsh's metaphor by noting there are vines on the side door, symbolizing life and growth (because of E13)
+CONFLICT: The tension between modernity and tradition in a small village, as new technologies and practices challenge established ways of life.
+RESOLUTION: The village integrates change gradually and on its own terms, preserving identity while adapting, symbolized by the side door with vines.
+THEME: Cultural continuity is maintained not by resisting change, but by absorbing it gently into existing traditions.
+TONE: Reflective, gently humorous, and affectionate toward the quirks of community life.
+
+== CSIs (64) ==
+scene | span | category | foreignness
+01 | Friendship Village | names | 3
+01 | telephone line | material_culture | 1
+01 | antique oak chairs | material_culture | 2
+01 | kitchen cabinets | material_culture | 2
+01 | Central | institutions | 3
+01 | Mis' Holcomb | names | 3
+01 | Helmans | names | 3
+01 | Doctor June | names | 3
+01 | Mis' Sykes's | names | 3
+02 | Livery Barn and Boarding Stable | material_culture | 3
+02 | little blacks | material_culture | 3
+02 | Proudfits | names | 3
+02 | motor-car | material_culture | 1
+02 | stable-boy | social_culture | 3
+02 | hearse | material_culture | 3
+02 | bays | material_culture | 3
+02 | corp | slang_idiom | 3
+03 | Mis' Postmaster Sykes | names | 3
+03 | solid silver | material_culture | 2
+03 | daisy and wild-rose patterns | material_culture | 2
+03 | art curtains | material_culture | 2
+03 | mission chairs | material_culture | 3
+03 | white-enamelled refrigerator | material_culture | 2
+03 | gas range | material_culture | 2
+04 | funeral equipment | material_culture | 3
+04 | black broadcloth-covered supports | material_culture | 3
+04 | coffin carriage | material_culture | 3
+04 | natural palms | material_culture | 2
+04 | pulleys | material_culture | 2
+04 | Mis' Grocer Stew | names | 3
+04 | Mis' Worth | names | 3
+04 | Mis' Jeweller Sprague | names | 3
+04 | maid-servants | social_culture | 3
+04 | caps and trays | material_culture | 3
+04 | Mis' Holcomb-that-was-Mame-Bliss | names | 3
+04 | Associated Press | institutions | 2
+04 | Daily | names | 3
+04 | Mis' Amanda Toplady | names | 3
+05 | Daphne Street | names | 3
+05 | Plank Road | names | 3
+05 | macadamized | material_culture | 2
+05 | arc-lighted | material_culture | 3
+05 | elms | ecology | 3
+05 | Daphne | names | 3
+05 | Tempe | names | 3
+05 | Telegraph and Cable Office | institutions | 3
+05 | Commercial Travellers' House | material_culture | 3
+05 | Abigail Arnold Home Bakery | names | 3
+05 | Armoury | material_culture | 3
+05 | Electric Light Office | institutions | 3
+05 | Dunn | names | 3
+06 | Calliope Marsh | names | 3
+06 | Calliope | names | 3
+06 | tea-kettle | material_culture | 1
+07 | Calliope Marsh | names | 3
+07 | lace | material_culture | 2
+07 | extracts | material_culture | 3
+07 | babtized | slang_idiom | 3
+07 | circus | social_culture | 1
+07 | Mona Lisa | names | 2
+07 | agent | social_culture | 2
+08 | Calliope | names | 3
+08 | electric bells | material_culture | 1
+08 | shawls pinned over their heads | gestures_habits | 2
+
+== PLAN ==
+- Friendship Village (Friendship Village) -> Sankat Mochan Pura [localization] (job: symbolic name for the community, evoking quaint pride)
+- telephone line: keep
+- antique oak chairs (antique oak chairs) -> carved sheesham chairs [localization] (job: sign of old-world domestic taste)
+- kitchen cabinets (kitchen cabinets) -> teak kitchen cabinets [localization] (job: marker of modern domestic upgrade)
+- Central (Central) -> the post office operator [localization] (job: gossip hub via telephone exchange)
+- Mis' Holcomb (Mis' Holcomb; Mis' Holcomb-that-was-Mame-Bliss) -> Mrs. Shukla [localization] (job: named villager in social commentary)
+- Helmans (Helmans) -> the Jaiswals [localization] (job: named family receiving calls)
+- Doctor June (Doctor June) -> Dr. Arvind Mehra [localization] (job: named doctor in community life)
+- Mis' Sykes (Mis' Sykes's; Mis' Postmaster Sykes) -> Mrs. Chaturvedi [localization] (job: woman known for housekeeping)
+- Livery Barn and Boarding Stable (Livery Barn and Boarding Stable) -> Ghoda Ghar stables [localization] (job: stable providing horses for hire)
+- little blacks (little blacks) -> the black Kathiawari pair [localization] (job: specific horses known for composure)
+- Proudfits (Proudfits) -> the Agrawals [localization] (job: family with motor-car causing disruption)
+- motor-car: keep
+- stable-boy (stable-boy) -> the stable boy [localization] (job: messenger from stable, lower-status worker)
+- hearse (hearse) -> funeral tanga with black cloth [transformation] (job: vehicle carrying the dead, source of dark humor)
+- bays (bays) -> bay Marwari horses [localization] (job: horses substituted for funeral team)
+- corp (corp) -> the body [transformation] (job: slang for corpse, darkly humorous)
+- solid silver (solid silver) -> solid silver thalis [localization] (job: luxury item showing domestic pride)
+- daisy and wild-rose patterns (daisy and wild-rose patterns) -> lotus and marigold patterns [localization] (job: floral china patterns showing taste)
+- art curtains (art curtains) -> chikan-embroidered curtains [localization] (job: aesthetic home furnishing)
+- mission chairs (mission chairs) -> canework chairs [localization] (job: outdated Western furniture)
+- gas range: keep
+- funeral equipment (funeral equipment) -> cremation accessories [transformation] (job: modern trappings of death rituals)
+- black broadcloth-covered supports (black broadcloth-covered supports) -> black cloth-covered bamboo stands [localization] (job: funeral drapery)
+- coffin carriage (coffin carriage) -> bier carried by family [transformation] (job: vehicle to move coffin in ceremony)
+- natural palms (natural palms) -> tulsi and mango leaves [localization] (job: ceremonial greenery)
+- pulleys (pulleys) -> ropes for lowering pyre wood [transformation] (job: mechanism for lowering coffin)
+- Mis' Stew (Mis' Grocer Stew) -> Mrs. Dubey [localization] (job: deceased woman remembered for sacrifice)
+- Mis' Worth (Mis' Worth) -> Mrs. Tripathi [localization] (job: deceased woman remembered for sacrifice)
+- Mis' Sprague (Mis' Jeweller Sprague) -> Mrs. Pandey [localization] (job: deceased woman remembered for sacrifice)
+- maid-servants (maid-servants) -> housemaids [localization] (job: domestic workers with blunt honesty)
+- caps and trays (caps and trays) -> white sarees with red borders [transformation] (job: outdated servant uniform)
+- Associated Press (Associated Press) -> PTI news feed [localization] (job: external news source)
+- Daily (Daily) -> the Varanasi Samachar [localization] (job: local newspaper)
+- Mis' Toplady (Mis' Amanda Toplady) -> Mrs. Mishra [localization] (job: commentator on media)
+- Daphne Street (Daphne Street) -> Ganga Vihar Marg [localization] (job: main street with mythical resonance)
+- Plank Road (Plank Road) -> Ghat Road [localization] (job: original name of the street)
+- macadamized: keep
+- arc-lighted (arc-lighted) -> street-lit with iron lanterns [localization] (job: modern street lighting)
+- elms (elms) -> peepal and banyan trees [localization] (job: trees planted to beautify the street)
+- Daphne (Daphne) -> Ganga [localization] (job: mythical name evoking transformation and nature)
+- Tempe (Tempe) -> Kashi [localization] (job: mythical or poetic reference)
+- Telegraph and Cable Office (Telegraph and Cable Office) -> the old post and telegraph office [transformation] (job: outdated communication hub)
+- Commercial Travellers' House (Commercial Travellers' House) -> pilgrim rest house [localization] (job: lodging for visitors)
+- Abigail Arnold Home Bakery (Abigail Arnold Home Bakery) -> Shri Krishna Sweets [localization] (job: local business on main street)
+- Armoury (Armoury) -> police chowki [transformation] (job: institution on main street)
+- Electric Light Office (Electric Light Office) -> electricity substation [localization] (job: utility provider)
+- Dunn (Dunn) -> Dasashwamedh [localization] (job: name associated with street direction)
+- Calliope Marsh (Calliope Marsh) -> Saraswati Devi [localization] (job: music teacher and community figure)
+- Calliope (Calliope) -> Saraswati [localization] (job: name origin tied to circus)
+- tea-kettle (tea-kettle) -> chai kettle [localization] (job: domestic object for tea, symbol of urgency)
+- lace (lace) -> zari embroidery [localization] (job: delicate craft associated with older women)
+- extracts (extracts) -> herbal sharbat extracts [localization] (job: minor trade, old-fashioned product)
+- baptized (babtized) -> named [transformation] (job: term for naming at birth)
+- circus (circus) -> nautanki troupe [localization] (job: source of unusual name)
+- Mona Lisa: keep
+- agent (agent) -> the calendar vendor [localization] (job: person who sold the print)
+- electric bells: keep
+- shawls pinned over head (shawls pinned over their heads) -> saree pallu drawn over head [localization] (job: traditional female gesture)
+- Grand: keep
+- Court: keep
+- Britain: keep
+- refrigerator: keep
+- Clark: keep
+- Main: keep
+- New: keep

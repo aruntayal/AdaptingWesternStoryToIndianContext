@@ -1,0 +1,145 @@
+STORY: barrie_auld_licht_the_schoolhouse
+
+== SKELETON ==
+CHARACTERS:
+- the schoolmaster (C1): the narrator and teacher at the schoolhouse. Arc: moves from isolation to finding connection with nature and small signs of life, accepting solitude with quiet resilience
+EVENTS:
+- E1 [barrie_auld_licht_the_schoolhouse_01] The schoolmaster wakes to a frozen landscape and sees a sparrow struggling outside his window.
+- E2 [barrie_auld_licht_the_schoolhouse_01] He observes the sparrow fly to a water-spout and join other birds searching for food near the henhouse. (because of E1)
+- E3 [barrie_auld_licht_the_schoolhouse_01] He recalls finding his bantam-cock frozen to death and describes bringing the hens inside for warmth. (because of E2)
+- E4 [barrie_auld_licht_the_schoolhouse_02] He looks out over the snow-covered glen and notes the absence of people and animals, except for a distant figure possibly tending cattle. (because of E3)
+- E5 [barrie_auld_licht_the_schoolhouse_03] He eats breakfast while observing the animals around the schoolhouse and reflects on the lack of students due to the snow. (because of E4)
+- E6 [barrie_auld_licht_the_schoolhouse_03] He acknowledges the difficulty of the coming exams and his isolation, then digs himself out of the snow with a spade kept in his room. (because of E5)
+- E7 [barrie_auld_licht_the_schoolhouse_03] He feeds birds with bread and notes how they have grown accustomed to his presence. (because of E6)
+- E8 [barrie_auld_licht_the_schoolhouse_03] He retreats indoors with a newspaper, comforted only by the sight of a smoked ham given to him before the snow began. (because of E7)
+- E9 [barrie_auld_licht_the_schoolhouse_04] He walks to the frozen stream and observes the water still flowing beneath the ice. (because of E8)
+- E10 [barrie_auld_licht_the_schoolhouse_04] He sees a wild rosebush shaking and initially mistakes a weasel attacking a bird for a strange creature. (because of E9)
+- E11 [barrie_auld_licht_the_schoolhouse_04] He realizes the weasel is gripping a bird by the tail and the two are struggling over whether the bird reaches the water. (because of E10)
+- E12 [barrie_auld_licht_the_schoolhouse_04] He decides to intervene when the bird is about to lose the struggle and jumps into the cold water. (because of E11)
+- E13 [barrie_auld_licht_the_schoolhouse_05] The bird escapes into the stream, and the weasel retreats, glaring at the schoolmaster. (because of E12)
+- E14 [barrie_auld_licht_the_schoolhouse_05] He rescues the exhausted bird from the water and takes it back to the schoolhouse to recover. (because of E13)
+- E15 [barrie_auld_licht_the_schoolhouse_05] He recalls a past incident where he warmed a frozen sparrow in his pocket, only for it to fly away ungratefully. (because of E14)
+- E16 [barrie_auld_licht_the_schoolhouse_06] He remains alone in the schoolhouse and decides not to travel despite memories of past visits. (because of E15)
+- E17 [barrie_auld_licht_the_schoolhouse_06] He chooses to stay by his warm fire and play a solitary game of checkers against himself. (because of E16)
+- E18 [barrie_auld_licht_the_schoolhouse_06] He closes the shutters against the cold and darkness, sealing himself in for the night. (because of E17)
+CONFLICT: The schoolmaster struggles with extreme isolation and harsh winter conditions that cut him off from human contact and normal duties.
+RESOLUTION: He finds purpose and connection through small acts of observation and intervention in the natural world, and learns to endure solitude with quiet determination.
+THEME: Solitude and resilience in the face of nature's indifference can lead to quiet acts of compassion and self-reliance.
+TONE: Reflective, solitary, and understated, with moments of quiet warmth amid a harsh and frozen landscape.
+
+== CSIs (56) ==
+scene | span | category | foreignness
+01 | J. M. BARRIE | names | 2
+01 | Sabbath | festivals_rituals | 2
+01 | glen of Quharity | names | 3
+01 | sparrow | ecology | 1
+01 | frosted glass | material_culture | 2
+01 | snowy sash | material_culture | 3
+01 | water-spout | material_culture | 2
+01 | tangles | slang_idiom | 3
+01 | henhouse | material_culture | 2
+01 | bantam-cock | ecology | 2
+01 | water-trough | material_culture | 2
+01 | corn-saucer | material_culture | 2
+01 | rafters | material_culture | 2
+01 | fishing-rods | material_culture | 2
+02 | white blanket | ecology | 3
+02 | Waster Lunny | names | 3
+02 | grieve | institutions | 3
+02 | farm-stile | material_culture | 3
+02 | sportsman's gun | material_culture | 2
+02 | rabbit | ecology | 1
+02 | partridge | ecology | 2
+02 | Catlaw | names | 3
+02 | tuning-fork | material_culture | 2
+02 | robin | ecology | 3
+03 | bairn | slang_idiom | 3
+03 | March examinations | institutions | 2
+03 | inspector fresh from Oxford | institutions | 3
+03 | spade | material_culture | 2
+03 | kail | ecology | 3
+03 | pheasants | ecology | 2
+03 | coalhouse | material_culture | 3
+03 | pipe | material_culture | 2
+03 | ingle-nook | material_culture | 3
+03 | ham | material_culture | 3
+03 | Tullin | names | 3
+03 | peats | material_culture | 3
+04 | tackety boots | material_culture | 3
+04 | glen burn | ecology | 3
+04 | wriggling worm | ecology | 1
+04 | garish fly | material_culture | 3
+04 | ice-king | slang_idiom | 3
+04 | weasel | ecology | 2
+04 | water-hen | ecology | 3
+04 | whit-rit and beltie | slang_idiom | 3
+05 | Sunday | festivals_rituals | 1
+05 | pig-sty | material_culture | 3
+06 | dambrod | social_culture | 3
+06 | highwayman | institutions | 3
+06 | Thrums | names | 3
+06 | Free Church precentor | institutions | 3
+06 | ten pounds a year | currency_units | 3
+06 | packman | social_culture | 3
+06 | Auld Lichts | names | 3
+06 | manse | institutions | 3
+06 | thatched cottages | material_culture | 2
+06 | kirk | institutions | 3
+
+== PLAN ==
+- J. M. Barrie: leave out
+- Sabbath (Sabbath) -> Sunday [localization]
+- Quharity (glen of Quharity) -> Yamuna riverbank [localization]
+- sparrow: keep
+- frosted glass (frosted glass) -> glass panes with condensation [localization]
+- snowy sash (snowy sash) -> white dupatta [transformation]
+- water-spout (water-spout) -> hand pump [localization]
+- tangles: leave out
+- henhouse (henhouse) -> chicken coop near home [localization]
+- bantam-cock (bantam-cock) -> country chicken [localization]
+- water-trough (water-trough) -> earthen water pot (tokni) [localization]
+- corn-saucer (corn-saucer) -> brass plate for grain [localization]
+- rafters (rafters) -> wooden ceiling beams [localization]
+- fishing-rods: leave out
+- snow (white blanket) -> frost and cold mist [localization]
+- Waster Lunny: leave out
+- grieve: leave out
+- farm-stile (farm-stile) -> mud wall step [localization]
+- gun (sportsman's gun) -> katta [localization]
+- rabbit (rabbit) -> hare [localization]
+- partridge (partridge) -> quail [localization]
+- Catlaw: leave out
+- tuning-fork: leave out
+- robin (robin) -> red-vented bulbul [localization]
+- bairn (bairn) -> baccha [localization]
+- examinations (March examinations) -> board exams [localization]
+- Oxford inspector (inspector fresh from Oxford) -> state education officer [localization]
+- spade (spade) -> kudal [localization]
+- kail (kail) -> sarson [localization]
+- pheasants (pheasants) -> peafowl [localization]
+- coalhouse (coalhouse) -> wood and cow dung storage [localization]
+- pipe (pipe) -> hookah [localization]
+- ingle-nook (ingle-nook) -> chulha corner [localization]
+- ham (ham) -> smoked chicken [localization]
+- Tullin: leave out
+- peats (peats) -> cow dung cakes [localization]
+- tackety boots (tackety boots) -> rubber chappals [localization]
+- burn (glen burn) -> dried-up stream [localization]
+- worm: keep
+- fly (garish fly) -> kite [localization]
+- ice-king (ice-king) -> winter chill [transformation]
+- weasel (weasel) -> neelgai calf [localization]
+- water-hen (water-hen) -> kingfisher [localization]
+- whit-rit and beltie: leave out
+- Sunday (Sunday) -> Sunday [localization]
+- pig-sty: leave out
+- dambrod (dambrod) -> chowk [localization]
+- highwayman: leave out
+- Thrums: leave out
+- Free Church precentor: leave out
+- pound (ten pounds a year) -> rupees [localization]
+- packman (packman) -> peddler [localization]
+- Auld Lichts: leave out
+- manse: leave out
+- thatched cottages (thatched cottages) -> mud houses with thatched roofs [localization]
+- kirk: leave out

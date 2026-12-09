@@ -1,0 +1,157 @@
+STORY: o_henry_sixes_sevens_ulysses_and_the_dogman
+
+== SKELETON ==
+CHARACTERS:
+- Sam Telfair (C1): the dogman; wife of Marcella. Arc: transforms from a subjugated, melancholic man bound by domestic servitude to a liberated individual who reclaims his autonomy
+- Marcella (C2): the wife; husband of Sam Telfair
+- Jim Berry (C3): the ranchman. Arc: remains steadfast in his free, independent life, serving as a mirror and catalyst for the dogman's transformation
+- Lovekins (C4): the dog; pet of Sam Telfair; pet of Marcella. Arc: is abandoned, losing its position of dominance
+EVENTS:
+- E1 [o_henry_sixes_sevens_ulysses_and_the_dogman_03] the dogman meets the ranchman on a side street
+- E2 [o_henry_sixes_sevens_ulysses_and_the_dogman_04] the dogman invites the ranchman to a café for a drink (because of E1)
+- E3 [o_henry_sixes_sevens_ulysses_and_the_dogman_04] the dog falls asleep at the café and causes a disturbance when awakened by the ranchman stumbling (because of E2)
+- E4 [o_henry_sixes_sevens_ulysses_and_the_dogman_05] the ranchman suggests the dogman abandon the dog (because of E3)
+- E5 [o_henry_sixes_sevens_ulysses_and_the_dogman_05] the dogman expresses fear of defying his wife and resentment toward the dog (because of E4)
+- E6 [o_henry_sixes_sevens_ulysses_and_the_dogman_06] the ranchman recalls the dogman's past courage and strength (because of E5)
+- E7 [o_henry_sixes_sevens_ulysses_and_the_dogman_06] the dogman reveals the dog bit him for asking for cream in coffee (because of E6)
+- E8 [o_henry_sixes_sevens_ulysses_and_the_dogman_07] the ranchman expresses a wish that the dogman were available to help on the ranch (because of E7)
+- E9 [o_henry_sixes_sevens_ulysses_and_the_dogman_07] the dogman recounts the incident where the dog bit him and his wife prioritized the dog's injury over his (because of E8)
+- E10 [o_henry_sixes_sevens_ulysses_and_the_dogman_07] the ranchman steps to the ticket window to buy a ferry ticket (because of E9)
+- E11 [o_henry_sixes_sevens_ulysses_and_the_dogman_07] the dogman violently kicks the dog away and simultaneously declares he will leave, purchasing a second ticket (because of E10)
+CONFLICT: A man subjugated by domestic life and the tyranny of a pet confronts his lost identity when reunited with a symbol of his free past.
+RESOLUTION: The man reclaims his autonomy by abandoning the dog and choosing to leave with the ranchman, symbolically rejecting his servitude.
+THEME: The struggle between personal freedom and domestic entrapment, and the possibility of reclaiming one's true self.
+TONE: Melancholic yet ironic, with a undercurrent of liberation and dark humor.
+
+== CSIs (61) ==
+scene | span | category | foreignness
+01 | dogmen | names | 2
+01 | Big City | names | 2
+01 | New York | names | 1
+01 | Circe | names | 3
+01 | Ulysses | names | 3
+01 | Fido | names | 2
+01 | bell boys | social_culture | 2
+01 | Towzer | names | 3
+01 | mandarins | institutions | 3
+01 | kites | material_culture | 1
+02 | Rover | names | 2
+02 | gold caps | material_culture | 3
+02 | satin bows | material_culture | 3
+02 | Third Avenue | names | 3
+02 | beefsteak-eating contest | social_culture | 3
+02 | dry nurses | slang_idiom | 3
+02 | cur cuddlers | slang_idiom | 3
+02 | mongrel managers | slang_idiom | 3
+02 | Spitz stalkers | slang_idiom | 3
+02 | poodle pullers | slang_idiom | 3
+02 | Skye scrapers | slang_idiom | 3
+02 | dachshund dandlers | slang_idiom | 3
+02 | terrier trailers | slang_idiom | 3
+02 | Pomeranian pushers | slang_idiom | 3
+02 | cliff-dwelling Circes | names | 3
+02 | cosey corner | material_culture | 3
+02 | fire escape | material_culture | 2
+02 | divan | material_culture | 1
+02 | dumbwaiter | material_culture | 3
+03 | Jim Berry | names | 1
+03 | Sam Telfair | names | 1
+03 | Wide-Brim | names | 3
+03 | son of a gun | slang_idiom | 2
+03 | give us your hoof | gestures_habits | 3
+03 | hand-shake microbe | slang_idiom | 3
+03 | the West | names | 2
+04 | café | material_culture | 2
+04 | Whiskey | material_culture | 2
+04 | waiter | social_culture | 1
+04 | Klondike | names | 3
+04 | beeves | material_culture | 3
+04 | Little Powder | names | 3
+04 | Prairie View | names | 3
+04 | Missis Telfair | names | 1
+04 | flat | material_culture | 2
+04 | Lovekins | names | 3
+04 | tabble dote | slang_idiom | 3
+05 | table de hole | slang_idiom | 3
+05 | 7.25 | currency_units | 2
+05 | ferry | material_culture | 2
+05 | habeas corpus | institutions | 3
+05 | mosquito bar | material_culture | 2
+05 | lounge | material_culture | 2
+05 | brass faucet | material_culture | 2
+05 | molasses barrel | material_culture | 3
+06 | Misses Telfair | names | 1
+06 | café | material_culture | 2
+06 | bar | material_culture | 2
+07 | Twenty-third Street | names | 3
+07 | Denver | names | 2
+07 | ticket to Denver | currency_units | 2
+
+== PLAN ==
+- dogmen (dogmen) -> dogwallahs [localization] (job: label for men dominated by their dogs)
+- Big City (Big City) -> Varanasi [localization] (job: evokes urban melancholy)
+- New York (New York) -> Varanasi [localization] (job: symbol of modern urban life)
+- Circe: leave out
+- Ulysses: leave out
+- Fido (Fido) -> Tiger [localization] (job: generic dog name)
+- bell boys (bell boys) -> chai boys [transformation] (job: degrading service role)
+- Towzer (Towzer) -> Tommy [localization] (job: generic dog name)
+- mandarins (mandarins) -> zamindars [transformation] (job: bureaucratic detachment)
+- kites (kites) -> kites [localization] (job: symbol of controlled strings)
+- Rover (Rover) -> Jacky [localization] (job: generic dog name)
+- gold caps (gold caps) -> gold chains [localization] (job: youthful vanity)
+- satin bows (satin bows) -> silk ribbons [localization] (job: dog's luxury accessory)
+- Third Avenue (Third Avenue) -> Assi Ghat Road [localization] (job: urban location reference)
+- beefsteak-eating contest (beefsteak-eating contest) -> laddoo-eating contest [transformation] (job: exaggerated physical strain)
+- dry nurses (dry nurses) -> petwalas [transformation] (job: derogatory term for pet caretakers)
+- cur cuddlers (cur cuddlers) -> petwalas [transformation] (job: derogatory pet caretaker term)
+- mongrel managers (mongrel managers) -> petwalas [transformation] (job: derogatory pet caretaker term)
+- Spitz stalkers (Spitz stalkers) -> petwalas [transformation] (job: derogatory pet caretaker term)
+- poodle pullers (poodle pullers) -> petwalas [transformation] (job: derogatory pet caretaker term)
+- Skye scrapers (Skye scrapers) -> petwalas [transformation] (job: derogatory pet caretaker term)
+- dachshund dandlers (dachshund dandlers) -> petwalas [transformation] (job: derogatory pet caretaker term)
+- terrier trailers (terrier trailers) -> petwalas [transformation] (job: derogatory pet caretaker term)
+- Pomeranian pushers (Pomeranian pushers) -> petwalas [transformation] (job: derogatory pet caretaker term)
+- cosey corner (cosey corner) -> window seat [localization] (job: domestic comfort space)
+- fire escape (fire escape) -> grilled balcony [localization] (job: architectural feature)
+- divan (divan) -> sofa [localization] (job: furniture piece)
+- dumbwaiter: leave out
+- Jim Berry (Jim Berry) -> Rajiv Mehra [localization] (job: ranchman, symbol of freedom)
+- Sam Telfair (Sam Telfair) -> Amit Khanna [localization] (job: dogman, subjugated husband)
+- Wide-Brim (Wide-Brim) -> Duster [transformation] (job: descriptive nickname)
+- son of a gun (son of a gun) -> arre wah [transformation] (job: exclamation of surprise)
+- give us your hoof (give us your hoof) -> give me a bro hug [transformation] (job: casual Western greeting)
+- hand-shake microbe (hand-shake microbe) -> no germs can survive this [transformation] (job: joke about handshake strength)
+- the West (the West) -> countryside [transformation] (job: symbol of freedom)
+- café (café) -> chai café [localization] (job: meeting place for drinks)
+- waiter: keep
+- Klondike (Klondike) -> Ladakh [localization] (job: distant, wild place)
+- beeves (beeves) -> buffaloes [localization] (job: livestock investment)
+- Little Powder (Little Powder) -> Chambal [localization] (job: rural land location)
+- Prairie View (Prairie View) -> Dehradun [localization] (job: past location of romance)
+- Missis Telfair (Missis Telfair; Misses Telfair) -> the missus [transformation] (job: euphemism for wife)
+- flat: keep
+- Lovekins (Lovekins) -> Lucky [localization] (job: dog's name, shows privilege)
+- tabble dote (tabble dote) -> table d'hôte [transformation] (job: misheard fancy term)
+- 7.25 (7.25) -> 7.25 [localization] (job: train departure time)
+- ferry (ferry) -> train [localization] (job: transport to leave)
+- habeas corpus (habeas corpus) -> RTI application [transformation] (job: joke about legal absurdity)
+- mosquito bar (mosquito bar) -> mosquito net [localization] (job: sleeping protection)
+- lounge (lounge) -> cot [localization] (job: furniture for sleeping)
+- brass faucet (brass faucet) -> brass tap [localization] (job: improvised weapon)
+- molasses barrel (molasses barrel) -> jaggery drum [localization] (job: source of weapon)
+- bar (bar) -> counter [localization] (job: place to order drinks)
+- Twenty-third Street (Twenty-third Street) -> Assi Ghat [localization] (job: urban location)
+- Denver (Denver) -> Dehradun [localization] (job: destination of escape)
+- ticket: keep
+- Bill (Bill) -> Vikram [localization] (job: shared acquaintance)
+- Burrel (Burrel) -> Sanjay [localization] (job: shared acquaintance)
+- Colossus: keep
+- French: keep
+- King (King) -> Kumar [localization] (job: person's name)
+- Marcella (Marcella) -> Pooja [localization] (job: wife's name)
+- Peters (Peters) -> Sharma [localization] (job: family name)
+- Rawlins (Rawlins) -> Rastogi [localization] (job: person's name)
+- Tillotson (Tillotson) -> Trivedi [localization] (job: person's name)
+- table d'hôte: keep
+- whiskey: keep

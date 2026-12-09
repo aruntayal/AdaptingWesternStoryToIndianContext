@@ -1,0 +1,74 @@
+STORY: grimm_the_dog_and_the_sparrow
+
+== SKELETON ==
+CHARACTERS:
+- the dog (C1): a mistreated working animal; companion of the sparrow. Arc: from suffering and hunger to death caused by human cruelty
+- the carter (C2): a cruel and indifferent man; husband of the carter's wife. Arc: from arrogance and cruelty to total loss and violent death
+- the sparrow (C3): a small bird who seeks justice; ally of the dog. Arc: from helper to avenger, ultimately surviving through wit
+- the carter's wife (C4): the carter's spouse; wife of the carter. Arc: from passive observer to instrument of unintended death
+EVENTS:
+- E1 [grimm_the_dog_and_the_sparrow_01] the dog suffers from constant hunger due to his master's neglect
+- E2 [grimm_the_dog_and_the_sparrow_01] the sparrow offers to help the dog find food in the town (because of E1)
+- E3 [grimm_the_dog_and_the_sparrow_01] the sparrow steals meat and bread for the dog by knocking them from shop shelves (because of E2)
+- E4 [grimm_the_dog_and_the_sparrow_02] the dog lies down to sleep on the road and is crushed under a cart (because of E3)
+- E5 [grimm_the_dog_and_the_sparrow_02] the sparrow warns the carter not to harm the dog, but he ignores her (because of E4)
+- E6 [grimm_the_dog_and_the_sparrow_02] the sparrow pecks out the bung of the first wine cask, causing all the wine to spill (because of E5)
+- E7 [grimm_the_dog_and_the_sparrow_02] the carter strikes at the sparrow with a hatchet and kills his first horse by mistake (because of E6)
+- E8 [grimm_the_dog_and_the_sparrow_03] the sparrow repeats the act on the second cask, causing it to empty (because of E7)
+- E9 [grimm_the_dog_and_the_sparrow_03] the carter strikes again at the sparrow and kills his second horse (because of E8)
+- E10 [grimm_the_dog_and_the_sparrow_03] the sparrow damages the third cask and provokes the carter to kill his last horse (because of E9)
+- E11 [grimm_the_dog_and_the_sparrow_03] the sparrow brings a flock of birds to eat the carter's stored corn in the loft (because of E10)
+- E12 [grimm_the_dog_and_the_sparrow_03] the carter arrives home to find his corn destroyed and learns of his total losses (because of E11)
+- E13 [grimm_the_dog_and_the_sparrow_04] the carter sits in anger and sulkiness in the chimney corner (because of E12)
+- E14 [grimm_the_dog_and_the_sparrow_04] the sparrow appears at the window and provokes the carter by repeating a warning (because of E13)
+- E15 [grimm_the_dog_and_the_sparrow_04] the carter throws a hatchet at the sparrow and breaks the window (because of E14)
+- E16 [grimm_the_dog_and_the_sparrow_04] the sparrow hops inside and perches on the window-seat, continuing to provoke the carter (because of E15)
+- E17 [grimm_the_dog_and_the_sparrow_04] the carter and his wife destroy all their furniture and walls in a rage while trying to catch the sparrow (because of E16)
+- E18 [grimm_the_dog_and_the_sparrow_04] the carter and his wife finally catch the sparrow together (because of E17)
+- E19 [grimm_the_dog_and_the_sparrow_04] the carter decides to eat the sparrow alive as a cruel punishment (because of E18)
+- E20 [grimm_the_dog_and_the_sparrow_04] the carter hands the sparrow to his wife and tells her to kill it, but she misses and kills him with the hatchet (because of E19)
+- E21 [grimm_the_dog_and_the_sparrow_04] the sparrow escapes unharmed after the carter's death (because of E20)
+CONFLICT: A small bird seeks justice for the unjust killing of her friend by a cruel man, leading to a chain of retributive acts.
+RESOLUTION: The carter is killed by his own wife during an attempt to execute the sparrow, who escapes unharmed.
+THEME: Cruelty and arrogance lead to self-destruction, while the seemingly powerless can bring down the mighty through persistence and wit.
+TONE: Moralistic and darkly ironic, with escalating consequences for injustice.
+
+== CSIs (18) ==
+scene | span | category | foreignness
+01 | butcher’s shop | material_culture | 2
+01 | steak | material_culture | 2
+01 | baker’s shop | material_culture | 2
+01 | rolls | material_culture | 2
+02 | carter | social_culture | 2
+02 | cart | material_culture | 2
+02 | three horses | material_culture | 2
+02 | casks of wine | material_culture | 3
+02 | wine | material_culture | 3
+02 | tilt of the cart | material_culture | 3
+02 | bung | material_culture | 3
+02 | hatchet | material_culture | 2
+03 | hatchet | material_culture | 2
+03 | loft | material_culture | 3
+03 | corn | material_culture | 2
+04 | chimney corner | material_culture | 3
+04 | window-seat | material_culture | 3
+04 | glasses | material_culture | 2
+
+== PLAN ==
+- butcher’s shop (butcher’s shop) -> meat stall selling goat meat [localization] (job: source of meat for the dog)
+- steak (steak) -> pieces of cooked goat meat [localization] (job: food stolen for the dog)
+- baker’s shop (baker’s shop) -> tandoor oven at a roti stall [localization] (job: source of bread for the dog)
+- rolls (rolls) -> freshly baked rotis [localization] (job: bread stolen for the dog)
+- carter (carter) -> bullock cart driver named Ghasiram [localization] (job: cruel man who kills the dog with cart)
+- cart (cart) -> bullock cart [localization] (job: vehicle that crushes the dog)
+- horses (three horses) -> three bullocks [localization] (job: animals pulling the cart, later killed by hatchet)
+- casks of wine (casks of wine) -> earthen pots of sugarcane juice [localization] (job: containers of liquid that sparrow spoils)
+- wine (wine) -> sugarcane juice [localization] (job: valuable liquid that spills)
+- tilt (tilt of the cart) -> canvas canopy over the cart [localization] (job: cover under which sparrow hides)
+- bung (bung) -> clay stopper [localization] (job: plug the sparrow pecks out)
+- hatchet (hatchet) -> woodcutter's axe [localization] (job: tool used to strike sparrow, kills bullocks)
+- loft (loft) -> raised granary in the house [localization] (job: storage space for grain)
+- corn (corn) -> stored wheat [localization] (job: stored grain eaten by birds)
+- chimney corner (chimney corner) -> chulha corner [localization] (job: place where carter sulks)
+- window-seat (window-seat) -> windowsill [localization] (job: perch for sparrow inside house)
+- glasses (glasses) -> brass drinking vessels [localization] (job: fragile items broken in rage)

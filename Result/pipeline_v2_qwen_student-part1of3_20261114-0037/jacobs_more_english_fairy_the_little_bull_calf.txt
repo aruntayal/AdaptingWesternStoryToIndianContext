@@ -1,0 +1,86 @@
+STORY: jacobs_more_english_fairy_the_little_bull_calf
+
+== SKELETON ==
+CHARACTERS:
+- the little boy (C1): the youngest son; son of C2; step-son of C3. Arc: transforms from a mistreated child into a king
+- C2 (C2): the mother; mother of the little boy; wife of C3
+- C3 (C3): the step-father; step-father of the little boy; husband of C2
+- C4 (C4): an old man
+- C5 (C5): a bull-calf; companion of the little boy. Arc: transforms from a magical animal into a source of power
+- the king's daughter (C6): a princess; daughter of C7. Arc: moves from despair to hope and recognition
+- C7 (C7): the king; father of the king's daughter. Arc: moves from grief to joy and justice
+EVENTS:
+- E1 [jacobs_more_english_fairy_the_little_bull_calf_01] the youngest son receives a bull-calf from his father
+- E2 [jacobs_more_english_fairy_the_little_bull_calf_01] the father dies and the mother marries a cruel man (because of E1)
+- E3 [jacobs_more_english_fairy_the_little_bull_calf_01] the step-father threatens to kill the bull-calf if it enters the house (because of E2)
+- E4 [jacobs_more_english_fairy_the_little_bull_calf_01] the youngest son begs for food at a farmhouse (because of E3)
+- E5 [jacobs_more_english_fairy_the_little_bull_calf_01] an old man appears and advises the youngest son to leave with the bull-calf (because of E4)
+- E6 [jacobs_more_english_fairy_the_little_bull_calf_01] the youngest son begs for a small coin at another house (because of E5)
+- E7 [jacobs_more_english_fairy_the_little_bull_calf_01] the youngest son gives half of a small coin to the bull-calf (because of E6)
+- E8 [jacobs_more_english_fairy_the_little_bull_calf_02] the bull-calf predicts its death by a fiery dragon and instructs the youngest son (because of E7)
+- E9 [jacobs_more_english_fairy_the_little_bull_calf_02] the youngest son climbs a tree to escape monkeys (because of E8)
+- E10 [jacobs_more_english_fairy_the_little_bull_calf_02] the youngest son uses the small coin to scare the monkeys (because of E9)
+- E11 [jacobs_more_english_fairy_the_little_bull_calf_02] the bull-calf fights all the beasts and is killed by the fiery dragon (because of E8)
+- E12 [jacobs_more_english_fairy_the_little_bull_calf_02] the youngest son skins the bull-calf and takes its bladder (because of E11)
+- E13 [jacobs_more_english_fairy_the_little_bull_calf_03] the youngest son finds a princess staked down for the dragon (because of E12)
+- E14 [jacobs_more_english_fairy_the_little_bull_calf_03] the youngest son refuses to leave the princess despite her pleas (because of E13)
+- E15 [jacobs_more_english_fairy_the_little_bull_calf_03] the youngest son kills the dragon with the bull-calf's bladder (because of E14)
+- E16 [jacobs_more_english_fairy_the_little_bull_calf_03] the dragon bites off the youngest son's forefinger before dying (because of E15)
+- E17 [jacobs_more_english_fairy_the_little_bull_calf_03] the youngest son cuts out the dragon's tongue and leaves (because of E16)
+- E18 [jacobs_more_english_fairy_the_little_bull_calf_04] the king offers his kingdom and daughter to whoever proves they killed the dragon (because of E17)
+- E19 [jacobs_more_english_fairy_the_little_bull_calf_04] many false claimants fail to prove they killed the dragon (because of E18)
+- E20 [jacobs_more_english_fairy_the_little_bull_calf_04] the youngest son proves he killed the dragon and marries the princess (because of E19)
+- E21 [jacobs_more_english_fairy_the_little_bull_calf_04] the step-father tries to claim kinship with the new king, but is rejected (because of E20)
+CONFLICT: a mistreated boy must survive betrayal and danger to fulfill a magical quest and claim his rightful place.
+RESOLUTION: the boy defeats the dragon, proves his identity, and becomes king, rejecting his abuser.
+THEME: true worth is revealed through courage and sacrifice, not status or appearance.
+TONE: a blend of wonder, peril, and moral clarity, told with folkloric simplicity
+
+== CSIs (23) ==
+scene | span | category | foreignness
+01 | barley bread | material_culture | 2
+01 | cheese crud | material_culture | 3
+01 | wild-wood wilderness country | ecology | 3
+01 | tigers, leopards, wolves, monkeys | ecology | 1
+01 | fiery dragon | ecology | 3
+01 | George and his dragon | names | 3
+02 | cheese crud | material_culture | 3
+02 | flint-stone | ecology | 3
+02 | monkey cocked his eye | gestures_habits | 2
+03 | king's daughter | institutions | 2
+03 | staked down by the hair of her head | social_culture | 3
+03 | diamond ring | material_culture | 2
+03 | old king | institutions | 2
+03 | castle | material_culture | 3
+04 | papers | material_culture | 2
+04 | England | names | 2
+04 | gentlemen | social_culture | 2
+04 | wild beasts' tongues | material_culture | 3
+04 | foreign tongues | slang_idiom | 2
+04 | princess | institutions | 2
+04 | estate | institutions | 3
+04 | step-father | social_norms | 2
+04 | young king | institutions | 2
+
+== PLAN ==
+- barley bread (barley bread) -> litti [localization] (job: food the boy shares with the bull-calf)
+- cheese crud (cheese crud) -> chhena [localization] (job: scares monkeys when squeezed)
+- wild-wood wilderness (wild-wood wilderness country) -> tarai forest [localization] (job: dangerous land beyond the village)
+- tigers: keep
+- fiery dragon: keep
+- George: leave out
+- flint-stone (flint-stone) -> kakad [localization] (job: impossible thing to squeeze for joke)
+- monkey cocked his eye (monkey cocked his eye) -> monkey scratched his ear slowly [transformation] (job: shows cunning disbelief)
+- king (king's daughter; old king) -> raja [localization] (job: ruler who offers reward)
+- staked down by hair (staked down by the hair of her head) -> chained to a banyan tree [transformation] (job: princess bound for sacrifice)
+- diamond ring (diamond ring) -> mangalsutra bead [localization] (job: proof token tied in hair)
+- castle (castle) -> haveli [localization] (job: king's residence)
+- papers (papers) -> town crier at market [transformation] (job: public announcement of reward)
+- England (England) -> Punjab [localization] (job: distant land of false claimants)
+- gentlemen (gentlemen) -> zamindars [localization] (job: false claimants of high status)
+- wild beasts' tongues: keep
+- foreign tongues (foreign tongues) -> snake skins [transformation] (job: joke about fake proofs)
+- princess (princess) -> rajkumari [localization] (job: reward for dragon-slayer)
+- estate (estate) -> jagir [localization] (job: kingdom given as reward)
+- step-father: keep
+- Pooh (Pooh) -> Hah! Hah! throw that boy out [transformation] (job: mocking crowd disbelief)

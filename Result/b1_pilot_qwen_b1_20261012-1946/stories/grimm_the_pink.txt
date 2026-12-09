@@ -1,0 +1,223 @@
+STORY: grimm_the_pink
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b1
+SETTING: S1 · a raja's or maharaja's kingdom in the Hindi belt, with a palace · folk-tale
+WORDS: source 1799, adapted 1332   COST: $0.0000
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Here are 4 worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+EXAMPLE 1
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: THE OLD MAN AND HIS GRANDSON
+
+ORIGINAL STORY:
+There was once a very old man, whose eyes had become dim, his ears dull of hearing, his knees trembled, and when he sat at table he could hardly hold the spoon, and spilt the broth upon the table-cloth or let it run out of his mouth. His son and his son’s wife were disgusted at this, so the old grandfather at last had to sit in the corner behind the stove, and they gave him his food in an earthenware bowl, and not even enough of it. And he used to look towards the table with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they brought him a wooden bowl for a few half-pence, out of which he had to eat.
+
+They were once sitting thus when the little grandson of four years old began to gather together some bits of wood upon the ground. ‘What are you doing there?’ asked the father. ‘I am making a little trough,’ answered the child, ‘for father and mother to eat out of when I am big.’
+
+The man and his wife looked at each other for a while, and presently began to cry. Then they took the old grandfather to the table, and henceforth always let him eat with them, and likewise said nothing if he did spill a little of anything.
+
+ADAPTATION:
+TITLE: Dadaji and His Grandson
+
+There was once a very old man in a village in Uttar Pradesh, and everyone called him Dadaji. His eyes had grown dim, his ears dull of hearing, and his knees trembled. When he sat down to eat he could hardly hold the spoon, and he spilt the dal on the mat or let it run out of his mouth. His son and his son's wife were disgusted at this, so at last Dadaji had to sit in a corner near the chulha, and they gave him his food in an old clay bowl, and not even enough of it. He used to look towards the others with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they bought him a battered tin bowl for a few rupees, and he had to eat out of that.
+
+They were sitting like this one day when their little grandson, four years old, began to gather bits of wood and a little mud together on the ground. ‘What are you doing there?’ asked his father. ‘I am making a little trough,’ answered the child, ‘like the one for our buffalo. Papa and Mummy can eat from it when I am big.’
+
+The man and his wife looked at each other for a while, and then they began to cry. They took Dadaji to the mat and seated him between them, and from that day he always ate with them, and nobody said a word if he spilt a little.
+
+EXAMPLE 2
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Real Princess
+
+ORIGINAL STORY:
+There was once a Prince who wished to marry a Princess; but then she must be a real Princess. He travelled all over the world in hopes of finding such a lady; but there was always something wrong. Princesses he found in plenty; but whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a real Princess for his wife.
+
+One evening a fearful tempest arose, it thundered and lightened, and the rain poured down from the sky in torrents: besides, it was as dark as pitch. All at once there was heard a violent knocking at the door, and the old King, the Prince's father, went out himself to open it.
+
+It was a Princess who was standing outside the door. What with the rain and the wind, she was in a sad condition; the water trickled down from her hair, and her clothes clung to her body. She said she was a real Princess.
+
+“Ah! we shall soon see that!” thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead. She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+Upon this bed the Princess was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!”
+
+Now it was plain that the lady must be a real Princess, since she had been able to feel the three little peas through the twenty mattresses and twenty feather beds. None but a real Princess could have had such a delicate sense of feeling.
+
+The Prince accordingly made her his wife; being now convinced that he had found a real Princess. The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+Wasn't this a lady of real delicacy?
+
+ADAPTATION:
+TITLE: The True Rajkumari
+
+There was once a Rajkumar who wished to marry a rajkumari, but she must be a true rajkumari. He travelled through all the kingdoms of the land in the hope of finding such a lady, but there was always something wrong. Rajkumaris he found in plenty, but whether they were true rajkumaris he could not decide, for now one thing and now another seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a true rajkumari for his wife.
+
+One evening a fearful storm broke over the kingdom. It thundered and lightened, the monsoon rain poured down in torrents, and it was as dark as pitch. All at once there was a violent knocking at the palace gate, and the old Raja, the Rajkumar’s father, went out himself to open it.
+
+A young woman was standing outside. What with the rain and the wind she was in a sad condition: the water trickled down from her hair, and her dupatta and her clothes clung to her body. She said she was a true rajkumari.
+
+“Ah! we shall soon see that!” thought the old Rajmata. But she said not a word of what she meant to do. She went quietly into the guest chamber, took all the bedding off the bed, and laid three little peas on the bedstead. Over the peas she piled twenty gaddas, one upon another, and over the gaddas she spread twenty soft razais.
+
+On this bed the young woman was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night. I do not know what was in my bed, but there was something hard under me, and I am black and blue all over. It has hurt me so much!”
+
+Now it was plain that she must be a true rajkumari, since she had felt the three little peas through twenty gaddas and twenty razais. None but a true rajkumari could have such delicate skin.
+
+The Rajkumar accordingly made her his wife, being now sure that he had found a true rajkumari. The three peas were put away in the palace toshakhana, where they can still be seen, unless somebody has lost them.
+
+Was she not a lady of truly delicate feeling?
+
+EXAMPLE 3
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Garage Sale
+
+ORIGINAL STORY:
+Ellie Brooks had been planning the garage sale for two weeks. On Saturday morning she dragged a folding table to the end of the driveway, covered it with a checked cloth, and laid out everything her mother had agreed she could sell: three stuffed bears, a box of paperbacks, a lamp with a crooked shade, and a jar of pencils. She wrote a price on each thing in her neatest handwriting and put a pitcher of lemonade at the end for anyone who stopped. She needed twenty dollars. Her grandfather’s birthday was on Tuesday, and she wanted to buy him the book of bird pictures he had been admiring in the window of the bookshop on Main Street.
+
+By ten o’clock the neighbours were wandering past. Mrs. Pratt bought a bear for a dollar and said the lemonade was a bit sour. A boy from down the street haggled over the paperbacks until Ellie gave in at two dollars. By noon she had fifteen dollars and the cloth was nearly bare.
+
+Then her mother came out of the garage carrying an old record player in a worn brown case. “This was in the wrong box,” she said. “Let’s get it out of the way. Put five dollars on it.”
+
+Ellie did not look at it closely. A man walked up, Mr. Hollis from the corner house, who never smiled and always complained about the leaves from her family’s tree landing on his lawn. He paid the five dollars without a word, tucked the case under his arm, and went home.
+
+That evening Ellie counted her money and found twenty dollars. She did a little dance in the kitchen. Then her mother went pale. “That record player was your grandfather’s,” she said. “He has been looking for it for years.”
+
+The next morning, before breakfast, there was a knock at the door. Mr. Hollis stood on the porch holding the brown case. “I saw a name scratched inside the lid,” he said gruffly. “Thought someone would want it back.” Ellie held out the five dollars, but he would not take them. He left before she could thank him.
+
+ADAPTATION:
+TITLE: Pinki and Nanaji’s Gramophone
+
+Pinki Gupta had been waiting two weeks for the Diwali safai. Every year the storeroom was emptied, and every year Mummy let the children keep the raddi money. This year Pinki needed one hundred and fifty rupees. Nanaji’s birthday fell on Tuesday, and his eyes had grown too weak for the small print of his old Ramcharitmanas. She wanted to buy him the big-print one from the Gita Press shop near the clock tower.
+
+On Saturday she tied the old newspapers into bundles, collected the empty bottles, a broken pressure-cooker lid and a bent table lamp, and stacked her outgrown comics on top. Then she sat on the step to wait.
+
+The kabadiwala came down the lane at eleven, calling “Raddi-wala! Purana saaman!” from his cycle. Rafiq chacha was a thin, unsmiling man who had bought the Guptas’ newspapers for twelve years and complained every time about the stairs. He hung his scale from the verandah hook. “Twelve rupees a kilo,” he said. “Fourteen,” said Pinki, watching the needle as Mummy had taught her. He grunted and wrote six kilos in his notebook. When the bottles and the iron were weighed too, she had seventy rupees.
+
+Then Mummy came out of the storeroom with an old gramophone in a cracked brown case. “This is only taking up space,” she said. “Put it with the iron.” Rafiq chacha turned it over once, weighed it with the rest, counted out eighty rupees without a word, tied the case onto his carrier and pedalled away.
+
+That evening Pinki counted her money twice: exactly one hundred and fifty rupees. She was dancing round the kitchen when Mummy stopped, the rolling pin still in her hand. “That gramophone was Nanaji’s,” she said. “From his wedding. He asked about it only last Holi.”
+
+Next morning, before anyone had had tea, there was a knock. Rafiq chacha stood at the door with the brown case. “There is a name written inside the lid,” he said. “This is not kabad.” Pinki held out his eighty rupees. He would not take them. Mummy would not let him leave empty-handed either, and pressed a box of Diwali mithai into his hands. He took it, grumbled that the stairs got worse every year, and was gone before Pinki could say thank you.
+
+EXAMPLE 4
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Carving Knife
+
+ORIGINAL STORY:
+Every November, Margaret Cole wrote her son the same short letter: dinner at four, the usual table, the usual pie. For three years Daniel had not answered. He had walked out of the family hardware store in Ohio the day his father called his music “a hobby for children,” and he had been playing in a bar band in Chicago ever since.
+
+This year the letter was different. “Your father fell off the ladder in September,” his mother wrote. “He is all right, but his hands shake now. He says he will carve the turkey anyway. He won’t let anyone else do it.”
+
+Daniel read it twice and put it in a drawer.
+
+On Thanksgiving morning the snow came early. The highway was slow, and by the time he turned into the gravel drive the windows were lit and the family was already sitting down. Through the glass he saw his father stand, pick up the carving knife, and set it down again because his hand would not keep still.
+
+His sister Amy saw Daniel first. She did not say anything; she just got up and opened the door. The room went quiet. His mother put her napkin to her mouth.
+
+His father looked at him for a long moment. Then he held out the knife, handle first.
+
+Daniel carved. He made a mess of the first slices, the way his father always said he would, and nobody mentioned it.
+
+When the pie came out they went round the table, as they always did, each saying what they were thankful for. Amy was thankful for her new job. His mother could not finish her sentence. Daniel said he was thankful for the drive.
+
+His father went last. He cleared his throat and looked at his plate.
+
+“I’m thankful the roads were clear,” he said.
+
+The roads had not been clear. Everyone at the table knew exactly what he meant.
+
+ADAPTATION:
+TITLE: Papa’s Daura
+
+Every year, a week before Chhath, Maa sent Manish the same short message: the ghat, the dates, the thekua she would make. For three years Manish had not answered. He had walked out of the family hardware shop in Ballia the day Papa called his singing “naach-gaana for idle boys,” and he had been singing at weddings and stage shows in Delhi ever since.
+
+This year the message was different. “Your Papa fell from the ladder in the shop in Bhado,” Maa said. “He is all right, but his back is weak now. He says he will carry the daura to the ghat anyway. He won’t let anyone else touch it.”
+
+Manish listened to it twice and put the phone face down.
+
+On the day of the evening arghya the Chhath trains were packed to the doors. He stood most of the way from Delhi, and by the time he reached the Ganga ghat the sun was low and the family was already at the water. Through the crowd he saw Papa bend to lift the bamboo daura, heavy with sugarcane, fruit and thekua, and set it down again because his back would not straighten.
+
+His sister Rinki saw Manish first. She did not say anything; she just took his bag. Maa stood in the river with her hands folded and the end of her sari to her mouth.
+
+Papa looked at him for a long moment. Then he stepped back from the daura and nodded at it.
+
+Manish lifted it onto his head. He held it crooked at first, the sugarcane tipping, the way Papa always said he would, and nobody mentioned it.
+
+Next morning, after the dawn arghya, the family sat on the ghat steps sharing thekua, and the relatives asked each of them their news. Rinki had a new job at the bank. Maa could not finish her sentence. Manish said the train had been very crowded.
+
+Papa was asked last. He broke a thekua in half and looked at the river.
+
+“Train was on time this year,” he said.
+
+No train is on time at Chhath. Everyone on the steps knew exactly what he meant.
+
+Now the story to adapt.
+
+Adapt the story below for this cultural setting.
+
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: THE PINK
+
+STORY:
+There was once upon a time a queen to whom God had given no children. Every morning she went into the garden and prayed to God in heaven to bestow on her a son or a daughter. Then an angel from heaven came to her and said: ‘Be at rest, you shall have a son with the power of wishing, so that whatsoever in the world he wishes for, that shall he have.’ Then she went to the king, and told him the joyful tidings, and when the time was come she gave birth to a son, and the king was filled with gladness.
+
+Every morning she went with the child to the garden where the wild beasts were kept, and washed herself there in a clear stream. It happened once when the child was a little older, that it was lying in her arms and she fell asleep. Then came the old cook, who knew that the child had the power of wishing, and stole it away, and he took a hen, and cut it in pieces, and dropped some of its blood on the queen’s apron and on her dress. Then he carried the child away to a secret place, where a nurse was obliged to suckle it, and he ran to the king and accused the queen of having allowed her child to be taken from her by the wild beasts. When the king saw the blood on her apron, he believed this, fell into such a passion that he ordered a high tower to be built, in which neither sun nor moon could be seen and had his wife put into it, and walled up. Here she was to stay for seven years without meat or drink, and die of hunger. But God sent two angels from heaven in the shape of white doves, which flew to her twice a day, and carried her food until the seven years were over.
+
+The cook, however, thought to himself: ‘If the child has the power of wishing, and I am here, he might very easily get me into trouble.’ So he left the palace and went to the boy, who was already big enough to speak, and said to him: ‘Wish for a beautiful palace for yourself with a garden, and all else that pertains to it.’ Scarcely were the words out of the boy’s mouth, when everything was there that he had wished for. After a while the cook said to him: ‘It is not well for you to be so alone, wish for a pretty girl as a companion.’ Then the king’s son wished for one, and she immediately stood before him, and was more beautiful than any painter could have painted her. The two played together, and loved each other with all their hearts, and the old cook went out hunting like a nobleman. The thought occurred to him, however, that the king’s son might some day wish to be with his father, and thus bring him into great peril. So he went out and took the maiden aside, and said: ‘Tonight when the boy is asleep, go to his bed and plunge this knife into his heart, and bring me his heart and tongue, and if you do not do it, you shall lose your life.’ Thereupon he went away, and when he returned next day she had not done it, and said: ‘Why should I shed the blood of an innocent boy who has never harmed anyone?’ The cook once more said: ‘If you do not do it, it shall cost you your own life.’ When he had gone away, she had a little hind brought to her, and ordered her to be killed, and took her heart and tongue, and laid them on a plate, and when she saw the old man coming, she said to the boy: ‘Lie down in your bed, and draw the clothes over you.’ Then the wicked wretch came in and said: ‘Where are the boy’s heart and tongue?’ The girl reached the plate to him, but the king’s son threw off the quilt, and said: ‘You old sinner, why did you want to kill me? Now will I pronounce thy sentence. You shall become a black poodle and have a gold collar round your neck, and shall eat burning coals, till the flames burst forth from your throat.’ And when he had spoken these words, the old man was changed into a poodle dog, and had a gold collar round his neck, and the cooks were ordered to bring up some live coals, and these he ate, until the flames broke forth from his throat. The king’s son remained there a short while longer, and he thought of his mother, and wondered if she were still alive. At length he said to the maiden: ‘I will go home to my own country; if you will go with me, I will provide for you.’ ‘Ah,’ she replied, ‘the way is so long, and what shall I do in a strange land where I am unknown?’ As she did not seem quite willing, and as they could not be parted from each other, he wished that she might be changed into a beautiful pink, and took her with him. Then he went away to his own country, and the poodle had to run after him. He went to the tower in which his mother was confined, and as it was so high, he wished for a ladder which would reach up to the very top. Then he mounted up and looked inside, and cried: ‘Beloved mother, Lady Queen, are you still alive, or are you dead?’ She answered: ‘I have just eaten, and am still satisfied,’ for she thought the angels were there. Said he: ‘I am your dear son, whom the wild beasts were said to have torn from your arms; but I am alive still, and will soon set you free.’ Then he descended again, and went to his father, and caused himself to be announced as a strange huntsman, and asked if he could offer him service. The king said yes, if he was skilful and could get game for him, he should come to him, but that deer had never taken up their quarters in any part of the district or country. Then the huntsman promised to procure as much game for him as he could possibly use at the royal table. So he summoned all the huntsmen together, and bade them go out into the forest with him. And he went with them and made them form a great circle, open at one end where he stationed himself, and began to wish. Two hundred deer and more came running inside the circle at once, and the huntsmen shot them. Then they were all placed on sixty country carts, and driven home to the king, and for once he was able to deck his table with game, after having had none at all for years.
+
+Now the king felt great joy at this, and commanded that his entire household should eat with him next day, and made a great feast. When they were all assembled together, he said to the huntsman: ‘As you are so clever, you shall sit by me.’ He replied: ‘Lord King, your majesty must excuse me, I am a poor huntsman.’ But the king insisted on it, and said: ‘You shall sit by me,’ until he did it. Whilst he was sitting there, he thought of his dearest mother, and wished that one of the king’s principal servants would begin to speak of her, and would ask how it was faring with the queen in the tower, and if she were alive still, or had perished. Hardly had he formed the wish than the marshal began, and said: ‘Your majesty, we live joyously here, but how is the queen living in the tower? Is she still alive, or has she died?’ But the king replied: ‘She let my dear son be torn to pieces by wild beasts; I will not have her named.’ Then the huntsman arose and said: ‘Gracious lord father she is alive still, and I am her son, and I was not carried away by wild beasts, but by that wretch the old cook, who tore me from her arms when she was asleep, and sprinkled her apron with the blood of a chicken.’ Thereupon he took the dog with the golden collar, and said: ‘That is the wretch!’ and caused live coals to be brought, and these the dog was compelled to devour before the sight of all, until flames burst forth from its throat. On this the huntsman asked the king if he would like to see the dog in his true shape, and wished him back into the form of the cook, in which he stood immediately, with his white apron, and his knife by his side. When the king saw him he fell into a passion, and ordered him to be cast into the deepest dungeon. Then the huntsman spoke further and said: ‘Father, will you see the maiden who brought me up so tenderly and who was afterwards to murder me, but did not do it, though her own life depended on it?’ The king replied: ‘Yes, I would like to see her.’ The son said: ‘Most gracious father, I will show her to you in the form of a beautiful flower,’ and he thrust his hand into his pocket and brought forth the pink, and placed it on the royal table, and it was so beautiful that the king had never seen one to equal it. Then the son said: ‘Now will I show her to you in her own form,’ and wished that she might become a maiden, and she stood there looking so beautiful that no painter could have made her look more so.
+
+And the king sent two waiting-maids and two attendants into the tower, to fetch the queen and bring her to the royal table. But when she was led in she ate nothing, and said: ‘The gracious and merciful God who has supported me in the tower, will soon set me free.’ She lived three days more, and then died happily, and when she was buried, the two white doves which had brought her food to the tower, and were angels of heaven, followed her body and seated themselves on her grave. The aged king ordered the cook to be torn in four pieces, but grief consumed the king’s own heart, and he soon died. His son married the beautiful maiden whom he had brought with him as a flower in his pocket, and whether they are still alive or not, is known to God.
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+The Lotus Princess
+
+======================================================================
+ADAPTED STORY
+======================================================================
+There was once a Rani to whom Bhagwan had given no child. Every morning she walked to the temple garden and prayed beneath the banyan tree, beseeching the gods to bless her with a son or daughter. One day, a divine voice spoke from the air: “Be at peace, O Rani, for you shall bear a son with the gift of varadāna—the power to obtain by wish whatever exists in the world.” She went to the Raja with joyful news, and in time gave birth to a prince, and the kingdom rejoiced.
+
+Each morning, she carried the child to the royal mēnaḍa, the walled garden where peacocks roamed and sacred deer grazed, and bathed him in the clear waters of the lotus pond. Once, when the boy was a little older, she fell asleep beneath a pipal tree with him in her arms. The old rāndhā, who had long envied the queen, crept close. Knowing of the child’s divine gift, he stole him away and killed a dove, smearing its blood upon the Rani’s sari and the hem of her odhni. Then he fled with the infant to a hidden hut deep in the forest, where a poor widow was made to nurse him. He returned to the palace and told the Raja: “The wild boars have taken the child from the garden while the queen slept.” When the Raja saw the blood, his heart burned with rage. He ordered a lofty māchān to be built—so high it pierced the clouds, and so dark no ray of Surya or Chandra could enter. There the Rani was sealed away for seven long years, given neither ann nor jal, to perish in silence. But Bhagwan sent two devadūtīs from Vaikuntha in the form of white mayūrs, who came twice daily and dropped sweet milk and ripe mangoes through the latticed windows until the seven years ended.
+
+The rāndhā, fearing the boy’s power, said to himself: “If this child learns to use his varadāna, he may undo me.” So he went to the hut and said to the growing boy: “Wish for a grand haveli with courtyards and fountains, and all that a prince should have.” No sooner had the words left the boy’s mouth than a marble palace stood among the trees, with peacocks dancing in the gardens. Later, the rāndhā said: “You should not live alone. Wish for a kanyā of surpassing beauty to be your companion.” The prince wished, and instantly a maiden appeared—so lovely that no chitrakār could capture her grace. They played together, hearts entwined like jasmine vines, while the rāndhā strutted like a nobleman, hunting deer with borrowed pride.
+
+But a thought arose in his mind: “If the prince remembers his true father, all will be lost.” So he took the maiden aside and said: “Tonight, when the boy sleeps, take this katar and pierce his heart. Bring me his hridaya and jihvā, or you shall die.” She refused. “Why should I harm an innocent child?” she said. The rāndhā growled: “If you disobey, your life is forfeit.” The next day, still unharmed, he threatened her again. So she had a young mṛgī killed, took its hridaya and jihvā, and laid them on a silver thāl. When the rāndhā approached, she whispered to the prince: “Lie down and pull the rumāl over you.”
+
+The rāndhā entered. “Where are the heart and tongue?” he demanded. She handed him the thāl. But the prince rose from his bed and said: “You vile sinner, why did you plot my death? Now hear your fate. You shall become a kāla śvān with a swarna kālār around your neck, and you shall eat angārās until flames burst from your mouth.” No sooner spoken than done—the cook became a black dog with a golden collar, and the palace cooks brought burning coals which he swallowed, flames roaring from his throat.
+
+The prince lingered a while, then longed for his mātā. At last he said to the maiden: “I shall return to my kingdom. Come with me, and I shall care for you.” She sighed: “The journey is long, and what shall I do in a land where no one knows me?” Seeing her reluctance, yet unable to part, he wished that she be transformed into a rare kamal phūl, more beautiful than any lotus in the sacred tanks, and carried her in his pocket like a talisman.
+
+He journeyed to his homeland, the cursed dog trotting behind. He came to the māchān where his mother was imprisoned. So high it stood that no ladder could reach. So he wished for a sīṛhī that stretched to the heavens. He climbed and called: “Beloved Mātā, Devi Rani, are you alive or gone?” She answered: “I have just eaten; I am still full,” thinking the divine peacocks had come again. “I am your son,” he said, “whom the wild boars were said to have taken. I live, and I will free you.” He descended and went to the Rājyog, asking to serve as a bāzqabīl—a royal hunter. The Rāja agreed, though he said: “No shikār has been seen in these forests for years.” The hunter vowed to fill the royal bhoj with venison.
+
+He summoned the rāj shikārīs and led them into the jungle. They formed a vast circle, open at one end where he stood. He closed his eyes and wished. Two hundred hiran burst from the trees, leaping into the circle. The hunters loosed their arrows. Sixty bullock carts groaned under the weight of meat carried to the palace. The Rāja rejoiced and declared a grand utsav, bidding all his household to feast.
+
+At the feast, he said to the hunter: “Sit beside me, for you are wise beyond your years.” The hunter refused: “Mahārāja, I am but a forest boy.” But the Rāja insisted, and so he sat. There, remembering his mother, he wished that one of the courtiers would speak of her. No sooner thought than the senāpāti asked: “We feast in joy, but what of the Rani in the māchān? Does she live or has she passed?” The Rāja thundered: “She let my son be devoured by beasts. I will not hear her name.” Then the hunter stood and said: “Mahārāja, she lives! I am your son. I was not taken by beasts, but stolen by that wretch, the rāndhā, who smeared chicken blood on her sari.” He pointed to the dog: “That is he!” He ordered angārās brought, and the dog ate them, flames bursting from its throat.
+
+Then the prince said: “Would you see him as he truly is?” He wished, and the dog became the rāndhā once more, in his white apron, knife at his side. The Rāja, in fury, ordered him thrown into the kālā kuoṭ. The prince then said: “Father, would you see the kanyā who raised me with love, yet refused to spill my blood at the cost of her own life?” The Rāja said yes. The prince said: “I will show her as a rare kamal phūl,” and drew from his pocket a lotus glowing like dawn. Never had the Rāja seen such beauty. “Now in her true form,” said the prince, and wished. The flower became the maiden, more radiant than any chitrakār could paint.
+
+The Rāja sent two dāsīs and two senānāys to the māchān. When the Rani was brought in, she ate nothing. “The day will come,” she said, “when Bhagwan, who sustained me, will set me free.” Three days later, she passed peacefully. As her body was carried to the banks of the Ganga, the two white mayūrs followed, and when she was laid in the earth, they settled on her samādhi and did not leave.
+
+The aged Rāja ordered the rāndhā torn limb from limb. But sorrow ate his heart, and soon he too was gone. The prince married the maiden who had once bloomed in his pocket, and whether they rule still or have joined the gods, only Bhagwan knows.

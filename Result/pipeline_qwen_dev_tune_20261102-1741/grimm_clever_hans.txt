@@ -1,0 +1,73 @@
+STORY: grimm_clever_hans
+
+== SKELETON ==
+CHARACTERS:
+- Hans (C1): a young man who repeatedly misuses advice; mother of the mother; person he visits who gives him gifts of Gretel. Arc: begins as naive and literal-minded; fails to learn from repeated mistakes despite feedback; ends unchanged but suffers consequences
+- the mother (C2): Hans's caregiver who gives corrective advice; son of Hans. Arc: repeatedly tries to guide Hans; becomes increasingly frustrated; ends resigned to his behavior
+- Gretel (C3): a person who gives gifts to Hans; acquaintance who gives him items of Hans. Arc: begins generous and friendly; becomes offended and leaves after being mistreated
+EVENTS:
+- E1 [grimm_clever_hans_01] Hans tells his mother he is going to visit Gretel.
+- E2 [grimm_clever_hans_01] Gretel gives Hans a needle as a gift. (because of E1)
+- E3 [grimm_clever_hans_01] Hans sticks the needle into a hay-cart and loses it. (because of E2)
+- E4 [grimm_clever_hans_01] Hans returns home and his mother tells him he should have kept the needle in his sleeve. (because of E3)
+- E5 [grimm_clever_hans_01] Hans visits Gretel again and receives a knife. (because of E4)
+- E6 [grimm_clever_hans_01] Hans puts the knife in his sleeve, damaging it and nearly harming himself. (because of E5)
+- E7 [grimm_clever_hans_01] Hans returns home and his mother tells him he should have put the knife in his pocket. (because of E6)
+- E8 [grimm_clever_hans_02] Hans visits Gretel again and receives a young goat. (because of E7)
+- E9 [grimm_clever_hans_02] Hans puts the goat in his pocket, causing it to suffocate. (because of E8)
+- E10 [grimm_clever_hans_02] Hans returns home and his mother tells him he should have tied the goat with a rope. (because of E9)
+- E11 [grimm_clever_hans_02] Hans visits Gretel again and receives a piece of bacon. (because of E10)
+- E12 [grimm_clever_hans_02] Hans drags the bacon behind him on a rope, and dogs eat it. (because of E11)
+- E13 [grimm_clever_hans_02] Hans returns home and his mother tells him he should have carried the bacon on his head. (because of E12)
+- E14 [grimm_clever_hans_03] Hans visits Gretel again and receives a calf. (because of E13)
+- E15 [grimm_clever_hans_03] Hans carries the calf on his head, and it kicks him. (because of E14)
+- E16 [grimm_clever_hans_03] Hans returns home and his mother tells him he should have led the calf to a stall. (because of E15)
+- E17 [grimm_clever_hans_03] Hans visits Gretel again, and she agrees to go with him. (because of E16)
+- E18 [grimm_clever_hans_03] Hans ties Gretel to a rack and leaves her there with grass. (because of E17)
+- E19 [grimm_clever_hans_03] Hans throws animal eyes at Gretel’s face, mistaking it for proper treatment. (because of E18)
+- E20 [grimm_clever_hans_03] Gretel becomes angry, frees herself, and leaves, ending the relationship. (because of E19)
+CONFLICT: Hans repeatedly fails to understand how to properly handle gifts and relationships, despite receiving corrective feedback.
+RESOLUTION: Gretel, after being mistreated, leaves and refuses to be with Hans.
+THEME: Literal obedience without understanding leads to failure in social and practical situations.
+TONE: satirical and cautionary, highlighting absurdity through repeated mistakes
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | Hans | names | 2
+01 | Gretel | names | 2
+01 | needle | material_culture | 1
+01 | hay-cart | material_culture | 2
+01 | sleeve | material_culture | 1
+01 | knife | material_culture | 1
+01 | pocket | material_culture | 1
+02 | Hans | names | 2
+02 | Gretel | names | 2
+02 | young goat | material_culture | 2
+02 | bacon | material_culture | 3
+02 | dogs | ecology | 1
+03 | Hans | names | 2
+03 | Gretel | names | 2
+03 | calf | material_culture | 2
+03 | rack | material_culture | 3
+03 | scattered some grass for her | social_norms | 3
+03 | cast friendly eyes on her | gestures_habits | 2
+03 | calves’ and sheep’s eyes | taboo | 3
+03 | threw them in Gretel’s face | taboo | 3
+
+== PLAN ==
+- Hans (Hans) -> Sanjay [localization]
+- Gretel (Gretel) -> Sunita [localization]
+- needle: keep
+- hay-cart (hay-cart) -> bullock cart with hay [localization]
+- sleeve: keep
+- knife (knife) -> small iron knife [localization]
+- pocket (pocket) -> dhoti fold [transformation]
+- bacon (bacon) -> smoked pork substitute [localization]
+- dogs: keep
+- calf (calf) -> calf [localization]
+- rack (rack) -> cattle tethering post [localization]
+- treating woman like animal (scattered some grass for her) -> tied her to post and gave grass [transformation]
+- romantic gaze (cast friendly eyes on her) -> offered her aam panna [transformation]
+- animal eyes (calves’ and sheep’s eyes) -> calves’ eyes [localization]
+- throwing animal parts at person: keep
+- goat: keep

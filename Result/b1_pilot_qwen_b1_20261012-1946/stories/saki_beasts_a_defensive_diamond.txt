@@ -1,0 +1,263 @@
+STORY: saki_beasts_a_defensive_diamond
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b1
+SETTING: S8 · a Sethji's family in the city · present-day
+WORDS: source 1680, adapted 1122   COST: $0.0000
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Here are 4 worked examples of the kind of adaptation wanted. Each shows an original story, the setting it was adapted for, and a good adaptation. Notice how the plot, the characters and the message stay the same while what is cultural changes. Do not reuse the names or details of the examples unless they fit your own story.
+
+EXAMPLE 1
+Setting: a village in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: THE OLD MAN AND HIS GRANDSON
+
+ORIGINAL STORY:
+There was once a very old man, whose eyes had become dim, his ears dull of hearing, his knees trembled, and when he sat at table he could hardly hold the spoon, and spilt the broth upon the table-cloth or let it run out of his mouth. His son and his son’s wife were disgusted at this, so the old grandfather at last had to sit in the corner behind the stove, and they gave him his food in an earthenware bowl, and not even enough of it. And he used to look towards the table with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they brought him a wooden bowl for a few half-pence, out of which he had to eat.
+
+They were once sitting thus when the little grandson of four years old began to gather together some bits of wood upon the ground. ‘What are you doing there?’ asked the father. ‘I am making a little trough,’ answered the child, ‘for father and mother to eat out of when I am big.’
+
+The man and his wife looked at each other for a while, and presently began to cry. Then they took the old grandfather to the table, and henceforth always let him eat with them, and likewise said nothing if he did spill a little of anything.
+
+ADAPTATION:
+TITLE: Dadaji and His Grandson
+
+There was once a very old man in a village in Uttar Pradesh, and everyone called him Dadaji. His eyes had grown dim, his ears dull of hearing, and his knees trembled. When he sat down to eat he could hardly hold the spoon, and he spilt the dal on the mat or let it run out of his mouth. His son and his son's wife were disgusted at this, so at last Dadaji had to sit in a corner near the chulha, and they gave him his food in an old clay bowl, and not even enough of it. He used to look towards the others with his eyes full of tears. Once, too, his trembling hands could not hold the bowl, and it fell to the ground and broke. The young wife scolded him, but he said nothing and only sighed. Then they bought him a battered tin bowl for a few rupees, and he had to eat out of that.
+
+They were sitting like this one day when their little grandson, four years old, began to gather bits of wood and a little mud together on the ground. ‘What are you doing there?’ asked his father. ‘I am making a little trough,’ answered the child, ‘like the one for our buffalo. Papa and Mummy can eat from it when I am big.’
+
+The man and his wife looked at each other for a while, and then they began to cry. They took Dadaji to the mat and seated him between them, and from that day he always ate with them, and nobody said a word if he spilt a little.
+
+EXAMPLE 2
+Setting: a raja's or maharaja's kingdom in the Hindi belt, with a palace. Time: folk-tale time, once upon a time, not tied to any date. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Real Princess
+
+ORIGINAL STORY:
+There was once a Prince who wished to marry a Princess; but then she must be a real Princess. He travelled all over the world in hopes of finding such a lady; but there was always something wrong. Princesses he found in plenty; but whether they were real Princesses it was impossible for him to decide, for now one thing, now another, seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a real Princess for his wife.
+
+One evening a fearful tempest arose, it thundered and lightened, and the rain poured down from the sky in torrents: besides, it was as dark as pitch. All at once there was heard a violent knocking at the door, and the old King, the Prince's father, went out himself to open it.
+
+It was a Princess who was standing outside the door. What with the rain and the wind, she was in a sad condition; the water trickled down from her hair, and her clothes clung to her body. She said she was a real Princess.
+
+“Ah! we shall soon see that!” thought the old Queen-mother; however, she said not a word of what she was going to do; but went quietly into the bedroom, took all the bed-clothes off the bed, and put three little peas on the bedstead. She then laid twenty mattresses one upon another over the three peas, and put twenty feather beds over the mattresses.
+
+Upon this bed the Princess was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night through. I do not know what was in my bed, but I had something hard under me, and am all over black and blue. It has hurt me so much!”
+
+Now it was plain that the lady must be a real Princess, since she had been able to feel the three little peas through the twenty mattresses and twenty feather beds. None but a real Princess could have had such a delicate sense of feeling.
+
+The Prince accordingly made her his wife; being now convinced that he had found a real Princess. The three peas were however put into the cabinet of curiosities, where they are still to be seen, provided they are not lost.
+
+Wasn't this a lady of real delicacy?
+
+ADAPTATION:
+TITLE: The True Rajkumari
+
+There was once a Rajkumar who wished to marry a rajkumari, but she must be a true rajkumari. He travelled through all the kingdoms of the land in the hope of finding such a lady, but there was always something wrong. Rajkumaris he found in plenty, but whether they were true rajkumaris he could not decide, for now one thing and now another seemed to him not quite right about the ladies. At last he returned to his palace quite cast down, because he wished so much to have a true rajkumari for his wife.
+
+One evening a fearful storm broke over the kingdom. It thundered and lightened, the monsoon rain poured down in torrents, and it was as dark as pitch. All at once there was a violent knocking at the palace gate, and the old Raja, the Rajkumar’s father, went out himself to open it.
+
+A young woman was standing outside. What with the rain and the wind she was in a sad condition: the water trickled down from her hair, and her dupatta and her clothes clung to her body. She said she was a true rajkumari.
+
+“Ah! we shall soon see that!” thought the old Rajmata. But she said not a word of what she meant to do. She went quietly into the guest chamber, took all the bedding off the bed, and laid three little peas on the bedstead. Over the peas she piled twenty gaddas, one upon another, and over the gaddas she spread twenty soft razais.
+
+On this bed the young woman was to pass the night.
+
+The next morning she was asked how she had slept. “Oh, very badly indeed!” she replied. “I have scarcely closed my eyes the whole night. I do not know what was in my bed, but there was something hard under me, and I am black and blue all over. It has hurt me so much!”
+
+Now it was plain that she must be a true rajkumari, since she had felt the three little peas through twenty gaddas and twenty razais. None but a true rajkumari could have such delicate skin.
+
+The Rajkumar accordingly made her his wife, being now sure that he had found a true rajkumari. The three peas were put away in the palace toshakhana, where they can still be seen, unless somebody has lost them.
+
+Was she not a lady of truly delicate feeling?
+
+EXAMPLE 3
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Garage Sale
+
+ORIGINAL STORY:
+Ellie Brooks had been planning the garage sale for two weeks. On Saturday morning she dragged a folding table to the end of the driveway, covered it with a checked cloth, and laid out everything her mother had agreed she could sell: three stuffed bears, a box of paperbacks, a lamp with a crooked shade, and a jar of pencils. She wrote a price on each thing in her neatest handwriting and put a pitcher of lemonade at the end for anyone who stopped. She needed twenty dollars. Her grandfather’s birthday was on Tuesday, and she wanted to buy him the book of bird pictures he had been admiring in the window of the bookshop on Main Street.
+
+By ten o’clock the neighbours were wandering past. Mrs. Pratt bought a bear for a dollar and said the lemonade was a bit sour. A boy from down the street haggled over the paperbacks until Ellie gave in at two dollars. By noon she had fifteen dollars and the cloth was nearly bare.
+
+Then her mother came out of the garage carrying an old record player in a worn brown case. “This was in the wrong box,” she said. “Let’s get it out of the way. Put five dollars on it.”
+
+Ellie did not look at it closely. A man walked up, Mr. Hollis from the corner house, who never smiled and always complained about the leaves from her family’s tree landing on his lawn. He paid the five dollars without a word, tucked the case under his arm, and went home.
+
+That evening Ellie counted her money and found twenty dollars. She did a little dance in the kitchen. Then her mother went pale. “That record player was your grandfather’s,” she said. “He has been looking for it for years.”
+
+The next morning, before breakfast, there was a knock at the door. Mr. Hollis stood on the porch holding the brown case. “I saw a name scratched inside the lid,” he said gruffly. “Thought someone would want it back.” Ellie held out the five dollars, but he would not take them. He left before she could thank him.
+
+ADAPTATION:
+TITLE: Pinki and Nanaji’s Gramophone
+
+Pinki Gupta had been waiting two weeks for the Diwali safai. Every year the storeroom was emptied, and every year Mummy let the children keep the raddi money. This year Pinki needed one hundred and fifty rupees. Nanaji’s birthday fell on Tuesday, and his eyes had grown too weak for the small print of his old Ramcharitmanas. She wanted to buy him the big-print one from the Gita Press shop near the clock tower.
+
+On Saturday she tied the old newspapers into bundles, collected the empty bottles, a broken pressure-cooker lid and a bent table lamp, and stacked her outgrown comics on top. Then she sat on the step to wait.
+
+The kabadiwala came down the lane at eleven, calling “Raddi-wala! Purana saaman!” from his cycle. Rafiq chacha was a thin, unsmiling man who had bought the Guptas’ newspapers for twelve years and complained every time about the stairs. He hung his scale from the verandah hook. “Twelve rupees a kilo,” he said. “Fourteen,” said Pinki, watching the needle as Mummy had taught her. He grunted and wrote six kilos in his notebook. When the bottles and the iron were weighed too, she had seventy rupees.
+
+Then Mummy came out of the storeroom with an old gramophone in a cracked brown case. “This is only taking up space,” she said. “Put it with the iron.” Rafiq chacha turned it over once, weighed it with the rest, counted out eighty rupees without a word, tied the case onto his carrier and pedalled away.
+
+That evening Pinki counted her money twice: exactly one hundred and fifty rupees. She was dancing round the kitchen when Mummy stopped, the rolling pin still in her hand. “That gramophone was Nanaji’s,” she said. “From his wedding. He asked about it only last Holi.”
+
+Next morning, before anyone had had tea, there was a knock. Rafiq chacha stood at the door with the brown case. “There is a name written inside the lid,” he said. “This is not kabad.” Pinki held out his eighty rupees. He would not take them. Mummy would not let him leave empty-handed either, and pressed a box of Diwali mithai into his hands. He took it, grumbled that the stairs got worse every year, and was gone before Pinki could say thank you.
+
+EXAMPLE 4
+Setting: a district town in Uttar Pradesh. Time: the present day. Language register: standard Indian English.
+
+ORIGINAL TITLE: The Carving Knife
+
+ORIGINAL STORY:
+Every November, Margaret Cole wrote her son the same short letter: dinner at four, the usual table, the usual pie. For three years Daniel had not answered. He had walked out of the family hardware store in Ohio the day his father called his music “a hobby for children,” and he had been playing in a bar band in Chicago ever since.
+
+This year the letter was different. “Your father fell off the ladder in September,” his mother wrote. “He is all right, but his hands shake now. He says he will carve the turkey anyway. He won’t let anyone else do it.”
+
+Daniel read it twice and put it in a drawer.
+
+On Thanksgiving morning the snow came early. The highway was slow, and by the time he turned into the gravel drive the windows were lit and the family was already sitting down. Through the glass he saw his father stand, pick up the carving knife, and set it down again because his hand would not keep still.
+
+His sister Amy saw Daniel first. She did not say anything; she just got up and opened the door. The room went quiet. His mother put her napkin to her mouth.
+
+His father looked at him for a long moment. Then he held out the knife, handle first.
+
+Daniel carved. He made a mess of the first slices, the way his father always said he would, and nobody mentioned it.
+
+When the pie came out they went round the table, as they always did, each saying what they were thankful for. Amy was thankful for her new job. His mother could not finish her sentence. Daniel said he was thankful for the drive.
+
+His father went last. He cleared his throat and looked at his plate.
+
+“I’m thankful the roads were clear,” he said.
+
+The roads had not been clear. Everyone at the table knew exactly what he meant.
+
+ADAPTATION:
+TITLE: Papa’s Daura
+
+Every year, a week before Chhath, Maa sent Manish the same short message: the ghat, the dates, the thekua she would make. For three years Manish had not answered. He had walked out of the family hardware shop in Ballia the day Papa called his singing “naach-gaana for idle boys,” and he had been singing at weddings and stage shows in Delhi ever since.
+
+This year the message was different. “Your Papa fell from the ladder in the shop in Bhado,” Maa said. “He is all right, but his back is weak now. He says he will carry the daura to the ghat anyway. He won’t let anyone else touch it.”
+
+Manish listened to it twice and put the phone face down.
+
+On the day of the evening arghya the Chhath trains were packed to the doors. He stood most of the way from Delhi, and by the time he reached the Ganga ghat the sun was low and the family was already at the water. Through the crowd he saw Papa bend to lift the bamboo daura, heavy with sugarcane, fruit and thekua, and set it down again because his back would not straighten.
+
+His sister Rinki saw Manish first. She did not say anything; she just took his bag. Maa stood in the river with her hands folded and the end of her sari to her mouth.
+
+Papa looked at him for a long moment. Then he stepped back from the daura and nodded at it.
+
+Manish lifted it onto his head. He held it crooked at first, the sugarcane tipping, the way Papa always said he would, and nobody mentioned it.
+
+Next morning, after the dawn arghya, the family sat on the ghat steps sharing thekua, and the relatives asked each of them their news. Rinki had a new job at the bank. Maa could not finish her sentence. Manish said the train had been very crowded.
+
+Papa was asked last. He broke a thekua in half and looked at the river.
+
+“Train was on time this year,” he said.
+
+No train is on time at Chhath. Everyone on the steps knew exactly what he meant.
+
+Now the story to adapt.
+
+Adapt the story below for this cultural setting.
+
+Setting: a Sethji's family in the city, in the Hindi-speaking belt of northern India. Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: A DEFENSIVE DIAMOND
+
+STORY:
+Treddleford sat in an easeful arm-chair in front of a slumberous fire, with a volume of verse in his hand and the comfortable consciousness that outside the club windows the rain was dripping and pattering with persistent purpose.  A chill, wet October afternoon was merging into a bleak, wet October evening, and the club smoking-room seemed warmer and cosier by contrast.  It was an afternoon on which to be wafted away from one’s climatic surroundings, and “The Golden Journey to Samarkand” promised to bear Treddleford well and bravely into other lands and under other skies.  He had already migrated from London the rain-swept to Bagdad the Beautiful, and stood by the Sun Gate “in the olden time” when an icy breath of imminent annoyance seemed to creep between the book and himself.  Amblecope, the man with the restless, prominent eyes and the mouth ready mobilised for conversational openings, had planted himself in a neighbouring arm-chair.  For a twelvemonth and some odd weeks Treddleford had skilfully avoided making the acquaintance of his voluble fellow-clubman; he had marvellously escaped from the infliction of his relentless record of tedious personal achievements, or alleged achievements, on golf links, turf, and gaming table, by flood and field and covert-side.  Now his season of immunity was coming to an end.  There was no escape; in another moment he would be numbered among those who knew Amblecope to speak to—or rather, to suffer being spoken to.
+
+The intruder was armed with a copy of _Country Life_, not for purposes of reading, but as an aid to conversational ice-breaking.
+
+“Rather a good portrait of Throstlewing,” he remarked explosively, turning his large challenging eyes on Treddleford; “somehow it reminds me very much of Yellowstep, who was supposed to be such a good thing for the Grand Prix in 1903.  Curious race that was; I suppose I’ve seen every race for the Grand Prix for the last—”
+
+“Be kind enough never to mention the Grand Prix in my hearing,” said Treddleford desperately; “it awakens acutely distressing memories.  I can’t explain why without going into a long and complicated story.”
+
+“Oh, certainly, certainly,” said Amblecope hastily; long and complicated stories that were not told by himself were abominable in his eyes.  He turned the pages of _Country Life_ and became spuriously interested in the picture of a Mongolian pheasant.
+
+“Not a bad representation of the Mongolian variety,” he exclaimed, holding it up for his neighbour’s inspection.  “They do very well in some covers.  Take some stopping too, once they’re fairly on the wing.  I suppose the biggest bag I ever made in two successive days—”
+
+“My aunt, who owns the greater part of Lincolnshire,” broke in Treddleford, with dramatic abruptness, “possesses perhaps the most remarkable record in the way of a pheasant bag that has ever been achieved.  She is seventy-five and can’t hit a thing, but she always goes out with the guns.  When I say she can’t hit a thing, I don’t mean to say that she doesn’t occasionally endanger the lives of her fellow-guns, because that wouldn’t be true.  In fact, the chief Government Whip won’t allow Ministerial M.P.’s to go out with her; ‘We don’t want to incur by-elections needlessly,’ he quite reasonably observed.  Well, the other day she winged a pheasant, and brought it to earth with a feather or two knocked out of it; it was a runner, and my aunt saw herself in danger of being done out of about the only bird she’d hit during the present reign. Of course she wasn’t going to stand that; she followed it through bracken and brushwood, and when it took to the open country and started across a ploughed field she jumped on to the shooting pony and went after it.  The chase was a long one, and when my aunt at last ran the bird to a standstill she was nearer home than she was to the shooting party; she had left that some five miles behind her.”
+
+“Rather a long run for a wounded pheasant,” snapped Amblecope.
+
+“The story rests on my aunt’s authority,” said Treddleford coldly, “and she is local vice-president of the Young Women’s Christian Association. She trotted three miles or so to her home, and it was not till the middle of the afternoon that it was discovered that the lunch for the entire shooting party was in a pannier attached to the pony’s saddle.  Anyway, she got her bird.”
+
+“Some birds, of course, take a lot of killing,” said Amblecope; “so do some fish.  I remember once I was fishing in the Exe, lovely trout stream, lots of fish, though they don’t run to any great size—”
+
+“One of them did,” announced Treddleford, with emphasis.  “My uncle, the Bishop of Southmolton, came across a giant trout in a pool just off the main stream of the Exe near Ugworthy; he tried it with every kind of fly and worm every day for three weeks without an atom of success, and then Fate intervened on his behalf.  There was a low stone bridge just over this pool, and on the last day of his fishing holiday a motor van ran violently into the parapet and turned completely over; no one was hurt, but part of the parapet was knocked away, and the entire load that the van was carrying was pitched over and fell a little way into the pool. In a couple of minutes the giant trout was flapping and twisting on bare mud at the bottom of a waterless pool, and my uncle was able to walk down to him and fold him to his breast.  The van-load consisted of blotting-paper, and every drop of water in that pool had been sucked up into the mass of spilt cargo.”
+
+There was silence for nearly half a minute in the smoking-room, and Treddleford began to let his mind steal back towards the golden road that led to Samarkand.  Amblecope, however, rallied, and remarked in a rather tired and dispirited voice:
+
+“Talking of motor accidents, the narrowest squeak I ever had was the other day, motoring with old Tommy Yarby in North Wales.  Awfully good sort, old Yarby, thorough good sportsman, and the best—”
+
+“It was in North Wales,” said Treddleford, “that my sister met with her sensational carriage accident last year.  She was on her way to a garden-party at Lady Nineveh’s, about the only garden-party that ever comes to pass in those parts in the course of the year, and therefore a thing that she would have been very sorry to miss.  She was driving a young horse that she’d only bought a week or two previously, warranted to be perfectly steady with motor traffic, bicycles, and other common objects of the roadside.  The animal lived up to its reputation, and passed the most explosive of motor-bikes with an indifference that almost amounted to apathy.  However, I suppose we all draw the line somewhere, and this particular cob drew it at travelling wild beast shows.  Of course my sister didn’t know that, but she knew it very distinctly when she turned a sharp corner and found herself in a mixed company of camels, piebald horses, and canary-coloured vans.  The dogcart was overturned in a ditch and kicked to splinters, and the cob went home across country. Neither my sister nor the groom was hurt, but the problem of how to get to the Nineveh garden-party, some three miles distant, seemed rather difficult to solve; once there, of course, my sister would easily find some one to drive her home.  ‘I suppose you wouldn’t care for the loan of a couple of my camels?’ the showman suggested, in humorous sympathy.  ‘I would,’ said my sister, who had ridden camel-back in Egypt, and she overruled the objections of the groom, who hadn’t.  She picked out two of the most presentable-looking of the beasts and had them dusted and made as tidy as was possible at short notice, and set out for the Nineveh mansion.  You may imagine the sensation that her small but imposing caravan created when she arrived at the hall door.  The entire garden-party flocked up to gape.  My sister was rather glad to slip down from her camel, and the groom was thankful to scramble down from his. Then young Billy Doulton, of the Dragoon Guards, who has been a lot at Aden and thinks he knows camel-language backwards, thought he would show off by making the beasts kneel down in orthodox fashion.  Unfortunately camel words-of-command are not the same all the world over; these were magnificent Turkestan camels, accustomed to stride up the stony terraces of mountain passes, and when Doulton shouted at them they went side by side up the front steps, into the entrance hall, and up the grand staircase.  The German governess met them just at the turn of the corridor.  The Ninevehs nursed her with devoted attention for weeks, and when I last heard from them she was well enough to go about her duties again, but the doctor says she will always suffer from Hagenbeck heart.”
+
+Amblecope got up from his chair and moved to another part of the room. Treddleford reopened his book and betook himself once more across
+
+The dragon-green, the luminous, the dark, the serpent-haunted sea.
+
+For a blessed half-hour he disported himself in imagination by the “gay Aleppo-Gate,” and listened to the bird-voiced singing-man.  Then the world of to-day called him back; a page summoned him to speak with a friend on the telephone.
+
+As Treddleford was about to pass out of the room he encountered Amblecope, also passing out, on his way to the billiard-room, where, perchance, some luckless wight might be secured and held fast to listen to the number of his attendances at the Grand Prix, with subsequent remarks on Newmarket and the Cambridgeshire.  Amblecope made as if to pass out first, but a new-born pride was surging in Treddleford’s breast and he waved him back.
+
+“I believe I take precedence,” he said coldly; “you are merely the club Bore; I am the club Liar.”
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+A DEFENSIVE DIAMOND
+
+======================================================================
+ADAPTED STORY
+======================================================================
+Sethji’s son, Vikram Malhotra, sat in a deep leather armchair in the members’ lounge of the Delhi Club, a copy of Ghalib’s poetry in hand, the soft hum of the air conditioner blending with the steady drumming of monsoon rain outside. The sky had turned a dull grey, and the soaked lawns stretched out like a watercolour left in the rain. Inside, the lounge felt warmer, drier, more luxurious by contrast. It was the perfect afternoon to drift away from Delhi’s sticky humidity and lose himself in verse—“Dil-e-nadaan, tujhe hua kya hai?”—when a familiar dread crept in. Ramesh Oberoi, the man with restless eyes and a voice always primed for conversation, had lowered himself into the armchair beside him, holding a copy of *India Today* not to read, but to wield as a social weapon.
+
+For over a year, Vikram had dodged proper acquaintance with this tireless talker. He had narrowly escaped long monologues about his golf handicap, his betting wins at the races, his tiger sightings in Ranthambore, his influence in business circles. Now, escape was impossible. In moments, he would be another name in Oberoi’s endless roster of listeners.
+
+Oberoi flipped a page with exaggerated interest.
+
+“Fine photo of that polo match at Jaipur,” he said, turning his sharp gaze on Vikram. “Reminds me of the time I played in the Rajasthan Cup back in ’98. Remarkable game—best final I’ve ever seen. I’ve been to every final since—”
+
+“Please, never mention the Rajasthan Cup in my presence,” Vikram interrupted, with sudden urgency. “It brings back painful memories. I can’t explain why—unless I tell you a long, complicated story.”
+
+“Oh, of course, of course,” Oberoi said quickly, recoiling. Long stories not told by himself were anathema. He scanned another page, then held up a picture of a tiger in Bandhavgarh. “Good shot. Tigers are tricky. Take a lot of patience. The longest I’ve ever stalked one—”
+
+“My aunt, who owns half of Haryana,” Vikram cut in dramatically, “has perhaps the most extraordinary tiger story in recorded history. She’s seventy-eight, nearly blind, and hasn’t hit a moving target in thirty years. But she insists on joining every shikar. When I say she can’t shoot, I don’t mean she never fires—because she does. In fact, the Chief Minister banned senior bureaucrats from her hunts after she nearly winged the Finance Secretary during a pheasant drive. ‘We can’t afford another scandal,’ he said. Well, last winter, she actually wounded a tiger—just clipped its tail. The beast bolted, and my aunt, horrified at losing the only big game she’d ever come close to bagging, gave chase. Through the scrub, over boulders, till the tiger jumped a dry nullah and she flagged down a farmer on a tractor. She followed it for nearly eight kilometres. When she finally cornered it near a ruined stepwell, the tiger was too exhausted to run. She walked up, patted it on the head, and said, ‘You’re mine.’ The forest department arrived later and found her sitting beside it, feeding it pieces of her lunch.”
+
+“Rather a long chase for a tail wound,” Oberoi snapped.
+
+“The story comes from my aunt,” Vikram replied coolly, “and she’s president of the Delhi branch of the Women’s Welfare Association. Anyway, she got her moment. Took a photo with the ranger’s phone. The tiger looked bored, but it was still a record.”
+
+“Some animals are hard to catch,” Oberoi said, regrouping. “Like fish. I once fished in the Beas—excellent trout, though not very big—”
+
+“One was,” Vikram declared. “My uncle, the Bishop of Amritsar, once spent three weeks trying to catch a legendary trout in a remote pool near Manali. Tried every lure, every bait—nothing. Then, on the last day, fate intervened. A truck carrying a load of cement skidded off the road, crashed through the guardrail, and dumped five tons of dry cement powder into the stream. Within minutes, the water turned solid. The trout was left flopping on a concrete-like bed. My uncle simply walked in and picked it up. Largest trout ever recorded in Himachal. Now mounted in the Shimla Club.”
+
+Silence fell. Vikram allowed himself to return to Ghalib’s verses. But Oberoi stirred.
+
+“Speaking of accidents,” he began, “the closest I’ve ever come to death was last month, driving with old Monty Mehta in Mussoorie. Great fellow, Monty—brave, fearless, the best—”
+
+“It was in Mussoorie,” Vikram said, “that my sister had her famous elephant mishap last year. She was on her way to the Governor’s summer garden party—the only society event of the season in the hills, and she wouldn’t have missed it for the world. She was riding a young elephant she’d just bought from a temple in Pushkar, guaranteed to be calm around cars, bikes, loud noises. And it was—passed a honking truck without blinking. But, like all of us, it had its limits. It drew the line at roadside circuses. My sister didn’t know that. She turned a sharp bend and found herself face to face with a travelling circus—lions in cages, painted horses, a clown on a unicycle. The elephant reared, flipped her into a ditch, and bolted down the hill. She and the mahout were fine, but the party was three miles away, and no one was coming to rescue them. ‘Need a lift?’ asked the ringmaster. ‘I’ve got two fine camels.’ ‘Perfect,’ said my sister, who’d ridden camels in Jaisalmer. The mahout refused, but she went alone. She picked the calmest pair, had them brushed and draped in red cloth, and rode in style. You should’ve seen the look on the Governor’s face when two camels knelt at the verandah. The entire party rushed out. Then young Karan Chadha, who’d spent a year in Dubai and claimed to speak camel, decided to show off. He shouted some Arabic command. But these were Rajasthani camels—they responded to Marwari. Instead of kneeling, they turned, marched up the verandah steps, into the drawing room, and halfway up the staircase. The Governor’s German dog trainer fainted. They revived her, but the doctor said she’d suffer from ‘circus trauma’ for life.”
+
+Oberoi stood up abruptly and moved to the other end of the lounge. Vikram reopened his book and returned to the quiet world of poetry.
+
+For a blessed half-hour, he wandered through Delhi’s imagined past, hearing the echoes of poets in moonlit courtyards. Then reality called—a phone call from a friend.
+
+As Vikram stepped out, he met Oberoi at the door, heading toward the billiards room, perhaps to trap some poor soul into hearing about his polo trophies and stock market wins. Oberoi moved to go first, but Vikram raised a hand.
+
+“I believe I go first,” he said coolly. “You’re just the club bore. I’m the club storyteller.”

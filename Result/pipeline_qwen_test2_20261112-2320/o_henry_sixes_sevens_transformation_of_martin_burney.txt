@@ -1,0 +1,76 @@
+STORY: o_henry_sixes_sevens_transformation_of_martin_burney
+
+== SKELETON ==
+CHARACTERS:
+- Martin Burney (C1): a laborer who becomes desperate without tobacco; employer of Dennis Corrigan. Arc: transforms from a discontented but passive worker into someone who rejects violence and regains his sense of morality through a small personal comfort
+- Dennis Corrigan (C2): the harsh contractor who controls the workers' supplies and debts; employer of Martin Burney
+- Tony (C3): a kitchen worker who resents the contractor; employer of Dennis Corrigan. Arc: attempts to recruit an ally for revenge but is rejected and flees
+EVENTS:
+- E1 [o_henry_sixes_sevens_transformation_of_martin_burney_01] Workers labor hard on a construction project near a river, enduring difficult conditions.
+- E2 [o_henry_sixes_sevens_transformation_of_martin_burney_01] Martin Burney struggles with the physical demands of the work and relies heavily on tobacco for comfort. (because of E1)
+- E3 [o_henry_sixes_sevens_transformation_of_martin_burney_02] Burney falls deeper into debt and becomes dependent on credit for tobacco. (because of E2)
+- E4 [o_henry_sixes_sevens_transformation_of_martin_burney_02] Corrigan cuts off Burney's credit for tobacco, telling him to pay or leave. (because of E3)
+- E5 [o_henry_sixes_sevens_transformation_of_martin_burney_03] Burney suffers without tobacco and begins scavenging for scraps. (because of E4)
+- E6 [o_henry_sixes_sevens_transformation_of_martin_burney_03] Burney grows increasingly desperate and resentful toward Corrigan. (because of E5)
+- E7 [o_henry_sixes_sevens_transformation_of_martin_burney_04] A man informs the workers of new job opportunities elsewhere. (because of E6)
+- E8 [o_henry_sixes_sevens_transformation_of_martin_burney_04] Burney considers leaving but wants to get revenge on Corrigan first. (because of E7)
+- E9 [o_henry_sixes_sevens_transformation_of_martin_burney_04] Tony approaches Burney and discovers they both hate Corrigan. (because of E8)
+- E10 [o_henry_sixes_sevens_transformation_of_martin_burney_05] Tony proposes a plan to sabotage the boat while Corrigan sleeps. (because of E9)
+- E11 [o_henry_sixes_sevens_transformation_of_martin_burney_05] Burney agrees to the plan and waits with Tony for the right moment. (because of E10)
+- E12 [o_henry_sixes_sevens_transformation_of_martin_burney_06] Tony offers Burney a cigar while they wait. (because of E11)
+- E13 [o_henry_sixes_sevens_transformation_of_martin_burney_06] Burney smokes the cigar and experiences deep relief and calm. (because of E12)
+- E14 [o_henry_sixes_sevens_transformation_of_martin_burney_06] Burney changes his mind about the sabotage and rejects the plan. (because of E13)
+- E15 [o_henry_sixes_sevens_transformation_of_martin_burney_06] Burney attacks Tony, accusing him of trying to corrupt him. (because of E14)
+- E16 [o_henry_sixes_sevens_transformation_of_martin_burney_06] Tony flees in fear, abandoning the plot. (because of E15)
+- E17 [o_henry_sixes_sevens_transformation_of_martin_burney_06] Burney walks away toward a new job, content once more. (because of E16)
+CONFLICT: A desperate worker is pushed to consider violence against his harsh employer after being denied a basic comfort, but must choose between revenge and his own morality.
+RESOLUTION: The worker rejects the plan for revenge after regaining a sense of inner peace through a small act of kindness, choosing to leave peacefully instead.
+THEME: Small comforts can restore a person's sense of right and wrong, even in extreme hardship.
+TONE: Ironical and reflective, with a touch of dark humor and human resilience.
+
+== CSIs (21) ==
+scene | span | category | foreignness
+01 | Sir Walter | names | 2
+01 | Speedway | material_culture | 3
+01 | Harlem River | names | 2
+01 | grub-boat | material_culture | 3
+01 | Dennis Corrigan | names | 2
+01 | Martin Burney | names | 2
+01 | little green island | names | 3
+01 | mosquitoes | ecology | 1
+01 | reeking pipes | material_culture | 2
+02 | tobacco | material_culture | 2
+02 | pine counter | material_culture | 3
+03 | dudheen | material_culture | 3
+03 | Jordan | festivals_rituals | 2
+04 | Bronx Park | names | 3
+04 | Tony | names | 2
+04 | Dago | offensive | 3
+04 | Gabriel | festivals_rituals | 2
+05 | bunk | material_culture | 2
+05 | autocrat | social_norms | 2
+05 | cigar | material_culture | 2
+06 | punkin-coloured | offensive | 3
+
+== PLAN ==
+- Sir Walter (Sir Walter) -> Chandu Lal [localization]
+- Speedway (Speedway) -> Ghats of Varanasi [localization]
+- Harlem River (Harlem River) -> Ganga River [localization]
+- grub-boat (grub-boat) -> floating tea stall [localization]
+- Dennis Corrigan (Dennis Corrigan) -> Ramesh Thakur [localization]
+- Martin Burney (Martin Burney) -> Ramu Kewat [localization]
+- little green island (little green island) -> riverfront construction site [transformation]
+- mosquitoes: keep
+- pipes (reeking pipes) -> hookah [localization]
+- tobacco (tobacco) -> gutka and hookah [localization]
+- pine counter (pine counter) -> wooden supply counter [localization]
+- dudheen (dudheen) -> dhoti [localization]
+- Jordan: leave out
+- Bronx Park: leave out
+- Tony (Tony) -> Bhola [localization]
+- Dago: leave out
+- Gabriel: leave out
+- bunk (bunk) -> charpai [localization]
+- autocrat: keep
+- cigar (cigar) -> beedi [localization]
+- punkin-coloured: leave out

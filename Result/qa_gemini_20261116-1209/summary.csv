@@ -1,0 +1,6 @@
+system,stories,kept,changed,missing
+zero_shot,20,0.96,0.035,0.005
+few_shot,20,0.94,0.06,0.0
+few_shot_rules,20,0.88,0.115,0.005
+pipeline,12,0.908,0.083,0.008
+pipeline_critic,2,0.85,0.1,0.05

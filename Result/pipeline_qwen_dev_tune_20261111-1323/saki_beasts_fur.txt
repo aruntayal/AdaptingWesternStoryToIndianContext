@@ -1,0 +1,87 @@
+STORY: saki_beasts_fur
+
+== SKELETON ==
+CHARACTERS:
+- Suzanne (C1): a young woman expecting a birthday gift from a wealthy relative; friend of Eleanor; cousin of Bertram. Arc: She begins hopeful and calculating about receiving a valuable gift, but ends disappointed and resentful when her plan fails and her friend receives the gift she wanted.
+- Eleanor (C2): Suzanne's friend; friend of Suzanne; acquaintance of Bertram. Arc: She pretends to help her friend but secretly manipulates the situation to benefit herself, ultimately succeeding in receiving the desired gift and gaining an advantage in their friendship.
+- Bertram (C3): a wealthy relative; cousin of Suzanne; acquaintance of Eleanor
+EVENTS:
+- E1 [saki_beasts_fur_01] Suzanne expresses anxiety about what to ask for as a birthday present from her wealthy cousin Bertram.
+- E2 [saki_beasts_fur_01] Suzanne reveals she wants furs but worries Bertram might not understand their value or choose well. (because of E1)
+- E3 [saki_beasts_fur_02] Eleanor warns that wealthy people often give cheap gifts that look expensive. (because of E2)
+- E4 [saki_beasts_fur_03] Suzanne and Eleanor devise a plan to meet Bertram near a shop and guide him into the fur department. (because of E3)
+- E5 [saki_beasts_fur_03] They agree to meet the next day to carry out the plan at the time Bertram usually walks past the shop. (because of E4)
+- E6 [saki_beasts_fur_04] Eleanor asks Suzanne to take her place in a card game that evening so she can talk to someone else. (because of E5)
+- E7 [saki_beasts_fur_04] Suzanne refuses the request, saying she dislikes the game and the players. (because of E6)
+- E8 [saki_beasts_fur_04] Bertram arrives and greets the two women, then agrees to enter the shop with them. (because of E5)
+- E9 [saki_beasts_fur_05] While Suzanne is distracted, Eleanor tells Bertram that Suzanne would like a fan for her birthday. (because of E8)
+- E10 [saki_beasts_fur_05] Eleanor shares a personal story about wanting a silver-fox stole that she never received, hinting at her own desire. (because of E9)
+- E11 [saki_beasts_fur_05] Eleanor directs Bertram to the fan counter, suggesting he buy one for Suzanne. (because of E10)
+- E12 [saki_beasts_fur_06] Suzanne realizes she has lost Bertram and cannot guide him to the furs. (because of E11)
+- E13 [saki_beasts_fur_06] The women fail to find Bertram and abandon their search, ending the plan in failure. (because of E12)
+- E14 [saki_beasts_fur_06] Suzanne later calls Eleanor to complain that Bertram gave her a fan, not furs. (because of E13)
+- E15 [saki_beasts_fur_06] Eleanor reveals that Bertram gave her a valuable gift, implying it was the fur she wanted. (because of E14)
+- E16 [saki_beasts_fur_06] Suzanne realizes Bertram must have asked Eleanor where she lived, suggesting he sought her out after the shop. (because of E15)
+- E17 [saki_beasts_fur_06] A rift forms between Suzanne and Eleanor due to jealousy and betrayal. (because of E15, E16)
+CONFLICT: Suzanne wants to receive an expensive fur from her wealthy cousin, but her friend Eleanor secretly undermines her plan to get a valuable gift for herself.
+RESOLUTION: Eleanor successfully manipulates the situation so that Bertram gives her the valuable gift while Suzanne receives a much less desirable item, leading to a breakdown in their friendship.
+THEME: Appearances of friendship can mask self-interest, and unmet desires can reveal hidden envy and manipulation.
+TONE: Ironic and subtly critical, with a dry undercurrent of humor about human vanity and deception.
+
+== CSIs (27) ==
+scene | span | category | foreignness
+01 | Kensington | names | 2
+01 | thirty-six shillings | currency_units | 3
+01 | thirty-six pounds | currency_units | 3
+01 | a bunch of violets | material_culture | 2
+02 | Davos | names | 2
+02 | travelling line | material_culture | 2
+02 | dressing-bag | material_culture | 2
+02 | gold-mounted fittings | material_culture | 2
+02 | Baedeker’s Switzerland | material_culture | 3
+02 | Skiing without Tears | material_culture | 3
+02 | Commandments | institutions | 2
+03 | Goliath and Mastodon’s | names | 3
+03 | his club | social_culture | 2
+03 | twenty to three | currency_units | 2
+04 | bridge | social_culture | 2
+04 | three-pence a hundred | currency_units | 3
+04 | Adela | names | 1
+04 | aunts | social_norms | 1
+04 | Harry Scarisbrooke | names | 2
+04 | nine-fifteen | currency_units | 2
+04 | plate-glass doors | material_culture | 2
+05 | silver-fox stole | material_culture | 3
+05 | legacy | institutions | 2
+05 | fan counter | material_culture | 2
+06 | telephone | material_culture | 1
+06 | photograph frame | material_culture | 1
+06 | ’phone | material_culture | 1
+
+== PLAN ==
+- Kensington: leave out
+- shilling (thirty-six shillings) -> rupees [localization]
+- pound (thirty-six pounds) -> thousands of rupees [localization]
+- violets (a bunch of violets) -> gajra of mogra flowers [localization]
+- Davos (Davos) -> Mussoorie [localization]
+- travelling line (travelling line) -> railway luggage rack [localization]
+- dressing-bag (dressing-bag) -> potli bag with mirror work [localization]
+- gold-mounted fittings (gold-mounted fittings) -> brass bangles with gold polish [localization]
+- Baedeker’s Switzerland (Baedeker’s Switzerland) -> guidebook to Mussoorie [localization]
+- Skiing without Tears (Skiing without Tears) -> book on classical music [localization]
+- Commandments (Commandments) -> family values [transformation]
+- Goliath and Mastodon’s (Goliath and Mastodon’s) -> Kanpur Leather Market [localization]
+- gentlemen's club (his club) -> business club in Civil Lines [localization]
+- twenty to three (twenty to three) -> nearly three o'clock [globalization]
+- bridge (bridge) -> rummy card game [localization]
+- pence (three-pence a hundred) -> rupees [localization]
+- Adela (Adela) -> Anjali [localization]
+- aunts: keep
+- Harry Scarisbrooke (Harry Scarisbrooke) -> Arvind Sethji [localization]
+- nine-fifteen (nine-fifteen) -> nine fifteen [globalization]
+- plate-glass doors (plate-glass doors) -> glass storefronts [localization]
+- silver-fox stole (silver-fox stole) -> zari-embroidered shawl [localization]
+- legacy: keep
+- fan counter (fan counter) -> hand-fan display [localization]
+- telephone: keep
+- photograph frame (photograph frame) -> wooden frame with Aipan design [localization]

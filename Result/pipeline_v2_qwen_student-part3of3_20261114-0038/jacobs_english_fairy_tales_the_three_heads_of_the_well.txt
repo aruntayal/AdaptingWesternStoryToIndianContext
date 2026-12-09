@@ -1,0 +1,116 @@
+STORY: jacobs_english_fairy_tales_the_three_heads_of_the_well
+
+== SKELETON ==
+CHARACTERS:
+- the king's daughter (C1): the beautiful and kind princess, daughter of the king; father of the king; stepmother of the queen; stepsister of the hump-backed princess; husband of the young king. Arc: transforms from a rejected daughter to a beloved queen through kindness and humility
+- the king (C2): ruler of Colchester, father of the princess; daughter of the king's daughter; wife of the queen. Arc: learns the truth of his daughter's worth and regrets his earlier neglect
+- the queen (C3): the king's new wife, mother of the hump-backed princess; wife of the king; daughter of the hump-backed princess; stepmother of the king's daughter. Arc: consumed by envy and pride, ends in self-destruction
+- the hump-backed princess (C4): the envious and ill-natured stepsister; mother of the queen; stepsister of the king's daughter; husband of the cobbler. Arc: seeks fortune out of envy, suffers punishment for cruelty, is humbled and married beneath her station
+- the young king (C5): a powerful prince who marries the king's daughter; husband of the king's daughter. Arc: discovers the truth of his wife's origins and honors her family
+- the cobbler (C6): a poor shoemaker who marries the hump-backed princess; husband of the hump-backed princess. Arc: acts with charity and gains an unexpected wife and reward
+- the old man (C7): a mysterious figure at the cave
+EVENTS:
+- E1 [jacobs_english_fairy_tales_the_three_heads_of_the_well_01] the king marries a hump-backed woman for her wealth, bringing her and her daughter to court
+- E2 [jacobs_english_fairy_tales_the_three_heads_of_the_well_01] the stepmother and stepsister turn the king against his daughter with false reports (because of E1)
+- E3 [jacobs_english_fairy_tales_the_three_heads_of_the_well_01] the king's daughter asks her father to let her seek her fortune, and he agrees (because of E2)
+- E4 [jacobs_english_fairy_tales_the_three_heads_of_the_well_01] the stepmother gives the king's daughter a meager provision of bread, cheese, and beer (because of E3)
+- E5 [jacobs_english_fairy_tales_the_three_heads_of_the_well_02] the king's daughter shares her food with an old man who gives her a magic wand (because of E4)
+- E6 [jacobs_english_fairy_tales_the_three_heads_of_the_well_02] the king's daughter uses the wand to pass through a thorny hedge (because of E5)
+- E7 [jacobs_english_fairy_tales_the_three_heads_of_the_well_02] the king's daughter washes, combs, and lays down three golden heads that rise from a well (because of E6)
+- E8 [jacobs_english_fairy_tales_the_three_heads_of_the_well_03] the three golden heads grant the king's daughter beauty, a sweet voice, and the fate to become queen (because of E7)
+- E9 [jacobs_english_fairy_tales_the_three_heads_of_the_well_03] a young king sees the king's daughter, falls in love with her beauty and voice, and marries her (because of E8)
+- E10 [jacobs_english_fairy_tales_the_three_heads_of_the_well_03] the young king reveals to the king of Colchester how his daughter came to be queen (because of E9)
+- E11 [jacobs_english_fairy_tales_the_three_heads_of_the_well_03] the king meets his daughter again during a royal visit and learns the truth of her good fortune (because of E10)
+- E12 [jacobs_english_fairy_tales_the_three_heads_of_the_well_04] the hump-backed princess sets out to seek her fortune after seeing her stepsister's success (because of E11)
+- E13 [jacobs_english_fairy_tales_the_three_heads_of_the_well_04] the hump-backed princess refuses to share her food with the old man, who curses her (because of E12)
+- E14 [jacobs_english_fairy_tales_the_three_heads_of_the_well_04] the hump-backed princess struggles through the hedge and arrives at the well covered in blood (because of E13)
+- E15 [jacobs_english_fairy_tales_the_three_heads_of_the_well_04] the hump-backed princess attacks the three golden heads when they ask to be washed and combed (because of E14)
+- E16 [jacobs_english_fairy_tales_the_three_heads_of_the_well_04] the three golden heads curse the hump-backed princess with leprosy, a harsh voice, and marriage to a cobbler (because of E15)
+- E17 [jacobs_english_fairy_tales_the_three_heads_of_the_well_05] the cobbler offers to cure the hump-backed princess in exchange for her promise to marry him (because of E16)
+- E18 [jacobs_english_fairy_tales_the_three_heads_of_the_well_05] the hump-backed princess agrees to marry the cobbler, who then cures her (because of E17)
+- E19 [jacobs_english_fairy_tales_the_three_heads_of_the_well_05] the stepmother hangs herself upon learning her daughter married a cobbler (because of E18)
+- E20 [jacobs_english_fairy_tales_the_three_heads_of_the_well_05] the king gives the cobbler money to leave court and live in a remote part of the kingdom (because of E19)
+CONFLICT: A kind princess and her envious stepsister both seek fortune, but their fates diverge based on their treatment of others and willingness to show kindness.
+RESOLUTION: The kind princess becomes queen through virtue, while the cruel stepsister is punished and married beneath her station, and her mother dies in shame.
+THEME: Moral character determines destiny: kindness and humility are rewarded, while pride and cruelty lead to downfall.
+TONE: Moralistic and folkloric, with a tone of justice and poetic retribution.
+
+== CSIs (37) ==
+scene | span | category | foreignness
+01 | Arthur | names | 2
+01 | Knights of the Round Table | institutions | 3
+01 | England | names | 1
+01 | Colchester | names | 3
+01 | nobility and gentry | social_culture | 3
+01 | marriage rites | festivals_rituals | 2
+01 | brown bread | material_culture | 2
+01 | hard cheese | material_culture | 2
+01 | bottle of beer | material_culture | 2
+01 | groves | ecology | 2
+01 | Good morrow | gestures_habits | 3
+02 | aged father | gestures_habits | 2
+02 | small beer | material_culture | 3
+02 | provisions | material_culture | 2
+02 | wand | material_culture | 2
+02 | hedge | ecology | 2
+02 | primrose bank | ecology | 3
+03 | king hunting in the park | social_culture | 3
+03 | nobles | social_culture | 3
+03 | chariots | material_culture | 2
+03 | rich gems of gold | material_culture | 1
+03 | club-footed | social_norms | 2
+03 | dowry | social_norms | 1
+04 | Malaga sack | material_culture | 3
+04 | old man | names | 1
+04 | Evil fortune attend ye | slang_idiom | 3
+04 | thorns ran into her flesh | ecology | 2
+05 | leprosy | taboo | 2
+05 | corn-crake | ecology | 3
+05 | country cobbler | social_culture | 2
+05 | market-day | social_culture | 2
+05 | old hermit | names | 1
+05 | box of ointment | material_culture | 2
+05 | bottle of spirits | material_culture | 2
+05 | hanged herself | taboo | 2
+05 | a hundred pounds | currency_units | 2
+05 | remote part of the kingdom | institutions | 2
+
+== PLAN ==
+- Arthur: leave out
+- Knights of the Round Table: leave out
+- England (England) -> the eastern plains beyond the Vindhyas [localization] (job: distant foreign land to set the original kingdom)
+- Colchester (Colchester) -> Karkhandar Nagar [localization] (job: name of the king's capital city)
+- nobility and gentry (nobility and gentry) -> zamindars and village elders [transformation] (job: court attendants showing royal status)
+- marriage rites (marriage rites) -> wedding rituals with sindoor and pheras [localization] (job: formal ceremony marking the queen's arrival)
+- brown bread (brown bread) -> roti made from coarse atta [localization] (job: meager food given as stingy provision)
+- hard cheese (hard cheese) -> dried paneer [localization] (job: dry, unappetizing food in the provision)
+- beer (bottle of beer) -> lassi [localization] (job: common drink in the provision bag)
+- groves: keep
+- Good morrow (Good morrow) -> Namaste, elder [localization] (job: greeting showing politeness and age difference)
+- aged father (aged father) -> Baba [localization] (job: term of respect to the old man)
+- small beer (small beer) -> lassi [localization] (job: modest drink offered to the old man)
+- provisions (provisions) -> food from her bag [localization] (job: food shared with the old man)
+- wand (wand) -> ringaal bamboo stick [localization] (job: magic object that opens the thorny hedge)
+- hedge (hedge) -> kansi thicket [localization] (job: barrier that blocks the path)
+- primrose bank (primrose bank) -> bed of marigold flowers [localization] (job: soft place to lay the golden head)
+- king hunting in the park (king hunting in the park) -> king inspecting his fields on horseback [transformation] (job: royal activity showing the young king's presence)
+- nobles (nobles) -> village headmen and guards [transformation] (job: attendants of the young king)
+- chariots (chariots) -> ornate bullock carts [localization] (job: royal transport for visiting the father)
+- gems of gold (rich gems of gold) -> gold embroidery and mirrors [localization] (job: display of wealth on the royal cart)
+- club-footed (club-footed) -> hump-backed [localization] (job: physical flaw showing stepsister's deformity)
+- dowry (dowry) -> dowry of fine saris and silver [localization] (job: gift from father at marriage)
+- Malaga sack (Malaga sack) -> sweet sharbat in a brass bottle [localization] (job: luxurious drink in stepsister's provision)
+- old man (old man) -> sanyasi [localization] (job: mystical figure who tests kindness)
+- Evil fortune attend ye (Evil fortune attend ye) -> May misfortune follow your pride [localization] (job: curse spoken by the old man)
+- thorny hedge injury (thorns ran into her flesh) -> thorns tear her clothes and skin [localization] (job: punishment for unkindness and greed)
+- leprosy (leprosy) -> terrible skin sores [transformation] (job: curse of disfigurement)
+- corn-crake (corn-crake) -> voice like a crow's caw [localization] (job: harsh voice simile)
+- cobbler (country cobbler) -> chamar cobbler [localization] (job: low-status husband for the cursed stepsister)
+- market-day (market-day) -> weekly haat [localization] (job: public place where people react to her curse)
+- old hermit (old hermit) -> wandering sadhu [localization] (job: source of healing through good deed)
+- ointment (box of ointment) -> herbal balm [localization] (job: healing item for skin sores)
+- spirits (bottle of spirits) -> medicated syrup [localization] (job: remedy for harsh voice)
+- suicide (hanged herself) -> dies of shock and grief [transformation] (job: mother's death in shame)
+- pound (a hundred pounds) -> one hundred silver rupees [localization] (job: sum of money given to cobbler)
+- kingdom (remote part of the kingdom) -> a distant village near the river Ken [localization] (job: remote place to exile the couple)
+- Court (Court) -> haveli [localization] (job: royal residence and center of power)

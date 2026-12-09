@@ -1,0 +1,61 @@
+STORY: grimm_rapunzel
+
+== SKELETON ==
+CHARACTERS:
+- Rapunzel (C1): the beautiful child who is taken by the enchantress; mother of C2; father of C3; lover and later husband of C4. Arc: grows from an isolated and obedient child into a courageous woman who escapes captivity and reunites with her lover, becoming independent and resilient through suffering
+- C2 (C2): the woman who longs for rampion; spouse of C3; mother of Rapunzel
+- C3 (C3): the man who steals rampion; spouse of C2; father of Rapunzel
+- C4 (C4): the king's son; lover and later husband of Rapunzel. Arc: transforms from a curious listener to a devoted lover who endures blindness and hardship, ultimately regaining sight and happiness through love and perseverance
+- C5 (C5): the enchantress. Arc: begins as a powerful captor who controls Rapunzel, but becomes vengeful and cruel when betrayed, ultimately losing control over Rapunzel and failing to prevent her happiness
+EVENTS:
+- E1 [grimm_rapunzel_01] A woman sees a plant in a walled garden and longs for it so intensely that she becomes ill.
+- E2 [grimm_rapunzel_01] The woman's husband climbs into the garden at night to steal the plant for her. (because of E1)
+- E3 [grimm_rapunzel_01] The enchantress catches the man stealing and confronts him. (because of E2)
+- E4 [grimm_rapunzel_02] The enchantress agrees to spare the man if he gives her their unborn child. (because of E3)
+- E5 [grimm_rapunzel_02] The woman gives birth, and the enchantress takes the child and names her Rapunzel. (because of E4)
+- E6 [grimm_rapunzel_02] When Rapunzel turns twelve, the enchantress locks her in a tower with no door or stairs. (because of E5)
+- E7 [grimm_rapunzel_02] Rapunzel grows long hair, which the enchantress uses to climb up by calling her to let it down. (because of E6)
+- E8 [grimm_rapunzel_02] A king's son hears Rapunzel singing and becomes captivated by her voice. (because of E7)
+- E9 [grimm_rapunzel_03] The king's son observes how the enchantress uses Rapunzel's hair to enter the tower. (because of E8)
+- E10 [grimm_rapunzel_03] The king's son imitates the enchantress's call and climbs up Rapunzel's hair. (because of E9)
+- E11 [grimm_rapunzel_04] Rapunzel and the king's son fall in love and plan to escape together by weaving a ladder. (because of E10)
+- E12 [grimm_rapunzel_04] Rapunzel accidentally reveals the king's visits by comparing the weight of those who climb. (because of E11)
+- E13 [grimm_rapunzel_04] In anger, the enchantress cuts off Rapunzel's hair and banishes her to a desert. (because of E12)
+- E14 [grimm_rapunzel_05] The enchantress uses the cut hair to trick the king's son into climbing up. (because of E13)
+- E15 [grimm_rapunzel_05] The king's son finds the enchantress instead of Rapunzel and leaps from the tower in despair, blinding himself on thorns. (because of E14)
+- E16 [grimm_rapunzel_05] The king's son wanders blind in the forest for years, surviving on roots and berries. (because of E15)
+- E17 [grimm_rapunzel_05] Rapunzel gives birth to twins while living in the desert. (because of E13)
+- E18 [grimm_rapunzel_05] The king's son hears Rapunzel's voice in the desert and finds her. (because of E16, E17)
+- E19 [grimm_rapunzel_05] Rapunzel's tears restore the king's son's sight. (because of E18)
+- E20 [grimm_rapunzel_05] The couple returns to the kingdom and lives happily together. (because of E19)
+CONFLICT: A young woman is held captive by a powerful figure who seeks to control her life, but she desires freedom and love, leading to a series of deceptions and escapes that test her and her lover's endurance.
+RESOLUTION: After enduring separation, loss, and suffering, the lovers reunite, overcome their physical and emotional wounds, and find a lasting happiness together.
+THEME: Love and perseverance can overcome isolation, oppression, and hardship.
+TONE: Fairy tale with elements of wonder, danger, sorrow, and eventual hope.
+
+== CSIs (12) ==
+scene | span | category | foreignness
+01 | rampion | material_culture | 3
+01 | rapunzel | material_culture | 3
+01 | enchantress | institutions | 2
+02 | Rapunzel, Rapunzel, Let down your hair to me | slang_idiom | 2
+02 | twenty ells | currency_units | 3
+02 | king’s son | names | 2
+03 | Rapunzel, Rapunzel, Let down your hair to me | slang_idiom | 2
+04 | Dame Gothel | names | 3
+04 | skein of silk | material_culture | 2
+05 | twins to which she had given birth | taboo | 2
+05 | a boy and a girl | social_norms | 2
+05 | kingdom | institutions | 2
+
+== PLAN ==
+- rampion (rampion; rapunzel) -> lauki (bottle gourd) flowers [localization]
+- enchantress: keep
+- magic hair summoning (Rapunzel, Rapunzel, Let down your hair to me) -> Rapunzel, apni jū̃h dō, dākinī bolī (Rapunzel, give your braid, the dākinī says) [transformation]
+- ell (twenty ells) -> gaz [localization]
+- king’s son (king’s son) -> rājā kā betā [localization]
+- Dame Gothel (Dame Gothel) -> Dākinī Mā [localization]
+- skein of silk (skein of silk) -> tussar silk yarn [localization]
+- unmarried motherhood (twins to which she had given birth) -> twins born after secret wedding [transformation]
+- twin birth mention: keep
+- kingdom (kingdom) -> rājya [localization]

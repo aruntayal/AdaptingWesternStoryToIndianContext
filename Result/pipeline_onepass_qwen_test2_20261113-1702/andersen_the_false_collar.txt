@@ -1,0 +1,70 @@
+STORY: andersen_the_false_collar
+
+== SKELETON ==
+CHARACTERS:
+- C1 (C1): the false collar. Arc: begins as a boastful object believing in its own nobility; ends humbled and exposed as a liar, transformed into paper bearing its own story
+- C2 (C2): the garter
+- C3 (C3): the box-iron
+- C4 (C4): the scissors
+- C5 (C5): the hair-comb; betrothed to of C6
+- C6 (C6): the boot-jack; betrothed to of C5
+EVENTS:
+- E1 [andersen_the_false_collar_01] the false collar speaks to the garter during the family harvest feast, flattering her and falsely claiming to own a boot-jack and a hair-comb.
+- E2 [andersen_the_false_collar_01] the garter refuses to speak further and rebuffs the false collar's advances. (because of E1)
+- E3 [andersen_the_false_collar_02] the false collar is starched and laid out, where it flatters the box-iron by calling her a widow and offering his hand in marriage. (because of E1)
+- E4 [andersen_the_false_collar_02] the box-iron insults the false collar as a rag and presses over it with pride. (because of E3)
+- E5 [andersen_the_false_collar_02] the scissors cut the false collar's edge in anger after it flatters them and boasts of owning a boot-jack and a hair-comb. (because of E3)
+- E6 [andersen_the_false_collar_02] the false collar asks the hair-comb about her teeth and learns she is already betrothed to the boot-jack. (because of E5)
+- E7 [andersen_the_false_collar_02] the false collar despairs at having no one left to court. (because of E6)
+- E8 [andersen_the_false_collar_03] the false collar ends up in the rag chest and continues to boast about false loves and events that never happened. (because of E7)
+- E9 [andersen_the_false_collar_03] all the rags are turned into white paper, and the false collar becomes the paper on which its own story is printed. (because of E8)
+CONFLICT: the false collar's pride and lies about its status and romantic history clash with reality, leading to repeated rejection and eventual exposure.
+RESOLUTION: the false collar is transformed into paper and forced to bear the printed truth of its own falsehoods for all to read.
+THEME: boasting and self-deception lead to public humiliation and the inescapable exposure of truth.
+TONE: satirical and moralizing, with a tone of ironic detachment
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | gentleman | social_norms | 2
+01 | moveables | material_culture | 3
+01 | boot-jack | material_culture | 3
+01 | hair-comb | material_culture | 2
+01 | false collars | material_culture | 3
+01 | garter | material_culture | 3
+01 | girdle | material_culture | 3
+02 | washing-tub | material_culture | 2
+02 | starched | material_culture | 3
+02 | ironing-blanket | material_culture | 3
+02 | box-iron | material_culture | 3
+02 | steam-engine | material_culture | 2
+02 | railroad | material_culture | 2
+02 | waggons | material_culture | 2
+02 | scissors | material_culture | 2
+02 | baroness | institutions | 3
+02 | barony | institutions | 3
+03 | rag chest | material_culture | 3
+03 | paper mill | material_culture | 2
+03 | white paper | material_culture | 2
+
+== PLAN ==
+- gentleman (gentleman) -> master weaver [localization] (job: owns few possessions but values fine collars)
+- moveables (moveables) -> possessions [transformation] (job: indicates poverty despite pride in appearance)
+- boot-jack (boot-jack) -> chappal stand [localization] (job: owned item, part of false boast)
+- hair-comb (hair-comb) -> kanghi [localization] (job: owned item, betrothed to boot-jack)
+- false collar (false collars) -> starched dhoti border [localization] (job: boasts of ownership and status, central character)
+- garter (garter) -> gamchha [localization] (job: object of flirtation, rejects collar's advances)
+- girdle (girdle) -> waist thread [localization] (job: misidentified object in flirtation)
+- washing-tub (washing-tub) -> kund [localization] (job: location of first encounter)
+- starching clothes (starched) -> rice-water starch [localization] (job: prepares collar for pride and display)
+- ironing-blanket (ironing-blanket) -> cotton cloth pad [localization] (job: surface for ironing)
+- box-iron (box-iron) -> bhatti iron [localization] (job: presses collar, proud of strength)
+- steam-engine (steam-engine) -> rail engine [transformation] (job: boastful comparison by box-iron)
+- railroad (railroad) -> rail line [localization] (job: destination of imagined journey)
+- wagons (waggons) -> carriages [localization] (job: carriages pulled by imagined engine)
+- scissors (scissors) -> kainchi [localization] (job: cuts collar in anger at false boast)
+- baroness (baroness) -> dulhan [transformation] (job: title offered in flattery)
+- barony (barony) -> mehndi [transformation] (job: symbol of status in false proposal)
+- rag chest (rag chest) -> rag sack [localization] (job: final destination before recycling)
+- paper mill (paper mill) -> hand paper press [localization] (job: transforms rags to paper)
+- white paper (white paper) -> safed kagaz [localization] (job: final form, pure and truthful)
+- Prude (Prude) -> nakhra [transformation] (job: insult used by scissors)

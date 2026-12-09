@@ -1,0 +1,9 @@
+# Prompt onepass/v1 (pipeline_onepass / P3). The prompt of few_shot_rules_v2 (few_shot_rules_v1.txt with rules v2) with this block inserted before "Now the story to adapt."; skeleton/v2, csi/v3 and plan/v7 as in P1.1. Exploratory: designed after seeing Test 1 and Test 2 results.
+
+A PLAN FOR THIS STORY, made beforehand. Place, community and time of year: {setting}
+
+How to adapt its culture-specific items (use these choices the same way throughout; if a choice would break a joke or a turn of the plot, keep something that does the same job instead):
+{plan}
+{details}
+Keep the whole story: every scene and event, about the same length as the original; do not summarise. Write the narration and all dialogue in standard Indian English.
+

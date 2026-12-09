@@ -1,0 +1,88 @@
+STORY: mansfield_garden_miss_brill
+
+== SKELETON ==
+CHARACTERS:
+- Miss Brill (C1): a solitary woman. Arc: realizes she is not part of the performance she imagined and retreats into isolation
+EVENTS:
+- E1 [mansfield_garden_miss_brill_01] The woman takes out and prepares her fur, treating it with affection and care.
+- E2 [mansfield_garden_miss_brill_02] The woman goes to a public garden and sits on her usual bench, hoping to overhear conversation. (because of E1)
+- E3 [mansfield_garden_miss_brill_03] The woman observes the people in the garden as if watching a play, feeling part of a shared performance. (because of E2)
+- E4 [mansfield_garden_miss_brill_04] The woman watches a rejected woman in an ermine toque, feeling sympathy and imagining emotional beats in the music. (because of E3)
+- E5 [mansfield_garden_miss_brill_05] The woman realizes she is part of the performance too, not just an observer, and imagines herself as an actress. (because of E4)
+- E6 [mansfield_garden_miss_brill_06] A young couple sits beside the woman and cruelly mocks her appearance and her fur. (because of E5)
+- E7 [mansfield_garden_miss_brill_07] The woman returns home in silence, skips her usual treat, and puts the fur back in its box, hearing what sounds like crying. (because of E6)
+CONFLICT: The woman struggles to maintain a fantasy of belonging and significance in a world that silently excludes her.
+RESOLUTION: After being ridiculed, the woman abandons her ritual and confronts her loneliness.
+THEME: The fragility of self-deception and the pain of invisible social rejection.
+TONE: Delicate and melancholic, with a quiet undercurrent of irony and sorrow.
+
+== CSIs (31) ==
+scene | span | category | foreignness
+01 | Jardins Publiques | names | 3
+01 | fur | material_culture | 3
+01 | iced water | ecology | 2
+01 | moth-powder | material_culture | 3
+01 | eiderdown | material_culture | 3
+01 | sealing-wax | material_culture | 3
+02 | Season | social_culture | 3
+02 | band | social_culture | 2
+02 | conductor | social_culture | 2
+02 | Panama hat | material_culture | 3
+02 | button boots | material_culture | 3
+03 | flower-beds | material_culture | 2
+03 | band rotunda | material_culture | 3
+03 | old beggar | social_norms | 2
+03 | chins | material_culture | 2
+03 | velvet | material_culture | 2
+03 | lace | material_culture | 2
+04 | ermine toque | material_culture | 3
+04 | cleaned glove | material_culture | 2
+04 | cigarette | material_culture | 2
+04 | flicked the match away | gestures_habits | 2
+05 | English pupils | institutions | 2
+05 | cotton pillow | material_culture | 2
+05 | manuscript | material_culture | 2
+06 | yacht | material_culture | 3
+06 | ma petite chère | slang_idiom | 3
+07 | honey-cake | material_culture | 2
+07 | baker’s | institutions | 2
+07 | kettle | material_culture | 2
+07 | cupboard | material_culture | 2
+07 | red eiderdown | material_culture | 3
+
+== PLAN ==
+- Jardins Publiques (Jardins Publiques) -> village park [localization] (job: a public garden where people gather weekly)
+- fur (fur) -> woolen shawl [localization] (job: cherished object resembling a fried fish, symbolizing delusion)
+- iced water (iced water) -> cold lassi from clay pot [transformation] (job: evokes faint chill of early spring)
+- moth-powder (moth-powder) -> neem leaves [localization] (job: used to preserve cherished fabric)
+- eiderdown (eiderdown; red eiderdown) -> cotton quilt [localization] (job: soft bedding associated with comfort)
+- sealing-wax (sealing-wax) -> lac sealant [localization] (job: used to repair fur's nose, implies makeshift care)
+- Season (Season) -> Holi season [transformation] (job: marks start of weekly social ritual)
+- band (band) -> local dhol troupe [localization] (job: provides musical backdrop to social life)
+- conductor (conductor) -> dhol leader [localization] (job: figure of authority in musical performance)
+- Panama hat (Panama hat) -> safari suit [localization] (job: foreign-looking item marking outsider)
+- button boots (button boots) -> city shoes [localization] (job: old-fashioned footwear marking odd couple)
+- flower-beds (flower-beds) -> marigold borders [localization] (job: decorative feature in public space)
+- band rotunda (band rotunda) -> raised mela platform [localization] (job: central stage for music in garden)
+- old beggar (old beggar) -> flower seller [localization] (job: marginal figure selling flowers)
+- chins (chins) -> necks [localization] (job: location of decorative bows on children)
+- velvet (velvet) -> silk [localization] (job: luxurious fabric on well-dressed children)
+- lace (lace) -> gota patti [localization] (job: delicate trim on children's clothes)
+- ermine toque (ermine toque) -> frayed dupatta [localization] (job: faded hat marking rejected woman)
+- cigarette (cigarette) -> beedi smoke [localization] (job: symbol of rejection and cruelty)
+- flicked the match away (flicked the match away) -> flicked beedi stub [localization] (job: gesture of cold dismissal)
+- English pupils (English pupils) -> schoolchildren [localization] (job: students who pay for lessons, mark isolation)
+- cotton pillow (cotton pillow) -> pillow [localization] (job: domestic object associated with frailty)
+- manuscript (manuscript) -> old lesson notebook [localization] (job: symbol of imagined theatrical role)
+- yacht (yacht) -> Delhi tour bus [transformation] (job: symbol of elite wealth and romance)
+- ma petite chère (ma petite chère) -> my darling [transformation] (job: French endearment showing elitism)
+- honey-cake (honey-cake) -> gujiya [localization] (job: weekly treat marking ritual)
+- baker’s (baker’s) -> sweet shop [localization] (job: place to buy weekly treat)
+- kettle (kettle) -> brass kettle [localization] (job: domestic object for tea, marks routine)
+- cupboard (cupboard) -> alcove room [localization] (job: small, confined living space)
+- Brill (Brill) -> Shobha Devi [localization] (job: character’s name, must be consistent)
+- Englishman (Englishman) -> city couple [localization] (job: foreign couple marking social contrast)
+- French (French) -> city children [transformation] (job: foreign label for doll-like children)
+- Sundays (Sundays) -> Sunday [localization] (job: weekly ritual day)
+- Tum (Tum) -> Dhum [localization] (job: onomatopoeia for band music)
+- glove: keep

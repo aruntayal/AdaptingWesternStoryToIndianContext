@@ -1,0 +1,99 @@
+STORY: o_henry_sixes_sevens_jimmy_hayes_and_muriel
+
+== SKELETON ==
+CHARACTERS:
+- Jimmy Hayes (C1): the new ranger. Arc: transforms from a figure of suspicion to a posthumously honored hero
+- Lieutenant Manning (C2): the commanding officer. Arc: moves from skepticism to remorse and reverence
+- Sebastiano Saldar (C3): the bandit leader. Arc: is defeated in a final confrontation
+- Muriel (C4): the horned frog; companion of Jimmy Hayes. Arc: survives its owner to reveal the truth
+- C5 (C5): the rangers; subordinates of Lieutenant Manning. Arc: shift from camaraderie to judgment to collective grief and honor
+EVENTS:
+- E1 [o_henry_sixes_sevens_jimmy_hayes_and_muriel_01] a new ranger arrives at the camp with a letter for the commanding officer
+- E2 [o_henry_sixes_sevens_jimmy_hayes_and_muriel_02] the new ranger introduces a horned frog with a red ribbon as his companion (because of E1)
+- E3 [o_henry_sixes_sevens_jimmy_hayes_and_muriel_03] the rangers test whether the frog recognizes its owner and are surprised when it does (because of E2)
+- E4 [o_henry_sixes_sevens_jimmy_hayes_and_muriel_04] the new ranger becomes liked for his humor but remains unproven in danger (because of E2)
+- E5 [o_henry_sixes_sevens_jimmy_hayes_and_muriel_05] a bandit gang attacks the camp in a sudden raid
+- E6 [o_henry_sixes_sevens_jimmy_hayes_and_muriel_05] the new ranger runs to his horse during the attack and disappears (because of E5)
+- E7 [o_henry_sixes_sevens_jimmy_hayes_and_muriel_06] the rangers conclude the new ranger fled in cowardice and feel betrayed (because of E6)
+- E8 [o_henry_sixes_sevens_jimmy_hayes_and_muriel_07] the rangers later discover the skeletons of three bandits in a hog-wallow
+- E9 [o_henry_sixes_sevens_jimmy_hayes_and_muriel_07] the rangers find a fourth skeleton holding a rifle, indicating a lone defense (because of E8)
+- E10 [o_henry_sixes_sevens_jimmy_hayes_and_muriel_07] a horned frog with a red ribbon crawls from the dead man's clothes (because of E9)
+- E11 [o_henry_sixes_sevens_jimmy_hayes_and_muriel_07] the rangers realize the dead man was the new ranger who fought alone and died heroically (because of E10)
+- E12 [o_henry_sixes_sevens_jimmy_hayes_and_muriel_07] the rangers cry out in a mixture of grief, apology, and triumph (because of E11)
+CONFLICT: the rangers doubt the courage of their new comrade after he disappears during an attack.
+RESOLUTION: the rangers discover the new ranger died defending their honor alone against overwhelming odds.
+THEME: true bravery is revealed not in words or jokes, but in solitary sacrifice.
+TONE: melancholy and reverent, with a twist of irony and sudden emotional release
+
+== CSIs (31) ==
+scene | span | category | foreignness
+01 | corn-husk cigarettes | material_culture | 3
+01 | water hole | ecology | 2
+01 | Coyotes | ecology | 3
+01 | hobbled ponies | material_culture | 3
+01 | Frontier Battalion of Texas Rangers | institutions | 3
+01 | chaparral | ecology | 3
+01 | paint hoss | ecology | 3
+01 | stake-rope | material_culture | 3
+01 | saddle-horn | material_culture | 3
+01 | Lieutenant Manning | names | 1
+02 | Mr. James Hayes | names | 1
+02 | Captain McLean | names | 1
+02 | El Paso | names | 3
+02 | blue flannel shirt | material_culture | 2
+02 | horned frog | ecology | 3
+02 | red ribbon | material_culture | 2
+03 | roll of blankets | material_culture | 2
+04 | northers | ecology | 3
+04 | six-shooter | material_culture | 3
+05 | Rio Grande | names | 3
+05 | Sebastiano Saldar | names | 1
+05 | Mexican desperado | social_culture | 3
+05 | six-shooters | material_culture | 3
+05 | Winchesters | material_culture | 3
+06 | turned coward | social_norms | 2
+06 | showed the white feather | slang_idiom | 3
+07 | mesquite flat | ecology | 3
+07 | hog-wallow prairie | ecology | 3
+07 | sombrero | material_culture | 2
+07 | gold ornamentation | material_culture | 2
+07 | weather-beaten rags | material_culture | 2
+
+== PLAN ==
+- corn-husk cigarettes (corn-husk cigarettes) -> hookah smoking [localization] (job: marks quiet evening routine among rangers)
+- water hole (water hole) -> village pond [localization] (job: natural feature near camp, sets scene)
+- Coyotes (Coyotes) -> jackals [localization] (job: adds wild atmosphere to night sounds)
+- hobbled ponies (hobbled ponies) -> tethered bullocks [localization] (job: shows horses restrained at night)
+- Texas Rangers (Frontier Battalion of Texas Rangers) -> state police outpost [localization] (job: law enforcement unit in frontier setting)
+- chaparral (chaparral) -> thorny scrub [localization] (job: creates sound of movement in brush)
+- paint horse (paint hoss) -> piebald mare [localization] (job: distinctive horse ridden by new ranger)
+- stake-rope (stake-rope) -> rope tether [localization] (job: secures horse at night)
+- saddle-horn (saddle-horn) -> saddle knot [localization] (job: part of saddle where gear is stored)
+- James Hayes (Mr. James Hayes) -> Rajiv Malhotra [localization] (job: name of new ranger, later called Jimmy)
+- El Paso (El Paso) -> Jaipur [localization] (job: distant origin point for new ranger)
+- flannel shirt (blue flannel shirt) -> cotton kurta [localization] (job: clothing revealing frog from chest)
+- horned frog (horned frog) -> Indian bullfrog [localization] (job: unusual companion, symbol of ranger's character)
+- red ribbon (red ribbon) -> red thread [localization] (job: identifying mark on frog, reappears in reveal)
+- roll of blankets (roll of blankets) -> charpai [localization] (job: seat for ranger during test)
+- northers (northers) -> cold gusts [localization] (job: sudden weather threat to small creature)
+- six-shooter (six-shooter; six-shooters) -> service revolver [localization] (job: symbol of ranger's duty and danger)
+- Rio Grande (Rio Grande) -> Ghaghara River [localization] (job: border crossing point for bandits)
+- Sebastiano Saldar (Sebastiano Saldar) -> Babloo Thakur [localization] (job: bandit leader who attacks the camp)
+- Mexican desperado (Mexican desperado) -> notorious sand mafia leader [transformation] (job: describes feared outlaw status)
+- Winchester rifle (Winchesters) -> licensed rifle [localization] (job: weapon used in defense, still aimed)
+- cowardice in battle: keep
+- white feather (showed the white feather) -> torn badge [transformation] (job: symbol of cowardice)
+- mesquite (mesquite flat) -> acacia thicket [localization] (job: dense vegetation where skeletons are found)
+- hog-wallow (hog-wallow prairie) -> buffalo wallow [localization] (job: muddy clearing with hidden bodies)
+- sombrero (sombrero) -> turban [localization] (job: distinctive hat showing bandit leader's status)
+- gold ornamentation (gold ornamentation) -> gold-threaded turban [localization] (job: shows bandit leader's wealth and pride)
+- weather-beaten rags (weather-beaten rags) -> torn uniform [localization] (job: clothes of dead ranger, show exposure)
+- Davis (Davis) -> Constable Yadav [localization] (job: ranger who notices key detail in attack)
+- Jimmies (Jimmies) -> Rajivs [transformation] (job: plural form of Jimmy, part of joke)
+- Jimmy (Jimmy) -> Rajiv [localization] (job: nickname for new ranger)
+- Lochinvar: leave out
+- Mexicans (Mexicans) -> gang members [localization] (job: identifies bandit nationality)
+- Muriel (Muriel) -> Munna [localization] (job: frog's name, used affectionately)
+- Muriels (Muriels) -> Munnas [transformation] (job: plural in joke about other rangers' pets)
+- McLean: keep
+- Manning: keep

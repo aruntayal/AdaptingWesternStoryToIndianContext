@@ -1,0 +1,79 @@
+STORY: lawson_billy_boils_rats
+
+== SKELETON ==
+CHARACTERS:
+- Rats (C1): an old, isolated traveler. Arc: momentarily engages with others through imagined conflict and play, then returns to his delusions
+- Sunlight (C2): a shearer, observant and initially reactive; fellow shearer of Macquarie; fellow traveler of Milky. Arc: shifts from wanting to intervene in a perceived assault to understanding the situation and responding with compassion
+- Macquarie (C3): a shearer, physically strong and impulsive; fellow shearer of Sunlight; fellow traveler of Milky
+- Milky (C4): a young traveler, inexperienced and easily drawn in; fellow traveler of Sunlight; fellow traveler of Macquarie. Arc: moves from confusion to participation in a shared pretense, then to quiet acceptance
+EVENTS:
+- E1 [S1] Three travelers see two figures struggling in the distance and assume it is a fight between two men.
+- E2 [S1] The travelers rush forward to intervene, believing one man is attacking another. (because of E1)
+- E3 [S1] As they get closer, they realize one of the figures is an old man fighting with his swag. (because of E2)
+- E4 [S1] The travelers stop running when they understand the situation is not a real fight. (because of E3)
+- E5 [S2] The travelers speak with the old man, who claims his swag attacked him first. (because of E4)
+- E6 [S2] The travelers propose a mock fight between the man and his swag to amuse themselves. (because of E5)
+- E7 [S2] The old man agrees and pretends to box his swag, with the others playing along. (because of E6)
+- E8 [S2] The travelers pretend to bet and act excited, treating the performance like a real match. (because of E7)
+- E9 [S2] The mock fight ends with the old man declared the winner. (because of E7)
+- E10 [S3] The old man calms down and talks rationally about life in the wilderness. (because of E9)
+- E11 [S3] The old man asks for food and uses a small portion as bait for fishing. (because of E10)
+- E12 [S3] The old man pretends to fish across the track, catching imaginary large fish. (because of E11)
+- E13 [S3] The travelers show interest and humor the old man's delusions. (because of E12)
+- E14 [S3] The old man invites the travelers to stay and share a meal, but they decline. (because of E13)
+- E15 [S3] The travelers give the old man food and money before leaving. (because of E14)
+- E16 [S3] The travelers look back and see the old man arguing with his swag again. (because of E15)
+CONFLICT: The travelers misunderstand the old man's delusional behavior as real violence and must decide how to respond.
+RESOLUTION: They engage with his delusions in a compassionate way, then leave him with supplies, accepting his condition without judgment.
+THEME: Human connection can exist even when reality is perceived differently by those involved.
+TONE: Observational and gently compassionate, with moments of dark humor.
+
+== CSIs (23) ==
+scene | span | category | foreignness
+01 | cotton-bush plain | ecology | 3
+01 | smoke-ho | slang_idiom | 3
+01 | shearers | social_culture | 2
+01 | Sunlight | names | 2
+01 | Macquarie | names | 2
+01 | jackeroo | social_culture | 3
+01 | Milky | names | 2
+01 | swags | material_culture | 3
+01 | water-bags | material_culture | 3
+02 | Rats | names | 2
+02 | calico patches | material_culture | 3
+02 | corks, suspended on bits of string from the brim of his hat | material_culture | 3
+02 | swag | material_culture | 3
+02 | second the swag | slang_idiom | 3
+02 | time-keeper and referee | social_culture | 2
+02 | lark | slang_idiom | 2
+03 | billy | material_culture | 3
+03 | fishing-line | material_culture | 2
+03 | cod | ecology | 3
+03 | bream | ecology | 3
+03 | tea | material_culture | 1
+03 | tucker | slang_idiom | 3
+03 | half a crown | currency_units | 3
+
+== PLAN ==
+- cotton-bush plain (cotton-bush plain) -> cotton fields [localization]
+- smoke-ho: leave out
+- shearers (shearers) -> migrant laborers [localization]
+- Sunlight (Sunlight) -> Arjun [localization]
+- Macquarie (Macquarie) -> Vikram [localization]
+- jackeroo: leave out
+- Milky (Milky) -> Pappu [localization]
+- swag (swags; swag) -> cloth bundle [localization]
+- water-bag (water-bags) -> matka [localization]
+- Rats (Rats) -> Bhura [localization]
+- calico (calico patches) -> cotton cloth scraps [localization]
+- cork hat fly deterrent (corks, suspended on bits of string from the brim of his hat) -> turban with neem twigs [transformation]
+- seconding a swag: leave out
+- boxing roles (time-keeper and referee) -> wrestling referee [localization]
+- lark (lark) -> masti [localization]
+- billy (billy) -> katori [localization]
+- fishing line (fishing-line) -> jute string [localization]
+- cod (cod) -> rohu [localization]
+- bream (bream) -> catla [localization]
+- tea (tea) -> chai [localization]
+- tucker (tucker) -> khana [localization]
+- half a crown (half a crown) -> fifty rupees [localization]

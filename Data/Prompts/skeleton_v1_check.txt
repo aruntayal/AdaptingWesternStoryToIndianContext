@@ -1,0 +1,12 @@
+# Prompt skeleton/v1 (frozen). Exported from Src/ for reading; the code is the source.
+# Text in {braces} is filled in at run time.
+
+For each event below, say whether the story contains it (the same thing happens, maybe in other words).
+
+EVENTS:
+{events}
+
+STORY:
+{story}
+
+Reply with JSON only: {"present": {"E1": true, "E2": false}}

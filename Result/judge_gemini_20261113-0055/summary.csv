@@ -1,0 +1,5 @@
+system,stories,errors_per_story,major_per_story,fit,plot,cultural_inaccuracy,unlikely_scenario,cliche,oversimplification,factual_error,linguistic_inaccuracy,logical_error,source_left,mixed_cultures
+zero_shot,20,5.55,4.5,2,4.8,1.45,1.2,0.0,0.0,0.45,0.7,0.55,1.1,0.1
+few_shot,20,6.55,5.25,2.05,4.8,1.8,0.95,0.1,0.0,0.55,1.05,0.6,1.25,0.25
+few_shot_rules,20,5.75,4.45,2.15,4.8,1.55,1.05,0.0,0.0,0.75,0.7,0.55,1.0,0.15
+few_shot_rules_v2,13,5.38,4.54,2.15,4.77,1.08,0.69,0.0,0.0,0.77,1.0,0.69,1.0,0.15

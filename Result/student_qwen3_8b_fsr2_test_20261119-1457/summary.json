@@ -1,0 +1,6 @@
+{
+ "system": "student_qwen3_8b_fsr2",
+ "set": "test",
+ "items": 20,
+ "source": "Data/Train/student_outputs_qwen3_8b_few_shot_rules_v2.jsonl"
+}

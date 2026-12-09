@@ -1,0 +1,67 @@
+STORY: chekhov_horse_stealers_a_happy_ending
+
+== SKELETON ==
+CHARACTERS:
+- Lyubov Grigoryevna (C1): a matchmaker. Arc: transforms from a professional intermediary to a participant in the very arrangement she facilitates
+- Nikolay Nikolayitch (C2): a railway guard. Arc: moves from seeking a wife through formal procedure to recognizing a suitable partner in an unexpected place
+EVENTS:
+- E1 [chekhov_horse_stealers_a_happy_ending_01] the guard tells the matchmaker he wants to marry a worthy person to have a stable home and social standing
+- E2 [chekhov_horse_stealers_a_happy_ending_02] the matchmaker agrees to help the guard find a bride (because of E1)
+- E3 [chekhov_horse_stealers_a_happy_ending_03] the guard says he values inner qualities over beauty and prefers a simple, respectful woman (because of E2)
+- E4 [chekhov_horse_stealers_a_happy_ending_04] the matchmaker suggests the guard might want a woman with a romantic past, offering such candidates (because of E3)
+- E5 [chekhov_horse_stealers_a_happy_ending_04] the guard asks how much the matchmaker charges for her services (because of E4)
+- E6 [chekhov_horse_stealers_a_happy_ending_05] the matchmaker says she earns fifty roubles a month from matchmaking (because of E5)
+- E7 [chekhov_horse_stealers_a_happy_ending_05] the guard is surprised by the matchmaker's income and reflects on her financial independence (because of E6)
+- E8 [chekhov_horse_stealers_a_happy_ending_05] the guard compliments the matchmaker's appearance and suggests she could attract a good husband (because of E7)
+- E9 [chekhov_horse_stealers_a_happy_ending_06] the matchmaker, embarrassed, asks the guard how much he earns (because of E8)
+- E10 [chekhov_horse_stealers_a_happy_ending_06] the guard says he earns seventy-five roubles plus extra from candles and hares, explaining that 'hares' are ticketless passengers (because of E9)
+- E11 [chekhov_horse_stealers_a_happy_ending_06] the guard says he does not want a young wife but someone mature and like the matchmaker in character and figure (because of E10)
+- E12 [chekhov_horse_stealers_a_happy_ending_06] the guard proposes marriage to the matchmaker (because of E11)
+- E13 [chekhov_horse_stealers_a_happy_ending_06] the matchmaker consents to the proposal by clinking glasses with the guard (because of E12)
+- E14 [chekhov_horse_stealers_a_happy_ending_06] the guard sits down, sighs, and begins explaining the duties and behavior he expects from his future wife (because of E13)
+CONFLICT: a man seeking a wife through formal channels must confront the possibility of love and partnership in an unexpected, reciprocal relationship.
+RESOLUTION: the guard and the matchmaker realize they are suited to each other and agree to marry, shifting from transactional roles to mutual affection.
+THEME: true partnership arises not from idealized expectations but from practical compatibility and shared life experience.
+TONE: wryly humorous, gently ironic, with warmth beneath formal reserve
+
+== CSIs (20) ==
+scene | span | category | foreignness
+01 | Lyubov Grigoryevna | names | 2
+01 | Stytchkin | names | 2
+01 | Semyon Ivanovitch | names | 2
+01 | cigar | material_culture | 2
+01 | wandering Magyar | slang_idiom | 3
+01 | Polish priest | slang_idiom | 3
+01 | bonds of Hymen | slang_idiom | 3
+02 | glass of wine | material_culture | 2
+02 | tossed it off without winking | gestures_habits | 3
+02 | Nikolay Nikolayitch | names | 2
+03 | Prince Kanitelin | names | 3
+04 | French girl | names | 2
+04 | Greek | names | 2
+04 | twenty-five roubles | currency_units | 2
+04 | fifty roubles | currency_units | 2
+05 | fifty roubles | currency_units | 2
+05 | six hundred roubles a year | currency_units | 2
+06 | seventy-five roubles | currency_units | 2
+06 | kerchief | material_culture | 2
+06 | clinked glasses | gestures_habits | 2
+
+== PLAN ==
+- Lyubov Grigoryevna (Lyubov Grigoryevna) -> Lata Devi [localization] (job: matchmaker character, central female role)
+- Stytchkin (Stytchkin) -> Nathuram Prasad [localization] (job: head guard, male protagonist)
+- Semyon Ivanovitch (Semyon Ivanovitch) -> Chhotelal Verma [localization] (job: refers the guard to the matchmaker)
+- cigar (cigar) -> beedi [localization] (job: sign of formality and nervous habit)
+- wandering Magyar (wandering Magyar) -> like a lone bullock cart on the highway [transformation] (job: metaphor for rootless, lonely life)
+- Polish priest (Polish priest) -> like a sadhu with no ashram [transformation] (job: slang for a man without family or roots)
+- bonds of Hymen (bonds of Hymen) -> tie the knot in a proper Hindu ceremony [transformation] (job: euphemism for marriage, slightly formal and comic)
+- wine (glass of wine) -> glass of chai [localization] (job: offered as hospitality, drunk in one go)
+- drinking without winking: keep
+- Nikolay Nikolayitch (Nikolay Nikolayitch) -> Nathuram Prasad [localization] (job: guard's name, used respectfully)
+- Prince Kanitelin (Prince Kanitelin) -> a big-shot from Delhi or a film producer [transformation] (job: pretentious reference to high society)
+- French girl (French girl) -> girl who worked in a beauty parlour in Lucknow [transformation] (job: exotic candidate with romantic past)
+- Greek (Greek) -> girl who once lived in Mumbai and danced in a bar [transformation] (job: another exotic candidate with romantic past)
+- rouble (twenty-five roubles; fifty roubles) -> rupee [localization] (job: unit of income, shows modest earnings)
+- kerchief (kerchief) -> odhni [localization] (job: used to hide blushing face, emotional gesture)
+- clinking glasses (clinked glasses) -> exchanged glasses and drank from each other's [transformation] (job: symbolic gesture of agreement to marry)
+- German (German) -> English [transformation] (job: foreign language as superficial refinement)

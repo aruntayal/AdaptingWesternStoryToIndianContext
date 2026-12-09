@@ -1,0 +1,21 @@
+﻿scene_id,span,category,foreignness,kind,entity,note
+grimm_clever_hans_01,Hans,names,2,Word,Person name,orig_foreignness=1
+grimm_clever_hans_01,Whither away,slang_idiom,2,Word,Archaic greeting / Inquiry,archaic phrasing for 'where are you going'; orig_foreignness=2
+grimm_clever_hans_01,Gretel,names,2,Word,Person name,orig_foreignness=1
+grimm_clever_hans_01,hay-cart,material_culture,1,Word,Agricultural vehicle,orig_foreignness=2
+grimm_clever_hans_01,"Hans takes the needle, sticks it into a hay-cart, and follows the cart home.",humour,1,Situation,Literal-minded comic behavior,comic literalism losing a tiny object in hay; orig_foreignness=2
+grimm_clever_hans_01,stuck the needle in your sleeve,gestures_habits,2,Situation,Folk habit / Needle storage,traditional practice of storing sewing needles in sleeves; orig_foreignness=3
+grimm_clever_hans_02,Hans,names,2,Word,Person name,orig_foreignness=1
+grimm_clever_hans_02,Whither away,slang_idiom,2,Word,Archaic greeting / Inquiry,archaic phrasing for 'where are you going'; orig_foreignness=2
+grimm_clever_hans_02,Gretel,names,2,Word,Person name,orig_foreignness=1
+grimm_clever_hans_02,bacon,material_culture,3,Word,Foodway / Cured pork,Speck; staple cured meat in German peasant diet; orig_foreignness=2
+grimm_clever_hans_02,"Hans takes the bacon, ties it to a rope, and drags it away behind him.",humour,3,Situation,Literal-minded comic behavior,absurdly applying animal-leading advice to meat; orig_foreignness=2
+grimm_clever_hans_03,Hans,names,2,Word,Person name,orig_foreignness=1
+grimm_clever_hans_03,Whither away,slang_idiom,2,Word,Archaic greeting / Inquiry,archaic phrasing for 'where are you going'; orig_foreignness=2
+grimm_clever_hans_03,Gretel,names,2,Word,Person name,orig_foreignness=1
+grimm_clever_hans_03,stall,material_culture,1,Word,Farm architecture / Livestock pen,orig_foreignness=2
+grimm_clever_hans_03,rack,material_culture,2,Word,Fodder rack / Agricultural equipment,feeding rack for livestock; orig_foreignness=3
+grimm_clever_hans_03,cast friendly eyes on her,slang_idiom,1,Word,Idiom / Courtship expression,idiom meaning to gaze affectionately; orig_foreignness=3
+grimm_clever_hans_03,"Hans takes Gretel, ties her to a rope, leads her to the rack, and binds her fast.",humour,2,Situation,Courtship absurdity / Grotesque parody,treating a human bride like livestock; orig_foreignness=3
+grimm_clever_hans_03,"Hans went into the stable, cut out all the calves’ and sheep’s eyes, and threw them in Gretel’s face.",humour,3,Situation,Grotesque literalization of idiom,macabre literal interpretation of casting eyes; orig_foreignness=4
+grimm_clever_hans_03,bride,social_norms,1,Word,Betrothal / Marital status,orig_foreignness=2

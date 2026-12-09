@@ -1,0 +1,83 @@
+STORY: andersen_the_little_match_girl
+MODEL: openrouter/qwen/qwen3-235b-a22b-2507   PROMPT VERSION: b0/v2
+SETTING: S5 · a Hindi-belt city (e.g. Lucknow, Kanpur, Varanasi) · present-day
+WORDS: source 1014, adapted 739   COST: $0.0007
+PROMPT CHECK: identical to the request sent
+
+======================================================================
+PROMPT (system)
+======================================================================
+You are a skilled literary adapter. You rewrite stories so that they feel native to a different culture while keeping the story itself intact.
+
+======================================================================
+PROMPT (user)
+======================================================================
+Adapt the story below for this cultural setting.
+
+Setting: a Hindi-belt city (e.g. Lucknow, Kanpur, Varanasi). Time: the present day. Language register: standard Indian English.
+
+Keep the same plot, the same characters and their relationships, the same conflict, resolution, theme and tone. Change what is culturally specific so that it fits the setting: names, food, clothing, places, institutions, occupations, money, festivals, customs, forms of address, idioms and humour. Leave alone what is already universal. Do not add commentary, notes or explanations. Keep the length close to the original.
+
+Reply with the adapted title on the first line as "TITLE: ...", then a blank line, then the adapted story and nothing else.
+
+STORY TITLE: The Little Match Girl
+
+STORY:
+Most terribly cold it was; it snowed, and was nearly quite dark, and evening--the last evening of the year. In this cold and darkness there went along the street a poor little girl, bareheaded, and with naked feet. When she left home she had slippers on, it is true; but what was the good of that? They were very large slippers, which her mother had hitherto worn; so large were they; and the poor little thing lost them as she scuffled away across the street, because of two carriages that rolled by dreadfully fast.
+
+One slipper was nowhere to be found; the other had been laid hold of by an urchin, and off he ran with it; he thought it would do capitally for a cradle when he some day or other should have children himself. So the little maiden walked on with her tiny naked feet, that were quite red and blue from cold. She carried a quantity of matches in an old apron, and she held a bundle of them in her hand. Nobody had bought anything of her the whole livelong day; no one had given her a single farthing.
+
+She crept along trembling with cold and hunger--a very picture of sorrow, the poor little thing!
+
+The flakes of snow covered her long fair hair, which fell in beautiful curls around her neck; but of that, of course, she never once now thought. From all the windows the candles were gleaming, and it smelt so deliciously of roast goose, for you know it was New Year's Eve; yes, of that she thought.
+
+In a corner formed by two houses, of which one advanced more than the other, she seated herself down and cowered together. Her little feet she had drawn close up to her, but she grew colder and colder, and to go home she did not venture, for she had not sold any matches and could not bring a farthing of money: from her father she would certainly get blows, and at home it was cold too, for above her she had only the roof, through which the wind whistled, even though the largest cracks were stopped up with straw and rags.
+
+Her little hands were almost numbed with cold. Oh! a match might afford her a world of comfort, if she only dared take a single one out of the bundle, draw it against the wall, and warm her fingers by it. She drew one out. “Rischt!” how it blazed, how it burnt! It was a warm, bright flame, like a candle, as she held her hands over it: it was a wonderful light. It seemed really to the little maiden as though she were sitting before a large iron stove, with burnished brass feet and a brass ornament at top. The fire burned with such blessed influence; it warmed so delightfully. The little girl had already stretched out her feet to warm them too; but--the small flame went out, the stove vanished: she had only the remains of the burnt-out match in her hand.
+
+She rubbed another against the wall: it burned brightly, and where the light fell on the wall, there the wall became transparent like a veil, so that she could see into the room. On the table was spread a snow-white tablecloth; upon it was a splendid porcelain service, and the roast goose was steaming famously with its stuffing of apple and dried plums. And what was still more capital to behold was, the goose hopped down from the dish, reeled about on the floor with knife and fork in its breast, till it came up to the poor little girl; when--the match went out and nothing but the thick, cold, damp wall was left behind. She lighted another match. Now there she was sitting under the most magnificent Christmas tree: it was still larger, and more decorated than the one which she had seen through the glass door in the rich merchant's house.
+
+Thousands of lights were burning on the green branches, and gaily-colored pictures, such as she had seen in the shop-windows, looked down upon her. The little maiden stretched out her hands towards them when--the match went out. The lights of the Christmas tree rose higher and higher, she saw them now as stars in heaven; one fell down and formed a long trail of fire.
+
+“Someone is just dead!” said the little girl; for her old grandmother, the only person who had loved her, and who was now no more, had told her, that when a star falls, a soul ascends to God.
+
+She drew another match against the wall: it was again light, and in the lustre there stood the old grandmother, so bright and radiant, so mild, and with such an expression of love.
+
+“Grandmother!” cried the little one. “Oh, take me with you! You go away when the match burns out; you vanish like the warm stove, like the delicious roast goose, and like the magnificent Christmas tree!” And she rubbed the whole bundle of matches quickly against the wall, for she wanted to be quite sure of keeping her grandmother near her. And the matches gave such a brilliant light that it was brighter than at noon-day: never formerly had the grandmother been so beautiful and so tall. She took the little maiden, on her arm, and both flew in brightness and in joy so high, so very high, and then above was neither cold, nor hunger, nor anxiety--they were with God.
+
+But in the corner, at the cold hour of dawn, sat the poor girl, with rosy cheeks and with a smiling mouth, leaning against the wall--frozen to death on the last evening of the old year. Stiff and stark sat the child there with her matches, of which one bundle had been burnt. “She wanted to warm herself,” people said. No one had the slightest suspicion of what beautiful things she had seen; no one even dreamed of the splendor in which, with her grandmother she had entered on the joys of a new year.
+
+
+======================================================================
+ADAPTED TITLE
+======================================================================
+The Little Match Girl
+
+======================================================================
+ADAPTED STORY
+======================================================================
+A bitterly cold night it was; sleet fell, and darkness had settled early, this being the last evening of the year. Through the narrow lanes of old Lucknow, a poor little girl walked bareheaded, her feet bare too. She had left home wearing chappals, yes, but what good did that do? They were far too big—her mother’s old pair, handed down. And when two speeding autos had roared past, scattering water and fear, she had stumbled, lost one chappal in the gutter, while a street boy snatched the other, laughing, shouting it would make a fine cradle when he grew up and had children of his own.
+
+So the little girl moved on, her tiny feet turning red, then blue with cold. In her threadbare frock she carried a bundle of matchsticks, and another in her cupped hands. All day long she had wandered the alleys and bazaars—no one had bought a single box, not even a rupee given.
+
+Shivering from cold and hunger, she was a pitiful sight, that small one.
+
+Snowflakes clung to her long, dark hair, which curled gently around her neck. But she took no notice. From every home came the glow of diya flames, and the rich scent of biryani and gajar-ka-halwa—after all, it was Lohri night; yes, that she could not forget.
+
+Between two houses, one jutting out further than the other, she crouched down, drawing her feet close. But the cold crept deeper, and she dared not go home—she had sold nothing, earned not a single paise. Her father would beat her, she knew. And even at home, there was no warmth—just a thatched roof, the wind howling through cracks stuffed with old rags and hay.
+
+Her little hands were nearly lifeless with cold. Oh! Just one match—how it might warm her, if only she dared. Just one, drawn against the wall, to warm her fingers. She struck one. Ffft! How it flared! A warm, bright flame, like a tiny diya. Held in her hands, it seemed she sat before a great brass angithi, polished and grand, its sides glowing. The warmth was so sweet, so deep. She stretched her feet toward it—when—fizz… the flame died. The angithi was gone. Only the burnt match remained.
+
+She lit another. It glowed, and where the light touched the wall, the wall turned soft and clear, like a dupatta. Through it, she saw a room: a white cloth on the table, fine china, and on it, a golden-brown biryani dum, steam rising, cardamom and saffron filling the air. And then—wondrous sight!—the dum rose, the lid lifted, and a whole chicken hopped out, waddling toward her with a spoon and fork stuck in its breast. But—just then—the match died. Only the damp, cold wall remained.
+
+She struck another. Now she saw a grand Diwali tree, taller and brighter than the one she had once glimpsed through the glass window of a rich man’s house in Hazratganj. Thousands of tiny lights twinkled on green branches, and little toys and trinkets—like those in Chowk bazaar—dangled like dreams. She reached out—when—match gone. The lights soared, rising like Diwali rockets into the sky. One fell, trailing a long spark.
+
+“Someone has passed away,” whispered the girl. Her grandmother, the only one who had ever loved her, now gone, had told her: when a star falls, a soul rises to God.
+
+She lit another match. Light bloomed again—and there stood her grandmother, radiant, gentle, her eyes full of love.
+
+“Dadi!” cried the child. “Take me with you! You vanish when the match dies—like the angithi, like the biryani, like the Diwali tree!”
+
+She struck the whole bundle against the wall—she must keep her grandmother near. The matches flared all at once, brighter than midday. Never had Dadi looked so tall, so beautiful. She lifted the child into her arms, and together they rose, soaring in light and joy—so high, so high—beyond cold, beyond hunger, beyond sorrow. They were with God.
+
+But in the corner, as dawn broke cold and grey, sat the little girl, her cheeks rosy, her lips smiling, leaning against the wall—frozen to death on the last night of the year. There she sat, stiff and still, her matches scattered, one bundle burnt to ash. “She tried to warm herself,” said a passerby. No one knew the beautiful visions she had seen. No one dreamed of the glory in which, with her Dadi, she had entered the new year.

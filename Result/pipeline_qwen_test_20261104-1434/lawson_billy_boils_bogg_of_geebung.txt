@@ -1,0 +1,93 @@
+STORY: lawson_billy_boils_bogg_of_geebung
+
+== SKELETON ==
+CHARACTERS:
+- Bogg (C1): a disheveled, often drunk man in the town. Arc: He is revealed to have once been educated and capable, but lives in isolation and despair; his inner depth is discovered too late, and he dies by suicide.
+- the doctor (C2): a young physician new to the town. Arc: He recognizes Bogg's hidden intellect and becomes aware of the tragedy of his decline, shifting from casual observer to someone who sees deeper human value.
+- the bank manager (C3): a local figure of authority and respect
+- the editor (C4): a newspaper editor who dislikes Bogg
+- the larrikin leader (C5): a young troublemaker who plans a prank; leader of a group of C6. Arc: He abandons a cruel prank upon seeing Bogg's sorrow, showing a moment of empathy and restraint.
+- C6 (C6): a group of young troublemakers; followers of the larrikin leader
+EVENTS:
+- E1 [S1] Bogg is arrested and fined for drunkenness, but avoids paying and serves minimal labor.
+- E2 [S1] Bogg once entered the newspaper office while staff were away and corrected editorial content with skill and criticism.
+- E3 [S2] A doctor and others enter a bar where Bogg is muttering to himself while drinking. (because of E1)
+- E4 [S2] The doctor recognizes that Bogg is quoting ancient Greek literature. (because of E3)
+- E5 [S2] The doctor identifies a song fragment as one from his university days. (because of E4)
+- E6 [S2] The doctor concludes that Bogg was once a trained classical scholar. (because of E4, E5)
+- E7 [S3] Bogg lives in a hut and occasionally helps struggling travelers with food and shelter.
+- E8 [S3] A group of young men plan to scare Bogg with a ghost prank at his hut.
+- E9 [S3] The leader of the group peers into Bogg's hut and sees him sitting with personal mementos. (because of E8)
+- E10 [S3] Bogg bows his head over the mementos in silent grief. (because of E9)
+- E11 [S3] The prank leader decides to cancel the prank and leads his group away. (because of E10)
+- E12 [S4] Bogg's hat and coat are found on the riverbank. (because of E11)
+- E13 [S4] A newspaper staff member sees a man walking alone by the river late at night. (because of E12)
+- E14 [S4] Bogg's body is found in the river, presumed to have drowned by suicide. (because of E12)
+- E15 [S4] The newspaper publishes a brief, detached notice of Bogg's death. (because of E14)
+CONFLICT: A man with hidden depth and past intellect is misunderstood and isolated by his community, leading to his unnoticed emotional suffering and eventual suicide.
+RESOLUTION: Bogg dies alone, and though brief moments of empathy occur, they come too late to prevent his death or change how he is perceived by society.
+THEME: Human worth is often invisible beneath outward appearances, and society frequently fails to recognize or help those who suffer in silence.
+TONE: Somber and reflective, with a sense of quiet tragedy and missed connection.
+
+== CSIs (29) ==
+scene | span | category | foreignness
+01 | police court | institutions | 2
+01 | forty shillings | currency_units | 3
+01 | a month hard | institutions | 3
+01 | Geebung Times | names | 3
+01 | Geebung | names | 3
+01 | revise proof | material_culture | 3
+01 | query | material_culture | 3
+01 | see proof | material_culture | 3
+01 | Latin quotation | social_culture | 2
+01 | good French | slang_idiom | 2
+02 | Diggers' Arms | names | 3
+02 | beer | material_culture | 2
+02 | Homer | social_culture | 2
+02 | Greek | social_culture | 2
+02 | Dublin University | names | 3
+03 | fossick | slang_idiom | 3
+03 | mullock heaps | ecology | 3
+03 | palings | material_culture | 3
+03 | bark hut | material_culture | 3
+03 | larrikins | social_culture | 3
+03 | ghost joke | social_culture | 2
+03 | reconnoitre | slang_idiom | 2
+03 | slush-lamp | material_culture | 3
+04 | wot | slang_idiom | 3
+04 | a-goin' | slang_idiom | 3
+04 | boss bully | social_culture | 2
+04 | spat on his hands | gestures_habits | 2
+04 | Sunday last | festivals_rituals | 1
+04 | river | ecology | 1
+
+== PLAN ==
+- police court (police court) -> munsiff court [localization]
+- shilling (forty shillings) -> rupees [localization]
+- hard labour (a month hard) -> community service [transformation]
+- Geebung Times (Geebung Times) -> Varanasi Samachar [localization]
+- Geebung (Geebung) -> Varanasi [localization]
+- revise proof (revise proof) -> correct manuscript [localization]
+- query (query) -> raise objection [localization]
+- see proof (see proof) -> review galley [localization]
+- Latin quotation (Latin quotation) -> Sanskrit shloka [transformation]
+- French (good French) -> Persian [transformation]
+- Diggers' Arms (Diggers' Arms) -> Ganga View Bar [localization]
+- beer (beer) -> whiskey soda [localization]
+- Homer (Homer) -> Valmiki [transformation]
+- Greek (Greek) -> Sanskrit [transformation]
+- Dublin University (Dublin University) -> Banaras Hindu University [localization]
+- fossick (fossick) -> rummage [transformation]
+- mullock heaps: leave out
+- palings (palings) -> bamboo fencing [localization]
+- bark hut (bark hut) -> kutcha hut [localization]
+- larrikins (larrikins) -> gulli cricket boys [localization]
+- ghost joke (ghost joke) -> bhoot prank [localization]
+- reconnoitre (reconnoitre) -> peek around [transformation]
+- slush-lamp (slush-lamp) -> diya [localization]
+- wot (wot) -> kya [transformation]
+- a-goin' (a-goin') -> ja raha [transformation]
+- boss bully (boss bully) -> local don [transformation]
+- spat on hands: leave out
+- Sunday: keep
+- river (river) -> Ganga [localization]
